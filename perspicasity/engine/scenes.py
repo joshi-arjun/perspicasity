@@ -262,6 +262,106 @@ def cta(c, s, t, at, theme, W, H, T):
     if p > 0: surface(c, "silver", x + 84, y + 642, w - 168, 152, 76, theme, p * 1.5, .7); draw_text(c, s.get("btn", "Subscribe"), x + 84, y + 642, w - 168, 152, th["head"], 72, th["deep"], align="center", alpha=p)
 
 
+# ---------------- places and objects: for scripts that keep returning to one situation ----------------
+def stop(c, s, t, at, theme, W, H, T):
+    """Two people on one bench. The bench is the odds: silver is the left one's share, the coin stands on fifty,
+    and the accent is only the gap between the two. steps: [{at, v, t}]. With "lines" they talk instead."""
+    th = THEMES[theme]; surface(c, "raised", 60, 60, W - 120, 880, 48, theme); talk = s.get("lines"); bx, bw, by, bh = 130, W - 260, 700, 68
+    for x in (176, W - 196): surface(c, "raised", x, 190, 20, 530, 10, theme, 1, .4)
+    surface(c, "inset", 222, 236, W - 444, 500, 40, theme); surface(c, "raised", 110, 92, W - 220, 116, 40, theme, 1, .8)
+    draw_text(c, s["title"], 170, 92, W - 340, 116, th["head"], 70, "silver", th["accent"], "center", reveal=prog(t, at(s.get("title_at", 0)), .4))
+    c.save(); c.clipRect(skia.Rect.MakeXYWH(224, 150, W - 448, by - 146))
+    for k, side in enumerate(("left", "right")):
+        d = s[side]; n, e = pick(d["wojak"], at, t); a0 = at(d.get("at", 0)); m = d.get("move", 99); dx = 120 * out_cubic(prog(t, at(m), 1.1)) * (1 if k else -1) if m < 99 else 0
+        D.figure(c, n, theme, (1170 if k else 250) + dx, 230, 500, by - 226, t, max(e, a0), flip=k == 1, fill=.93)
+    c.restore(); st = [q for q in s.get("steps", []) if t >= at(q.get("at", 0))]
+    surface(c, "raised" if talk else "inset", bx, by, bw, bh, 34, theme)
+    if not talk:
+        cx, r = W / 2, 138; cy = by - r + 6; odds = [q for q in st if "v" in q]; v = None
+        for q in odds: v = q["v"] if v is None else v + (q["v"] - v) * out_cubic(prog(t, at(q["at"]), .9))
+        z = bh - 18; x0 = bx + 9; full = bw - 18
+        if v is not None:
+            on = out_cubic(prog(t, at(odds[0]["at"]), .7)); c.save(); c.clipRRect(skia.RRect.MakeRectXY(skia.Rect.MakeXYWH(x0, by + 9, full, z), z / 2, z / 2), skia.ClipOp.kIntersect, True)
+            c.drawRect(skia.Rect.MakeXYWH(x0, by + 9, full * min(v, 50) / 100 * on, z), silver_paint(theme, by + 9, by + 9 + z)); lo, hi = sorted((v, 50))
+            if hi - lo > .05: c.drawRect(skia.Rect.MakeXYWH(x0 + full * lo / 100, by + 9, full * (hi - lo) / 100, z), paint(th["accent"]))
+            c.restore()
+        a0 = at(s.get("coin", 0)); p = prog(t, a0, .9)
+        if p > 0:
+            flip = max(.04, abs(math.cos(math.pi * 2 * (1 - out_cubic(p))))); c.save(); c.translate(cx, cy - 70 * math.sin(math.pi * out_cubic(p))); c.scale(flip, 1)
+            surface(c, "silver", -r, -r, 2 * r, 2 * r, r, theme, p * 4, .8); c.drawCircle(0, 0, r - 15, D.stroke(th["deep"], 3, .28))
+            if v is None: draw_text(c, "?", -r, -r, 2 * r, 2 * r, th["head"], 150, th["deep"], align="center")
+            else: draw_text(c, f"{round(v)}", -r, -r + 24, 2 * r, 150, th["head"], 124, th["deep"], align="center"); draw_text(c, "in 100", -r, 28, 2 * r, 60, th["body"], 42, th["deep"], align="center")
+            c.restore()
+    else:
+        cur = [l for l in talk if t >= at(l.get("at", 0))][-1:]
+        for l in cur:
+            p = prog(t, at(l["at"]), .35); left = l["who"] == "left"; sz, lay = fit(l["t"], th["body"], 420, 330, 56, lead=1.2); w = max(m for _, m in lay) + 84; h = len(lay) * sz * 1.2 + 60; x = 700 if left else 1220 - w; y = 440 - h / 2 + 24 * (1 - out_cubic(p))
+            surface(c, "silver" if left else "raised", x, y, w, h, 44, theme, p * 2, .8); draw_text(c, l["t"], x + 42, y + 30, w - 78, h - 58, th["body"], sz, th["deep"] if left else th["ink"], th["deep"] if left else th["accent"], alpha=clamp(p * 2), lead=1.2)
+        if not cur: idle(c, 700, 300, 520, 330, T, theme, 1)
+    ny = 784 if s.get("source") else 802
+    for k, side in enumerate(("left", "right")): d = s[side]; draw_text(c, d.get("name", ""), 1330 if k else 140, ny, 450, 72, th["body"], 44, th["soft"] if k else th["ink"], align="right" if k else "left", alpha=prog(t, at(d.get("at", 0)), .4))
+    cap = [q for q in st if q.get("t")][-1:]
+    for q in cap: draw_text(c, q["t"], 570, ny, 780, 72, th["head"], 50, th["ink"], th["ink"], "center", reveal=prog(t, at(q.get("at", 0)), .4))
+    if s.get("source"): draw_text(c, s["source"], 140, 866, W - 280, 56, th["light"], 34, th["mute"], align="center")
+
+
+def mug(c, x, y, theme, a=1.0, k=1.0, flip=False):
+    th = THEMES[theme]; c.save(); c.translate(x, y); c.scale(-k if flip else k, k); c.drawRoundRect(skia.Rect.MakeXYWH(74, -94, 48, 58), 24, 24, D.stroke(th["mute"], 13, a)); surface(c, "silver", 0, -118, 92, 118, 20, theme, a, .5); c.restore()
+
+
+def prop(c, name, cx, y, k, t, a, theme):
+    """Small still lifes in the same black glass and silver, standing on y. a(i) -> 0..1 entrance of piece i."""
+    th = THEMES[theme]; c.save(); c.translate(cx, y); c.scale(k, k)
+    if name in ("neat", "messy"):
+        surface(c, "raised", -330, -150, 660, 34, 14, theme); c.drawLine(-318, -149, 318, -149, D.stroke(th["mute"], 3, .8))
+        for x in (-290, 262): surface(c, "raised", x, -116, 28, 116, 10, theme, 1, .5)
+        surface(c, "raised", -96, -290, 206, 136, 16, theme, 1, .6); surface(c, "inset", -84, -278, 182, 110, 8, theme, 1, .4); surface(c, "raised", -120, -162, 254, 14, 7, theme, 1, .4)
+        if name == "neat": mug(c, 196, -150, theme, .9, .72)
+        else:
+            for i, (px, py, r) in enumerate(((-236, -168, -5), (-226, -188, 4), (-240, -207, -9))): c.save(); c.translate(px, py); c.rotate(r); surface(c, "raised", -74, -10, 148, 20, 5, theme, 1, .4); c.restore()
+            for i, (mx, my, f, q) in enumerate(((168, -150, 0, .8), (-236, -219, 1, .66), (262, -150, 0, .62), (-20, -290, 0, .66))):
+                p = a(i)
+                if p > 0: mug(c, mx, my - 40 * (1 - out_cubic(p)), theme, clamp(p * 2), q, f)
+            p = a(4)
+            if p > 0:   # the mug with its own weather
+                c.save(); c.translate(204 + 5 * math.sin(t * 1.3), -330); pa = skia.Path()
+                for x, yy, r in ((-52, 0, 28), (-16, -20, 38), (30, -8, 33), (58, 6, 22)): pa.addCircle(x, yy, r)
+                pa.addRoundRect(skia.Rect.MakeXYWH(-78, -4, 158, 32), 16, 16); pa = skia.Simplify(pa) or pa; q = silver_paint(theme, -58, 30); q.setAlphaf(clamp(p * 1.5)); c.drawPath(pa, q)
+                for i in range(4): d = (t * .9 + i * .29) % 1; c.drawLine(-46 + i * 30, 40 + d * 22, -50 + i * 30, 54 + d * 22, D.stroke(th["soft"], 5, clamp(p) * math.sin(math.pi * d)))
+                c.restore()
+    elif name == "numbers":
+        surface(c, "raised", -120, -310, 240, 310, 34, theme); surface(c, "inset", -94, -284, 188, 70, 16, theme, 1, .5); draw_text(c, "7 + 5", -84, -284, 166, 70, th["head"], 42, th["ink"], align="right")
+        for i in range(9): surface(c, "silver" if i == 8 else "inset", -94 + i % 3 * 68, -194 + i // 3 * 60, 52, 44, 14, theme, 1, .35)
+    elif name == "words":
+        surface(c, "raised", -200, -310, 270, 150, 44, theme); [c.drawLine(-160, -258 + i * 44, 20 - i * 60, -258 + i * 44, D.stroke(th["mute"], 12)) for i in range(2)]
+        surface(c, "silver", -70, -140, 270, 140, 44, theme); [c.drawLine(-30, -92 + i * 44, 150 - i * 50, -92 + i * 44, D.stroke(th["deep"], 12, .8)) for i in range(2)]
+    elif name == "bulb":
+        c.drawCircle(0, -200, 104, D.stroke(th["ink"], 10)); surface(c, "raised", -44, -92, 88, 26, 12, theme, 1, .4); surface(c, "raised", -36, -58, 72, 24, 12, theme, 1, .4); pa = skia.Path(); pa.moveTo(-34, -190); pa.lineTo(-14, -222); pa.lineTo(14, -180); pa.lineTo(34, -212); c.drawPath(pa, D.stroke(th["soft"], 8)); c.drawLine(0, -178, 0, -106, D.stroke(th["soft"], 8))
+    elif name == "smile":
+        c.drawCircle(0, -166, 118, D.stroke(th["ink"], 10))
+        for x in (-44, 44): c.drawCircle(x, -196, 12, paint(th["ink"]))
+        pa = skia.Path(); pa.addArc(skia.Rect.MakeXYWH(-64, -204, 128, 108), 20, 140); c.drawPath(pa, D.stroke(th["ink"], 10))
+    c.restore()
+
+
+def props(c, s, t, at, theme, W, H, T):
+    """Objects instead of a face. One item fills the frame; two are compared. steps swap the line underneath."""
+    th = THEMES[theme]; surface(c, "raised", 60, 60, W - 120, 880, 48, theme); it = s["items"]; n = len(it); cite = s.get("cite"); draw_text(c, s["title"], 140, 86, W - 280, 110, th["head"], 78, "silver", th["accent"], "center", reveal=prog(t, 0, .4))
+    top, bot = 216, 700 if cite else 760; w = (W - 280 - 40 * (n - 1)) / n
+    for k, i in enumerate(it):
+        x = 140 + k * (w + 40); a0 = at(i.get("at", 0)); p = prog(t, a0, .4) if a0 > 0 else 1; lab = i.get("t"); surface(c, "inset", x, top, w, bot - top, 48, theme)
+        ats = i.get("pieces"); a = lambda j: prog(t, at(ats[j]), .3) if ats else p   # noqa: B023
+        layer = p < 1
+        if layer: c.saveLayerAlpha(skia.Rect.MakeXYWH(x, top, w, bot - top), int(255 * (.25 + .75 * p)))
+        prop(c, i["prop"], x + w / 2, bot - (118 if lab else 44), ((.84 if i["prop"] in ("neat", "messy") else 1.0) if lab else 1.24), t, a, theme)
+        if layer: c.restore()
+        if lab: draw_text(c, lab, x + 40, bot - 100, w - 80, 84, th["head"], 58, th["ink"], th["ink"], "center", reveal=prog(t, at(i.get("t_at", i.get("at", 0))), .4))
+    cur = [q for q in s["steps"] if t >= at(q.get("at", 0))][-1:]; yy = bot + 24; hh = 110 if cite else 130; surface(c, "inset", 140, yy, W - 280, hh, 55, theme, 1, .8)
+    if not cur: wave(c, W / 2 - 300, yy + 24, 600, hh - 48, T, theme, 48, .7)
+    for q in cur: draw_text(c, q["t"], 200, yy, W - 400, hh, th["body"], 58, th["soft"], th["ink"], "center", reveal=prog(t, at(q.get("at", 0)), .4))
+    if cite: draw_text(c, cite, 140, 858, W - 280, 60, th["light"], 34, th["mute"], align="center")
+
+
 # ---------------- card format: the video as a media player ----------------
 def player(c, x, y, w, h, T, total, theme, vert=False):
     """Pause button, live waveform, elapsed time and a scrubber that is the real progress bar."""
@@ -295,7 +395,7 @@ def opener(c, s, t, at, theme, W, H, T):
     portrait(c, s["wojak"], theme, 60, 60, 760, 960, t, -.2); surface(c, "raised", 850, 60, 1010, 770, 48, theme); draw_text(c, s["title"], 930, 100, 860, 690, th["head"], 176, "silver", th["accent"], lead=1.08); player(c, 850, 860, 1010, 160, T, total, theme)
 
 
-SCENES = dict(say=say, duo=duo, chat=chat, stat=stat, bars=bars, study=study, list=list_, vs=vs, loop=loop, chapter=chapter, crowd=crowd, quote=quote, curve=curve, meter=meter, cta=cta, card=card, opener=opener)
+SCENES = dict(say=say, duo=duo, chat=chat, stat=stat, bars=bars, study=study, list=list_, vs=vs, loop=loop, chapter=chapter, crowd=crowd, quote=quote, curve=curve, meter=meter, cta=cta, card=card, opener=opener, stop=stop, props=props)
 
 
 def footer(c, theme, W, H, T, total, label):

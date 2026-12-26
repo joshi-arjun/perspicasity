@@ -171,56 +171,50 @@
    ]
   },
   {
-   "type": "say",
+   "type": "stop",
    "say": [
     "Kevin's list says smart people do this. It never says how much.",
     "So picture a bus stop. Kevin on the bench, a stranger next to him. One of them has the messier desk. Bet on who has the higher IQ.",
     "If the habit means nothing, you're flipping a coin. You win fifty times in a hundred. So for each habit, there's one question. How much better than the coin?"
    ],
-   "side": "right",
-   "wojak": [
-    [
-     "thinking_chin",
-     0
+   "title": "how much?",
+   "title_at": 0.6,
+   "left": {
+    "wojak": [
+     [
+      "thinking_chin",
+      0
+     ],
+     [
+      "listening_attentive",
+      1.3
+     ],
+     [
+      "paranoid_looking_back",
+      1.75
+     ]
     ],
-    [
-     "listening_attentive",
-     1
-    ],
-    [
-     "paranoid_looking_back",
-     1.6
-    ],
-    [
-     "gambler_stressed_chart",
-     2.5
-    ]
-   ],
-   "lines": [
-    {
-     "t": "how *much*?",
-     "at": 0.6,
-     "style": "big"
-    },
-    {
-     "t": "Kevin, a stranger, a bus stop",
-     "at": 1.2,
-     "style": "body"
-    },
+    "name": "Kevin"
+   },
+   "right": {
+    "wojak": "doomer_hoodie",
+    "name": "a stranger",
+    "at": 1.15
+   },
+   "coin": 2,
+   "steps": [
     {
      "t": "who has the higher IQ?",
-     "at": 1.8,
-     "style": "body"
+     "at": 1.7
     },
     {
-     "t": "coin flip: 50 in 100",
-     "at": 2.2,
-     "style": "hl"
+     "v": 50,
+     "t": "no link: a coin flip",
+     "at": 2.2
     },
     {
-     "t": "better than the *coin*?",
-     "at": 2.75,
-     "style": "big"
+     "t": "how much better?",
+     "at": 2.8
     }
    ],
    "mood": "lofi"
@@ -236,47 +230,60 @@
    "mood": "lofi"
   },
   {
-   "type": "say",
+   "type": "props",
    "say": [
     "Start with the desk. Kevin's has four mugs on it, and one of them has its own weather."
    ],
-   "wojak": [
-    [
-     "coffee_corporate_zombie",
-     0
-    ],
-    [
-     "disgusted_cringe",
-     0.6
-    ]
-   ],
-   "lines": [
+   "title": "the *desk*",
+   "items": [
     {
-     "t": "the *desk*",
-     "at": 0.05,
-     "style": "big"
+     "prop": "messy",
+     "pieces": [
+      0.25,
+      0.33,
+      0.41,
+      0.49,
+      0.66
+     ]
+    }
+   ],
+   "steps": [
+    {
+     "t": "Kevin's desk",
+     "at": 0.05
     },
     {
      "t": "4 mugs",
-     "at": 0.35,
-     "style": "hl"
+     "at": 0.35
     },
     {
      "t": "1 has its own weather",
-     "at": 0.65,
-     "style": "body"
+     "at": 0.66
     }
    ]
   },
   {
-   "type": "study",
+   "type": "props",
    "say": [
     "The famous messy desk study, from 2013, tested creativity, among other things. Not IQ.",
     "Then another team ran their own version, with twice as many people. Some got a neat desk, some got a messy one.",
     "They found no significant difference in creativity. The mugs are just mugs."
    ],
    "title": "messy desk: *no difference*",
-   "points": [
+   "cite": "Manzi et al., Frontiers in Psychology, 2019. 100 people analysed.",
+   "items": [
+    {
+     "prop": "neat",
+     "t": "neat",
+     "at": 1.45
+    },
+    {
+     "prop": "messy",
+     "t": "messy",
+     "at": 1.7
+    }
+   ],
+   "steps": [
     {
      "t": "2013: creativity, among other things. *not IQ*",
      "at": 0.4
@@ -289,8 +296,7 @@
      "t": "creativity: *no significant difference*",
      "at": 2
     }
-   ],
-   "cite": "Manzi et al., Frontiers in Psychology, 2019. 100 people analysed."
+   ]
   },
   {
    "type": "duo",
@@ -353,33 +359,60 @@
    "mood": "chill"
   },
   {
-   "type": "bars",
+   "type": "stop",
    "say": [
     "One huge review looked at personality and ability. Nobody measures overthinking there, but more anxious people scored very slightly lower.",
     "Back at the bus stop, the bigger worrier has the higher IQ about forty-eight times in a hundred. Kevin is now worried about that.",
     "So worrying doesn't make you a genius, and it doesn't make you slow. Mostly, it makes you tired."
    ],
    "title": "who has the higher IQ?",
-   "items": [
+   "left": {
+    "wojak": [
+     [
+      "neutral_npc",
+      0
+     ],
+     [
+      "anxious_sweating",
+      0.6
+     ],
+     [
+      "paranoid_looking_back",
+      1.8
+     ],
+     [
+      "drained_withered",
+      2.6
+     ]
+    ],
+    "name": "the bigger worrier"
+   },
+   "right": {
+    "wojak": "doomer_hoodie",
+    "name": "the other one"
+   },
+   "coin": 0.4,
+   "source": "Stanek & Ones, PNAS, 2023: anxiety and general mental ability, -.07. The 48% is our arithmetic.",
+   "steps": [
     {
-     "label": "coin flip",
-     "value": 50,
-     "text": "50%",
+     "v": 50,
+     "t": "coin flip",
      "at": 0.55
     },
     {
-     "label": "the bigger worrier",
-     "value": 48,
-     "text": "48%",
-     "at": 1.4,
-     "hl": true
+     "v": 48,
+     "t": "just under the coin",
+     "at": 1.4
+    },
+    {
+     "t": "not a genius, not slow",
+     "at": 2
+    },
+    {
+     "t": "just tired",
+     "at": 2.75
     }
-   ],
-   "note": {
-    "t": "not a genius, not slow. just *tired*",
-    "at": 2
-   },
-   "source": "Stanek & Ones, PNAS, 2023: anxiety and general mental ability, -.07. The 48% is our arithmetic."
+   ]
   },
   {
    "type": "chat",
@@ -439,32 +472,47 @@
    "mood": "lofi"
   },
   {
-   "type": "bars",
+   "type": "stop",
    "say": [
     "Staying up late does have something behind it. When researchers pooled the older studies, mostly teenagers and young adults, evening people scored slightly higher.",
     "At the bus stop, the night owl beats the early bird about fifty-two times in a hundred. Kevin would like it noted that he's winning. By a coin."
    ],
    "title": "who has the higher IQ?",
-   "items": [
+   "left": {
+    "wojak": [
+     [
+      "gamer_headset_tired",
+      0
+     ],
+     [
+      "smug_shades",
+      1.6
+     ]
+    ],
+    "name": "the night owl"
+   },
+   "right": {
+    "wojak": "doomer_hoodie",
+    "name": "the early bird"
+   },
+   "coin": 0.25,
+   "source": "Pooled r = .075 (2011 review), as reported in Ujma et al., 2020. The 52% is our arithmetic.",
+   "steps": [
     {
-     "label": "coin flip",
-     "value": 50,
-     "text": "50%",
+     "v": 50,
+     "t": "coin flip",
      "at": 0.4
     },
     {
-     "label": "the night owl",
-     "value": 52,
-     "text": "52%",
-     "at": 1.2,
-     "hl": true
+     "v": 52,
+     "t": "just over the coin",
+     "at": 1.2
+    },
+    {
+     "t": "winning. by a coin",
+     "at": 1.7
     }
-   ],
-   "note": {
-    "t": "winning. *by a coin*",
-    "at": 1.7
-   },
-   "source": "Pooled r = .075 (2011 review), as reported in Ujma et al., 2020. The 52% is our arithmetic."
+   ]
   },
   {
    "type": "study",
@@ -610,10 +658,11 @@
    "mood": "lofi"
   },
   {
-   "type": "say",
+   "type": "chat",
    "say": [
     "Kevin would rather be alone. He said so last week. In a group chat. To eleven people."
    ],
+   "name": "group chat",
    "wojak": [
     [
      "lonely_window",
@@ -624,22 +673,21 @@
      0.5
     ]
    ],
-   "side": "right",
-   "lines": [
+   "msgs": [
     {
-     "t": "*alone*",
-     "at": 0.05,
-     "style": "big"
+     "who": "me",
+     "t": "I'd rather be alone",
+     "at": 0.3
     },
     {
-     "t": "announced to 11 people",
-     "at": 0.6,
-     "style": "hl"
+     "who": "sys",
+     "t": "sent to 11 people",
+     "at": 0.7
     }
    ]
   },
   {
-   "type": "study",
+   "type": "props",
    "say": [
     "That huge review didn't ask who'd rather be alone. It asked how sociable people are. And it splits.",
     "On number problems, the sociable ones did a little worse.",
@@ -647,46 +695,38 @@
     "So picture a party. The one hiding in the kitchen might split the bill faster. The one telling the story might tell it better."
    ],
    "title": "sociable people, *two answers*",
-   "points": [
+   "cite": "Stanek & Ones, PNAS, 2023",
+   "items": [
+    {
+     "prop": "numbers",
+     "t": "a bit worse",
+     "at": 1,
+     "t_at": 1.4
+    },
+    {
+     "prop": "words",
+     "t": "a bit better",
+     "at": 2,
+     "t_at": 2.4
+    }
+   ],
+   "steps": [
     {
      "t": "asked: *how sociable are you?*",
      "at": 0.4
     },
     {
-     "t": "numbers: a bit *worse*",
-     "at": 1.3
+     "t": "number problems",
+     "at": 1.1
     },
     {
-     "t": "words: a bit *better*",
-     "at": 2.3
+     "t": "words",
+     "at": 2.1
     },
     {
      "t": "kitchen or story? *different tests*",
      "at": 3.5
     }
-   ],
-   "cite": "Stanek & Ones, PNAS, 2023",
-   "wojak": [
-    [
-     "fake_laugh_awkward",
-     0
-    ],
-    [
-     "thinking_chin",
-     1
-    ],
-    [
-     "listening_attentive",
-     2
-    ],
-    [
-     "lonely_window",
-     3.25
-    ],
-    [
-     "happy_smiling",
-     3.7
-    ]
    ]
   },
   {
@@ -793,7 +833,7 @@
    "mood": "lofi"
   },
   {
-   "type": "duo",
+   "type": "stop",
    "say": [
     "Last one in here. Dark jokes. Kevin tries his on the stranger at the bus stop.",
     "My grandad left very clear instructions for his funeral.",
@@ -803,28 +843,8 @@
     },
     "The stranger moves down the bench."
    ],
+   "title": "the dark joke",
    "left": {
-    "wojak": [
-     [
-      "neutral_npc",
-      0
-     ],
-     [
-      "listening_attentive",
-      1
-     ],
-     [
-      "red_flag_shocked",
-      2.6
-     ],
-     [
-      "disgusted_cringe",
-      3
-     ]
-    ],
-    "name": "a stranger"
-   },
-   "right": {
     "wojak": [
      [
       "happy_smiling",
@@ -841,27 +861,33 @@
     ],
     "name": "Kevin"
    },
+   "right": {
+    "wojak": "doomer_hoodie",
+    "name": "a stranger",
+    "move": 3.1
+   },
    "lines": [
     {
-     "who": "right",
+     "who": "left",
      "t": "my grandad left clear instructions for his funeral",
      "at": 1
     },
     {
-     "who": "right",
-     "t": "step one: make *sure*",
+     "who": "left",
+     "t": "step one: make sure",
      "at": 2
     },
     {
-     "who": "left",
+     "who": "right",
      "t": "...",
      "at": 3
     }
    ],
+   "steps": [],
    "mood": "funny"
   },
   {
-   "type": "study",
+   "type": "props",
    "say": [
     "A team in Vienna had a hundred and fifty-six adults rate dark cartoons. Two questions. Did you get it? And did you like it?",
     "Getting the joke had a small link with IQ.",
@@ -869,7 +895,20 @@
     "So if that stranger was clever, he might have understood the joke. He still didn't have to like it."
    ],
    "title": "*getting* it, not liking it",
-   "points": [
+   "cite": "Willinger et al., Cognitive Processing, 2017",
+   "items": [
+    {
+     "prop": "bulb",
+     "t": "getting it",
+     "at": 0.55
+    },
+    {
+     "prop": "smile",
+     "t": "liking it",
+     "at": 0.8
+    }
+   ],
+   "steps": [
     {
      "t": "156 adults rated dark cartoons",
      "at": 0.1
@@ -885,70 +924,71 @@
     {
      "t": "the authors *see more in it*",
      "at": 2.65
+    },
+    {
+     "t": "he could get it and *not like it*",
+     "at": 3.25
     }
-   ],
-   "cite": "Willinger et al., Cognitive Processing, 2017",
-   "wojak": [
-    [
-     "smart_glasses_notes",
-     0
-    ],
-    [
-     "thinking_chin",
-     1
-    ],
-    [
-     "mind_blown_realization",
-     2.2
-    ],
-    [
-     "stubborn_arms_crossed",
-     3
-    ]
    ],
    "mood": "lofi"
   },
   {
-   "type": "say",
+   "type": "duo",
    "say": [
     "That night. Half past one. The kebab shop. Kevin reads the list to the man behind the counter.",
     "The man puts down the knife.",
     "He says, that's me. That's exactly me."
    ],
-   "wojak": [
-    [
-     "phone_2am_stare",
-     0
+   "left": {
+    "wojak": [
+     [
+      "chef_healthy_meal",
+      0
+     ],
+     [
+      "red_flag_shocked",
+      1
+     ],
+     [
+      "crying_mask_smiling",
+      2
+     ]
     ],
-    [
-     "chef_healthy_meal",
-     0.6
+    "name": "the kebab man"
+   },
+   "right": {
+    "wojak": [
+     [
+      "phone_2am_stare",
+      0
+     ],
+     [
+      "listening_attentive",
+      1.5
+     ]
     ],
-    [
-     "red_flag_shocked",
-     1
-    ],
-    [
-     "crying_mask_smiling",
-     2
-    ]
-   ],
-   "side": "right",
+    "name": "Kevin, 1:30 AM"
+   },
    "lines": [
     {
-     "t": "that night, 1:30 AM",
-     "at": 0,
-     "style": "hl"
+     "who": "right",
+     "t": "7 habits of people with a high IQ",
+     "at": 0.6
     },
     {
-     "t": "he puts down the knife",
-     "at": 1,
-     "style": "body"
+     "who": "left",
+     "t": "...",
+     "at": 1
     },
     {
-     "t": "\"that's *exactly* me\"",
-     "at": 2.3,
-     "style": "big"
+     "who": "left",
+     "t": "that's me",
+     "at": 2
+    },
+    {
+     "who": "left",
+     "t": "that's *exactly* me",
+     "at": 2.5
     }
    ],
    "mood": "tense",
@@ -1213,32 +1253,51 @@
    ]
   },
   {
-   "type": "bars",
+   "type": "stop",
    "say": [
     "Back to the bus stop, one last time. Bet on the more curious one, and you win about fifty-seven times in a hundred.",
     "That's the best of our three bets. And it's still wrong forty-three times. Nor does it prove that being curious makes you smarter."
    ],
    "title": "who has the higher IQ?",
-   "items": [
+   "left": {
+    "wojak": [
+     [
+      "book_nerd_stack",
+      0
+     ],
+     [
+      "winner_crown_smirk",
+      1
+     ],
+     [
+      "mirror_doubt",
+      1.35
+     ]
+    ],
+    "name": "the curious one"
+   },
+   "right": {
+    "wojak": "doomer_hoodie",
+    "name": "the other one"
+   },
+   "coin": 0,
+   "source": "Our arithmetic from r = .23, assuming bell curves. Links, not causes.",
+   "steps": [
     {
-     "label": "coin flip",
-     "value": 50,
-     "text": "50%",
-     "at": 0.1
+     "v": 50,
+     "t": "coin flip",
+     "at": 0.2
     },
     {
-     "label": "the more curious one",
-     "value": 57,
-     "text": "57%",
-     "at": 0.75,
-     "hl": true
+     "v": 57,
+     "t": "the best of our 3 bets",
+     "at": 0.75
+    },
+    {
+     "t": "still wrong 43 in 100",
+     "at": 1.35
     }
-   ],
-   "note": {
-    "t": "still wrong *43 times in 100*",
-    "at": 1.35
-   },
-   "source": "Our arithmetic from r = .23, assuming bell curves. Links, not causes."
+   ]
   },
   {
    "type": "say",
@@ -1467,16 +1526,22 @@
   "The bus stop numbers are our own arithmetic: 0.5 + asin(r) / pi, which assumes both traits follow a bell curve. r = -.07 gives 48, .075 gives 52, .23 gives 57."
  ],
  "thumb": {
-  "title": "everyone gets *7/7*",
+  "title": "messy desk = *genius?*",
   "wojak": "winner_crown_smirk"
  },
  "short": {
-  "title": "a list says Kevin is a *genius*",
-  "wojak": "winner_crown_smirk",
+  "title": "he ticked \"curious\" and *never opened a single link*",
+  "wojak": "phone_2am_stare",
   "cards": [
    {
+    "title": "7 High IQ Habits",
+    "body": "Kevin read the headline and the bits in bold. *Then he changed his bio.*",
+    "wojak": "winner_crown_smirk",
+    "mood": "funny"
+   },
+   {
     "title": "Messy Desk",
-    "body": "Another team tested messy desks and creativity on 100 people. No significant difference. *The mugs are just mugs.*",
+    "body": "100 people, neat or messy desks. No significant difference in creativity. *The mugs are just mugs.*",
     "wojak": "coffee_corporate_zombie",
     "mood": "funny"
    },
@@ -1487,15 +1552,9 @@
     "mood": "lofi"
    },
    {
-    "title": "Dark Jokes",
-    "body": "On its own, liking them had almost no link to IQ. *Getting them had a small one.*",
-    "wojak": "fake_laugh_awkward",
-    "mood": "tense"
-   },
-   {
     "title": "Kevin's Mum",
-    "body": "She got 7 out of 7. *So did the landlord.*",
-    "wojak": "red_flag_shocked",
+    "body": "He sent her the list. \"That's me. All seven. *Especially the desk.*\"",
+    "wojak": "happy_smiling",
     "mood": "funny"
    },
    {
@@ -1507,18 +1566,18 @@
   ],
   "end": {
    "title": "One Holds Up",
-   "body": "And Kevin made that one up. *Full video on the channel.*",
+   "body": "Just one of the seven. *Full video on the channel.*",
    "wojak": "thinking_chin",
    "mood": "hopeful"
   }
  },
  "meta": {
   "titles": [
-   "Every \"High IQ\" Habit, Checked Against the Studies",
-   "7 High IQ Habits, and Which Ones Are Real",
-   "Why Every High IQ List Sounds Like You"
+   "7 \"High IQ\" Habits. Only One Holds Up.",
+   "Do Smart People Really Stay Up Late?",
+   "Before You Put \"High IQ\" in Your Bio"
   ],
-  "description": "Kevin finds a list of seven high IQ habits and gets 7 out of 7. So does his mum. This video checks all seven against published research: messy desks, staying up late, overthinking, talking to yourself, being alone, dark jokes and curiosity. You'll see how big each link really is, where the evidence is thin, and why the list sounds like everybody.\n\nThese are patterns across groups. None of them can tell you your own IQ.\n\nWhat was the last thing that made you stop and say, hang on? Ten words is plenty.",
+  "description": "Do a messy desk, late nights and overthinking mean a high IQ? I checked seven \"high IQ habits\" against published research, and one holds up.\nKevin ticked all seven and put it in his bio. Here is how big each link really is, and where the evidence is thin.\n\nThese are patterns across groups. None of them can tell you your own IQ.\n\nWhat was the last thing that made you stop and say, hang on? Ten words is plenty.",
   "hashtags": [
    "#psychology",
    "#iq",
@@ -1543,7 +1602,7 @@
    "mensa",
    "wojak"
   ],
-  "short_title": "A list says Kevin is a genius #psychology #iq"
+  "short_title": "He ticked \"curious\" and never opened a single link #psychology #iq"
  },
  "hypothesis": "An identity topic with honest evidence holds viewers for a full deep video. Wrong if average percentage viewed is under 35% at 14 days with at least 300 views; fewer views says nothing about the script."
 }
