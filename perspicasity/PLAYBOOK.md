@@ -8,8 +8,8 @@ YouTube Partner Program with ad revenue: 1,000 subscribers and either 4,000 publ
 Passing the numbers is half of it. A person reviews the channel, and the "inauthentic content" policy rejects templated slideshows and scrolling text with little commentary. So every video needs a point of view, original writing and real variation. Never publish filler to hit a count.
 
 ## Two formats, two jobs
-- **Cards** (about 2:30, music, reading): reach and subscribers. Topic must describe the viewer.
-- **Deep** (8 to 12 min, narrated, sourced): watch hours, ad revenue, and the evidence that this is a real channel. At least one for every two card videos.
+- **Cards** (narrated from episode 004 on): reach and subscribers. Topic must describe the viewer. Never silent again: the final reviewer named silent text cards as the likeliest reason for rejection. Give each one a through-line and a point of view, not a list.
+- **Deep** (8 to 12 min, narrated, sourced): watch hours, ad revenue, and the evidence that this is a real channel. These should be the majority of uploads.
 - **Shorts** cut from each: discovery. They do not count towards watch hours.
 
 ## One work session

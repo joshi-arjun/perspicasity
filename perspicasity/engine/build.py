@@ -162,7 +162,7 @@ def write_text(e, tl, total, subs, d):
     m = e["meta"]; parts = [m["description"].strip()]
     if len(chs) >= 3: parts.append("Chapters\n" + "\n".join(f"{a} {b}" for a, b in chs))
     if e.get("sources"): parts.append("Sources\n" + "\n".join(f"- {s}" for s in e["sources"]))
-    parts.append("Script, animation and music are original to this channel. Narration uses a synthetic voice." if e["format"] == "deep" else "Script, animation and music are original to this channel.")
+    parts.append("Written, researched and animated for this channel, with original music. Characters adapted from the Wojak meme. Narration, where used, is a synthetic voice. Narration uses a synthetic voice." if e["format"] == "deep" else "Written, researched and animated for this channel, with original music. Characters adapted from the Wojak meme. Narration, where used, is a synthetic voice.")
     parts.append(" ".join(m.get("hashtags", [])))
     (d / "description.txt").write_text("\n\n".join(p for p in parts if p))
 
