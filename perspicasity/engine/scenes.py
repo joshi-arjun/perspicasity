@@ -1,0 +1,321 @@
+"""Scene templates. Each draws one frame: fn(c, s, t, at, theme, W, H, T).
+
+s   scene dict from episode.json          t   seconds since scene start      T  seconds since video start
+at  at(i) -> second when narration beat i starts (floats interpolate inside a beat)
+Every element carries "at" (default 0), so visuals land on the words.
+
+Design rules (obsidian): everything is black glass lit from the top left. What you read sits on raised
+panels, what fills or receives sits in wells cut to pure black, silver is for data. The accent means "now":
+the scrubber plus at most one word or one ring per frame. Text is left aligned; nothing is under 32 px.
+A panel is never empty: until its first line lands it shows the live waveform.
+"""
+import math, re
+import skia
+from . import draw as D
+from .draw import THEMES, clamp, draw_text, fit, font, mix, out_back, out_cubic, paint, portrait, prog, rgb, ring, silver_paint, surface, track, wave
+
+L = (60, 60, 740, 880)      # portrait on the left
+R = (830, 60, 1030, 880)    # panel beside it
+RIGHT = (1120, 60, 740, 880), (60, 60, 1030, 880)   # mirrored: portrait, panel
+
+
+def pick(seq, at, t):
+    """'wojak' may be a name or [[name, at], ...]; returns (name, enter_time)."""
+    if isinstance(seq, str): return seq, 0.0
+    cur = (seq[0][0], at(seq[0][1]))
+    for n, a in seq:
+        if t >= at(a): cur = (n, at(a))
+    return cur
+
+
+def sprite_names(s):
+    out = []
+    def walk(o, key=None):
+        if isinstance(o, dict):
+            for k, v in o.items(): walk(v, k)
+        elif isinstance(o, list):
+            if key == "wojak" and o and isinstance(o[0], list): out.extend(n for n, _ in o)
+            else:
+                for v in o: walk(v, key)
+        elif key == "wojak" and isinstance(o, str): out.append(o)
+    walk(s)
+    return out
+
+
+def art(c, s, at, t, theme, box=L, **k):
+    n, e = pick(s["wojak"], at, t); portrait(c, n, theme, *box, t, e, **k)
+
+
+def tag(c, text, x, y, theme, h=64):
+    th = THEMES[theme]; w = D.word(text, th["body"], 34)[1] + 60
+    surface(c, "inset", x, y, w, h, h // 2, theme, depth=.55); c.drawTextBlob(D.word(text, th["body"], 34)[0], x + 30, y + h * .68, paint(th["soft"])); return w
+
+
+def check(c, kind, x, y, r, theme, k=0, a=1.0):
+    th = THEMES[theme]
+    if kind == "check":
+        surface(c, "silver", x - r, y - r, 2 * r, 2 * r, r, theme, a, .4); p = skia.Path(); p.moveTo(x - r * .40, y + r * .02); p.lineTo(x - r * .1, y + r * .32); p.lineTo(x + r * .42, y - r * .32); c.drawPath(p, D.stroke(th["deep"], r * .19, a))
+    else:
+        surface(c, "raised", x - r, y - r, 2 * r, 2 * r, r, theme, a, .4)
+        if kind == "x": q = D.stroke(th["ink"], r * .16, a); d = r * .3; c.drawLine(x - d, y - d, x + d, y + d, q); c.drawLine(x - d, y + d, x + d, y - d, q)
+        else: draw_text(c, str(k + 1), x - r, y - r, 2 * r, 2 * r, th["head"], int(r * 1.05), th["ink"], align="center", alpha=a)
+
+
+def idle(c, x, y, w, h, T, theme, a):
+    """The voice itself, shown wherever a panel is still waiting for its first line."""
+    if a > .01: bh = 150; wave(c, x + w * .18, y + (h - bh) / 2, w * .64, bh, T, theme, 34, a * .8)
+
+
+# ---------------- narrated scenes ----------------
+def say(c, s, t, at, theme, W, H, T):
+    """Lines arrive like synced lyrics: the block glides to stay centred, and the accent follows the voice."""
+    th = THEMES[theme]; right = s.get("side") == "right"; box, (x, y, w, h) = RIGHT if right else (L, R)
+    art(c, s, at, t, theme, box, flip=right); surface(c, "raised", x, y, w, h, 48, theme)
+    lines = s["lines"]; first = at(lines[0].get("at", 0)); idle(c, x, y, w, h, T, theme, 1 - prog(t, first - .15, .25) if first > .2 else 0)
+    if s.get("swap"): lines = [l for l in lines if t >= at(l.get("at", 0))][-1:] or lines[:1]
+    st = {"big": (th["head"], 108, "silver", 1.14), "body": (th["light"], 62, th["soft"], 1.3), "small": (th["light"], 42, th["soft"], 1.3), "hl": (th["head"], 78, "silver", 1.16)}
+    pad, px, gap = 80, 44, 46; boxes, iw = [], w - 160; solo = 1.24 if s.get("swap") else 1   # one line at a time can be bigger
+    for l in lines:
+        ty = l.get("style", "big"); f, sz, col, lead = st[ty]; sz = int(sz * solo); e = px if ty == "hl" else 0
+        sz, lay = fit(l["t"], f, iw - 2 * e, 520, sz, lead=lead); boxes.append((l, ty, f, sz, col, lead, e, len(lay) * sz * lead + e * 1.3, max(m for _, m in lay)))
+    tot = sum(b[7] + gap for b in boxes) - gap; k = min(1, (h - 130) / max(tot, 1)); arr = [out_cubic(prog(t, at(b[0].get("at", 0)) - .12, .45)) for b in boxes]; arr[0] = 1
+    vis = sum((b[7] + gap) * q for b, q in zip(boxes, arr)) - gap; lit = [n for n, b in enumerate(boxes) if b[1] == "big" and "*" in b[0]["t"]]
+    c.save(); c.translate(x + pad, y + (h - vis * k) / 2); c.scale(k, k); yy = 0
+    for n, (l, ty, f, sz, col, lead, e, bh, mw) in enumerate(boxes):
+        a0 = at(l.get("at", 0)); p = prog(t, a0, .35)
+        if p > 0:
+            if e: surface(c, "inset", 0, yy, mw + 2 * e, bh, min(48, int(bh / 2)), theme, p * 1.5, .8)
+            after = [q for q in lit if q > n]; hl = mix(th["accent"], th["ink"], arr[after[0]] if after else 0) if ty == "big" else th["ink"]
+            draw_text(c, l["t"], e, yy + e * .65, iw - 2 * e + 4, bh - e * 1.3 + 4, f, sz, col, hl, reveal=prog(t, a0 - .06, .45), lead=lead, valign="top")
+        yy += bh + gap
+    c.restore()
+
+
+def duo(c, s, t, at, theme, W, H, T):
+    th = THEMES[theme]
+    for who, x in (("left", 60), ("right", W - 560)):
+        d = s[who]; n, e = pick(d["wojak"], at, t); portrait(c, n, theme, x, 60, 500, 780, t, e, flip=who == "right")
+        surface(c, "inset", x, 864, 500, 76, 38, theme, depth=.7); draw_text(c, d.get("name", ""), x + 30, 864, 440, 76, th["body"], 40, th["ink"], align="center")
+    x0, w = 596, 728; hs = []
+    for l in s["lines"]:
+        sz, lay = fit(l["t"], th["body"], 520, 320, 54, lead=1.22); hs.append((sz, max(m for _, m in lay), len(lay) * sz * 1.22 + 64))
+    arr = [out_cubic(prog(t, at(l.get("at", 0)) - .1, .4)) for l in s["lines"]]; arr[0] = 1; vis = sum((q[2] + 30) * a for q, a in zip(hs, arr)) - 30; y = 60 + max(0, (880 - vis) / 2)
+    idle(c, x0, 60, w, 880, T, theme, 1 - prog(t, at(s["lines"][0].get("at", 0)) - .15, .25) if at(s["lines"][0].get("at", 0)) > .2 else 0)
+    for l, (sz, mw, h) in zip(s["lines"], hs):
+        a0 = at(l.get("at", 0)); p = prog(t, a0, .35)
+        if p > 0:
+            me = l["who"] == "right"; bw = mw + 88; x = x0 + w - bw if me else x0; q = out_cubic(p)
+            c.save(); c.translate((1 - q) * (40 if me else -40), 0); surface(c, "silver" if me else "raised", x, y, bw, h, 44, theme, p * 2, .8)
+            draw_text(c, l["t"], x + 44, y + 32, mw + 6, h - 62, th["body"], sz, th["deep"] if me else th["ink"], th["deep"] if me else th["accent"], alpha=clamp(p * 2)); c.restore()
+        y += h + 30
+
+
+def chat(c, s, t, at, theme, W, H, T):
+    th = THEMES[theme]; art(c, s, at, t, theme); x, y, w, h = 965, 60, 760, 880
+    surface(c, "raised", x, y, w, h, 84, theme); surface(c, "inset", x + 18, y + 18, w - 36, h - 36, 68, theme, depth=.8); surface(c, "raised", x + w / 2 - 70, y + 38, 140, 32, 16, theme, depth=.3)
+    draw_text(c, s.get("name", ""), x, y + 82, w, 62, th["body"], 44, th["ink"], align="center"); c.drawLine(x + 60, y + 160, x + w - 60, y + 160, paint("#ffffff", .14, StrokeWidth=2))
+    shown = [m for m in s["msgs"] if t >= at(m.get("at", 0))]; hs = []
+    for m in s["msgs"]:
+        sz, lay = fit(m["t"], th["body"], 540, 400, 44, lead=1.2); hs.append((sz, max(q for _, q in lay), len(lay) * sz * 1.2 + 42))
+    if not shown: idle(c, x, y + 160, w, h - 200, T, theme, 1)
+    tot = sum((q[2] + 20) * out_cubic(prog(t, at(m.get("at", 0)), .3)) for m, q in zip(s["msgs"], hs)); yy = y + 180 - max(0, tot - (h - 220)); c.save(); c.clipRect(skia.Rect.MakeXYWH(x + 20, y + 162, w - 40, h - 190))
+    for m, (sz, mw, mh) in zip(s["msgs"], hs):
+        p = prog(t, at(m.get("at", 0)), .3); me = m["who"] == "me"
+        if p <= 0: continue
+        if m["who"] == "sys": draw_text(c, m["t"], x + 60, yy, w - 120, mh, th["body"], 42, th["accent"], align="center", alpha=p); yy += mh + 20; continue
+        bw = mw + 64; bx = x + w - 48 - bw if me else x + 48; dy = (1 - out_cubic(p)) * 24; p *= clamp(1 - (y + 172 - yy) / 40)   # scrolled-off bubbles fade, never get sliced
+        if p <= 0: yy += mh + 20; continue
+        surface(c, "silver" if me else "raised", bx, yy + dy, bw, mh, 36, theme, p * 2, .5); draw_text(c, m["t"], bx + 32, yy + dy + 20, mw + 6, mh - 38, th["body"], sz, th["deep"] if me else th["ink"], alpha=clamp(p * 2), lead=1.2); yy += mh + 20
+    c.restore()
+
+
+def stat(c, s, t, at, theme, W, H, T):
+    th = THEMES[theme]; art(c, s, at, t, theme); x, y, w, h = R; surface(c, "raised", x, y, w, h, 48, theme); a0 = at(s.get("at", 0)); p = out_cubic(prog(t, a0, 1.3)); on = prog(t, a0 - .1, .25)
+    m = re.match(r"^(\D*)([\d.,]+)(.*)$", s["value"]); raw = m.group(2).replace(",", ""); dec = len(raw.split(".")[1]) if "." in raw else 0
+    shown = f"{m.group(1)}{float(raw) * p:,.{dec}f}{m.group(3)}"; cx = x + w / 2
+    dy = 110 * (1 - out_cubic(prog(t, a0 - .1, .5)))   # the dial waits in the middle, then makes room for its label
+    if "%" in s["value"]: ring(c, cx, y + 330 + dy, 270, float(raw) / 100 * p, theme, 34); box = (cx - 180, y + 230 + dy, 360, 200, 136)
+    else: surface(c, "inset", x + 80, y + 80 + dy, w - 160, 480, 60, theme); box = (x + 140, y + 80 + dy, w - 280, 480, 340)
+    if on < 1: wave(c, cx - 120, y + 290 + dy, 240, 80, T, theme, 16, (1 - on) * .8)
+    draw_text(c, shown, *box[:4], th["head"], box[4], "silver", align="center", alpha=on)
+    draw_text(c, s["label"], x + 80, y + 615, w - 160, 130, th["body"], 64, th["soft"], th["ink"], "center", reveal=prog(t, a0 + .1, .5), lead=1.2)
+    if s.get("source"): draw_text(c, s["source"], x + 80, y + h - 122, w - 160, 96, th["light"], 34, th["mute"], align="center", alpha=prog(t, a0 + .5, .4), lead=1.3)
+
+
+def bars(c, s, t, at, theme, W, H, T):
+    th = THEMES[theme]; surface(c, "raised", 60, 60, W - 120, 880, 48, theme); x, w = 140, W - 280; draw_text(c, s["title"], x, 100, w, 110, th["head"], 76, "silver", reveal=prog(t, 0, .4)); note, src = s.get("note"), s.get("source")
+    it = s["items"]; mx = max(i["value"] for i in it) * 1.04; n = len(it); top = 236; room = (694 if note else 850) - top; sl = room / n; bh = min(112, sl - 100); tw = w - 330; pad = 9
+    for k, i in enumerate(it):
+        a0 = at(i.get("at", 0)); p = prog(t, a0, .9); y = top + k * sl + (sl - bh - 82) / 2; on = clamp(p * 3); hl = i.get("hl")
+        draw_text(c, i["label"], x, y, tw, 74, th["body"], 52, th["ink"] if hl else th["soft"], alpha=.45 + .55 * on); y += 82; surface(c, "inset", x, y, tw, bh, int(bh / 2), theme, depth=.8)
+        if p > 0:
+            z = bh - 2 * pad; Lw = max(z, (tw - 2 * pad) * i["value"] / mx * out_cubic(p)); q = silver_paint(theme, y + pad, y + pad + z)
+            if not hl: q.setAlphaf(.40)
+            else: c.drawRoundRect(skia.Rect.MakeXYWH(x + pad - 6, y + pad - 6, Lw + 12, z + 12), z / 2 + 6, z / 2 + 6, paint("#ffffff", .08))
+            c.drawRoundRect(skia.Rect.MakeXYWH(x + pad, y + pad, Lw, z), z / 2, z / 2, q); draw_text(c, i.get("text", str(i["value"])), x + tw + 20, y - 30, 310, bh + 60, th["head"], 116, th["accent"] if hl else "silver", align="right", alpha=clamp(p * 2 - .5))
+    if note: r = prog(t, at(note["at"]), .45); surface(c, "inset", x, 712, w, 124, 62, theme, .5 + .5 * r, .8); draw_text(c, note["t"], x + 60, 712, w - 120, 124, th["body"], 54, th["soft"], th["ink"], "center", reveal=r)
+    if src: draw_text(c, src, x, 858, w, 56, th["light"], 34, th["mute"])
+
+
+def study(c, s, t, at, theme, W, H, T):
+    th = THEMES[theme]; s = {**s, "wojak": s.get("wojak", "smart_glasses_notes")}; art(c, s, at, t, theme); x, y, w, h = R; surface(c, "raised", x, y, w, h, 48, theme)
+    tag(c, s.get("tag", "the study"), x + 72, y + 64, theme); sz, lay = fit(s["title"], th["head"], w - 150, 190, D.snug(s["title"], th["head"], w - 150, 82), lead=1.14); ht = len(lay) * sz * 1.14; draw_text(c, s["title"], x + 76, y + 152, w - 150, 192, th["head"], sz, "silver", th["accent"], valign="top", lead=1.14)
+    top = y + 152 + ht + 40; bot = y + h - 128; n = max(len(s["points"]), 1); ph = min((bot - top) / n, 172); ps = min([fit(p["t"], th["body"], w - 210, ph - 10, 54, lead=1.14)[0] for p in s["points"]] or [54])
+    for k, p in enumerate(s["points"]):
+        r = prog(t, at(p.get("at", 0)), .45); yy = top + k * ph
+        surface(c, "inset", x + 76, yy + ph / 2 - 17, 26, 26, 13, theme, 1, .3)   # an empty socket until the voice gets there
+        if r > 0: surface(c, "silver", x + 80, yy + ph / 2 - 13, 18, 18, 9, theme, r * 2, .25); draw_text(c, p["t"], x + 136, yy, w - 210, ph - 10, th["body"], ps, th["soft"], th["ink"], reveal=r, lead=1.14)
+    a0 = at(s["points"][0].get("at", 0)) if s["points"] else 0; w0 = 1 - prog(t, a0 - .2, .25)
+    if a0 > .3 and w0 > 0: wave(c, x + 136, top + 10, w - 260, bot - top - 20 if bot - top < 200 else 180, T, theme, 40, w0 * .7)
+    c.drawLine(x + 76, y + h - 108, x + w - 76, y + h - 108, paint("#ffffff", .13, StrokeWidth=2)); draw_text(c, s["cite"], x + 76, y + h - 100, w - 152, 76, th["light"], 34, th["mute"])
+
+
+def list_(c, s, t, at, theme, W, H, T):
+    th = THEMES[theme]; has = "wojak" in s; box, pan = RIGHT; x, y, w, h = pan if has else (60, 60, W - 120, 880)
+    if has: art(c, s, at, t, theme, box, flip=True)
+    surface(c, "raised", x, y, w, h, 48, theme); sz, lay = fit(s["title"], th["head"], w - 150, 170, D.snug(s["title"], th["head"], w - 150, 76), lead=1.14); ht = max(1, len(lay)) * sz * 1.14; draw_text(c, s["title"], x + 76, y + 62, w - 150, 176, th["head"], sz, "silver", th["accent"], reveal=prog(t, 0, .4), valign="top", lead=1.14)
+    it = s["items"]; top = y + 62 + ht + 40; hh = (y + h - 60 - top + 24) / len(it); rh = min(hh - 24, 168); nx = 56 + max(rh / 2, 66) + min(38, rh * .3) + 30; ps = min(fit(i["t"], th["body"], w - 90 - nx, rh - 26, 56, lead=1.1)[0] for i in it)
+    for k, i in enumerate(it):
+        p = prog(t, at(i.get("at", 0)), .35); yy = top + k * hh; m = i.get("mark", "num"); r = min(38, rh * .3)
+        surface(c, "inset", x + 56, yy, w - 112, rh, min(48, int(rh / 2)), theme, 1, .7); cx = x + 56 + max(rh / 2, 66)
+        if m == "num": check(c, m, cx, yy + rh / 2, r, theme, k, .35 + .65 * p)
+        else: surface(c, "raised", cx - r, yy + rh / 2 - r, 2 * r, 2 * r, int(r), theme, 1, .4); (p > 0 and check(c, m, cx, yy + rh / 2, r, theme, k, p * 2))
+        if p > 0: draw_text(c, i["t"], cx + r + 30, yy, w - 90 - nx, rh, th["body"], ps, th["ink"], th["ink"], reveal=p, lead=1.1)
+
+
+def vs(c, s, t, at, theme, W, H, T):
+    """Two switches. The side that has not been named yet is there, but unlit."""
+    th = THEMES[theme]
+    for k, side in enumerate(("left", "right")):
+        d = s[side]; a0 = at(d.get("at", 0)); p = prog(t, a0, .4) if a0 > 0 else 1; x = 60 + k * 915; w = 885; surface(c, "raised", x, 60, w, 880, 48, theme)
+        n, e = pick(d["wojak"], at, t); portrait(c, n, theme, x + 44, 104, 380, 400, t, max(e, a0), flip=k == 1, r=40, fill=.92); surface(c, "inset", x + 460, 214, 381, 180, 90, theme)
+        if k: surface(c, "silver", x + 470, 224, 361, 160, 80, theme, p * 1.5, .8)
+        draw_text(c, d["title"], x + 480, 214, 341, 180, th["head"], 80, th["deep"] if k else th["ink"], align="center", alpha=p); m = max(len(d["items"]), 1); ih = min(396 / m, 198); yy = 540 + (396 - ih * m) / 2 - 12
+        for i in d["items"]:
+            r = prog(t, at(i.get("at", 0)), .4); surface(c, "inset", x + 44, yy, w - 88, ih - 24, min(48, int(ih / 2 - 12)), theme, 1, .7); draw_text(c, i["t"], x + 90, yy, w - 180, ih - 24, th["body"], 58, th["ink"], align="center", reveal=r); yy += ih
+
+
+def loop(c, s, t, at, theme, W, H, T):
+    th = THEMES[theme]; ns = s["nodes"]; N = len(ns); cx, cy, rx, ry = W / 2, 500, 640, 340; O = skia.Rect.MakeLTRB(cx - rx, cy - ry, cx + rx, cy + ry); c.drawOval(O, D.stroke("#ffffff", 3, .10))
+    for k in range(N):
+        a0 = at(ns[k + 1].get("at", 0)) if k < N - 1 else at(s.get("close", ns[-1].get("at", 0) + .6)); p = prog(t, a0 - .15, .6)
+        if p <= 0: continue
+        pa = skia.Path(); pa.addArc(O, -90 + 360 * k / N, 360 / N * out_cubic(p)); q = D.stroke(th["mute"], 9); q.setShader(skia.GradientShader.MakeLinear([(cx - rx, cy - ry), (cx + rx, cy + ry)], [rgb(v) for v in th["silver"]])); c.drawPath(pa, q)
+    if "wojak" in s: n, e = pick(s["wojak"], at, t); portrait(c, n, theme, cx - 210, cy - 210, 420, 420, t, e, r=210)
+    for k, n in enumerate(ns):
+        p = prog(t, at(n.get("at", 0)), .4)
+        if p <= 0: continue
+        x, y = cx + rx * math.cos(-math.pi / 2 + 2 * math.pi * k / N), cy + ry * math.sin(-math.pi / 2 + 2 * math.pi * k / N); sz, lay = fit(n["t"], th["body"], 420, 140, 50); w = max(m for _, m in lay) + 90; h = len(lay) * sz * 1.22 + 60
+        surface(c, "raised", x - w / 2, y - h / 2, w, h, min(48, int(h / 2)), theme, p * 2); draw_text(c, n["t"], x - w / 2 + 42, y - h / 2 + 28, w - 82, h - 56, th["body"], sz, th["ink"], th["ink"], align="center", alpha=p)
+
+
+def chapter(c, s, t, at, theme, W, H, T):
+    th = THEMES[theme]; box, (x, y, w, h) = RIGHT; surface(c, "raised", x, y, w, h, 48, theme); portrait(c, s["wojak"], theme, *box, t, 0, flip=True)
+    ring(c, x + 226, y + 226, 150, s.get("_frac", 1) * out_cubic(prog(t, .1, .9)), theme, 20, accent=True); draw_text(c, str(s.get("n", "")), x + 126, y + 146, 200, 160, th["head"], 120, "silver", align="center")
+    draw_text(c, s["title"], x + 76, y + 420, w - 150, 390, th["head"], 140, "silver", reveal=prog(t, .1, .45), valign="bottom", lead=1.08)
+
+
+def crowd(c, s, t, at, theme, W, H, T):
+    th = THEMES[theme]; a1 = at(s.get("at", .5)); names = s.get("extras") or ["neutral_npc", "listening_attentive", "mirror_doubt", "minimalist_frugal_happy"]; q = out_cubic(prog(t, a1, .5))
+    for r in range(3):
+        for k in range(7):
+            x, y = 150 + k * 270, 170 + r * 220
+            if (k, r) == (3, 1): continue
+            c.saveLayerAlpha(skia.Rect.MakeXYWH(x - 130, y - 130, 260, 260), int(255 * (1 - (1 if k == 3 else .7) * q))); portrait(c, names[(k * 3 + r) % 4], theme, x - 90, y - 90, 180, 180, t + k, 0, r=90); c.restore()
+    R_ = 90 + 85 * q; n, e = pick(s["wojak"], at, t); portrait(c, n, theme, W / 2 - R_, 390 - R_, 2 * R_, 2 * R_, t, e, r=int(R_))
+    surface(c, "raised", 200, 730, W - 400, 210, 60, theme); draw_text(c, s["text"], 260, 730, W - 520, 210, th["head"], 78, "silver", th["accent"], "center", reveal=prog(t, at(s.get("text_at", 0)), .6), lead=1.14)
+
+
+def quote(c, s, t, at, theme, W, H, T):
+    """One thought, full width, over the voice that is saying it."""
+    th = THEMES[theme]; surface(c, "raised", 60, 60, W - 120, 880, 48, theme); parts = s["lines"]; hs = []
+    for l in parts: sz, lay = fit(l["t"], th["head"], W - 360, 420, int(l.get("size", 118) * 1.12), lead=1.12); hs.append((sz, len(lay) * sz * 1.12))
+    arr = [out_cubic(prog(t, at(l.get("at", 0)) - .12, .45)) for l in parts]; arr[0] = max(arr[0], .001); vis = sum((h + 44) * a for (_, h), a in zip(hs, arr)); q = arr[0]; wave(c, W / 2 - 560, 410 + 375 * q, 1120, 180 - 90 * q, T, theme, 72, .85 - .35 * q)
+    y = 455 - (vis - 44) / 2; lit = [n for n, l in enumerate(parts) if "*" in l["t"]]
+    for n, (l, (sz, h)) in enumerate(zip(parts, hs)): after = [v for v in lit if v > n]; draw_text(c, l["t"], 180, y, W - 360, h + 2, th["head"], sz, "silver", mix(th["accent"], th["ink"], arr[after[0]] if after else 0), "center", reveal=prog(t, at(l.get("at", 0)), l.get("dur", .6)), lead=1.12); y += h + 44
+
+
+def curve(c, s, t, at, theme, W, H, T):
+    th = THEMES[theme]; surface(c, "raised", 60, 60, W - 120, 880, 48, theme); draw_text(c, s["title"], 140, 88, W - 280, 110, th["head"], 72, "silver", reveal=prog(t, 0, .4)); surface(c, "inset", 180, 214, W - 320, 624, 44, theme)
+    x0, y0, w, h = 236, 790, W - 440, 500; draw_text(c, s["x"], x0, 850, w, 66, th["body"], 40, th["mute"], align="center"); c.save(); c.translate(124, 526); c.rotate(-90); draw_text(c, s["y"], -250, -30, 500, 60, th["body"], 40, th["mute"], align="center"); c.restore()
+    P = s["points"]; p = out_cubic(prog(t, at(s.get("at", 0)), s.get("dur", 2.0))); pa = skia.Path(); pts = [(x0 + q[0] * w, y0 - q[1] * h) for q in P]; pa.moveTo(*pts[0])
+    for g in range(0, 5): c.drawLine(x0, y0 - h * g / 4, x0 + w, y0 - h * g / 4, paint("#ffffff", .10, StrokeWidth=2))
+    for i in range(1, len(pts)): (ax, ay), (bx, by) = pts[i - 1], pts[i]; m = (ax + bx) / 2; pa.cubicTo(m, ay, m, by, bx, by)
+    q = D.stroke(th["ink"], 14); q.setShader(skia.GradientShader.MakeLinear([(x0, y0), (x0 + w, y0 - h)], [rgb(v) for v in reversed(th["silver"])])); c.save(); c.clipRect(skia.Rect.MakeXYWH(x0 - 20, 0, (w + 40) * p, H)); c.drawPath(pa, D.stroke("#ffffff", 34, .06)); c.drawPath(pa, q); c.restore()
+    for l in s.get("labels", []):
+        r = prog(t, at(l.get("at", 0)), .4)
+        if r <= 0: continue
+        x, y = x0 + l["x"] * w, y0 - l["y"] * h; surface(c, "silver", x - 17, y - 17, 34, 34, 17, theme, r, .5); sz, lay = fit(l["t"], th["body"], 420, 150, 46); H2 = len(lay) * sz * 1.22 + 40; W2 = max(m for _, m in lay) + 64
+        bx = max(x0 - 10, min(W - W2 - 170, (x - W2 + 60 if l.get("up", True) else x - 60) + l.get("dx", 0))); by = y - H2 - 36 if l.get("up", True) else y + 38; by = min(max(by, 226), y0 - H2 + 26); surface(c, "raised", bx, by, W2, H2, 30, theme, r * 1.5, .7); draw_text(c, l["t"], bx + 32, by + 19, W2 - 60, H2 - 36, th["body"], sz, th["ink"], align="center", alpha=r)
+
+
+def meter(c, s, t, at, theme, W, H, T):
+    th = THEMES[theme]; art(c, s, at, t, theme); x, y, w, h = R; surface(c, "raised", x, y, w, h, 48, theme); v = s["steps"][0]["v"]; cap = s["steps"][0].get("t", "")
+    for st in s["steps"][1:]: a = at(st["at"]); v += (st["v"] - v) * out_cubic(prog(t, a, .8)); cap = st.get("t", cap) if t >= a else cap
+    cx = x + w / 2; draw_text(c, s["label"], x + 80, y + 44, w - 160, 70, th["body"], 46, th["mute"], align="center"); ring(c, cx, y + 390, 260, v, theme, 34, accent=True); draw_text(c, f"{round(v * 100)}%", cx - 170, y + 290, 340, 200, th["head"], 136, "silver", align="center")
+    draw_text(c, cap, x + 70, y + 680, w - 140, 150, th["body"], 64, th["ink"], th["ink"], "center", lead=1.18)
+
+
+def cta(c, s, t, at, theme, W, H, T):
+    th = THEMES[theme]; art(c, s, at, t, theme); x, y, w, h = R; surface(c, "raised", x, y, w, h, 48, theme); draw_text(c, s["t"], x + 76, y + 90, w - 150, 450, th["head"], 124, "silver", th["accent"], reveal=prog(t, 0, .6), lead=1.1)
+    p = prog(t, at(s.get("at", .5)), .4); surface(c, "inset", x + 72, y + 630, w - 144, 176, 88, theme)
+    if p > 0: surface(c, "silver", x + 84, y + 642, w - 168, 152, 76, theme, p * 1.5, .7); draw_text(c, s.get("btn", "Subscribe"), x + 84, y + 642, w - 168, 152, th["head"], 72, th["deep"], align="center", alpha=p)
+
+
+# ---------------- card format: the video as a media player ----------------
+def player(c, x, y, w, h, T, total, theme, vert=False):
+    """Pause button, live waveform, elapsed time and a scrubber that is the real progress bar."""
+    th = THEMES[theme]; surface(c, "raised", x, y, w, h, 48, theme); r = h * .31; cx, cy = x + h * .54, y + h / 2; surface(c, "silver", cx - r, cy - r, 2 * r, 2 * r, int(r), theme, depth=.6)
+    for k in (-1, 1): c.drawRoundRect(skia.Rect.MakeXYWH(cx + k * r * .27 - r * .115, cy - r * .36, r * .23, r * .72), 5, 5, paint(th["deep"]))
+    x1 = x + h * 1.06; x2 = x + w - 156; wave(c, x1, y + h * .15, x2 - x1, h * .42, T, theme, 40 if vert else 48); track(c, x1, y + h * .75, x2 - x1, T / total, theme)
+    draw_text(c, f"{int(T // 60)}:{int(T % 60):02d}", x2 + 26, y, 126, h, th["body"], 44, th["soft"])
+
+
+def words(c, title, body, x, y, w, h, tsize, bsize, t, theme, valign):
+    """Track title with its line under it, set as one left-aligned block."""
+    th = THEMES[theme]; ts, tl = fit(title, th["head"], w, h * .45, D.snug(title, th["head"], w, tsize), lead=1.08); ht = len(tl) * ts * 1.08; gap = tsize * .30; bs, bl = fit(body, th["body"], w, h - ht - gap, bsize, lead=1.28); hb = len(bl) * bs * 1.28
+    y += (h - ht - gap - hb) * {"top": 0, "middle": .5, "bottom": 1}[valign]; draw_text(c, title, x, y, w + 4, ht + 2, th["head"], ts, "silver", th["accent"], valign="top", reveal=prog(t, -.05, .3), lead=1.08)
+    draw_text(c, body, x, y + ht + gap, w + 4, hb + 2, th["body"], bs, th["soft"], th["ink"], valign="top", reveal=prog(t, .15, .8), lead=1.28)
+
+
+def card(c, s, t, at, theme, W, H, T):
+    th = THEMES[theme]; total = s["_total"]; i, n = s.get("_i", 1), s.get("_n", 1)
+    if H > W:
+        portrait(c, s["wojak"], theme, 60, 130, W - 120, 740, t, 0, r=64); surface(c, "raised", 60, 900, W - 120, 510, 64, theme)
+        words(c, s["title"], s["body"], 124, 950, W - 270, 410, 100, 66, t, theme, "middle"); player(c, 60, 1440, W - 120, 160, T, total, theme, True); return
+    portrait(c, s["wojak"], theme, 60, 60, 760, 960, t, 0); x, y, w = 850, 60, 1010; surface(c, "raised", x, y, w, 770, 48, theme)
+    ring(c, x + 128, y + 124, 58, (i - 1 + clamp(t / .5)) / n, theme, 9); draw_text(c, str(i), x + 78, y + 74, 100, 100, th["head"], 44, th["ink"], align="center"); draw_text(c, f"of {n}", x + 208, y + 74, 300, 100, th["body"], 40, th["mute"])
+    words(c, s["title"], s["body"], x + 76, y + 214, w - 140, 490, 112, 74, t, theme, "bottom"); player(c, x, 860, w, 160, T, total, theme)
+
+
+def opener(c, s, t, at, theme, W, H, T):
+    th = THEMES[theme]; total = s["_total"]
+    if H > W:
+        portrait(c, s["wojak"], theme, 60, 130, W - 120, 740, t, -.2, r=64); surface(c, "raised", 60, 900, W - 120, 510, 64, theme); draw_text(c, s["title"], 124, 950, W - 250, 410, th["head"], 126, "silver", th["accent"], lead=1.08); player(c, 60, 1440, W - 120, 160, T, total, theme, True); return
+    portrait(c, s["wojak"], theme, 60, 60, 760, 960, t, -.2); surface(c, "raised", 850, 60, 1010, 770, 48, theme); draw_text(c, s["title"], 930, 100, 860, 690, th["head"], 176, "silver", th["accent"], lead=1.08); player(c, 850, 860, 1010, 160, T, total, theme)
+
+
+SCENES = dict(say=say, duo=duo, chat=chat, stat=stat, bars=bars, study=study, list=list_, vs=vs, loop=loop, chapter=chapter, crowd=crowd, quote=quote, curve=curve, meter=meter, cta=cta, card=card, opener=opener)
+
+
+def footer(c, theme, W, H, T, total, label):
+    """Narrated videos: chapter label, scrubber, voice waveform."""
+    th = THEMES[theme]; y = 1008; pos, name = label.split("   ") if "   " in label else ("", label); lx = 64
+    if pos: draw_text(c, pos, 64, y - 40, 300, 80, th["body"], 36, th["mute"]); lx += D.layout(pos, th["body"], 36, 900)[0][1] + 28
+    draw_text(c, name, lx, y - 40, 800 - lx, 80, th["body"], 36, th["ink"]); track(c, 830, y, W - 830 - 400, T / total, theme); wave(c, W - 350, y - 28, 290, 56, T, theme, 28)
+
+
+def events(s, at):
+    """Visual change points (sec, sfx). Drives sound effects and the 'is it static?' QA check."""
+    ev = []; ty = s["type"]; ev.append((0.0, {"chapter": "whoosh", "stat": "riser", "study": "paper", "opener": "thud"}.get(ty, "swish")))
+    def add(o, key=None):
+        if isinstance(o, dict):
+            if "at" in o and isinstance(o["at"], (int, float)) and o["at"] > 0: ev.append((at(o["at"]), {"check": "ding", "x": "buzz"}.get(o.get("mark"), "msg" if ty == "chat" else "pop")))
+            for k, v in o.items(): add(v, k)
+        elif isinstance(o, list):
+            if key == "wojak" and o and isinstance(o[0], list): ev.extend((at(a), "swap") for _, a in o if a > 0)
+            else:
+                for v in o: add(v, key)
+    add({k: v for k, v in s.items() if k != "at"})
+    if ty in ("stat", "curve", "cta", "crowd") and s.get("at"): ev.append((at(s["at"]), "ding" if ty != "crowd" else "pop"))
+    return sorted(set(ev))

@@ -554,16 +554,16 @@
    "type": "quote",
    "say": [
     "Here's the best part. In a meeting room, instead of a cinema, even the regulars ate less of it.",
-    "Same people. Same bad popcorn. The habit needed the room."
+    "Same habit. Same bad popcorn. Different room."
    ],
    "lines": [
     {
-     "t": "same people. same popcorn.",
+     "t": "same habit. same bad popcorn.",
      "at": 1,
      "size": 96
     },
     {
-     "t": "the habit needed the *room*",
+     "t": "different *room*",
      "at": 1.5,
      "size": 124
     }
@@ -729,23 +729,56 @@
    "mood": "lofi"
   },
   {
-   "type": "stat",
+   "type": "say",
    "say": [
-    "Last year, Kevin bought a forty dollar leather journal to track his life. He photographed it once. It has never been opened.",
-    "Which is a shame, because tracking has some of the best evidence on this list. A hundred and thirty-eight experiments, almost twenty thousand people. Getting them to track progress made them more likely to reach the goal."
+    "Last year, Kevin bought a forty dollar leather journal to track his life. He photographed it once. It has never been opened."
    ],
-   "value": "138",
-   "label": "experiments say *tracking works*",
-   "at": 1.35,
-   "source": "Harkin et al., Psychological Bulletin, 2016. N = 19,951",
    "wojak": [
     [
      "camera_memory",
      0
     ],
     [
+     "awkward_blushing",
+     0.72
+    ]
+   ],
+   "lines": [
+    {
+     "t": "$40 leather journal",
+     "at": 0.15,
+     "style": "big"
+    },
+    {
+     "t": "photographed: once",
+     "at": 0.5,
+     "style": "body"
+    },
+    {
+     "t": "opened: *never*",
+     "at": 0.78,
+     "style": "body"
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "say": [
+    "Which is a shame, because tracking has some of the best evidence on this list.",
+    "A hundred and thirty-eight experiments, almost twenty thousand people. Getting them to track progress made them more likely to reach the goal."
+   ],
+   "value": "138",
+   "label": "experiments say *tracking works*",
+   "at": 1,
+   "source": "Harkin et al., Psychological Bulletin, 2016. N = 19,951",
+   "wojak": [
+    [
+     "smart_glasses_notes",
+     0
+    ],
+    [
      "mind_blown_realization",
-     1.4
+     1.3
     ]
    ]
   },
@@ -891,6 +924,10 @@
     {
      "t": "in daily life it mostly *didn't happen*",
      "at": 2
+    },
+    {
+     "t": "not a law. *a trap*",
+     "at": 2.65
     }
    ],
    "cite": "Herman & Mack, 1975. See also Tomiyama et al., 2009"
@@ -940,10 +977,43 @@
    "mood": "lofi"
   },
   {
+   "type": "say",
+   "say": [
+    "You've heard twenty-one days. That number seems to come from an old remark about how long people take to get used to a new self-image. Not habits."
+   ],
+   "wojak": [
+    [
+     "thinking_chin",
+     0
+    ],
+    [
+     "mirror_doubt",
+     0.45
+    ]
+   ],
+   "lines": [
+    {
+     "t": "21 days",
+     "at": 0.05,
+     "style": "big"
+    },
+    {
+     "t": "to get used to a new *self-image*",
+     "at": 0.45,
+     "style": "body"
+    },
+    {
+     "t": "not a habit",
+     "at": 0.85,
+     "style": "hl"
+    }
+   ]
+  },
+  {
    "type": "curve",
    "say": [
-    "You've heard twenty-one days. That number seems to come from an old remark about how long people take to get used to a new self-image. Not habits.",
-    "When researchers in London measured habits, the typical answer was sixty-six days. The range went from eighteen, to two hundred and fifty-four."
+    "When researchers in London measured habits, the typical answer was sixty-six days.",
+    "The range went from eighteen, to two hundred and fifty-four."
    ],
    "title": "how automatic does it feel? (illustration)",
    "x": "days",
@@ -977,20 +1047,20 @@
      "x": 0.083,
      "y": 0.36,
      "t": "21 days: still awkward",
-     "at": 0.3,
+     "at": 0.35,
      "up": false
     },
     {
      "x": 0.26,
      "y": 0.74,
      "t": "66 days: typical",
-     "at": 1.4
+     "at": 0.75
     },
     {
      "x": 0.99,
      "y": 0.93,
      "t": "254: the slowest estimate",
-     "at": 1.8,
+     "at": 1.5,
      "up": false
     }
    ]
