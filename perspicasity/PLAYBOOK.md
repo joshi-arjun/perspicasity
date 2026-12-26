@@ -13,6 +13,7 @@ Passing the numbers is half of it. A person reviews the channel, and the "inauth
 - **Shorts** cut from each: discovery. They do not count towards watch hours.
 
 ## One work session
+Use the `studio` skill: it runs the subagents in `../.claude/agents/` in the right order. The steps below are what every session must achieve, with or without them.
 1. `./setup.sh`, then `python -m tools.stats`, `python -m tools.research`. If `data/analytics.json` is newer than your last entry in learnings, read retention first.
 2. **Learn.** Compare each video with its `hypothesis`. Write one dated line in `data/learnings.md`: what happened, what it suggests, how sure you are. Small samples are weak evidence; say so.
 3. **Decide.** Pick the highest-value job: a better script, a fix to the engine, or a new scene type. Update `data/backlog.md`.
