@@ -4,7 +4,7 @@ from pathlib import Path
 
 R = Path(__file__).parent.parent; print("# Posting sheet\n\nIn YouTube Studio: Create > Upload, paste, set the thumbnail, then Visibility > Schedule. Audience: not made for kids. Times are UTC.\n")
 for x in json.loads((R / "data/queue.json").read_text()):
-    if x["youtube_id"]: continue
+    if x["youtube_id"] or x["status"] == "rework": continue
     ep = R / "episodes" / x["episode"]; m = json.loads((ep / "episode.json").read_text())["meta"]; short = x["kind"] == "short"; when = dt.datetime.fromisoformat(x["publish_at"]).strftime("%a %d %b, %H:%M")
     print(f"## {when}: {x['episode']} ({x['kind']})\n\n**Title:** {m['short_title'] if short else m['titles'][x['title']]}\n")
     if short: print("**Description:** " + m["description"].split("\n")[0] + "\n\n**Related video:** link the full video of this episode.\n"); continue
