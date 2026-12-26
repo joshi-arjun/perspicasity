@@ -144,7 +144,7 @@ def stat(c, s, t, at, theme, W, H, T):
 
 def bars(c, s, t, at, theme, W, H, T):
     th = THEMES[theme]; surface(c, "raised", 60, 60, W - 120, 880, 48, theme); x, w = 140, W - 280; draw_text(c, s["title"], x, 100, w, 110, th["head"], 76, "silver", reveal=prog(t, 0, .4)); note, src = s.get("note"), s.get("source")
-    it = s["items"]; mx = max(i["value"] for i in it) * 1.04; n = len(it); top = 236; room = (694 if note else 850) - top; sl = room / n; bh = min(112, sl - 100); tw = w - 330; pad = 9
+    it = s["items"]; mx = 100 if all(re.fullmatch(r"[\d.]+%", str(i.get("text", ""))) for i in it) else max(i["value"] for i in it) * 1.04; n = len(it); top = 236; room = (694 if note else 850) - top; sl = room / n; bh = min(112, sl - 100); tw = w - 330; pad = 9
     for k, i in enumerate(it):
         a0 = at(i.get("at", 0)); p = prog(t, a0, .9); y = top + k * sl + (sl - bh - 82) / 2; on = clamp(p * 3); hl = i.get("hl")
         draw_text(c, i["label"], x, y, tw, 74, th["body"], 52, th["ink"] if hl else th["soft"], alpha=.45 + .55 * on); y += 82; surface(c, "inset", x, y, tw, bh, int(bh / 2), theme, depth=.8)
