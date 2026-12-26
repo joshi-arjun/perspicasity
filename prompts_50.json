@@ -1,0 +1,252 @@
+[
+  {
+    "label": "neutral_npc",
+    "best_for": "obvious facts, baseline rules, everyday habits",
+    "prompt": "Keep the exact same minimalist 2D black ink MS Paint Wojak doodle style as the attached image. Edit the character to keep a calm neutral blank expression and plain grey t-shirt. Chest-up, facing right, isolated on a pure flat solid white background, no shading, no text."
+  },
+  {
+    "label": "tired_dark_circles",
+    "best_for": "sleep deprivation, burnout, exhaustion",
+    "prompt": "Keep the exact same minimalist 2D black ink MS Paint Wojak doodle style as the attached image. Edit the character to look exhausted with heavy dark purple bags under droopy eyes and light stubble. Chest-up, facing right, isolated on a pure flat solid white background, no shading, no text."
+  },
+  {
+    "label": "crying_mask_smiling",
+    "best_for": "hiding insecurity, fake confidence, pretending to be fine",
+    "prompt": "Keep the exact same minimalist 2D black ink MS Paint Wojak doodle style as the attached image. Edit the character to wear a crudely taped happy smiling paper mask over a crying face with blue tears leaking underneath. Chest-up, facing right, isolated on a pure flat solid white background, no shading, no text."
+  },
+  {
+    "label": "thinking_chin",
+    "best_for": "decision making, asking why, overanalyzing",
+    "prompt": "Keep the exact same minimalist 2D black ink MS Paint Wojak doodle style as the attached image. Edit the character to squint thoughtfully with one hand resting on his chin and a raised eyebrow. Chest-up, facing right, isolated on a pure flat solid white background, no shading, no text."
+  },
+  {
+    "label": "mind_blown_realization",
+    "best_for": "sudden epiphany, mindset shift, paradigm shift",
+    "prompt": "Keep the exact same minimalist 2D black ink MS Paint Wojak doodle style as the attached image. Edit the character to have wide shocked eyes and raised hands near head with comic realization lines. Chest-up, facing right, isolated on a pure flat solid white background, no shading, no text."
+  },
+  {
+    "label": "anxious_sweating",
+    "best_for": "social anxiety, fear of judgment, nervousness",
+    "prompt": "Keep the exact same minimalist 2D black ink MS Paint Wojak doodle style as the attached image. Edit the character to have wide tense eyes, an awkward tight smile, and blue sweat drops on forehead. Chest-up, facing right, isolated on a pure flat solid white background, no shading, no text."
+  },
+  {
+    "label": "zen_peaceful",
+    "best_for": "detachment, letting go, gratitude, inner peace",
+    "prompt": "Keep the exact same minimalist 2D black ink MS Paint Wojak doodle style as the attached image. Edit the character to have peacefully closed eyes, gentle serene smile, and relaxed shoulders. Chest-up, facing right, isolated on a pure flat solid white background, no shading, no text."
+  },
+  {
+    "label": "mirror_doubt",
+    "best_for": "comparison trap, self-doubt, imposter syndrome",
+    "prompt": "Keep the exact same minimalist 2D black ink MS Paint Wojak doodle style as the attached image. Edit the character to look downwards with worried furrowed brows and downcast eyes. Chest-up, facing right, isolated on a pure flat solid white background, no shading, no text."
+  },
+  {
+    "label": "disciplined_focused",
+    "best_for": "deep work, consistency, ignoring distractions",
+    "prompt": "Keep the exact same minimalist 2D black ink MS Paint Wojak doodle style as the attached image. Edit the character to have sharp focused narrowed eyes, firm straight mouth, and dark t-shirt. Chest-up, facing right, isolated on a pure flat solid white background, no shading, no text."
+  },
+  {
+    "label": "drained_withered",
+    "best_for": "procrastination paralysis, overwhelm, low energy",
+    "prompt": "Keep the exact same minimalist 2D black ink MS Paint Wojak doodle style as the attached image. Edit the character to look completely withered and drained with hollow staring eyes and wrinkled brow. Chest-up, facing right, isolated on a pure flat solid white background, no shading, no text."
+  },
+  {
+    "label": "smug_shades",
+    "best_for": "social confidence, charisma, winning moves",
+    "prompt": "Keep the exact same minimalist 2D black ink MS Paint Wojak doodle style as the attached image. Edit the character to wear round black sunglasses with a slight confident smirk and plaid collared shirt. Chest-up, facing right, isolated on a pure flat solid white background, no shading, no text."
+  },
+  {
+    "label": "phone_2am_stare",
+    "best_for": "doomscrolling, late night texting, no-phone morning",
+    "prompt": "Keep the exact same minimalist 2D black ink MS Paint Wojak doodle style as the attached image. Edit the character to stare blankly down at a glowing smartphone in his hands with dark eye bags and faint blue screen glow. Chest-up, facing right, isolated on a pure flat solid white background, no shading, no text."
+  },
+  {
+    "label": "awkward_blushing",
+    "best_for": "shyness, crushing, embarrassing moments",
+    "prompt": "Keep the exact same minimalist 2D black ink MS Paint Wojak doodle style as the attached image. Edit the character to have bright pink blushing cheeks, shy sideways glance, and nervous smile. Chest-up, facing right, isolated on a pure flat solid white background, no shading, no text."
+  },
+  {
+    "label": "heartbroken_rain",
+    "best_for": "rejection, heartbreak, moving on",
+    "prompt": "Keep the exact same minimalist 2D black ink MS Paint Wojak doodle style as the attached image. Edit the character to look sad and heartbroken with single blue tear and slumped shoulders in a dark coat. Chest-up, facing right, isolated on a pure flat solid white background, no shading, no text."
+  },
+  {
+    "label": "listening_attentive",
+    "best_for": "active listening, empathy, social skills",
+    "prompt": "Keep the exact same minimalist 2D black ink MS Paint Wojak doodle style as the attached image. Edit the character to lean slightly forward with warm attentive eyes and friendly soft smile. Chest-up, facing right, isolated on a pure flat solid white background, no shading, no text."
+  },
+  {
+    "label": "red_flag_shocked",
+    "best_for": "spotting manipulation, toxic traits, warning signs",
+    "prompt": "Keep the exact same minimalist 2D black ink MS Paint Wojak doodle style as the attached image. Edit the character to raise one eyebrow suspiciously while squinting sideways with skeptical frown. Chest-up, facing right, isolated on a pure flat solid white background, no shading, no text."
+  },
+  {
+    "label": "lonely_window",
+    "best_for": "solitude, outgrowing people, quiet nights",
+    "prompt": "Keep the exact same minimalist 2D black ink MS Paint Wojak doodle style as the attached image. Edit the character to have a quiet melancholy gaze looking slightly up, wearing a cozy knit sweater. Chest-up, facing right, isolated on a pure flat solid white background, no shading, no text."
+  },
+  {
+    "label": "chad_confident_beard",
+    "best_for": "saying no, boundaries, self-respect",
+    "prompt": "Keep the exact same minimalist 2D black ink MS Paint Wojak doodle style as the attached image. Edit the character to have a strong square jawline, neat short beard, calm confident gaze, and dark t-shirt. Chest-up, facing right, isolated on a pure flat solid white background, no shading, no text."
+  },
+  {
+    "label": "fake_laugh_awkward",
+    "best_for": "small talk, people-pleasing, social battery drained",
+    "prompt": "Keep the exact same minimalist 2D black ink MS Paint Wojak doodle style as the attached image. Edit the character to force a wide strained fake grin while eyes look visibly tired and deadpan. Chest-up, facing right, isolated on a pure flat solid white background, no shading, no text."
+  },
+  {
+    "label": "romantic_rose_nervous",
+    "best_for": "dating effort, first dates, vulnerability",
+    "prompt": "Keep the exact same minimalist 2D black ink MS Paint Wojak doodle style as the attached image. Edit the character to wear a neat collared shirt while awkwardly holding a single red rose with nervous smile. Chest-up, facing right, isolated on a pure flat solid white background, no shading, no text."
+  },
+  {
+    "label": "broke_empty_wallet",
+    "best_for": "impulse buying, bad spending, financial panic",
+    "prompt": "Keep the exact same minimalist 2D black ink MS Paint Wojak doodle style as the attached image. Edit the character to look panicked while holding open an empty brown leather wallet with a small moth flying out. Chest-up, facing right, isolated on a pure flat solid white background, no shading, no text."
+  },
+  {
+    "label": "coffee_corporate_zombie",
+    "best_for": "9-to-5 burnout, Monday mornings, boring work",
+    "prompt": "Keep the exact same minimalist 2D black ink MS Paint Wojak doodle style as the attached image. Edit the character to wear a rumpled white dress shirt and loosened tie while holding a coffee mug with tired bloodshot eyes. Chest-up, facing right, isolated on a pure flat solid white background, no shading, no text."
+  },
+  {
+    "label": "smart_glasses_notes",
+    "best_for": "explain-it-simply, learning fast, reading",
+    "prompt": "Keep the exact same minimalist 2D black ink MS Paint Wojak doodle style as the attached image. Edit the character to wear neat rectangular glasses with an intelligent attentive expression and collared shirt. Chest-up, facing right, isolated on a pure flat solid white background, no shading, no text."
+  },
+  {
+    "label": "stonks_smug_suit",
+    "best_for": "saving money, investing, smart leverage",
+    "prompt": "Keep the exact same minimalist 2D black ink MS Paint Wojak doodle style as the attached image. Edit the character to wear a clean black business suit and red tie with a confident knowing smirk. Chest-up, facing right, isolated on a pure flat solid white background, no shading, no text."
+  },
+  {
+    "label": "laptop_midnight_grind",
+    "best_for": "building skills, late night work, patience",
+    "prompt": "Keep the exact same minimalist 2D black ink MS Paint Wojak doodle style as the attached image. Edit the character to wear a dark hoodie looking intently at an open laptop edge with determined eyes. Chest-up, facing right, isolated on a pure flat solid white background, no shading, no text."
+  },
+  {
+    "label": "boss_angry_pointing",
+    "best_for": "toxic bosses, workplace conflict, criticism",
+    "prompt": "Keep the exact same minimalist 2D black ink MS Paint Wojak doodle style as the attached image. Edit the character to look stern and annoyed wearing a suit while pointing a finger forward. Chest-up, facing right, isolated on a pure flat solid white background, no shading, no text."
+  },
+  {
+    "label": "time_clock_panic",
+    "best_for": "protecting time, urgency, avoiding waste",
+    "prompt": "Keep the exact same minimalist 2D black ink MS Paint Wojak doodle style as the attached image. Edit the character to look stressed while glancing sideways at a wristwatch on his raised wrist. Chest-up, facing right, isolated on a pure flat solid white background, no shading, no text."
+  },
+  {
+    "label": "minimalist_frugal_happy",
+    "best_for": "simple living, financial freedom, contentment",
+    "prompt": "Keep the exact same minimalist 2D black ink MS Paint Wojak doodle style as the attached image. Edit the character to wear a plain clean white t-shirt with a relaxed content smile. Chest-up, facing right, isolated on a pure flat solid white background, no shading, no text."
+  },
+  {
+    "label": "gambler_stressed_chart",
+    "best_for": "impatience, risky bets, chasing quick wins",
+    "prompt": "Keep the exact same minimalist 2D black ink MS Paint Wojak doodle style as the attached image. Edit the character to have wide bloodshot stressed eyes gripping hair with both hands. Chest-up, facing right, isolated on a pure flat solid white background, no shading, no text."
+  },
+  {
+    "label": "winner_crown_smirk",
+    "best_for": "long-term payoff, mastery, discipline paying off",
+    "prompt": "Keep the exact same minimalist 2D black ink MS Paint Wojak doodle style as the attached image. Edit the character to wear a simple gold paper crown tilted slightly with a calm proud smirk. Chest-up, facing right, isolated on a pure flat solid white background, no shading, no text."
+  },
+  {
+    "label": "angry_crying_rage",
+    "best_for": "24-hour rule, losing temper, pointless anger",
+    "prompt": "Keep the exact same minimalist 2D black ink MS Paint Wojak doodle style as the attached image. Edit the character to have a bright flushed red face, clenched gritted teeth, and streaming blue tears. Chest-up, facing right, isolated on a pure flat solid white background, no shading, no text."
+  },
+  {
+    "label": "doomer_hoodie",
+    "best_for": "hard truths, cynicism, quiet resilience",
+    "prompt": "Keep the exact same minimalist 2D black ink MS Paint Wojak doodle style as the attached image. Edit the character to wear a black zip-up hoodie with hood up, shadowed tired eyes, and short dark beard. Chest-up, facing right, isolated on a pure flat solid white background, no shading, no text."
+  },
+  {
+    "label": "happy_smiling",
+    "best_for": "health cheat codes, joy, good energy",
+    "prompt": "Keep the exact same minimalist 2D black ink MS Paint Wojak doodle style as the attached image. Edit the character to have a big warm genuine happy smile and bright cheerful eyes. Chest-up, facing right, isolated on a pure flat solid white background, no shading, no text."
+  },
+  {
+    "label": "disgusted_cringe",
+    "best_for": "cringe memories, bad habits, regret",
+    "prompt": "Keep the exact same minimalist 2D black ink MS Paint Wojak doodle style as the attached image. Edit the character to pull chin back with scrunched nose and disgusted grimacing expression. Chest-up, facing right, isolated on a pure flat solid white background, no shading, no text."
+  },
+  {
+    "label": "clown_self_sabotage",
+    "best_for": "making excuses, repeating mistakes, self-sabotage",
+    "prompt": "Keep the exact same minimalist 2D black ink MS Paint Wojak doodle style as the attached image. Edit the character to wear a red clown nose and colorful curly clown wig with a blank awkward smile. Chest-up, facing right, isolated on a pure flat solid white background, no shading, no text."
+  },
+  {
+    "label": "stoic_bearded_hat",
+    "best_for": "wisdom, patience, unbothered attitude",
+    "prompt": "Keep the exact same minimalist 2D black ink MS Paint Wojak doodle style as the attached image. Edit the character to have a neat gray-streaked beard, dark sunglasses, and a classic brown fedora hat. Chest-up, facing right, isolated on a pure flat solid white background, no shading, no text."
+  },
+  {
+    "label": "hopeful_sunrise",
+    "best_for": "starting fresh, beginner mindset, optimism",
+    "prompt": "Keep the exact same minimalist 2D black ink MS Paint Wojak doodle style as the attached image. Edit the character to look slightly upward with soft hopeful eyes and gentle optimistic smile. Chest-up, facing right, isolated on a pure flat solid white background, no shading, no text."
+  },
+  {
+    "label": "paranoid_looking_back",
+    "best_for": "spotlight effect, nobody watching, insecurity",
+    "prompt": "Keep the exact same minimalist 2D black ink MS Paint Wojak doodle style as the attached image. Edit the character to glance nervously sideways over his shoulder with wide suspicious eyes. Chest-up, facing right, isolated on a pure flat solid white background, no shading, no text."
+  },
+  {
+    "label": "stubborn_arms_crossed",
+    "best_for": "ego, pointless arguments, refusing advice",
+    "prompt": "Keep the exact same minimalist 2D black ink MS Paint Wojak doodle style as the attached image. Edit the character to frown stubbornly with eyebrows furrowed and arms crossed. Chest-up, facing right, isolated on a pure flat solid white background, no shading, no text."
+  },
+  {
+    "label": "relieved_sigh",
+    "best_for": "2-minute rule, finishing tasks, relief",
+    "prompt": "Keep the exact same minimalist 2D black ink MS Paint Wojak doodle style as the attached image. Edit the character to have relaxed droopy eyelids, gentle relieved exhale smile, and loose shoulders. Chest-up, facing right, isolated on a pure flat solid white background, no shading, no text."
+  },
+  {
+    "label": "gym_bro_sweatband",
+    "best_for": "exercise, fitness, physical energy",
+    "prompt": "Keep the exact same minimalist 2D black ink MS Paint Wojak doodle style as the attached image. Edit the character to wear a sporty headband and athletic tank top with an energetic motivated grin. Chest-up, facing right, isolated on a pure flat solid white background, no shading, no text."
+  },
+  {
+    "label": "gamer_headset_tired",
+    "best_for": "dopamine detox, screens, staying up late",
+    "prompt": "Keep the exact same minimalist 2D black ink MS Paint Wojak doodle style as the attached image. Edit the character to wear chunky black over-ear gaming headphones with tired wide eyes. Chest-up, facing right, isolated on a pure flat solid white background, no shading, no text."
+  },
+  {
+    "label": "soldier_helmet_alert",
+    "best_for": "environment design, tough battles, discipline",
+    "prompt": "Keep the exact same minimalist 2D black ink MS Paint Wojak doodle style as the attached image. Edit the character to wear an olive green military helmet and tactical jacket with steady alert gaze. Chest-up, facing right, isolated on a pure flat solid white background, no shading, no text."
+  },
+  {
+    "label": "camera_memory",
+    "best_for": "capturing memories, mindfulness, presence",
+    "prompt": "Keep the exact same minimalist 2D black ink MS Paint Wojak doodle style as the attached image. Edit the character to hold a small retro silver camera up near his face with a gentle smile. Chest-up, facing right, isolated on a pure flat solid white background, no shading, no text."
+  },
+  {
+    "label": "book_nerd_stack",
+    "best_for": "curiosity, self-education, deep thinking",
+    "prompt": "Keep the exact same minimalist 2D black ink MS Paint Wojak doodle style as the attached image. Edit the character to wear round glasses holding an open hardcover book with interested eyes. Chest-up, facing right, isolated on a pure flat solid white background, no shading, no text."
+  },
+  {
+    "label": "sleepy_bed_blanket",
+    "best_for": "sleep hygiene, rest, recovery",
+    "prompt": "Keep the exact same minimalist 2D black ink MS Paint Wojak doodle style as the attached image. Edit the character to be wrapped cozily up to shoulders in a grey blanket with drowsy half-shut eyes. Chest-up, facing right, isolated on a pure flat solid white background, no shading, no text."
+  },
+  {
+    "label": "walking_outdoors_sun",
+    "best_for": "walking cheat code, sunlight, mental reset",
+    "prompt": "Keep the exact same minimalist 2D black ink MS Paint Wojak doodle style as the attached image. Edit the character to wear a casual light jacket and cap with calm refreshed outdoor expression. Chest-up, facing right, isolated on a pure flat solid white background, no shading, no text."
+  },
+  {
+    "label": "chef_healthy_meal",
+    "best_for": "nutrition, clean eating, taking care of yourself",
+    "prompt": "Keep the exact same minimalist 2D black ink MS Paint Wojak doodle style as the attached image. Edit the character to wear a simple white apron holding a green apple with a cheerful smile. Chest-up, facing right, isolated on a pure flat solid white background, no shading, no text."
+  },
+  {
+    "label": "knight_helmet_chaos",
+    "best_for": "battles, history, surviving chaos",
+    "prompt": "Keep the exact same minimalist 2D black ink MS Paint Wojak doodle style as the attached image. Edit the character to wear a crude silver medieval iron knight helmet with visor open and shocked eyes. Chest-up, facing right, isolated on a pure flat solid white background, no shading, no text."
+  },
+  {
+    "label": "king_cape_calm",
+    "best_for": "self-mastery, emotional control, leadership",
+    "prompt": "Keep the exact same minimalist 2D black ink MS Paint Wojak doodle style as the attached image. Edit the character to wear a royal red cape collar and calm dignified expression. Chest-up, facing right, isolated on a pure flat solid white background, no shading, no text."
+  }
+]
