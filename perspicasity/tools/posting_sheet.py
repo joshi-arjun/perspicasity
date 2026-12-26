@@ -1,0 +1,12 @@
+"""Everything needed to post by hand, in order. python -m tools.posting_sheet > POSTING.md"""
+import datetime as dt, json
+from pathlib import Path
+
+R = Path(__file__).parent.parent; print("# Posting sheet\n\nIn YouTube Studio: Create > Upload, paste, set the thumbnail, then Visibility > Schedule. Audience: not made for kids. Times are UTC.\n")
+for x in json.loads((R / "data/queue.json").read_text()):
+    if x["youtube_id"]: continue
+    ep = R / "episodes" / x["episode"]; m = json.loads((ep / "episode.json").read_text())["meta"]; short = x["kind"] == "short"; when = dt.datetime.fromisoformat(x["publish_at"]).strftime("%a %d %b, %H:%M")
+    print(f"## {when}: {x['episode']} ({x['kind']})\n\n**Title:** {m['short_title'] if short else m['titles'][x['title']]}\n")
+    if short: print("**Description:** " + m["description"].split("\n")[0] + "\n\n**Related video:** link the full video of this episode.\n"); continue
+    print("**Other titles to test:** " + " / ".join(t for i, t in enumerate(m["titles"]) if i != x["title"]) + "\n\n**Tags:** " + ", ".join(m["tags"]) + "\n")
+    f = ep / "out/description.txt"; print("**Description:**\n\n```\n" + (f.read_text().strip() if f.exists() else m["description"]) + "\n```\n")
