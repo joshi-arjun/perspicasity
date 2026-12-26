@@ -433,7 +433,7 @@
    "type": "bars",
    "say": [
     "Early on, those people went fifty-one percent more often than the control group.",
-    "To be fair, it faded. Thanksgiving break basically killed it. So treat it as a way to get started, and refresh the bribe."
+    "To be fair, it faded. Especially after Thanksgiving. So treat it as a way to get started, and refresh the bribe."
    ],
    "title": "gym visits, early weeks",
    "items": [
@@ -553,8 +553,8 @@
   {
    "type": "quote",
    "say": [
-    "Here's the best part. In a meeting room, instead of a cinema, even the regulars ate less of it.",
-    "Same habit. Same bad popcorn. Different room."
+    "Then they ran it again with different people, in a meeting room. There, even the regulars ate about half as much stale popcorn as fresh.",
+    "Same kind of habit. Same bad popcorn. Different room."
    ],
    "lines": [
     {
@@ -671,7 +671,7 @@
   {
    "type": "study",
    "say": [
-    "In a set of experiments, when other people noticed someone's identity goal, like becoming a lawyer, that person then worked on it less.",
+    "In a set of experiments, when other people noticed what someone planned to do for an identity goal, like becoming a lawyer, committed people then did less of it.",
     "The researchers' theory is that being seen gives you an early taste of already being that person. It can feel like you got paid before the job."
    ],
    "title": "Being noticed can *replace* the work",
@@ -787,7 +787,7 @@
    "say": [
     "And it worked better under two conditions.",
     "When it was physically written down.",
-    "And when someone else could see it.",
+    "And when it was reported to someone else.",
     "Which, if you ask me, is the receipt again."
    ],
    "title": "tracking works better when...",
@@ -798,7 +798,7 @@
      "mark": "check"
     },
     {
-     "t": "someone else can see it",
+     "t": "you report it to someone",
      "at": 2,
      "mark": "check"
     },
@@ -1166,13 +1166,13 @@
   {
    "type": "study",
    "say": [
-    "Just being offered that deal, even if they said no, made people about three percentage points more likely to pass.",
+    "Count everyone who was offered that deal, including the ones who said no, and about three more in every hundred passed than in the group that never got the offer.",
     "That sounds small, until you hear that it held up in a surprise test at twelve months. Kevin has never held anything up for twelve months."
    ],
    "title": "Offered a bet *on themselves*",
    "points": [
     {
-     "t": "about 3 points more likely to pass",
+     "t": "about 3 more in 100 passed",
      "at": 0.3
     },
     {

@@ -2,55 +2,7 @@
 
 In YouTube Studio: Create > Upload, paste, set the thumbnail, then Visibility > Schedule. Audience: not made for kids. Times are UTC.
 
-## Mon 28 Dec, 16:00: 002-life-cheat-codes-2 (video)
-
-**Title:** life cheat codes nobody tells you (part 2)
-
-**Other titles to test:** life cheat codes be like... (part 2) / 27 life cheat codes that feel illegal to know
-
-**Tags:** life cheat codes, life cheat codes be like, cheat codes nobody tells you, wojak, wojak meme, psychology tricks, life lessons, life advice, self improvement, unwritten rules, social skills, npc, be like, life hacks, psychology facts, how to be likeable, stop overthinking
-
-**Description:**
-
-```
-27 small rules that quietly make life easier: how to get honest answers, stop spiralling at night, rest for real, and become someone people like having around.
-
-Which one are you using first? Tell me the name in the comments.
-
-Chapters
-0:00 Intro
-0:14 Ask For Advice
-0:21 The 3-Second Wait
-0:26 Night Brain
-0:31 Name It
-0:36 The Waiter Test
-0:43 The 72-Hour Cart
-0:50 Fake Rest
-0:55 Nobody Saved It
-1:00 Do It Badly
-1:07 Leave Early
-1:12 Praise The Choice
-1:16 The 20-Second Rule
-1:24 The Jealousy Map
-1:28 Three Times
-1:33 Become A Regular
-1:38 The Overdue Text
-1:45 Think About It
-1:52 Two Lists
-1:57 Short Apologies
-2:02 The One-Year Filter
-2:09 Photograph People
-2:14 Not Forever
-2:21 Clap Loudly
-2:26 Walk It Off
-2:33 Last One
-
-Script, animation and music are original to this channel.
-
-#lifelessons #psychology #wojak
-```
-
-## Tue 29 Dec, 16:00: 002-life-cheat-codes-2 (short)
+## Sun 27 Dec, 16:00: 002-life-cheat-codes-2 (short)
 
 **Title:** You didn't rest. You scrolled lying down. #wojak #psychology
 
@@ -58,7 +10,7 @@ Script, animation and music are original to this channel.
 
 **Related video:** link the full video of this episode.
 
-## Wed 30 Dec, 16:00: 003-resolution-cheat-codes (video)
+## Tue 29 Dec, 16:00: 003-resolution-cheat-codes (video)
 
 **Title:** 9 Cheat Codes To Actually Keep Your Resolution
 
@@ -78,13 +30,13 @@ Chapters
 0:48 The Wrong Verb
 1:24 A Goal With No Address
 2:05 Bribe Yourself
-2:50 Week-Old Popcorn
-3:35 Stop Announcing It
-4:21 Count One Thing
-5:03 The What-The-Hell Effect
-5:50 The 21-Day Myth
-6:28 Put Money On It
-7:09 Bonus: You Already Blew It
+2:49 Week-Old Popcorn
+3:38 Stop Announcing It
+4:25 Count One Thing
+5:08 The What-The-Hell Effect
+5:55 The 21-Day Myth
+6:33 Put Money On It
+7:16 Bonus: You Already Blew It
 
 Sources
 - Oscarsson, Carlbring, Andersson & Rozental (2020). A large-scale experiment on New Year's resolutions. PLOS ONE. https://pmc.ncbi.nlm.nih.gov/articles/PMC7725288
@@ -106,7 +58,7 @@ Script, animation and music are original to this channel. Narration uses a synth
 #newyearsresolution #psychology #habits
 ```
 
-## Thu 31 Dec, 16:00: 003-resolution-cheat-codes (short)
+## Wed 30 Dec, 16:00: 003-resolution-cheat-codes (short)
 
 **Title:** Why Kevin quits by January 9 #newyearsresolution #psychology
 

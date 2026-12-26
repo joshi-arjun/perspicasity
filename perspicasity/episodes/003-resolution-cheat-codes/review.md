@@ -16,3 +16,7 @@ Changed because of the cold viewer:
 - The 46% against 4% study moved before the "fifty-two fresh starts" line, which is the real ending.
 
 Rejected: cutting 21 against 66 days as overused. It stays because the new version explains where 21 came from.
+
+**Round 2, against the papers.** Neal, Oscarsson and Harkin read in full. FAIL, one line: the smoking deal wrongly implied that people who refused it benefited. Fixed, with four smaller wordings (popcorn groups were different people, tracking was mostly reported rather than public, the audiobook effect faded, noticed intentions).
+
+Not opened, so still resting on abstracts or summaries: Gine 2010, Lally 2010, Dai 2014, Gollwitzer & Sheeran 2006, Herman & Mack 1975.
