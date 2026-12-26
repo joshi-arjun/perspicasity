@@ -53,7 +53,7 @@ Sources
 - Giné, Karlan & Zinman (2010). Put Your Money Where Your Butt Is. American Economic Journal: Applied Economics, 2(4), 213-235.
 - Epton, Currie & Armitage (2017). Unique effects of setting goals on behavior change. Journal of Consulting and Clinical Psychology. Cited for evidence that public goals can help.
 
-Script, animation and music are original to this channel. Narration uses a synthetic voice.
+Written, researched and animated for this channel, with original music. Characters adapted from the Wojak meme. Narration uses a synthetic voice.
 
 #newyearsresolution #psychology #habits
 ```
@@ -66,7 +66,58 @@ Script, animation and music are original to this channel. Narration uses a synth
 
 **Related video:** link the full video of this episode.
 
-## Sun 03 Jan, 16:00: 004-habits-you-didnt-choose (video)
+## Sat 02 Jan, 16:00: 006-high-iq-habits (video)
+
+**Title:** 7 "High IQ" Habits. Only One Holds Up.
+
+**Other titles to test:** Do Smart People Really Stay Up Late? / Before You Put "High IQ" in Your Bio
+
+**Tags:** high iq habits, signs of high intelligence, high iq, signs you are smart, intelligence, psychology explained, messy desk intelligence, night owl iq, overthinking, talking to yourself, dark humor intelligence, barnum effect, forer effect, curiosity, mensa, wojak
+
+**Description:**
+
+```
+Do a messy desk, late nights and overthinking mean a high IQ? I checked seven "high IQ habits" against published research, and one holds up.
+Kevin ticked all seven and put it in his bio. Here is how big each link really is, and where the evidence is thin.
+
+These are patterns across groups. None of them can tell you your own IQ.
+
+What was the last thing that made you stop and say, hang on? Ten words is plenty.
+
+Chapters
+0:00 Intro
+1:05 The Dead Pile
+2:24 The Tiny Pile
+3:30 The Unsettled Pile
+5:30 Everyone Gets 7/7
+6:59 The One That Holds Up
+
+Sources
+- Messy desk: Manzi, Durmysheva, Pinegar, Rogers & Ramos (2019). Workspace Disorder Does Not Influence Creativity and Executive Functions. Frontiers in Psychology. https://pmc.ncbi.nlm.nih.gov/articles/PMC6340966/
+- Talking to yourself: Ren, Wang & Jarrold (2016). Individual Differences in Frequency of Inner Speech. Frontiers in Psychology. https://pmc.ncbi.nlm.nih.gov/articles/PMC5089968/
+- Worry and being alone: Stanek & Ones (2023). Meta-analytic relations between personality and cognitive ability. PNAS. https://pmc.ncbi.nlm.nih.gov/articles/PMC10266031/
+- Staying up late: Ujma et al. (2020). The relationship between chronotype and intelligence: the importance of work timing. Scientific Reports. https://pmc.ncbi.nlm.nih.gov/articles/PMC7188801/
+- Dark jokes: Willinger et al. (2017). Cognitive and emotional demands of black humour processing. Cognitive Processing. https://pmc.ncbi.nlm.nih.gov/articles/PMC5383683/
+- Forer's average score: Barberia, Tubau, Matute & Rodríguez-Ferreiro (2018). A short educational intervention diminishes causal illusions. PLOS ONE. https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0191907
+- Forer's 1948 experiment and its wording: https://en.wikipedia.org/wiki/Barnum_effect (we could not open the 1949 paper)
+- Smarter than average: Heck, Simons & Chabris (2018). PLOS ONE. https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0200103
+- Curiosity: The Relationship of Need for Cognition and Typical Intellectual Engagement with Intelligence and Executive Functions (2025). Journal of Intelligence. https://pmc.ncbi.nlm.nih.gov/articles/PMC12653876/
+- The bus stop numbers are our own arithmetic: 0.5 + asin(r) / pi, which assumes both traits follow a bell curve. r = -.07 gives 48, .075 gives 52, .23 gives 57.
+
+Written, researched and animated for this channel, with original music. Characters adapted from the Wojak meme. Narration uses a synthetic voice.
+
+#psychology #iq #habits
+```
+
+## Sun 03 Jan, 16:00: 006-high-iq-habits (short)
+
+**Title:** He ticked "curious" and never opened a single link #psychology #iq
+
+**Description:** Do a messy desk, late nights and overthinking mean a high IQ? I checked seven "high IQ habits" against published research, and one holds up.
+
+**Related video:** link the full video of this episode.
+
+## Wed 06 Jan, 16:00: 004-habits-you-didnt-choose (video)
 
 **Title:** habits you didn't choose (your childhood did)
 
@@ -106,12 +157,12 @@ Chapters
 2:19 Four Feet Tall
 2:26 Oh, That's Old
 
-Script, animation and music are original to this channel.
+Written, researched and animated for this channel, with original music. Characters adapted from the Wojak meme.
 
 #psychology #childhood #wojak
 ```
 
-## Mon 04 Jan, 16:00: 004-habits-you-didnt-choose (short)
+## Thu 07 Jan, 16:00: 004-habits-you-didnt-choose (short)
 
 **Title:** You say sorry to furniture. Here's why. #psychology #wojak
 
@@ -119,7 +170,7 @@ Script, animation and music are original to this channel.
 
 **Related video:** link the full video of this episode.
 
-## Fri 08 Jan, 16:00: 005-feelings-without-a-name (video)
+## Sun 10 Jan, 16:00: 005-feelings-without-a-name (video)
 
 **Title:** every feeling you can't name be like
 
@@ -159,12 +210,12 @@ Chapters
 2:09 Final Season
 2:16 You Too
 
-Script, animation and music are original to this channel.
+Written, researched and animated for this channel, with original music. Characters adapted from the Wojak meme.
 
 #psychology #relatable #wojak
 ```
 
-## Sat 09 Jan, 16:00: 005-feelings-without-a-name (short)
+## Mon 11 Jan, 16:00: 005-feelings-without-a-name (short)
 
 **Title:** They cancelled the plans. You smiled. #relatable #wojak
 
