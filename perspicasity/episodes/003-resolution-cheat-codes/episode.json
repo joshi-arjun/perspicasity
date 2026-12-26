@@ -122,7 +122,7 @@
     "But when Swedish researchers followed about a thousand people, fifty-five percent of the ones who replied said they were still on track a full year later."
    ],
    "value": "55%",
-   "label": "said they *kept it* for a year",
+   "label": "said they were *still going*",
    "at": 1.4,
    "source": "Oscarsson et al., PLOS ONE, 2020. Self-reported, among those who replied.",
    "wojak": [
@@ -141,7 +141,7 @@
    "say": [
     "So resolutions aren't broken.",
     "Kevin's resolution is broken.",
-    "Here are nine ways to fix it, all from actual studies, starting with the one word that gives you away."
+    "Here are nine ways to fix it, based on actual studies. Starting with one word he uses in every single goal. Stop."
    ],
    "lines": [
     {
@@ -155,7 +155,7 @@
      "size": 150
     },
     {
-     "t": "9 fixes. actual studies.",
+     "t": "9 fixes, based on actual studies",
      "at": 2,
      "size": 80
     }
@@ -230,12 +230,12 @@
      "at": 1.2
     }
    ],
-   "source": "Oscarsson et al., 2020"
+   "source": "Oscarsson et al., 2020. A comparison, not a randomised test."
   },
   {
    "type": "say",
    "say": [
-    "The reason is almost stupid. You can't practise an absence.",
+    "One likely reason? You can't practise an absence.",
     "So don't write, stop snacking at night. Write, make tea at nine. Same goal. But now there's something to actually do."
    ],
    "wojak": [
@@ -326,8 +326,8 @@
    "type": "study",
    "say": [
     "Psychologists have a fix called an if-then plan. If it's this moment, then I do this thing.",
-    "A review of ninety-four separate studies found a medium to large boost in people actually reaching their goals.",
-    "Not from wanting it more. From deciding in advance when and where."
+    "Researchers pooled ninety-four tests of this, and found a medium to large boost in people actually reaching their goals.",
+    "You still have to want it. You just don't have to decide again, at the exact moment you're most tired."
    ],
    "title": "If X happens, *then* I do Y",
    "points": [
@@ -336,7 +336,7 @@
      "at": 0.45
     },
     {
-     "t": "94 studies pooled together",
+     "t": "94 tests pooled together",
      "at": 1
     },
     {
@@ -344,7 +344,7 @@
      "at": 1.5
     },
     {
-     "t": "same motivation, better instructions",
+     "t": "you decide *once*, in advance",
      "at": 2
     }
    ],
@@ -354,7 +354,7 @@
    "type": "say",
    "say": [
     "So, exercise more, becomes: when I close my laptop on Monday, I put my shoes on.",
-    "You're not relying on motivation any more. You're relying on a laptop."
+    "Now the reminder isn't a feeling. It's a laptop."
    ],
    "wojak": [
     [
@@ -379,7 +379,7 @@
      "style": "big"
     },
     {
-     "t": "motivation: optional",
+     "t": "the reminder is a *laptop*",
      "at": 1,
      "style": "hl"
     }
@@ -438,7 +438,7 @@
    "title": "gym visits, early weeks",
    "items": [
     {
-     "label": "normal people",
+     "label": "control group",
      "value": 100,
      "text": "100",
      "at": 0.2
@@ -516,13 +516,13 @@
    "type": "study",
    "say": [
     "Researchers handed cinema-goers free popcorn. Some got a fresh bag. Some got popcorn that was seven days old.",
-    "People who didn't usually eat popcorn at the movies left the stale stuff alone. Reasonable.",
+    "People who didn't usually eat popcorn at the movies ate much less of the stale stuff. Reasonable.",
     "But the regulars ate about the same amount either way. It tasted bad. They just kept going."
    ],
    "title": "The *stale popcorn* experiment",
    "points": [
     {
-     "t": "non-regulars: “absolutely not”",
+     "t": "non-regulars ate much *less*",
      "at": 1
     },
     {
@@ -553,19 +553,19 @@
   {
    "type": "quote",
    "say": [
-    "Here's the best part. In a meeting room, instead of a cinema, even the regulars stopped.",
-    "The habit wasn't in the person. It was in the room."
+    "Here's the best part. In a meeting room, instead of a cinema, even the regulars ate less of it.",
+    "Same people. Same bad popcorn. The habit needed the room."
    ],
    "lines": [
     {
-     "t": "the habit wasn't in the *person*",
+     "t": "same people. same popcorn.",
      "at": 1,
-     "size": 104
+     "size": 96
     },
     {
-     "t": "it was in the *room*",
+     "t": "the habit needed the *room*",
      "at": 1.5,
-     "size": 140
+     "size": 124
     }
    ]
   },
@@ -671,10 +671,10 @@
   {
    "type": "study",
    "say": [
-    "Across several experiments, when other people noticed someone's identity goal, that person then worked on it less.",
-    "The researchers think the applause gives you an early taste of being that person already. You got paid before the job."
+    "In a set of experiments, when other people noticed someone's identity goal, like becoming a lawyer, that person then worked on it less.",
+    "The researchers' theory is that being seen gives you an early taste of already being that person. It can feel like you got paid before the job."
    ],
-   "title": "Applause can *replace* the work",
+   "title": "Being noticed can *replace* the work",
    "points": [
     {
      "t": "goal gets noticed → people act on it *less*",
@@ -685,7 +685,7 @@
      "at": 1
     },
     {
-     "t": "paid before the job",
+     "t": "like being paid before the job",
      "at": 1.6
     }
    ],
@@ -694,7 +694,7 @@
   {
    "type": "duo",
    "say": [
-    "So don't share the intention. Share the receipt.",
+    "To be fair, other research finds that public goals can help. So here's the version that's safe either way. Don't share the intention. Share the receipt.",
     "Not, I'm going to run. Just, I ran."
    ],
    "left": {
@@ -709,7 +709,7 @@
     {
      "who": "left",
      "t": "I'm *going* to run a marathon",
-     "at": 0.2
+     "at": 0.6
     },
     {
      "who": "right",
@@ -731,21 +731,21 @@
   {
    "type": "stat",
    "say": [
-    "This one is boring, and it has some of the best evidence on the list.",
-    "A hundred and thirty-eight experiments, almost twenty thousand people. Getting people to track their progress made them more likely to reach the goal."
+    "Last year, Kevin bought a forty dollar leather journal to track his life. He photographed it once. It has never been opened.",
+    "Which is a shame, because tracking has some of the best evidence on this list. A hundred and thirty-eight experiments, almost twenty thousand people. Getting them to track progress made them more likely to reach the goal."
    ],
    "value": "138",
    "label": "experiments say *tracking works*",
-   "at": 1,
+   "at": 1.35,
    "source": "Harkin et al., Psychological Bulletin, 2016. N = 19,951",
    "wojak": [
     [
-     "sleepy_bed_blanket",
+     "camera_memory",
      0
     ],
     [
      "mind_blown_realization",
-     1.2
+     1.4
     ]
    ]
   },
@@ -755,7 +755,7 @@
     "And it worked better under two conditions.",
     "When it was physically written down.",
     "And when someone else could see it.",
-    "Which is the receipt thing again. Progress is worth showing. Plans aren't."
+    "Which, if you ask me, is the receipt again."
    ],
    "title": "tracking works better when...",
    "items": [
@@ -770,9 +770,8 @@
      "mark": "check"
     },
     {
-     "t": "show progress, not plans",
-     "at": 3.3,
-     "mark": "check"
+     "t": "so: *show the receipt*",
+     "at": 3.2
     }
    ],
    "wojak": [
@@ -794,7 +793,7 @@
    "type": "say",
    "say": [
     "Kevin's version is a paper calendar and a fat red pen. One X per walk.",
-    "No app. No dashboard. No forty dollar leather journal that he photographs once and never opens."
+    "No app. No dashboard. The journal can stay closed."
    ],
    "wojak": [
     [
@@ -818,7 +817,7 @@
      "style": "hl"
     },
     {
-     "t": "no $40 journal",
+     "t": "the journal can stay closed",
      "at": 1.35,
      "style": "body"
     }
@@ -875,14 +874,14 @@
   {
    "type": "study",
    "say": [
-    "In the classic experiment, dieters who were given a milkshake first went on to eat more ice cream afterwards, not less.",
-    "People who weren't dieting did the sensible thing and ate less.",
-    "Newer studies suggest it's weaker than people thought. But if you've ever restarted on Monday, you know the feeling."
+    "In the classic experiment, people who were watching what they ate got a milkshake first, and then went on to eat more ice cream afterwards, not less.",
+    "Everyone else did the sensible thing and ate less.",
+    "Now, when later researchers followed people through normal life, that binge mostly didn't show up. So it isn't a law. It's a trap you're allowed to walk past."
    ],
    "title": "Milkshake, *then* ice cream",
    "points": [
     {
-     "t": "dieters: milkshake → *more* ice cream",
+     "t": "watching their diet: milkshake → *more* ice cream",
      "at": 0.4
     },
     {
@@ -890,7 +889,7 @@
      "at": 1
     },
     {
-     "t": "newer evidence is mixed",
+     "t": "in daily life it mostly *didn't happen*",
      "at": 2
     }
    ],
@@ -899,8 +898,8 @@
   {
    "type": "say",
    "say": [
-    "Notice what does the damage. It isn't the biscuit. It's the story about the biscuit.",
-    "You wouldn't get one flat tyre and slash the other three."
+    "And that's the useful part. The biscuit can't make you eat the rest. If anything does, it's the story about the biscuit.",
+    "The day isn't ruined. You had a biscuit."
    ],
    "wojak": [
     [
@@ -924,7 +923,7 @@
      "style": "big"
     },
     {
-     "t": "one flat tyre. don't slash the other three.",
+     "t": "the day isn't ruined. you had a biscuit.",
      "at": 1,
      "style": "body"
     }
@@ -933,20 +932,20 @@
   {
    "type": "chapter",
    "say": [
-    "Number eight. The twenty-one day lie."
+    "Number eight. The twenty-one day myth."
    ],
    "n": 8,
-   "title": "The 21-Day Lie",
+   "title": "The 21-Day Myth",
    "wojak": "red_flag_shocked",
    "mood": "lofi"
   },
   {
    "type": "curve",
    "say": [
-    "People say a habit takes twenty-one days. When researchers in London actually measured it, the average was sixty-six.",
-    "And the range went from eighteen days, to two hundred and fifty-four."
+    "You've heard twenty-one days. That number seems to come from an old remark about how long people take to get used to a new self-image. Not habits.",
+    "When researchers in London measured habits, the typical answer was sixty-six days. The range went from eighteen, to two hundred and fifty-four."
    ],
-   "title": "how automatic does it feel?",
+   "title": "how automatic does it feel? (illustration)",
    "x": "days",
    "y": "automatic",
    "at": 0.2,
@@ -978,20 +977,20 @@
      "x": 0.083,
      "y": 0.36,
      "t": "21 days: still awkward",
-     "at": 0.35,
+     "at": 0.3,
      "up": false
     },
     {
      "x": 0.26,
      "y": 0.74,
-     "t": "66 days: average",
-     "at": 0.75
+     "t": "66 days: typical",
+     "at": 1.4
     },
     {
      "x": 0.99,
      "y": 0.93,
      "t": "254: the slowest estimate",
-     "at": 1.5,
+     "at": 1.8,
      "up": false
     }
    ]
@@ -1097,13 +1096,13 @@
   {
    "type": "study",
    "say": [
-    "Just being offered that deal made people about three to six percentage points more likely to pass.",
-    "That sounds small. For quitting smoking, it isn't. And it was still there a year later, in a surprise test."
+    "Just being offered that deal, even if they said no, made people about three percentage points more likely to pass.",
+    "That sounds small, until you hear that it held up in a surprise test at twelve months. Kevin has never held anything up for twelve months."
    ],
-   "title": "Smokers who bet *on themselves*",
+   "title": "Offered a bet *on themselves*",
    "points": [
     {
-     "t": "3 to 6 points more likely to pass",
+     "t": "about 3 points more likely to pass",
      "at": 0.3
     },
     {
@@ -1111,7 +1110,7 @@
      "at": 1
     },
     {
-     "t": "still held at 12 months",
+     "t": "still there in a surprise test",
      "at": 1.5
     }
    ],
@@ -1203,11 +1202,11 @@
   {
    "type": "list",
    "say": [
-    "Researchers checked gym records, and found visits jump after almost any date that feels like a clean page.",
+    "Researchers checked students' gym records, and found visits jump after almost any date that feels like a clean page.",
     "A new week.",
     "A new month.",
     "A new semester.",
-    "Even the day after your birthday."
+    "Even the day after most birthdays. Not the twenty-first. For reasons."
    ],
    "title": "when people go back to the gym",
    "wojak": [
@@ -1241,36 +1240,17 @@
      "mark": "check"
     },
     {
-     "t": "right after a birthday",
+     "t": "right after most birthdays",
      "at": 4,
      "mark": "check"
     }
    ]
   },
   {
-   "type": "quote",
-   "say": [
-    "You don't get one fresh start a year.",
-    "You get about fifty-two."
-   ],
-   "lines": [
-    {
-     "t": "you don't get *one* fresh start",
-     "at": 0,
-     "size": 100
-    },
-    {
-     "t": "you get *52*",
-     "at": 1,
-     "size": 170
-    }
-   ]
-  },
-  {
    "type": "bars",
    "say": [
-    "And it is worth taking one. A study compared people who made a resolution with people who wanted the same kind of change, but didn't make one.",
-    "Six months later, forty-six percent of the first group were still going. In the second group, it was four.",
+    "And a clean page is worth using. One study compared people who made a resolution with people who wanted the same change, but never made one.",
+    "Six months later, forty-six percent of the first group were still going. In the second group? Four.",
     "They weren't randomly assigned, so some of that is just motivation. But still. Four."
    ],
    "title": "still going after six months",
@@ -1295,6 +1275,25 @@
    },
    "source": "Norcross, Mrykalo & Blagys, 2002. Not a randomised experiment.",
    "mood": "hopeful"
+  },
+  {
+   "type": "quote",
+   "say": [
+    "You don't get one fresh start a year.",
+    "You get about fifty-two."
+   ],
+   "lines": [
+    {
+     "t": "you don't get *one* fresh start",
+     "at": 0,
+     "size": 100
+    },
+    {
+     "t": "you get *52*",
+     "at": 1,
+     "size": 170
+    }
+   ]
   },
   {
    "type": "say",
@@ -1398,10 +1397,10 @@
   {
    "type": "cta",
    "say": [
-    "Pick one of the nine, and write your if-then sentence in the comments. Not the dream. The sentence.",
-    "And if you want more of this, minus the shouting, subscribe. Happy new year."
+    "Pick one of the nine. Don't tell me which. Do it once, then come back and leave the receipt in the comments.",
+    "And if you want to see what Kevin ruins next, subscribe. Happy new year."
    ],
-   "t": "write your *if-then* below",
+   "t": "do it once. then leave the *receipt*.",
    "wojak": [
     [
      "winner_crown_smirk",
@@ -1427,16 +1426,16 @@
   "Lally et al. (2010). How are habits formed. European Journal of Social Psychology. https://www.ucl.ac.uk/news/2009/aug/how-long-does-it-take-form-habit",
   "Dai, Milkman & Riis (2014). The Fresh Start Effect. Management Science.",
   "Norcross, Mrykalo & Blagys (2002). Auld Lang Syne. Journal of Clinical Psychology, 58(4), 397-405. https://pubmed.ncbi.nlm.nih.gov/11920693/",
-  "Tomiyama et al. (2009), cited for mixed evidence on the what-the-hell effect.",
-  "Giné, Karlan & Zinman (2010). Put Your Money Where Your Butt Is. American Economic Journal: Applied Economics, 2(4), 213-235."
+  "Tomiyama, Moskovich, Haltom, Ju & Mann (2009). Consumption After a Diet Violation: Disinhibition or Compensation? Psychological Science.",
+  "Giné, Karlan & Zinman (2010). Put Your Money Where Your Butt Is. American Economic Journal: Applied Economics, 2(4), 213-235.",
+  "Epton, Currie & Armitage (2017). Unique effects of setting goals on behavior change. Journal of Consulting and Clinical Psychology. Cited for evidence that public goals can help."
  ],
  "thumb": {
-  "title": "you'll quit by *Jan 9*",
-  "wojak": "clown_self_sabotage",
-  "style": "split"
+  "title": "don't tell *anyone*",
+  "wojak": "paranoid_looking_back"
  },
  "short": {
-  "title": "why you'll quit by *January 9*",
+  "title": "why Kevin quits by *January 9*",
   "wojak": "clown_self_sabotage",
   "cards": [
    {
@@ -1453,7 +1452,7 @@
    },
    {
     "title": "Too Much Applause",
-    "body": "You told everyone. They clapped. *Your brain got paid before the job.*",
+    "body": "Kevin told everyone. They clapped. *It felt like he'd already done it.*",
     "wojak": "winner_crown_smirk",
     "mood": "funny"
    },
@@ -1465,25 +1464,25 @@
    },
    {
     "title": "21 Days?",
-    "body": "The measured average was *66*. And missing one day barely mattered.",
+    "body": "The typical answer was *66*. And missing one day barely mattered.",
     "wojak": "mind_blown_realization",
     "mood": "dream"
    }
   ],
   "end": {
    "title": "All 9 Fixes",
-   "body": "Kevin tries every one of them. *Full video on the channel.*",
+   "body": "All nine, with Kevin. *Full video on the channel.*",
    "wojak": "walking_outdoors_sun",
    "mood": "hopeful"
   }
  },
  "meta": {
   "titles": [
-   "Every New Year's Resolution Cheat Code, Explained",
-   "9 Resolution Cheat Codes That Actually Work (According to Studies)",
-   "Why You'll Quit By January 9 (And How Not To)"
+   "9 Cheat Codes To Actually Keep Your Resolution",
+   "Why Kevin Quits By January 9 (You Don't Have To)",
+   "Don't Tell Anyone Your New Year's Resolution"
   ],
-  "description": "Kevin makes the same four resolutions every year and quits by January 9. These are nine fixes from real studies: the wrong verb, if-then plans, bribing yourself, stale popcorn, why announcing goals backfires, and what to do after you slip.\n\nWrite your if-then sentence in the comments. Not the dream. The sentence.",
+  "description": "Kevin makes the same four resolutions every year and quits by January 9. These are nine fixes based on real studies: the wrong verb, if-then plans, bribing yourself, stale popcorn, why announcing goals can backfire, and what to do after you slip. Where the evidence is weak or mixed, the video says so.\n\nDo one of them once, then leave the receipt in the comments.",
   "hashtags": [
    "#newyearsresolution",
    "#psychology",
@@ -1509,7 +1508,7 @@
    "procrastination",
    "goal setting"
   ],
-  "short_title": "Why you'll quit by January 9 #newyearsresolution #psychology"
+  "short_title": "Why Kevin quits by January 9 #newyearsresolution #psychology"
  },
  "hypothesis": "Seasonal demand plus a recurring character and real studies earns watch time that short cards cannot."
 }

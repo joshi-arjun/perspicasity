@@ -11,6 +11,14 @@
   },
   {
    "type": "card",
+   "title": "Sorry, Table",
+   "body": "You bumped into a chair and said sorry. *Somewhere you learned you were in the way.*",
+   "wojak": "awkward_blushing",
+   "mood": "funny",
+   "short": 1
+  },
+  {
+   "type": "card",
    "title": "The Footstep Reader",
    "body": "You can tell who's coming up the stairs, *and what mood they're in*.",
    "wojak": "paranoid_looking_back",
@@ -19,11 +27,11 @@
   },
   {
    "type": "card",
-   "title": "Sorry, Table",
-   "body": "You say sorry when someone bumps into you. *You've said sorry to furniture.*",
-   "wojak": "awkward_blushing",
-   "mood": "funny",
-   "short": 1
+   "title": "Productive Panic",
+   "body": "You hear a car pull in and start cleaning. *You live alone.*",
+   "wojak": "time_clock_panic",
+   "mood": "phonk",
+   "short": 3
   },
   {
    "type": "card",
@@ -31,14 +39,29 @@
    "body": "Everyone said you were \"so mature.\" You were eight. *You were just being quiet.*",
    "wojak": "neutral_npc",
    "mood": "sad",
-   "short": 3
+   "short": 4
   },
   {
    "type": "card",
-   "title": "I'm Not Hungry",
-   "body": "You still ask what everyone else is having. *Wanting something first felt expensive.*",
-   "wojak": "broke_empty_wallet",
+   "title": "Cupboard Doors",
+   "body": "You close every cupboard without a sound. *Nobody is asleep.*",
+   "wojak": "disciplined_focused",
+   "mood": "dark",
+   "short": 5
+  },
+  {
+   "type": "card",
+   "title": "What Are You Having?",
+   "body": "You never order first. *You find out what they want, then want that.*",
+   "wojak": "chef_healthy_meal",
    "mood": "lofi"
+  },
+  {
+   "type": "card",
+   "title": "Nine Bags",
+   "body": "Nine shopping bags, one trip. *You asked for help once and heard about it for years.*",
+   "wojak": "gym_bro_sweatband",
+   "mood": "phonk"
   },
   {
    "type": "card",
@@ -49,11 +72,10 @@
   },
   {
    "type": "card",
-   "title": "No Help Needed",
-   "body": "You'll carry nine bags in one trip. *Asking once went badly.*",
-   "wojak": "gym_bro_sweatband",
-   "mood": "phonk",
-   "short": 4
+   "title": "\"We Need To Talk\"",
+   "body": "Four words and your whole life flashes past. *They wanted to discuss dinner.*",
+   "wojak": "red_flag_shocked",
+   "mood": "funny"
   },
   {
    "type": "card",
@@ -71,45 +93,31 @@
   },
   {
    "type": "card",
-   "title": "Performance Review",
-   "body": "Praise makes you nervous. You're waiting for *the \"but\"*.",
+   "title": "Well Done",
+   "body": "They said you did great. *You read it again, looking for the problem.*",
    "wojak": "anxious_sweating",
    "mood": "tense"
   },
   {
    "type": "card",
-   "title": "\"We Need To Talk\"",
-   "body": "Four words and your whole life flashes past. *They wanted to discuss dinner.*",
-   "wojak": "red_flag_shocked",
-   "mood": "funny",
-   "short": 5
-  },
-  {
-   "type": "card",
-   "title": "Fine",
-   "body": "Your answer is ready before the question ends. *\"I'm fine\" is just muscle memory now.*",
-   "wojak": "crying_mask_smiling",
-   "mood": "sad"
-  },
-  {
-   "type": "card",
-   "title": "The Joke Exit",
-   "body": "Things get serious, so you get funny. *It worked at that dinner table too.*",
+   "title": "The Funny Story",
+   "body": "You tell that childhood story as a joke. *Everyone stops laughing before you do.*",
    "wojak": "clown_self_sabotage",
-   "mood": "dream"
+   "mood": "dream",
+   "short": 6
   },
   {
    "type": "card",
-   "title": "Saving The Nice One",
-   "body": "The good candle. The good notebook. *You're still waiting for an occasion.*",
-   "wojak": "minimalist_frugal_happy",
-   "mood": "chill"
+   "title": "It Was On Sale",
+   "body": "You bought yourself something nice. *You're already rehearsing how cheap it was.*",
+   "wojak": "broke_empty_wallet",
+   "mood": "funny"
   },
   {
    "type": "card",
    "title": "The Fast Eater",
    "body": "You finish first, every time. *Nobody is going to take your plate now.*",
-   "wojak": "chef_healthy_meal",
+   "wojak": "smart_glasses_notes",
    "mood": "lofi"
   },
   {
@@ -121,66 +129,58 @@
   },
   {
    "type": "card",
-   "title": "Productive Panic",
-   "body": "You hear a car pull in and start cleaning. *You live alone.*",
-   "wojak": "time_clock_panic",
-   "mood": "phonk",
-   "short": 6
+   "title": "Nothing, Really",
+   "body": "They ask what you want. You say \"nothing, really.\" *There's a list. There's always been a list.*",
+   "wojak": "crying_mask_smiling",
+   "mood": "sad"
   },
   {
    "type": "card",
-   "title": "Birthday Weirdness",
-   "body": "Everyone's looking at you and they're all being nice. *You'd rather do the dishes.*",
+   "title": "No, Because",
+   "body": "You can't make it on Friday. *You've sent three reasons and a photo of your calendar.*",
+   "wojak": "phone_2am_stare",
+   "mood": "funny"
+  },
+  {
+   "type": "card",
+   "title": "The Cake Moment",
+   "body": "Everyone's singing and they're all looking at you. *You'd rather do the dishes.*",
    "wojak": "fake_laugh_awkward",
    "mood": "funny"
   },
   {
    "type": "card",
-   "title": "The Overexplainer",
-   "body": "You don't say no. You submit *a no with evidence attached*.",
-   "wojak": "smart_glasses_notes",
-   "mood": "lofi"
-  },
-  {
-   "type": "card",
-   "title": "Reading The Room",
-   "body": "You scan every face when you walk in. *You weren't born good at it. You practised.*",
-   "wojak": "listening_attentive",
-   "mood": "dark"
-  },
-  {
-   "type": "card",
-   "title": "Borrowed Dreams",
-   "body": "You got the thing you always wanted. *Then you checked whose wish it was.*",
+   "title": "The Certificate",
+   "body": "You worked four years for that certificate. *It's hanging on their wall.*",
    "wojak": "stonks_smug_suit",
    "mood": "dream"
   },
   {
    "type": "card",
-   "title": "Too Late To Cry",
-   "body": "You were calm all through it. *Then you dropped a spoon and lost it.*",
+   "title": "The Spoon",
+   "body": "You were calm all the way through it. *Then you dropped a spoon and lost it.*",
    "wojak": "heartbroken_rain",
-   "mood": "sad"
-  },
-  {
-   "type": "card",
-   "title": "Quiet Isn't Danger",
-   "body": "The house is peaceful and you're waiting for something. *Nothing is coming. It's just quiet.*",
-   "wojak": "zen_peaceful",
-   "mood": "dream",
+   "mood": "sad",
    "short": 7
   },
   {
    "type": "card",
-   "title": "It Made Sense Then",
-   "body": "None of this means you're broken. *It was a smart kid's plan. You can retire it.*",
+   "title": "Too Quiet",
+   "body": "The house is peaceful and you're waiting for something. *Nothing is coming. It's just quiet.*",
+   "wojak": "zen_peaceful",
+   "mood": "dream"
+  },
+  {
+   "type": "card",
+   "title": "Four Feet Tall",
+   "body": "Someone four feet tall came up with all this. *It was a good plan. You can retire it.*",
    "wojak": "relieved_sigh",
    "mood": "hopeful"
   },
   {
    "type": "card",
-   "title": "Pick One",
-   "body": "Notice one of these this week. Don't fix it. *Just say \"oh, that's old.\"*",
+   "title": "Oh, That's Old",
+   "body": "Catch one of these this week. Don't fix it. *Just say \"oh, that's old.\"*",
    "wojak": "hopeful_sunrise",
    "mood": "hopeful"
   }
@@ -193,7 +193,7 @@
   "title": "habits you *didn't choose*",
   "wojak": "lonely_window",
   "end": {
-   "title": "17 More",
+   "title": "15 More",
    "body": "The full list is on the channel. *Which one was you?*",
    "wojak": "hopeful_sunrise",
    "mood": "hopeful"
@@ -205,7 +205,7 @@
    "childhood habits you still have and never noticed",
    "the invisible things childhood left in you"
   ],
-  "description": "24 small habits a lot of adults carry around from growing up, and what each one might have been for. These are common experiences, not a diagnosis. If some of them are heavy, talking to someone you trust or a professional genuinely helps.\n\nWhich one did you recognise first? Tell me the name in the comments.",
+  "description": "22 small habits a lot of adults carry around from growing up, and what each one might have been for. These are common experiences, not a diagnosis. If some of them are heavy, talking to someone you trust or a professional genuinely helps.\n\nWhich one did you recognise first? Tell me the name in the comments.",
   "hashtags": [
    "#psychology",
    "#childhood",

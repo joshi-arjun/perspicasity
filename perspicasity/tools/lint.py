@@ -32,6 +32,9 @@ def lint(ep):
             if "*" not in c["body"]: out.append(f"no highlighted payoff: {c['title']}")
             if c["wojak"] == prev: out.append(f"same character twice in a row: {c['title']}")
             seen.add(t); prev = c["wojak"]
+        claim = re.match(r"(\d+) ", e["meta"]["description"]); more = re.match(r"(\d+) more", e["short"].get("end", {}).get("title", ""), re.I); k = sum(1 for c in cs if c.get("short"))
+        if claim and not len(cs) - 3 <= int(claim[1]) <= len(cs): out.append(f"description promises {claim[1]}, video has {len(cs)} cards")
+        if claim and more and int(more[1]) + k != int(claim[1]): out.append(f"Short shows {k} and promises {more[1]} more, description says {claim[1]}")
     else:
         sp = spoken(e); words = sum(len(s.split()) for s in sp)
         if words < 1200: out.append(f"{words} spoken words; 8 minutes needs about 1,250")
@@ -52,5 +55,6 @@ def lint(ep):
 if __name__ == "__main__":
     bad = 0
     for ep in sys.argv[1:]:
+        if not (Path(ep) / "episode.json").exists(): print(f"{ep}: no script yet"); continue
         r = lint(ep); bad += len(r); print(f"{ep}: {'clean' if not r else ''}"); [print("  -", x) for x in r]
     sys.exit(bool(bad))

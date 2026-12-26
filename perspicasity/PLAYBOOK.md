@@ -26,8 +26,12 @@ Use the `studio` skill: it runs the subagents in `../.claude/agents/` in the rig
 - The first 5 seconds show the thing the title promised. No greeting, no "in this video".
 - One idea per card or scene. Specific beats general: "holding onions" beats "doing chores".
 - The highlight is the payoff, never the setup.
+- Show a scene, not a trait. "You hear a car pull in and start cleaning. You live alone." beats "You feel guilty resting." If you cannot picture it, cut it.
+- The three best cards go in the first five. A great card at 100 seconds is a card nobody sees.
+- Break the setup-then-sting rhythm every five or six cards, or viewers feel the pattern and leave.
 - Do not repeat a card from an earlier video. The linter checks.
-- Any number needs a source you opened, shown on screen and in the description. If a finding is weak or failed to replicate, say so in the video. Never invent a study.
+- Any number needs a source you opened, shown on screen and in the description. If a finding is weak or failed to replicate, say so in the video. Never invent a study. Say what a number is a number of, and never let a title or thumbnail claim something the video's own evidence contradicts.
+- The last request to the viewer must follow the video's own advice.
 - Feelings and childhood topics: describe, do not diagnose. No medical claims.
 - No em dashes, no hype words, no fake urgency.
 - Do not copy another channel's lines. Study which topics win and write our own.
