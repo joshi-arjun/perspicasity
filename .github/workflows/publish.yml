@@ -1,0 +1,68 @@
+name: Perspicasity publisher
+on:
+  schedule:
+    - cron: "23 5,17 * * *"
+  workflow_dispatch:
+    inputs:
+      render_only:
+        description: "Episode folder to render as a download, without posting (leave empty to run the queue)"
+        default: ""
+permissions:
+  contents: write
+concurrency: perspicasity-publisher
+jobs:
+  run:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 90
+    defaults:
+      run:
+        working-directory: perspicasity
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.13" }
+      - uses: actions/cache@v4
+        with:
+          path: perspicasity/.cache/models
+          key: kokoro-v1.0
+      - name: Is there anything to do?
+        id: gate
+        env:
+          RENDER_ONLY: ${{ inputs.render_only }}
+          HAS_TOKEN: ${{ secrets.YT_REFRESH_TOKEN != '' }}
+        run: |
+          if [ -n "$RENDER_ONLY" ]; then echo "mode=render" >> "$GITHUB_OUTPUT"
+          elif [ "$HAS_TOKEN" != true ]; then echo "mode=none" >> "$GITHUB_OUTPUT"; echo "::notice::YouTube secrets are not set yet, so nothing is posted. See perspicasity/SETUP.md"
+          else echo "mode=queue" >> "$GITHUB_OUTPUT"; fi
+      - if: steps.gate.outputs.mode != 'none'
+        run: ./setup.sh
+      - if: steps.gate.outputs.mode == 'render'
+        env:
+          RENDER_ONLY: ${{ inputs.render_only }}
+        run: |
+          .venv/bin/python -m engine.build "episodes/$RENDER_ONLY"
+          .venv/bin/python -m engine.build "episodes/$RENDER_ONLY" --short
+      - if: steps.gate.outputs.mode == 'render'
+        uses: actions/upload-artifact@v4
+        with: { name: videos, path: perspicasity/episodes/*/out, retention-days: 14 }
+      - if: steps.gate.outputs.mode == 'queue'
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+        run: .venv/bin/python -m tools.publish
+      - if: steps.gate.outputs.mode == 'queue'
+        continue-on-error: true
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+        run: .venv/bin/python -m tools.analytics
+      - if: always() && steps.gate.outputs.mode == 'queue'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git config user.name "perspicasity-publisher"; git config user.email "actions@users.noreply.github.com"
+          # Watch time and retention are private numbers: only commit them when the repository is private.
+          [ "$(gh api "repos/$GITHUB_REPOSITORY" --jq .private)" = true ] || git checkout -q -- data/analytics.json 2>/dev/null || rm -f data/analytics.json
+          git add data && git diff --cached --quiet || (git commit -m "Update queue and analytics" && git pull --rebase && git push)

@@ -1,0 +1,234 @@
+{
+ "slug": "004-habits-you-didnt-choose",
+ "format": "cards",
+ "theme": "obsidian",
+ "scenes": [
+  {
+   "type": "opener",
+   "title": "habits you *didn't choose*",
+   "wojak": "lonely_window",
+   "mood": "sad"
+  },
+  {
+   "type": "card",
+   "title": "The Footstep Reader",
+   "body": "You can tell who's coming up the stairs, *and what mood they're in*.",
+   "wojak": "paranoid_looking_back",
+   "mood": "dark",
+   "short": 2
+  },
+  {
+   "type": "card",
+   "title": "Sorry, Table",
+   "body": "You say sorry when someone bumps into you. *You've said sorry to furniture.*",
+   "wojak": "awkward_blushing",
+   "mood": "funny",
+   "short": 1
+  },
+  {
+   "type": "card",
+   "title": "The Easy Kid",
+   "body": "Everyone said you were \"so mature.\" You were eight. *You were just being quiet.*",
+   "wojak": "neutral_npc",
+   "mood": "sad",
+   "short": 3
+  },
+  {
+   "type": "card",
+   "title": "I'm Not Hungry",
+   "body": "You still ask what everyone else is having. *Wanting something first felt expensive.*",
+   "wojak": "broke_empty_wallet",
+   "mood": "lofi"
+  },
+  {
+   "type": "card",
+   "title": "The Good News Delay",
+   "body": "Something great happens. You wait before telling anyone, *in case it gets taken back*.",
+   "wojak": "happy_smiling",
+   "mood": "tense"
+  },
+  {
+   "type": "card",
+   "title": "No Help Needed",
+   "body": "You'll carry nine bags in one trip. *Asking once went badly.*",
+   "wojak": "gym_bro_sweatband",
+   "mood": "phonk",
+   "short": 4
+  },
+  {
+   "type": "card",
+   "title": "Family Translator",
+   "body": "You explained mum to dad and dad to mum. *Now you do it at work, for free.*",
+   "wojak": "tired_dark_circles",
+   "mood": "lofi"
+  },
+  {
+   "type": "card",
+   "title": "The Closed Door",
+   "body": "You hide what's on your screen when someone walks in. *It's a recipe.*",
+   "wojak": "laptop_midnight_grind",
+   "mood": "funny"
+  },
+  {
+   "type": "card",
+   "title": "Performance Review",
+   "body": "Praise makes you nervous. You're waiting for *the \"but\"*.",
+   "wojak": "anxious_sweating",
+   "mood": "tense"
+  },
+  {
+   "type": "card",
+   "title": "\"We Need To Talk\"",
+   "body": "Four words and your whole life flashes past. *They wanted to discuss dinner.*",
+   "wojak": "red_flag_shocked",
+   "mood": "funny",
+   "short": 5
+  },
+  {
+   "type": "card",
+   "title": "Fine",
+   "body": "Your answer is ready before the question ends. *\"I'm fine\" is just muscle memory now.*",
+   "wojak": "crying_mask_smiling",
+   "mood": "sad"
+  },
+  {
+   "type": "card",
+   "title": "The Joke Exit",
+   "body": "Things get serious, so you get funny. *It worked at that dinner table too.*",
+   "wojak": "clown_self_sabotage",
+   "mood": "dream"
+  },
+  {
+   "type": "card",
+   "title": "Saving The Nice One",
+   "body": "The good candle. The good notebook. *You're still waiting for an occasion.*",
+   "wojak": "minimalist_frugal_happy",
+   "mood": "chill"
+  },
+  {
+   "type": "card",
+   "title": "The Fast Eater",
+   "body": "You finish first, every time. *Nobody is going to take your plate now.*",
+   "wojak": "chef_healthy_meal",
+   "mood": "lofi"
+  },
+  {
+   "type": "card",
+   "title": "Sick Day Guilt",
+   "body": "You have a fever and you're rehearsing the phone call *so they'll believe you*.",
+   "wojak": "sleepy_bed_blanket",
+   "mood": "tense"
+  },
+  {
+   "type": "card",
+   "title": "Productive Panic",
+   "body": "You hear a car pull in and start cleaning. *You live alone.*",
+   "wojak": "time_clock_panic",
+   "mood": "phonk",
+   "short": 6
+  },
+  {
+   "type": "card",
+   "title": "Birthday Weirdness",
+   "body": "Everyone's looking at you and they're all being nice. *You'd rather do the dishes.*",
+   "wojak": "fake_laugh_awkward",
+   "mood": "funny"
+  },
+  {
+   "type": "card",
+   "title": "The Overexplainer",
+   "body": "You don't say no. You submit *a no with evidence attached*.",
+   "wojak": "smart_glasses_notes",
+   "mood": "lofi"
+  },
+  {
+   "type": "card",
+   "title": "Reading The Room",
+   "body": "You scan every face when you walk in. *You weren't born good at it. You practised.*",
+   "wojak": "listening_attentive",
+   "mood": "dark"
+  },
+  {
+   "type": "card",
+   "title": "Borrowed Dreams",
+   "body": "You got the thing you always wanted. *Then you checked whose wish it was.*",
+   "wojak": "stonks_smug_suit",
+   "mood": "dream"
+  },
+  {
+   "type": "card",
+   "title": "Too Late To Cry",
+   "body": "You were calm all through it. *Then you dropped a spoon and lost it.*",
+   "wojak": "heartbroken_rain",
+   "mood": "sad"
+  },
+  {
+   "type": "card",
+   "title": "Quiet Isn't Danger",
+   "body": "The house is peaceful and you're waiting for something. *Nothing is coming. It's just quiet.*",
+   "wojak": "zen_peaceful",
+   "mood": "dream",
+   "short": 7
+  },
+  {
+   "type": "card",
+   "title": "It Made Sense Then",
+   "body": "None of this means you're broken. *It was a smart kid's plan. You can retire it.*",
+   "wojak": "relieved_sigh",
+   "mood": "hopeful"
+  },
+  {
+   "type": "card",
+   "title": "Pick One",
+   "body": "Notice one of these this week. Don't fix it. *Just say \"oh, that's old.\"*",
+   "wojak": "hopeful_sunrise",
+   "mood": "hopeful"
+  }
+ ],
+ "thumb": {
+  "title": "you say sorry to *furniture*",
+  "wojak": "awkward_blushing"
+ },
+ "short": {
+  "title": "habits you *didn't choose*",
+  "wojak": "lonely_window",
+  "end": {
+   "title": "17 More",
+   "body": "The full list is on the channel. *Which one was you?*",
+   "wojak": "hopeful_sunrise",
+   "mood": "hopeful"
+  }
+ },
+ "meta": {
+  "titles": [
+   "habits you didn't choose (your childhood did)",
+   "childhood habits you still have and never noticed",
+   "the invisible things childhood left in you"
+  ],
+  "description": "24 small habits a lot of adults carry around from growing up, and what each one might have been for. These are common experiences, not a diagnosis. If some of them are heavy, talking to someone you trust or a professional genuinely helps.\n\nWhich one did you recognise first? Tell me the name in the comments.",
+  "hashtags": [
+   "#psychology",
+   "#childhood",
+   "#wojak"
+  ],
+  "tags": [
+   "childhood trauma signs",
+   "childhood habits",
+   "invisible scars of childhood",
+   "psychology",
+   "people pleasing",
+   "hyper independence",
+   "wojak",
+   "wojak meme",
+   "be like",
+   "inner child",
+   "overthinking",
+   "self awareness",
+   "why am i like this",
+   "self improvement",
+   "healing"
+  ],
+  "short_title": "You say sorry to furniture. Here's why. #psychology #wojak"
+ },
+ "hypothesis": "Topics that describe the viewer beat topics that instruct them. The top recent outlier in the niche is about childhood. Tests recognition against advice (002)."
+}

@@ -1,0 +1,257 @@
+{
+ "slug": "002-life-cheat-codes-2",
+ "format": "cards",
+ "theme": "graphite",
+ "scenes": [
+  {
+   "type": "opener",
+   "title": "life cheat codes *part 2*",
+   "wojak": "smug_shades",
+   "mood": "phonk"
+  },
+  {
+   "type": "card",
+   "title": "The Rubber Duck",
+   "body": "Stuck? Explain the problem out loud to *anything*. The answer shows up mid-sentence.",
+   "wojak": "thinking_chin",
+   "mood": "lofi"
+  },
+  {
+   "type": "card",
+   "title": "Are You Okay?",
+   "body": "Someone's rude for no reason? Ask \"are you okay?\" and mean it. *They have no script for that.*",
+   "wojak": "listening_attentive",
+   "mood": "funny"
+  },
+  {
+   "type": "card",
+   "title": "Ask For Advice",
+   "body": "Ask for a favour and they hear work. Ask for advice and *they hear respect*.",
+   "wojak": "smart_glasses_notes",
+   "mood": "lofi"
+  },
+  {
+   "type": "card",
+   "title": "The 3-Second Wait",
+   "body": "When they finish talking, wait three seconds. *The honest part comes second.*",
+   "wojak": "disciplined_focused",
+   "mood": "tense",
+   "short": 9
+  },
+  {
+   "type": "card",
+   "title": "Night Brain",
+   "body": "Never judge your whole life *after 10 pm*. Night brain is a terrible lawyer.",
+   "wojak": "tired_dark_circles",
+   "mood": "sad",
+   "short": 9
+  },
+  {
+   "type": "card",
+   "title": "Name It",
+   "body": "Say \"I'm feeling anxious\" out loud. *Naming a feeling turns its volume down.*",
+   "wojak": "anxious_sweating",
+   "mood": "tense"
+  },
+  {
+   "type": "card",
+   "title": "The Waiter Test",
+   "body": "Watch how they treat people *who can't do anything for them*. Then believe it.",
+   "wojak": "red_flag_shocked",
+   "mood": "dark",
+   "short": 9
+  },
+  {
+   "type": "card",
+   "title": "The 72-Hour Cart",
+   "body": "Leave it in the cart for three days. Most wants *expire before the sale does*.",
+   "wojak": "broke_empty_wallet",
+   "mood": "funny"
+  },
+  {
+   "type": "card",
+   "title": "Fake Rest",
+   "body": "You didn't rest. You *scrolled lying down*.",
+   "wojak": "gamer_headset_tired",
+   "mood": "phonk",
+   "short": 1
+  },
+  {
+   "type": "card",
+   "title": "Nobody Saved It",
+   "body": "Can you list everyone else's embarrassing moments? *Exactly.* Nobody saved yours either.",
+   "wojak": "paranoid_looking_back",
+   "mood": "dream",
+   "short": 9
+  },
+  {
+   "type": "card",
+   "title": "Do It Badly",
+   "body": "Make a terrible first version on purpose. You can fix bad. *You can't fix blank.*",
+   "wojak": "laptop_midnight_grind",
+   "mood": "phonk"
+  },
+  {
+   "type": "card",
+   "title": "Leave Early",
+   "body": "Leave while it's still fun. *People remember how it ended.*",
+   "wojak": "smug_shades",
+   "mood": "chill"
+  },
+  {
+   "type": "card",
+   "title": "Praise The Choice",
+   "body": "Not \"nice jacket.\" Say \"*good pick*.\" Now you're complimenting them, not the jacket.",
+   "wojak": "happy_smiling",
+   "mood": "hopeful"
+  },
+  {
+   "type": "card",
+   "title": "The 20-Second Rule",
+   "body": "Bad habit? Make it 20 seconds harder. Good habit? *Make it 20 seconds easier.*",
+   "wojak": "gym_bro_sweatband",
+   "mood": "phonk"
+  },
+  {
+   "type": "card",
+   "title": "The Jealousy Map",
+   "body": "Jealous of someone? Good. *It just told you what you actually want.*",
+   "wojak": "mirror_doubt",
+   "mood": "dark",
+   "short": 9
+  },
+  {
+   "type": "card",
+   "title": "Three Times",
+   "body": "Once is bad luck. Twice is a coincidence. *Three times is a routine.*",
+   "wojak": "clown_self_sabotage",
+   "mood": "funny"
+  },
+  {
+   "type": "card",
+   "title": "Become A Regular",
+   "body": "Same café, same time, every week. In two months *you'll have a place*.",
+   "wojak": "coffee_corporate_zombie",
+   "mood": "lofi"
+  },
+  {
+   "type": "card",
+   "title": "The Overdue Text",
+   "body": "That friend you think it's too late to message? *They think it's too late too.*",
+   "wojak": "phone_2am_stare",
+   "mood": "sad",
+   "short": 9
+  },
+  {
+   "type": "card",
+   "title": "Think About It",
+   "body": "\"I need to think about it\" is a full sentence. *Their deadline is not your emergency.*",
+   "wojak": "stonks_smug_suit",
+   "mood": "tense"
+  },
+  {
+   "type": "card",
+   "title": "Two Lists",
+   "body": "Write \"my problem\" and \"not my problem.\" *Watch the first list shrink.*",
+   "wojak": "relieved_sigh",
+   "mood": "chill"
+  },
+  {
+   "type": "card",
+   "title": "Short Apologies",
+   "body": "\"I was wrong. I'm sorry.\" *Everything after that is about you.*",
+   "wojak": "stubborn_arms_crossed",
+   "mood": "sad"
+  },
+  {
+   "type": "card",
+   "title": "The One-Year Filter",
+   "body": "Won't matter in a year? Then it gets *five minutes* of anger. Set a timer.",
+   "wojak": "angry_crying_rage",
+   "mood": "epic"
+  },
+  {
+   "type": "card",
+   "title": "Photograph People",
+   "body": "Take fewer pictures of sunsets. *You'll never zoom in on the sunset.*",
+   "wojak": "camera_memory",
+   "mood": "dream"
+  },
+  {
+   "type": "card",
+   "title": "Not Forever",
+   "body": "You're not choosing for the rest of your life. *You're choosing what to try next.*",
+   "wojak": "hopeful_sunrise",
+   "mood": "hopeful"
+  },
+  {
+   "type": "card",
+   "title": "Clap Loudly",
+   "body": "Be loud about other people's wins. *It's free, and nobody forgets who did it.*",
+   "wojak": "king_cape_calm",
+   "mood": "epic"
+  },
+  {
+   "type": "card",
+   "title": "Walk It Off",
+   "body": "Can't think? Go outside. *No one ever fixed their life staring at a ceiling.*",
+   "wojak": "walking_outdoors_sun",
+   "mood": "hopeful"
+  },
+  {
+   "type": "card",
+   "title": "Last One",
+   "body": "You already knew most of these. Pick *one*. Use it before you sleep tonight.",
+   "wojak": "zen_peaceful",
+   "mood": "dream"
+  }
+ ],
+ "thumb": {
+  "title": "you didn't rest. you *scrolled lying down*",
+  "wojak": "gamer_headset_tired"
+ },
+ "short": {
+  "title": "7 cheat codes for your *brain*",
+  "wojak": "mind_blown_realization",
+  "end": {
+   "title": "20 More",
+   "body": "The full list is on the channel. *Which one hit?*",
+   "wojak": "winner_crown_smirk",
+   "mood": "hopeful"
+  }
+ },
+ "meta": {
+  "titles": [
+   "life cheat codes nobody tells you (part 2)",
+   "life cheat codes be like... (part 2)",
+   "27 life cheat codes that feel illegal to know"
+  ],
+  "description": "27 small rules that quietly make life easier: how to get honest answers, stop spiralling at night, rest for real, and become someone people like having around.\n\nWhich one are you using first? Tell me the name in the comments.",
+  "hashtags": [
+   "#lifelessons",
+   "#psychology",
+   "#wojak"
+  ],
+  "tags": [
+   "life cheat codes",
+   "life cheat codes be like",
+   "cheat codes nobody tells you",
+   "wojak",
+   "wojak meme",
+   "psychology tricks",
+   "life lessons",
+   "life advice",
+   "self improvement",
+   "unwritten rules",
+   "social skills",
+   "npc",
+   "be like",
+   "life hacks",
+   "psychology facts",
+   "how to be likeable",
+   "stop overthinking"
+  ],
+  "short_title": "You didn't rest. You scrolled lying down. #wojak #psychology"
+ },
+ "hypothesis": "A direct sequel in dark mode keeps the suggested traffic of video 1 and tests whether a recolour lifts CTR."
+}

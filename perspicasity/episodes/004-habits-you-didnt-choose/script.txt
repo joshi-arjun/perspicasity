@@ -1,0 +1,41 @@
+opener: habits you *didn't choose*
+opener_wojak: lonely_window
+opener_mood: sad
+thumb: you say sorry to *furniture*
+thumb_wojak: awkward_blushing
+short: habits you *didn't choose*
+short_wojak: lonely_window
+short_end: 17 More
+short_end_body: The full list is on the channel. *Which one was you?*
+short_end_wojak: hopeful_sunrise
+titles: habits you didn't choose (your childhood did); childhood habits you still have and never noticed; the invisible things childhood left in you
+description: 24 small habits a lot of adults carry around from growing up, and what each one might have been for. These are common experiences, not a diagnosis. If some of them are heavy, talking to someone you trust or a professional genuinely helps.\n\nWhich one did you recognise first? Tell me the name in the comments.
+hashtags: #psychology; #childhood; #wojak
+tags: childhood trauma signs; childhood habits; invisible scars of childhood; psychology; people pleasing; hyper independence; wojak; wojak meme; be like; inner child; overthinking; self awareness; why am i like this; self improvement; healing
+short_title: You say sorry to furniture. Here's why. #psychology #wojak
+hypothesis: Topics that describe the viewer beat topics that instruct them. The top recent outlier in the niche is about childhood. Tests recognition against advice (002).
+
+The Footstep Reader | You can tell who's coming up the stairs, *and what mood they're in*. | paranoid_looking_back | dark | S2
+Sorry, Table | You say sorry when someone bumps into you. *You've said sorry to furniture.* | awkward_blushing | funny | S1
+The Easy Kid | Everyone said you were "so mature." You were eight. *You were just being quiet.* | neutral_npc | sad | S3
+I'm Not Hungry | You still ask what everyone else is having. *Wanting something first felt expensive.* | broke_empty_wallet | lofi
+The Good News Delay | Something great happens. You wait before telling anyone, *in case it gets taken back*. | happy_smiling | tense
+No Help Needed | You'll carry nine bags in one trip. *Asking once went badly.* | gym_bro_sweatband | phonk | S4
+Family Translator | You explained mum to dad and dad to mum. *Now you do it at work, for free.* | tired_dark_circles | lofi
+The Closed Door | You hide what's on your screen when someone walks in. *It's a recipe.* | laptop_midnight_grind | funny
+Performance Review | Praise makes you nervous. You're waiting for *the "but"*. | anxious_sweating | tense
+"We Need To Talk" | Four words and your whole life flashes past. *They wanted to discuss dinner.* | red_flag_shocked | funny | S5
+Fine | Your answer is ready before the question ends. *"I'm fine" is just muscle memory now.* | crying_mask_smiling | sad
+The Joke Exit | Things get serious, so you get funny. *It worked at that dinner table too.* | clown_self_sabotage | dream
+Saving The Nice One | The good candle. The good notebook. *You're still waiting for an occasion.* | minimalist_frugal_happy | chill
+The Fast Eater | You finish first, every time. *Nobody is going to take your plate now.* | chef_healthy_meal | lofi
+Sick Day Guilt | You have a fever and you're rehearsing the phone call *so they'll believe you*. | sleepy_bed_blanket | tense
+Productive Panic | You hear a car pull in and start cleaning. *You live alone.* | time_clock_panic | phonk | S6
+Birthday Weirdness | Everyone's looking at you and they're all being nice. *You'd rather do the dishes.* | fake_laugh_awkward | funny
+The Overexplainer | You don't say no. You submit *a no with evidence attached*. | smart_glasses_notes | lofi
+Reading The Room | You scan every face when you walk in. *You weren't born good at it. You practised.* | listening_attentive | dark
+Borrowed Dreams | You got the thing you always wanted. *Then you checked whose wish it was.* | stonks_smug_suit | dream
+Too Late To Cry | You were calm all through it. *Then you dropped a spoon and lost it.* | heartbroken_rain | sad
+Quiet Isn't Danger | The house is peaceful and you're waiting for something. *Nothing is coming. It's just quiet.* | zen_peaceful | dream | S7
+It Made Sense Then | None of this means you're broken. *It was a smart kid's plan. You can retire it.* | relieved_sigh | hopeful
+Pick One | Notice one of these this week. Don't fix it. *Just say "oh, that's old."* | hopeful_sunrise | hopeful

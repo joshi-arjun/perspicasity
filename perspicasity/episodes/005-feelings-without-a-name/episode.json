@@ -1,0 +1,234 @@
+{
+ "slug": "005-feelings-without-a-name",
+ "format": "cards",
+ "theme": "obsidian",
+ "scenes": [
+  {
+   "type": "opener",
+   "title": "feelings with *no name*",
+   "wojak": "phone_2am_stare",
+   "mood": "dream"
+  },
+  {
+   "type": "card",
+   "title": "Cancelled Joy",
+   "body": "They cancelled. You typed \"aw no!\" *while already in pyjamas*.",
+   "wojak": "relieved_sigh",
+   "mood": "funny",
+   "short": 1
+  },
+  {
+   "type": "card",
+   "title": "Sunday Dread",
+   "body": "It's 5 pm on Sunday. Nothing is wrong. *Something is absolutely wrong.*",
+   "wojak": "coffee_corporate_zombie",
+   "mood": "sad",
+   "short": 2
+  },
+  {
+   "type": "card",
+   "title": "The Replay",
+   "body": "It's midnight. Your brain presents: *that thing you said in 2016*.",
+   "wojak": "sleepy_bed_blanket",
+   "mood": "tense",
+   "short": 3
+  },
+  {
+   "type": "card",
+   "title": "Old House Ache",
+   "body": "You drive past where you grew up. Someone else's curtains. *Who let them do that?*",
+   "wojak": "camera_memory",
+   "mood": "dream"
+  },
+  {
+   "type": "card",
+   "title": "The Last Time",
+   "body": "One day your parents put you down *and never picked you up again*.",
+   "wojak": "crying_mask_smiling",
+   "mood": "sad",
+   "short": 7
+  },
+  {
+   "type": "card",
+   "title": "Goodbye, Same Direction",
+   "body": "You say a proper goodbye. *Then you both walk the same way.*",
+   "wojak": "awkward_blushing",
+   "mood": "funny",
+   "short": 4
+  },
+  {
+   "type": "card",
+   "title": "Stranger Pact",
+   "body": "You and someone on the train saw the same weird thing. *You're best friends for four seconds.*",
+   "wojak": "listening_attentive",
+   "mood": "chill"
+  },
+  {
+   "type": "card",
+   "title": "Arrival Fog",
+   "body": "You finally got it. You waited years. *By Thursday it's just Thursday.*",
+   "wojak": "winner_crown_smirk",
+   "mood": "dark"
+  },
+  {
+   "type": "card",
+   "title": "Hollow Laugh",
+   "body": "You laugh with everyone and suddenly *hear yourself doing it*.",
+   "wojak": "fake_laugh_awkward",
+   "mood": "dream"
+  },
+  {
+   "type": "card",
+   "title": "Song Ambush",
+   "body": "A song comes on in a supermarket and *you're nineteen again, holding onions*.",
+   "wojak": "heartbroken_rain",
+   "mood": "sad",
+   "short": 5
+  },
+  {
+   "type": "card",
+   "title": "Rain Permission",
+   "body": "It's raining, so you don't have to be anywhere. *It feels like a signed note.*",
+   "wojak": "lonely_window",
+   "mood": "lofi"
+  },
+  {
+   "type": "card",
+   "title": "The Fake Phone Check",
+   "body": "You turned the wrong way. So you look at your phone, *act surprised, then turn around*.",
+   "wojak": "paranoid_looking_back",
+   "mood": "funny"
+  },
+  {
+   "type": "card",
+   "title": "Outgrown",
+   "body": "You meet your old friends and slip into *a person you stopped being*.",
+   "wojak": "mirror_doubt",
+   "mood": "dream"
+  },
+  {
+   "type": "card",
+   "title": "Airport Time",
+   "body": "You're nobody here. Nobody needs you yet. *A beer at 7 am is legal.*",
+   "wojak": "walking_outdoors_sun",
+   "mood": "chill"
+  },
+  {
+   "type": "card",
+   "title": "Proud From Afar",
+   "body": "Someone you lost touch with is doing really well. *You're happy. You say nothing.*",
+   "wojak": "hopeful_sunrise",
+   "mood": "hopeful"
+  },
+  {
+   "type": "card",
+   "title": "The Third Read",
+   "body": "You've read the page three times. *You have not read the page.*",
+   "wojak": "book_nerd_stack",
+   "mood": "lofi"
+  },
+  {
+   "type": "card",
+   "title": "Almost Sent",
+   "body": "You wrote the whole message. It was honest. *You deleted it and sent \"haha yeah.\"*",
+   "wojak": "thinking_chin",
+   "mood": "sad",
+   "short": 6
+  },
+  {
+   "type": "card",
+   "title": "Quiet Room Alarm",
+   "body": "The kids have gone silent. The dog too. *Peace has never sounded so guilty.*",
+   "wojak": "soldier_helmet_alert",
+   "mood": "tense"
+  },
+  {
+   "type": "card",
+   "title": "Same Age",
+   "body": "You realise your parents were *this age* when they were guessing too.",
+   "wojak": "mind_blown_realization",
+   "mood": "dream"
+  },
+  {
+   "type": "card",
+   "title": "Empty Fridge Hope",
+   "body": "You check again. *As if someone restocked it out of love.*",
+   "wojak": "broke_empty_wallet",
+   "mood": "funny"
+  },
+  {
+   "type": "card",
+   "title": "The Unread Pile",
+   "body": "You have forty books you haven't opened. *You bought the person who reads them.*",
+   "wojak": "smart_glasses_notes",
+   "mood": "lofi"
+  },
+  {
+   "type": "card",
+   "title": "Party Silence",
+   "body": "You step outside. The music goes soft through the wall. *Best part of the night.*",
+   "wojak": "drained_withered",
+   "mood": "dream"
+  },
+  {
+   "type": "card",
+   "title": "Final Season",
+   "body": "You slow down near the end of a good book. *If you don't finish, they get to stay.*",
+   "wojak": "romantic_rose_nervous",
+   "mood": "hopeful"
+  },
+  {
+   "type": "card",
+   "title": "You Too",
+   "body": "The waiter says \"enjoy your meal.\" You say \"you too.\" *Everyone has. You're fine.*",
+   "wojak": "happy_smiling",
+   "mood": "funny"
+  }
+ ],
+ "thumb": {
+  "title": "they cancelled. you *smiled*",
+  "wojak": "relieved_sigh"
+ },
+ "short": {
+  "title": "feelings with *no name*",
+  "wojak": "phone_2am_stare",
+  "end": {
+   "title": "17 More",
+   "body": "The rest are on the channel. *Which one have you had this week?*",
+   "wojak": "zen_peaceful",
+   "mood": "hopeful"
+  }
+ },
+ "meta": {
+  "titles": [
+   "every feeling you can't name be like",
+   "feelings everyone has and nobody talks about",
+   "24 feelings that don't have a name"
+  ],
+  "description": "24 oddly specific feelings that almost everyone has had and almost nobody says out loud. The names are made up. The feelings aren't.\n\nWhich one have you had this week? If you have one I missed, leave it in the comments and it may end up in the next video.",
+  "hashtags": [
+   "#psychology",
+   "#relatable",
+   "#wojak"
+  ],
+  "tags": [
+   "feelings you can't name",
+   "feelings you can't explain",
+   "relatable",
+   "psychology",
+   "human experiences",
+   "strange human experiences",
+   "wojak",
+   "wojak meme",
+   "be like",
+   "nostalgia",
+   "oddly specific",
+   "emotions",
+   "late night thoughts",
+   "deep thoughts",
+   "npc"
+  ],
+  "short_title": "They cancelled the plans. You smiled. #relatable #wojak"
+ },
+ "hypothesis": "Pure recognition with no advice at all. If it beats 002 on likes per view and comments, the channel leans towards \"that's me\" topics."
+}
