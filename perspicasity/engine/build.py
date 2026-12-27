@@ -182,7 +182,7 @@ def qa(e, tl, total, mixd, W, H, name):
     lu = A.loudness(mixd)
     if abs(lu + 14) > 1.2: issues.append(f"loudness {lu:.1f} LUFS")
     if np.abs(mixd).max() > .99: issues.append("audio clips")
-    if e["format"] == "deep" and name == "video" and total < 480: issues.append(f"{clock(total)} is under 8:00, so no mid-roll ads")
+    if e["format"] == "deep" and name == "video" and total < 480 and e.get("kind") != "story": issues.append(f"{clock(total)} is under 8:00, so no mid-roll ads")
     if name == "short" and total > 60: issues.append(f"short is {total:.0f}s")
     for k in e.get("meta", {}).get("titles", []):
         if len(k) > 70: issues.append(f"title over 70 chars: {k}")

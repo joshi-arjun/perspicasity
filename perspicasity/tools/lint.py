@@ -37,8 +37,9 @@ def lint(ep):
         if claim and more and int(more[1]) + k != int(claim[1]): out.append(f"Short shows {k} and promises {more[1]} more, description says {claim[1]}")
     else:
         sp = spoken(e); words = sum(len(s.split()) for s in sp)
-        if words < 1200: out.append(f"{words} spoken words; 8 minutes needs about 1,250")
-        if not e.get("sources"): out.append("no sources")
+        story = e.get("kind") == "story"   # stories make no factual claims, so they need no sources and may be shorter
+        if words < (600 if story else 1200): out.append(f"{words} spoken words; 8 minutes needs about 1,250")
+        if not story and not e.get("sources"): out.append("no sources")
         for s in e["scenes"]:
             if s["type"] in ("stat", "bars") and not s.get("source"): out.append(f"number with no on-screen source: {s.get('label') or s.get('title')}")
             if s["type"] == "study" and not s.get("cite"): out.append(f"study with no citation: {s['title']}")
