@@ -9,7 +9,7 @@ import skia
 import soundfile as sf
 from . import audio as A
 from . import draw as D
-from .scenes import SCENES, events, footer, player, sprite_names
+from .scenes import SCENES, code_of, events, footer, player, sprite_names
 
 FPS = 30
 BPM = {"cards": 100, "deep": 84, "short": 100}
@@ -97,7 +97,8 @@ def chapters(tl, e):
 def number(tl, total):
     """Give scenes their place in the video: track numbers, chapter fraction, total length."""
     cards = [x for x in tl if x["s"]["type"] == "card"]; ch = [x for x in tl if x["s"]["type"] == "chapter"]
-    for x in tl: x["s"] = {**x["s"], "_total": total}
+    codes = max([q["n"] for x in tl for q in code_of(x["s"])], default=0)
+    for x in tl: x["s"] = {**x["s"], "_total": total, "_codes": codes}
     for g, ty in ((cards, "card"), (ch, "chapter")):
         for i, x in enumerate(g, 1): x["s"].update(_i=i, _n=len(g), _frac=i / len(g))
 

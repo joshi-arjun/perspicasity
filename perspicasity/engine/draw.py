@@ -45,6 +45,8 @@ REGIONS = {
     "walking_outdoors_sun": "sswss",
 }
 NAMES = sorted(p.stem for p in SPRITES.glob("*.png")) + cast.NAMES
+WEAR = ("hat", "shades")   # "happy_smiling+hat": put on over any face, so nobody has to change clothes for it
+NAMES += [f"{n}+{q}" for n in NAMES for q in WEAR]
 
 
 def rgb(h, a=255):
@@ -276,7 +278,7 @@ def _sprite_array(name, th, pop=False, flip=False):
 
 @lru_cache(None)
 def sprite(name, theme, flip=False, pop=False):
-    CACHE.mkdir(exist_ok=True); name = cast.ALIAS.get(name, name)
+    CACHE.mkdir(exist_ok=True); name = name.split("+")[0]; name = cast.ALIAS.get(name, name)
     th = THEMES[theme]; pop = pop and name in POP
     p = CACHE / f"{name.replace(':', '-') + cast.VERSION if name.startswith('cast:') else name}_{REGIONS.get(name, 's')}_{th['shirt'][1:]}{'_' + th['accent'][1:] if pop else ''}{'_f' if flip else ''}_lit9.png"
     if not p.exists():
@@ -289,16 +291,35 @@ def sprite(name, theme, flip=False, pop=False):
 SAMPLING = skia.SamplingOptions(skia.FilterMode.kLinear, skia.MipmapMode.kLinear)
 
 
+CROWN = {"cast:onions": (556, 52), "cast:dan": (478, 22), "doomer_hoodie": (478, 22), "cast:stranger": (490, 24), "cast:rosie": (510, 276)}   # where a hat sits
+
+
+def wear(c, what, crown):
+    """Something put on over a finished sprite, in sprite pixels, facing right."""
+    ink = rgb("#0a0a0a"); pen = stroke("#0a0a0a", 7)
+    if what == "shades":
+        c.drawPath(cast.curve([(446, 266), (380, 256), (330, 246), (316, 254), (318, 272)]), stroke("#0a0a0a", 9)); c.drawPath(cast.curve([(560, 262), (592, 250), (626, 262)]), stroke("#0a0a0a", 8))
+        for x in (505, 678): c.drawCircle(x, 277, 62, paint(ink)); c.drawArc(skia.Rect.MakeLTRB(x - 48, 229, x + 48, 325), 195, 60, False, stroke("#ffffff", 5, .38))
+        return
+    c.save(); c.translate(*crown); c.rotate(-9); c.scale(.84, .84); cone = skia.Path(); cone.moveTo(-104, 14); cone.quadTo(0, 52, 104, 14); cone.lineTo(6, -206); cone.lineTo(-6, -206); cone.close()
+    c.drawPath(cone, stroke("#ffffff", 13, .34)); c.drawPath(cone, skia.Paint(AntiAlias=True, Shader=skia.GradientShader.MakeLinear([(-90, 0), (90, 20)], [rgb("#f4f4f4"), rgb("#8c8c8c")])))
+    c.save(); c.clipPath(cone, skia.ClipOp.kIntersect, True)
+    for y in (-10, -84, -158): c.drawPath(cast.curve([(-130, y + 26), (0, y + 34), (130, y - 26)]), stroke("#3a3a3a", 24))
+    c.restore(); c.drawPath(cone, pen); c.drawCircle(0, -214, 27, paint("#dcdcdc")); c.drawCircle(0, -214, 27, pen); c.restore()
+
+
 def figure(c, name, theme, x, y, w, h, t, enter=0.0, flip=False, fill=.9, pop=False):
     """Character standing in the box: as large as its props allow, small entrance, then slow breathing."""
-    im = sprite(name, theme, flip, pop); p = prog(t, enter, .4)
+    name, *worn = name.split("+"); im = sprite(name, theme, flip, pop); p = prog(t, enter, .4)
     if p <= 0: return
     limit, side = CROP.get(":".join(name.split(":")[:2]), (1.5, 0)); side = -side if flip else side; iw, ih = im.width() - 2 * EDGE, im.height() - EDGE
-    k = min(h * fill / ih, w * limit / iw); y += max(0, ih * k - h * .965)   # fill > 1 zooms in on the face
+    k = min(h * fill / (ih + (140 if "hat" in worn else 0)), w * limit / iw); y += max(0, ih * k - h * .965)   # fill > 1 zooms in on the face
     sw, sh = iw * k, ih * k; cx = x + w / 2 - side * max(0, sw - w) / 2; q = out_cubic(p); tt = t - enter
     c.save(); c.translate(cx, y + h + (1 - q) * sh * .06 + 5); c.rotate(math.sin(tt * 1.1) * .4)
     c.scale(.98 + .02 * q, (.98 + .02 * q) * (1 + math.sin(tt * 2.1) * .005))
-    c.drawImageRect(im, skia.Rect.MakeXYWH(-sw / 2 - EDGE * k, -sh - EDGE * k, sw + 2 * EDGE * k, sh + EDGE * k + 10), SAMPLING, skia.Paint(AntiAlias=True, Alphaf=clamp(p * 3))); c.restore()
+    c.drawImageRect(im, skia.Rect.MakeXYWH(-sw / 2 - EDGE * k, -sh - EDGE * k, sw + 2 * EDGE * k, sh + EDGE * k + 10), SAMPLING, skia.Paint(AntiAlias=True, Alphaf=clamp(p * 3)))
+    for q in worn: c.save(); c.translate(sw / 2 if flip else -sw / 2, -sh); c.scale(-k if flip else k, k); wear(c, q, CROWN.get(":".join(name.split(":")[:2]), (486, 26))); c.restore()
+    c.restore()
 
 
 # ---------- one material: raised, inset, silver, art ----------
@@ -338,6 +359,8 @@ def _surface(kind, w, h, r, theme, depth):
     elif kind == "silver":
         c.drawRoundRect(R.makeOffset(0, 5 * d), r, r, paint("#000000", .7, MaskFilter=blur(10 * d))); c.drawRoundRect(R, r, r, paint("#ffffff", .13, MaskFilter=blur(22 * d)))
         fill(grad(th["silver"], [0, .45, 1], (.1, 0), (.75, 1))); c.save(); c.clipRRect(rr, skia.ClipOp.kIntersect, True); inner(-2 * d, -4 * d, "#000000", .30, 6 * d + 1); inner(2 * d, 3 * d, "#ffffff", .9, 3 * d + 1); c.restore()
+    elif kind == "plate":  # an engraved nameplate: satin, almost flat, no glow
+        c.drawRoundRect(R.makeOffset(0, 5 * d), r, r, paint("#000000", .7, MaskFilter=blur(10 * d))); fill(grad(["#f0f0f0", "#dadada", "#bcbcbc"], [0, .5, 1], (0, 0), (1, .6))); c.save(); c.clipRRect(rr, skia.ClipOp.kIntersect, True); inner(-2 * d, -4 * d, "#000000", .22, 6 * d + 1); inner(2 * d, 3 * d, "#ffffff", .9, 3 * d + 1); c.restore()
     elif kind == "art":  # a black record under a soft spot: what every character stands in front of
         fill(grad(["#0c0c0c", "#060606"])); c.save(); c.clipRRect(rr, skia.ClipOp.kIntersect, True); cx, cy = PAD + w * .5, PAD + h * (.46 if h > w * 1.05 else .50); D_ = max(m * .47, min(w * .62, h * .47))
         c.drawPaint(skia.Paint(Dither=True, Shader=skia.GradientShader.MakeRadial((cx - w * .1, cy - h * .10), max(w, h) * .66, [rgb(th["halo"]), rgb(mix(th["halo"], "#000000", .55)), rgb("#070707")], [0, .5, 1])))

@@ -341,6 +341,48 @@ def tin(p, mood):
     p.c.save(); p.c.translate(632, 262); p.c.rotate(24); p.shape(box(-210, -44, 420, 88, 22), "#8e8e8e"); p.line([(-196, 14), (196, 14)], 5); p.c.restore()
 
 
+# ---------- 008: the goat ----------
+GOAT_NOSE = (.867, .728)   # where its nose is when it rings the bell, as fractions of the canvas: scenes.ride puts the button there
+
+
+def horn(a, b, w, bend):
+    """One ridged horn, sweeping back."""
+    q = lock(a, b, w, bend); m = skia.PathMeasure(q, False); n = m.getLength() / 2; rungs = []
+    for k in range(1, 7): u = n * (.10 + k * .115); (p0, _), (p1, _) = m.getPosTan(u), m.getPosTan(2 * n - u); rungs.append([(p0.x(), p0.y()), ((p0.x() + p1.x()) / 2 + 5, (p0.y() + p1.y()) / 2 - 7), (p1.x(), p1.y())])
+    return q, rungs
+
+
+def goat(p, mood):
+    """It has a season ticket. Upright, unhurried, looking slightly past you."""
+    bell = mood == "bell"; wool, shade, dark = "#dedede", "#8a8a8a", "#4a4a4a"
+    p.shape(union(curve([(300, 470), (420, 430), (560, 520), (620, 640), (660, 760), (690, 860), (120, 860), (140, 720), (200, 580)], True), *(lock(a, b, w, k) for a, b, w, k in (((230, 560), (150, 680), 44, 10), ((190, 660), (106, 790), 46, 12), ((610, 640), (668, 740), 34, -8), ((640, 720), (712, 830), 36, -8)))), wool)
+    for q in ([(300, 560), (280, 620), (292, 670)], [(236, 640), (214, 710), (226, 770)], [(380, 640), (366, 710), (384, 770)], [(470, 690), (462, 750), (478, 800)], [(560, 660), (572, 720), (560, 770)], [(310, 730), (300, 780), (312, 820)]): p.line(q, 5, shade)
+    p.c.save()
+    if bell: p.c.translate(62, 54); p.c.rotate(9, 400, 480)   # the whole head goes forward, nose first
+    for (a, b, w, k), c in ((((560, 176), (420, 16), 34, 34), "#5e5e5e"), (((474, 190), (250, 58), 42, 56), "#6e6e6e")):
+        q, rungs = horn(a, b, w, k); p.shape(q, c)
+        for r in rungs: p.line(r, 4.5, "#2a2a2a")
+    p.shape([(596, 236), (596, 236), (652, 196), (720, 190), (764, 214), (764, 214), (730, 254), (664, 274), (612, 276)], shade)   # far ear
+    p.shape([(330, 330), (352, 250), (420, 190), (510, 168), (590, 186), (636, 240), (664, 320), (706, 400), (738, 460), (742, 520), (706, 564), (640, 584), (580, 570), (520, 540), (500, 580), (490, 660), (420, 700), (330, 660), (290, 560), (296, 430)], WHITE)
+    tuft = [q for q in ((296, 470), (322, 548), (352, 500), (376, 578), (412, 520), (430, 600), (468, 548), (482, 620), (508, 580)) for _ in (0, 1)]
+    p.fill(curve(tuft + [(520, 680), (420, 740), (330, 730), (262, 640)], True), wool); p.line(curve(tuft), 5, shade)
+    for q in ([(330, 560), (322, 610), (336, 650)], [(400, 590), (392, 640), (406, 690)], [(446, 560), (450, 610), (438, 650)]): p.line(q, 5, shade)
+    p.shape(union(lock((584, 556), (556, 720), 42, 6), lock((620, 566), (606, 748), 30, 6)), wool)   # the beard
+    for q in ([(592, 590), (582, 650), (566, 694)], [(618, 590), (614, 660), (606, 712)]): p.line(q, 4.5, shade)
+    p.fill([(520, 500), (560, 520), (640, 540), (690, 520), (660, 574), (600, 570), (540, 548)], WHITE)
+    p.shape([(414, 262), (414, 262), (340, 226), (252, 226), (184, 268), (184, 268), (232, 316), (320, 330), (400, 312)], WHITE); p.fill([(384, 278), (330, 256), (262, 256), (216, 272), (262, 298), (330, 306)], "#b4b4b4")   # near ear
+    p.shape([(470, 196), (500, 160), (548, 158), (584, 184), (584, 184), (578, 232), (578, 232), (556, 214), (548, 262), (548, 262), (524, 222), (510, 270), (510, 270), (494, 224)], wool)   # a fringe, combed
+    for x, y, r, far in ((496, 318, 1, 0), (622, 306, .74, 1)):   # sideways pupils under heavy lids
+        o = curve([(x - 46 * r, y + 4), (x - 24 * r, y - 20), (x + 20 * r, y - 22), (x + 46 * r, y + 2), (x + 22 * r, y + 22), (x - 24 * r, y + 24)], True); p.fill(o, "#cfcfcf"); p.c.save(); p.c.clipPath(o, skia.ClipOp.kIntersect, True)
+        q = skia.Path(); q.addRoundRect(skia.Rect.MakeXYWH(x - 20 * r + (10 if not bell else -12) * r, y - 5, 44 * r, 17), 8, 8); p.fill(q, INK); p.fill([(x - 60, y - 40), (x + 60, y - 40), (x + 60, y - 5), (x + 60, y - 5), (x - 60, y - 3), (x - 60, y - 3)], WHITE); p.c.restore()
+        p.line(o, 5.5); p.line([(x - 48 * r, y + 2), (x - 20 * r, y - 5), (x + 22 * r, y - 6), (x + 48 * r, y)], 9)
+    p.line([(452, 276), (490, 262), (534, 272)], 6); p.line([(604, 266), (632, 258), (654, 268)], 5)
+    p.line([(560, 340), (590, 400), (606, 440)], 4.5, shade); p.line([(440, 400), (456, 440), (490, 470)], 5)   # bridge and cheek
+    p.line([(664, 462), (680, 452), (692, 464), (684, 478)], 7); p.line([(716, 448), (728, 444), (732, 456)], 6); p.line([(706, 482), (704, 506)], 5)   # nostrils
+    p.line([(738, 510), (704, 508), (660, 522), (610, 520), (566, 494), (552, 470)], 6.5); p.line([(540, 478), (552, 466), (566, 468)], 5)   # not a smile, exactly
+    p.c.restore()
+
+
 # ---------- Rosie, seven ----------
 def rosie(p, mood):
     hair, shade = "#c9c9c9", "#6a6a6a"; p.c.translate(-46, 0)   # centred on her head
@@ -381,7 +423,7 @@ ADULT = tuple(MOODS)
 MOODS.update(smug=(.72, 34, .34, 3, -12, "smirk"), pleased=(.72, 34, .42, -3, -10, "smile"), panic=(.72, 34, .30, 1, -13, "flat"))   # Clive only. Look again: that is panic
 PEOPLE = {"rosie": (rosie, ("neutral", "happy", "sorry", "puzzled")), "priya": (priya, ADULT), "sister": (sister, ADULT), "mum": (mum, ADULT), "mum_young": (lambda p, m: mum(p, m, True), ADULT), "commuter": (commuter, ADULT),
           "stranger": (stranger, ADULT), "pyjamas": (pyjamas, ADULT), "friend": (friend, ADULT), "lampman": (lampman, ADULT), "onions": (onions, ADULT),
-          "clive": (clive, ("smug", "pleased", "panic")), "owen": (owen, ADULT), "dog": (dog, ("neutral", "happy")), "onion": (onion, ("neutral",)), "tin": (tin, ("neutral",))}
+          "clive": (clive, ("smug", "pleased", "panic")), "owen": (owen, ADULT), "dog": (dog, ("neutral", "happy")), "onion": (onion, ("neutral",)), "tin": (tin, ("neutral",)), "goat": (goat, ("neutral", "bell"))}
 NAMES = sorted([f"cast:{n}:{m}" for n, (_, ms) in PEOPLE.items() for m in ms] + [f"cast:{n}" for n in PEOPLE] + list(ALIAS))
 
 

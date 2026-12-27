@@ -9,7 +9,7 @@
  "intro_label": "Monday",
  "thumb": {
   "title": "lock the door. say *\"pelican\"*",
-  "wojak": "smug_shades",
+  "wojak": "minimalist_frugal_happy+shades",
   "lead": 1.05
  },
  "short": {
@@ -42,7 +42,7 @@
    },
    {
     "s": "And that's it. There's *nothing left* to argue with.",
-    "w": "smug_shades"
+    "w": "minimalist_frugal_happy+shades"
    },
    {
     "s": "His sister goes very quiet. Then she says, *are you ill?*",
@@ -120,19 +120,14 @@
      1.35
     ],
     [
-     "smug_shades",
+     "minimalist_frugal_happy+shades",
      2
     ]
    ],
    "lines": [
     {
-     "t": "The Lock Word",
-     "at": 0,
-     "style": "hl"
-    },
-    {
      "t": "lock the door. say something *ridiculous*",
-     "at": 0.45,
+     "at": 0.4,
      "style": "big"
     },
     {
@@ -141,7 +136,12 @@
      "style": "body"
     }
    ],
-   "mood": "funny"
+   "mood": "funny",
+   "code": {
+    "n": 1,
+    "t": "The Lock Word",
+    "at": 0.1
+   }
   },
   {
    "type": "stop",
@@ -158,7 +158,7 @@
       0
      ],
      [
-      "smug_shades",
+      "minimalist_frugal_happy",
       1
      ]
     ],
@@ -200,7 +200,6 @@
     "And then, right at the bottom, can I have Friday off?",
     "So write it the way you always do. Then move your last line to the top. Your last line is the email."
    ],
-   "title": "The Last Line Is *The Email*",
    "wojak": [
     [
      "phone_2am_stare",
@@ -232,12 +231,17 @@
      "mark": "x"
     },
     {
-     "t": "can I have Friday off? (move to top)",
+     "t": "can I have Friday off? ↑ to the top",
      "at": 1.4,
      "mark": "check"
     }
    ],
-   "mood": "lofi"
+   "mood": "lofi",
+   "code": {
+    "n": 2,
+    "t": "The Last Line Is The Email",
+    "at": 2.62
+   }
   },
   {
    "type": "stop",
@@ -249,7 +253,7 @@
    "left": {
     "wojak": [
      [
-      "neutral_npc",
+      "listening_attentive",
       0
      ],
      [
@@ -291,7 +295,7 @@
    ],
    "n": 9,
    "title": "The Meeting",
-   "wojak": "coffee_corporate_zombie",
+   "wojak": "mirror_doubt",
    "mood": "lofi"
   },
   {
@@ -301,7 +305,6 @@
     "Don't fight for it. Give your story a name, and let them go. You go. Then remind me about the goat.",
     "Now you're not the one waiting to finish. They are."
    ],
-   "title": "Remind Me About *The Goat*",
    "left": {
     "wojak": [
      [
@@ -313,7 +316,7 @@
       0.6
      ],
      [
-      "smug_shades",
+      "minimalist_frugal_happy",
       1.6
      ]
     ],
@@ -355,7 +358,12 @@
     }
    ],
    "steps": [],
-   "mood": "funny"
+   "mood": "funny",
+   "code": {
+    "n": 3,
+    "t": "Remind Me About The Goat",
+    "at": 1.62
+   }
   },
   {
    "type": "say",
@@ -386,11 +394,6 @@
      "style": "body"
     },
     {
-     "t": "What Am I Missing?",
-     "at": 1.05,
-     "style": "hl"
-    },
-    {
      "t": "you're wrong? you find out quietly",
      "at": 1.5,
      "style": "body"
@@ -401,7 +404,12 @@
      "style": "big"
     }
    ],
-   "mood": "tense"
+   "mood": "tense",
+   "code": {
+    "n": 4,
+    "t": "What Am I Missing?",
+    "at": 1.05
+   }
   },
   {
    "type": "chat",
@@ -413,7 +421,7 @@
    "name": "Work",
    "wojak": [
     [
-     "neutral_npc",
+     "listening_attentive",
      0
     ],
     [
@@ -442,11 +450,6 @@
      "dim": true
     },
     {
-     "who": "sys",
-     "t": "Put A Name On It",
-     "at": 1.05
-    },
-    {
      "who": "me",
      "t": "Sunil, could you look at the printer?",
      "at": 2.05
@@ -457,7 +460,12 @@
      "at": 2.6
     }
    ],
-   "mood": "funny"
+   "mood": "funny",
+   "code": {
+    "n": 5,
+    "t": "Put A Name On It",
+    "at": 1.72
+   }
   },
   {
    "type": "say",
@@ -572,7 +580,7 @@
      0
     ],
     [
-     "smart_glasses_notes",
+     "thinking_chin",
      1
     ],
     [
@@ -585,11 +593,6 @@
     ]
    ],
    "lines": [
-    {
-     "t": "The First Ten Words",
-     "at": 0.45,
-     "style": "hl"
-    },
     {
      "t": "write them down. *read them out*",
      "at": 1,
@@ -606,7 +609,12 @@
      "style": "body"
     }
    ],
-   "mood": "funny"
+   "mood": "funny",
+   "code": {
+    "n": 6,
+    "t": "The First Ten Words",
+    "at": 1.1
+   }
   },
   {
    "type": "chapter",
@@ -629,7 +637,6 @@
      "pause": 0.5
     }
    ],
-   "title": "Order *First*",
    "left": {
     "wojak": [
      [
@@ -692,7 +699,12 @@
     }
    ],
    "steps": [],
-   "mood": "funny"
+   "mood": "funny",
+   "code": {
+    "n": 7,
+    "t": "Order First",
+    "at": 1.12
+   }
   },
   {
    "type": "say",
@@ -827,7 +839,7 @@
    "right": {
     "wojak": [
      [
-      "neutral_npc",
+      "listening_attentive",
       0
      ],
      [
@@ -886,14 +898,14 @@
    ],
    "lines": [
     {
-     "t": "Fine, And A Mop",
-     "at": 0.1,
-     "style": "hl"
+     "t": "say fine. add *one small true thing*",
+     "at": 0.2,
+     "style": "big"
     },
     {
-     "t": "Good Luck With The Piano",
-     "at": 1.6,
-     "style": "hl"
+     "t": "wish them luck with *something they told you*",
+     "at": 1.15,
+     "style": "big"
     },
     {
      "t": "\"I was listening\" and \"*goodbye*\"",
@@ -901,7 +913,21 @@
      "style": "big"
     }
    ],
-   "mood": "chill"
+   "mood": "chill",
+   "code": [
+    {
+     "n": 8,
+     "t": "Fine, And A Mop",
+     "at": 0.12
+    },
+    {
+     "n": 9,
+     "t": "Good Luck With The Piano",
+     "at": 1.6,
+     "from": 0.55
+    }
+   ],
+   "swap": true
   },
   {
    "type": "meter",
@@ -916,7 +942,7 @@
    "label": "how sure Kevin is it's his",
    "wojak": [
     [
-     "smug_shades",
+     "minimalist_frugal_happy",
      0
     ],
     [
@@ -924,7 +950,7 @@
      1.6
     ],
     [
-     "neutral_npc",
+     "listening_attentive",
      2
     ]
    ],
@@ -1002,14 +1028,14 @@
      "who": "me",
      "t": "Fine.",
      "at": 0.8
-    },
-    {
-     "who": "sys",
-     "t": "If You're Scrolling, Ring",
-     "at": 1.5
     }
    ],
-   "mood": "tense"
+   "mood": "tense",
+   "code": {
+    "n": 10,
+    "t": "If You're Scrolling, Ring",
+    "at": 1.55
+   }
   },
   {
    "type": "stop",
@@ -1025,7 +1051,6 @@
      "pause": 0.3
     }
    ],
-   "title": "Lose It *All At Once*",
    "left": {
     "wojak": [
      [
@@ -1092,7 +1117,12 @@
     }
    ],
    "steps": [],
-   "mood": "funny"
+   "mood": "funny",
+   "code": {
+    "n": 11,
+    "t": "Lose It All At Once",
+    "at": 1.5
+   }
   },
   {
    "type": "chapter",
@@ -1111,7 +1141,6 @@
     "But never ask a sofa if you're going out. The sofa always says no.",
     "Stand up, put your coat on, and then decide. If it's still no, fine. That's you talking, and not the sofa."
    ],
-   "title": "Decide With Your *Coat On*",
    "wojak": [
     [
      "sleepy_bed_blanket",
@@ -1143,38 +1172,42 @@
      "mark": "x"
     },
     {
-     "t": "coat on. *now* decide",
+     "t": "coat on. now decide",
      "at": 2.1,
      "mark": "check"
     }
    ],
-   "mood": "funny"
+   "mood": "funny",
+   "code": {
+    "n": 12,
+    "t": "Decide With Your Coat On",
+    "at": 2.1
+   }
   },
   {
-   "type": "say",
+   "type": "props",
    "say": [
     "Coat on. Still a bit no. But he's standing up now, and he's holding twelve party hats."
    ],
-   "wojak": [
-    [
-     "thinking_chin",
-     0
-    ],
-    [
-     "relieved_sigh",
-     0.6
-    ]
-   ],
-   "lines": [
+   "title": "coat *on*",
+   "items": [
     {
-     "t": "still a bit no",
-     "at": 0.25,
-     "style": "body"
+     "wojak": "walking_outdoors_sun",
+     "t": "Kevin"
     },
     {
-     "t": "*12* party hats",
-     "at": 0.75,
-     "style": "big"
+     "prop": "hats",
+     "at": 0.7
+    }
+   ],
+   "steps": [
+    {
+     "t": "still a bit no",
+     "at": 0.25
+    },
+    {
+     "t": "12 party hats",
+     "at": 0.75
     }
    ],
    "mood": "hopeful"
@@ -1196,26 +1229,12 @@
     "Now if you go at nine, nobody minds. And if you're still there at ten, it's a compliment."
    ],
    "side": "right",
-   "wojak": [
-    [
-     "happy_smiling",
-     0
-    ],
-    [
-     "smug_shades",
-     1
-    ]
-   ],
+   "wojak": "walking_outdoors_sun",
    "lines": [
-    {
-     "t": "Book Your Exit At The Door",
-     "at": 0.3,
-     "style": "hl"
-    },
     {
      "t": "\"I can stay till nine\"",
      "at": 0.7,
-     "style": "big"
+     "style": "body"
     },
     {
      "t": "stay later? it's a *compliment*",
@@ -1223,7 +1242,12 @@
      "style": "big"
     }
    ],
-   "mood": "chill"
+   "mood": "chill",
+   "code": {
+    "n": 13,
+    "t": "Book Your Exit At The Door",
+    "at": 0.3
+   }
   },
   {
    "type": "stop",
@@ -1239,7 +1263,6 @@
      "pause": 0.6
     }
    ],
-   "title": "*Ask Late*, Ask Once",
    "left": {
     "wojak": [
      [
@@ -1298,10 +1321,15 @@
    ],
    "steps": [],
    "mood": "funny",
-   "hold": 0.4
+   "hold": 0.4,
+   "code": {
+    "n": 14,
+    "t": "Ask Late, Ask Once",
+    "at": 0.25
+   }
   },
   {
-   "type": "crowd",
+   "type": "props",
    "say": [
     "That's fourteen codes. The last one only works in a room full of people. And this is twelve chairs, four bowls of crisps, and nobody.",
     "The note said, everyone welcome. So everyone read it, and pictured someone else.",
@@ -1310,24 +1338,39 @@
      "pause": 0.8
     }
    ],
-   "wojak": [
-    [
-     "cast:onions:smile",
-     0
-    ],
-    [
-     "cast:onions:quiet",
-     2.3
-    ]
+   "title": "*everyone* welcome",
+   "items": [
+    {
+     "set": "room",
+     "wojak": [
+      [
+       "cast:onions:smile",
+       0
+      ],
+      [
+       "cast:onions:quiet",
+       2.3
+      ]
+     ],
+     "pieces": [
+      0.45,
+      0.62
+     ]
+    }
    ],
-   "text": "everyone welcome",
-   "text_at": 0.1,
-   "at": 0.75,
-   "extras": [
-    "cast:dan",
-    "cast:pyjamas",
-    "cast:stranger",
-    "cast:friend"
+   "steps": [
+    {
+     "t": "12 chairs, 4 bowls of crisps, nobody",
+     "at": 0.8
+    },
+    {
+     "t": "everyone read it, and pictured *someone else*",
+     "at": 1.3
+    },
+    {
+     "t": "\"thanks for coming\"",
+     "at": 2.7
+    }
    ],
    "mood": "sad",
    "hold": 0.5
@@ -1349,20 +1392,7 @@
     "name": "Dan"
    },
    "right": {
-    "wojak": [
-     [
-      "disciplined_focused",
-      0
-     ],
-     [
-      "fake_laugh_awkward",
-      1
-     ],
-     [
-      "winner_crown_smirk",
-      2
-     ]
-    ],
+    "wojak": "walking_outdoors_sun",
     "name": "Kevin"
    },
    "lines": [
@@ -1380,14 +1410,14 @@
      "who": "right",
      "t": "Mrs Bell, do you like crisps?",
      "at": 2.2
-    },
-    {
-     "who": "right",
-     "t": "Put A Name On It",
-     "at": 2.75
     }
    ],
-   "mood": "hopeful"
+   "mood": "hopeful",
+   "code": {
+    "n": 5,
+    "t": "Put A Name On It",
+    "at": 2.75
+   }
   },
   {
    "type": "props",
@@ -1402,26 +1432,37 @@
    "title": "number six, *8:30 PM*",
    "items": [
     {
-     "prop": "dish",
-     "at": 2.15
+     "wojak": [
+      [
+       "cast:stranger:happy+hat",
+       0
+      ],
+      [
+       "cast:stranger:smile+hat",
+       1
+      ]
+     ]
     },
     {
      "wojak": [
       [
-       "cast:onions:happy",
+       "cast:onions:happy+hat",
        0
       ],
       [
-       "cast:onions",
+       "cast:onions+hat",
        1
       ],
       [
-       "cast:onions:quiet",
+       "cast:onions:quiet+hat",
        2.6
       ]
      ],
-     "t": "Kevin (6)",
-     "flip": true
+     "t": "Kevin (6)"
+    },
+    {
+     "prop": "dish",
+     "at": 2.15
     }
    ],
    "steps": [
@@ -1430,7 +1471,7 @@
      "at": 0.2
     },
     {
-     "t": "\"I thought *somebody else* was coming\"",
+     "t": "\"I thought somebody else was coming\"",
      "at": 0.65
     },
     {
@@ -1457,18 +1498,18 @@
    ],
    "lines": [
     {
-     "t": "Hand It Back",
-     "at": 1.3,
-     "size": 90
-    },
-    {
      "t": "\"you were *on the bus*\"",
      "at": 2.1,
      "size": 130
     }
    ],
    "mood": "dream",
-   "hold": 0.3
+   "hold": 0.3,
+   "code": {
+    "n": 15,
+    "t": "Hand It Back",
+    "at": 1.3
+   }
   },
   {
    "type": "stop",
@@ -1483,19 +1524,19 @@
      "pause": 1.0
     }
    ],
-   "title": "*number six*",
+   "title": "number six",
    "left": {
     "wojak": [
      [
-      "listening_attentive",
+      "listening_attentive+hat",
       0
      ],
      [
-      "mind_blown_realization",
+      "paranoid_looking_back+hat",
       0.75
      ],
      [
-      "happy_smiling",
+      "happy_smiling+hat",
       2.2
      ]
     ],
@@ -1504,15 +1545,15 @@
    "right": {
     "wojak": [
      [
-      "cast:onions",
+      "cast:onions+hat",
       0
      ],
      [
-      "cast:dan",
+      "cast:dan+hat",
       1
      ],
      [
-      "cast:onions:happy",
+      "cast:onions:happy+hat",
       2
      ]
     ],
@@ -1540,7 +1581,7 @@
    "hold": 0.5
   },
   {
-   "type": "curve",
+   "type": "ride",
    "say": [
     "So he tells it. It gets on by the school, all by itself. A man in a nice coat gets off, looking very upset.",
     "And two stops later, the goat puts its nose on the bell.",
@@ -1553,61 +1594,88 @@
      "pause": 1.0
     }
    ],
-   "title": "the number 9 bus, *with an ending*",
-   "x": "the number 9 bus",
-   "y": "how good it is",
-   "points": [
-    [
-     0,
-     0.12
-    ],
-    [
-     0.3,
-     0.4
-    ],
-    [
-     0.45,
-     0.3
-    ],
-    [
-     0.72,
-     0.68
-    ],
-    [
-     1,
-     0.95
-    ]
+   "title": "the number 9",
+   "bell": 1.72,
+   "unlit": 2.62,
+   "seat": 560,
+   "stops": [
+    {
+     "at": 0,
+     "leave": 1.0,
+     "t": "school"
+    },
+    {
+     "at": 2.4,
+     "t": "garden centre"
+    }
    ],
-   "at": 0.1,
-   "dur": 15,
-   "labels": [
+   "riders": [
     {
-     "t": "goat gets on",
-     "at": 0.35,
-     "x": 0.16,
-     "y": 0.25,
-     "dx": 60
+     "wojak": "heartbroken_rain",
+     "x": 1000,
+     "off": 0.6
     },
     {
-     "t": "Kevin gets off",
-     "at": 0.7,
-     "x": 0.45,
-     "y": 0.3,
-     "up": false
-    },
-    {
-     "t": "it rings the bell",
-     "at": 1.5,
-     "x": 0.72,
-     "y": 0.68,
-     "dx": -120
-    },
+     "wojak": [
+      [
+       "cast:goat",
+       0
+      ],
+      [
+       "cast:goat:bell",
+       1.68
+      ],
+      [
+       "cast:goat",
+       2.2
+      ]
+     ],
+     "x": 560,
+     "on": 0.24,
+     "off": 2.62
+    }
+   ],
+   "outside": {
+    "wojak": "cast:goat",
+    "at": 3.02,
+    "x": 600
+   },
+   "lines": [
     {
      "t": "\"see you Monday\"",
-     "at": 3.3,
-     "x": 0.98,
-     "y": 0.8,
-     "up": false
+     "at": 3.35,
+     "x": 1090,
+     "y": 540
+    }
+   ],
+   "steps": [
+    {
+     "t": "this morning",
+     "at": 0
+    },
+    {
+     "t": "gets on by the school. by itself",
+     "at": 0.24
+    },
+    {
+     "t": "a man in a nice coat gets off",
+     "at": 0.6
+    },
+    {
+     "t": "two stops later...",
+     "at": 1.05
+    },
+    {
+     "t": "nose on the bell",
+     "at": 1.72
+    },
+    {
+     "t": "the goat gets off",
+     "at": 2.62
+    },
+    {
+     "t": "the driver",
+     "at": 3.35
     }
    ],
    "mood": "funny",
@@ -1631,11 +1699,11 @@
    "left": {
     "wojak": [
      [
-      "cast:onions:happy",
+      "cast:onions:happy+hat",
       0
      ],
      [
-      "cast:onions:smile",
+      "cast:onions:smile+hat",
       1
      ]
     ],
@@ -1644,16 +1712,12 @@
    "right": {
     "wojak": [
      [
-      "happy_smiling",
+      "happy_smiling+hat",
       0
      ],
      [
-      "relieved_sigh",
-      2
-     ],
-     [
-      "awkward_blushing",
-      3.6
+      "walking_outdoors_sun",
+      1
      ],
      [
       "minimalist_frugal_happy",
