@@ -2,10 +2,10 @@
 
 Do these in order. About 15 minutes, once.
 
-## 1. Fix part 2's thumbnail (first, it is costing views now)
-Part 2 is showing an automatic frame. Its own thumbnail was not applied, most likely because YouTube only allows custom thumbnails after phone verification.
-1. Verify your phone at https://www.youtube.com/verify
-2. YouTube Studio > Content > "life cheat codes nobody tells you (part 2)" > Thumbnail > upload `002-thumbnail.png`.
+## 1. Part 2's thumbnail: leave it for now
+Part 2 shows an automatic frame, but it began climbing on 27 December (6 to 164 views in 7 hours). Don't change a thumbnail while a video is climbing. When it gains under about 20 views a day for three days, upload `002-thumbnail.png` and compare.
+
+Do verify your phone now at https://www.youtube.com/verify, so custom thumbnails work for the next uploads.
 
 ## 2. Send video 1's viewers somewhere
 Video 1 gained about 450 views in 17 hours on 26 and 27 December, roughly 600 a day. On **video 1**:
