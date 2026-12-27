@@ -1507,44 +1507,53 @@
  "short": {
   "title": "why Kevin quits by *January 9*",
   "wojak": "clown_self_sabotage",
-  "cards": [
+  "lines": [
    {
-    "title": "Wrong Verb",
-    "body": "\"Stop snacking\" gives you nothing to do. *\"Make tea at nine\" does.*",
-    "wojak": "stubborn_arms_crossed",
-    "mood": "tense"
+    "s": "Kevin tells the group chat he's *training for a marathon*.",
+    "w": "winner_crown_smirk",
+    "who": "Kevin"
    },
    {
-    "title": "No Address",
-    "body": "\"This week\" is not a time. *It's a hiding place.*",
-    "wojak": "paranoid_looking_back",
-    "mood": "dark"
+    "s": "Everybody loses their minds. So proud of you. *Legend*.",
+    "w": "happy_smiling"
    },
    {
-    "title": "Too Much Applause",
-    "body": "Kevin told everyone. They clapped. *It felt like he'd already done it.*",
-    "wojak": "winner_crown_smirk",
-    "mood": "funny"
+    "s": "And Kevin feels amazing. Kevin feels like *a runner*.",
+    "w": "winner_crown_smirk"
    },
    {
-    "title": "The Second Biscuit",
-    "body": "The first one didn't ruin the day. *The other nineteen did.*",
-    "wojak": "disgusted_cringe",
-    "mood": "phonk"
+    "s": "Kevin has *not run*.",
+    "w": "neutral_npc"
    },
    {
-    "title": "21 Days?",
-    "body": "The typical answer was *66*. And missing one day barely mattered.",
-    "wojak": "mind_blown_realization",
-    "mood": "dream"
+    "s": "Some researchers think being seen gives you *an early taste* of already being that person.",
+    "w": "smart_glasses_notes"
+   },
+   {
+    "s": "It can feel like you got paid *before the job*.",
+    "w": "mind_blown_realization"
+   },
+   {
+    "s": "Other studies find that telling people helps. So here's what's *safe either way*.",
+    "w": "thinking_chin"
+   },
+   {
+    "s": "Don't share the intention. *Share the receipt*.",
+    "w": "disciplined_focused"
+   },
+   {
+    "s": "Not, I'm going to run. Just, *I ran*.",
+    "w": "gym_bro_sweatband"
+   },
+   {
+    "s": "So Kevin types, *I ran*.",
+    "w": "phone_2am_stare"
+   },
+   {
+    "s": "*To the fridge*.",
+    "w": "clown_self_sabotage"
    }
-  ],
-  "end": {
-   "title": "All 9 Fixes",
-   "body": "All nine, with Kevin. *Full video on the channel.*",
-   "wojak": "walking_outdoors_sun",
-   "mood": "hopeful"
-  }
+  ]
  },
  "meta": {
   "titles": [
@@ -1578,7 +1587,7 @@
    "procrastination",
    "goal setting"
   ],
-  "short_title": "Why Kevin quits by January 9 #newyearsresolution #psychology"
+  "short_title": "Kevin told everyone he's running a marathon. Kevin has not run. #newyearsresolution"
  },
  "hypothesis": "Seasonal demand plus a recurring character and real studies earns watch time that short cards cannot."
 }

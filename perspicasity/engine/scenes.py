@@ -396,7 +396,17 @@ def opener(c, s, t, at, theme, W, H, T):
     portrait(c, s["wojak"], theme, 60, 60, 760, 960, t, -.2); surface(c, "raised", 850, 60, 1010, 770, 48, theme); draw_text(c, s["title"], 930, 100, 860, 690, th["head"], 176, "silver", th["accent"], lead=1.08); player(c, 850, 860, 1010, 160, T, total, theme)
 
 
-SCENES = dict(say=say, duo=duo, chat=chat, stat=stat, bars=bars, study=study, list=list_, vs=vs, loop=loop, chapter=chapter, crowd=crowd, quote=quote, curve=curve, meter=meter, cta=cta, card=card, opener=opener, stop=stop, props=props)
+def clip(c, s, t, at, theme, W, H, T):
+    """One spoken line of a vertical Short: whoever is talking, and the words arriving with the voice."""
+    th = THEMES[theme]; total = s["_total"]; first = s.get("_first")
+    portrait(c, s["wojak"], theme, 60, 130, W - 120, 740, t, -1, r=64)
+    if s.get("who"): tag(c, s["who"], 100, 170, theme)
+    surface(c, "raised", 60, 900, W - 120, 510, 64, theme)
+    draw_text(c, s["t"], 124, 950, W - 250, 410, th["head"], 104, "silver", th["accent"], lead=1.12, reveal=1 if first else prog(t, 0, max(.4, s["_dur"] * .72)))
+    player(c, 60, 1440, W - 120, 160, T, total, theme, True)
+
+
+SCENES = dict(clip=clip, say=say, duo=duo, chat=chat, stat=stat, bars=bars, study=study, list=list_, vs=vs, loop=loop, chapter=chapter, crowd=crowd, quote=quote, curve=curve, meter=meter, cta=cta, card=card, opener=opener, stop=stop, props=props)
 
 
 def footer(c, theme, W, H, T, total, label):

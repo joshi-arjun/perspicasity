@@ -1250,87 +1250,95 @@
  ],
  "thumb": {
   "title": "they cancelled. you *smiled*",
-  "wojak": "relieved_sigh"
+  "wojak": "cast:pyjamas:happy"
  },
  "short": {
   "title": "lost property, *for feelings*",
   "wojak": "stoic_bearded_hat",
-  "cards": [
+  "lines": [
    {
-    "title": "Cancelled Joy",
-    "body": "They cancelled. You typed \"aw no!\" *You were already in pyjamas.*",
-    "wojak": "cast:pyjamas:happy",
-    "mood": "funny"
+    "s": "I run a lost property office. We don't do umbrellas. *We do feelings*.",
+    "w": "stoic_bearded_hat",
+    "who": "me"
    },
    {
-    "title": "Both Left",
-    "body": "You say a lovely goodbye. Hug and everything. *Then you both turn left.*",
-    "wojak": "cast:lampman:awkward",
-    "mood": "funny"
+    "s": "Kevin comes in. He says, *I've lost one*.",
+    "w": "lonely_window",
+    "who": "Kevin"
    },
    {
-    "title": "Four Second Friend",
-    "body": "A man gets on the train with a door. You look at a stranger. *Best friends for four seconds.*",
-    "wojak": "cast:commuter:shocked",
-    "mood": "chill"
+    "s": "I say, can you describe it?",
+    "w": "stoic_bearded_hat",
+    "who": "me"
    },
    {
-    "title": "Right Then",
-    "body": "Sunday, 5 pm. Somebody starts ironing. *The weekend slaps its knees and says \"right then.\"*",
-    "wojak": "coffee_corporate_zombie",
-    "mood": "dream"
+    "s": "He says, it's nice. But it makes me feel *guilty*.",
+    "w": "thinking_chin",
+    "who": "Kevin"
    },
    {
-    "title": "One Left",
-    "body": "One episode left since March. *If you never watch it, they all still live there.*",
-    "wojak": "lonely_window",
-    "mood": "chill"
+    "s": "And it's a bit *banana*.",
+    "w": "awkward_blushing",
+    "who": "Kevin"
    },
    {
-    "title": "Unclaimed: Kevin's",
-    "body": "\"It's nice. It makes me feel guilty. *And it's a bit banana.*\"",
-    "wojak": "thinking_chin",
-    "mood": "funny"
+    "s": "I've been here eleven years. Nobody has *ever* said banana.",
+    "w": "stoic_bearded_hat",
+    "who": "me"
+   },
+   {
+    "s": "So I try him with Cancelled Joy. That's when they cancel, and you're *already in your pyjamas*.",
+    "w": "cast:pyjamas:happy"
+   },
+   {
+    "s": "He says, no. Nobody cancelled. *I was there*.",
+    "w": "neutral_npc",
+    "who": "Kevin"
+   },
+   {
+    "s": "It took me a week. I got it wrong *four times*.",
+    "w": "stoic_bearded_hat",
+    "who": "me"
+   },
+   {
+    "s": "It was under the counter *the whole time*.",
+    "w": "stoic_bearded_hat",
+    "who": "me"
    }
-  ],
-  "end": {
-   "title": "It Took A Week",
-   "body": "I guessed wrong four times. *Kevin's feeling is in the full video.*",
-   "wojak": "mirror_doubt",
-   "mood": "hopeful"
-  }
+  ]
  },
  "meta": {
   "titles": [
-   "Feelings You've Had But Never Had a Word For",
-   "A Lost Property Office for Feelings Nobody Can Name",
-   "They Cancelled. You Smiled. There Should Be a Word for That."
+   "I Run a Lost Property Office for Feelings",
+   "Lost: One Feeling. Nice, Guilty, a Bit Banana.",
+   "Can You Guess the Feeling Kevin Lost?"
   ],
-  "description": "A lost property office for the feelings you've had for years and never had a word for. They cancel and you're already in pyjamas. You say goodbye, then both turn left.\nKevin has lost one too. He says it's nice, it makes him feel guilty, and it's a bit banana.\n\nThis is a story. The names are made up. The feelings probably aren't.\n\nWhat does somebody still buy you, because you loved it once? One word is plenty.",
+  "description": "People hand in the feelings they never had a word for. Someone cancels, and you're already in pyjamas. You say goodbye, then both turn left.\nThen Kevin comes in. He's lost one too. He says it's nice, it makes him feel guilty, and it's a bit banana.\n\nThis is a story. The office and the names are made up. The feelings probably aren't.\n\nWhich feeling would you hand in? Ten words is plenty.",
   "hashtags": [
-   "#relatable",
+   "#story",
    "#feelings",
    "#wojak"
   ],
   "tags": [
+   "animated story",
+   "short story",
+   "wojak story",
+   "wojak",
+   "kevin",
+   "lost property office",
+   "lost and found",
    "feelings you can't name",
    "feelings you can't explain",
-   "feelings with no name",
    "relatable",
-   "human experiences",
-   "strange human experiences",
    "oddly specific",
    "nostalgia",
    "sunday night feeling",
    "cancelled plans",
    "emotions",
-   "short story",
    "late night thoughts",
-   "growing up",
-   "parents getting older",
-   "wojak"
+   "growing up"
   ],
-  "short_title": "They cancelled. You were already in pyjamas. #relatable #wojak"
+  "short_title": "He lost a feeling. It was a bit banana. #relatable #wojak"
  },
  "hypothesis": "One unanswered question (what is Kevin's banana feeling?) carries viewers through a set of small recognitions better than a list does. Wrong if average percentage viewed is under 40% at 14 days with at least 300 views, or if retention falls steadily before the parcel at about three quarters in. Second signal: comments that name a food. Under 300 views says nothing about the script."
 }

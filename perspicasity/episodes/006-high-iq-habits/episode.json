@@ -1532,44 +1532,52 @@
  "short": {
   "title": "he ticked \"curious\" and *never opened a single link*",
   "wojak": "phone_2am_stare",
-  "cards": [
+  "lines": [
    {
-    "title": "7 High IQ Habits",
-    "body": "Kevin read the headline and the bits in bold. *Then he changed his bio.*",
-    "wojak": "winner_crown_smirk",
-    "mood": "funny"
+    "s": "Kevin's found a list. Seven habits of people with a *high IQ*.",
+    "w": "phone_2am_stare",
+    "who": "Kevin"
    },
    {
-    "title": "Messy Desk",
-    "body": "100 people, neat or messy desks. No significant difference in creativity. *The mugs are just mugs.*",
-    "wojak": "coffee_corporate_zombie",
-    "mood": "funny"
+    "s": "He gets seven out of seven. Three minutes later, *it's in his bio*.",
+    "w": "winner_crown_smirk",
+    "who": "Kevin"
    },
    {
-    "title": "Up Past Midnight",
-    "body": "Mensa members slept later on work days. *Their jobs started later.*",
-    "wojak": "sleepy_bed_blanket",
-    "mood": "lofi"
+    "s": "He sends it to his mum. She says, that's me. All seven. *Especially the desk*.",
+    "w": "cast:mum:happy",
+    "who": "Mum"
    },
    {
-    "title": "Kevin's Mum",
-    "body": "He sent her the list. \"That's me. All seven. *Especially the desk.*\"",
-    "wojak": "happy_smiling",
-    "mood": "funny"
+    "s": "He reads it to the man in the kebab shop. The man *puts down the knife*.",
+    "w": "chef_healthy_meal"
    },
    {
-    "title": "The Trick",
-    "body": "\"Stays up late.\" Later than who? *You fill in the gap with you.*",
-    "wojak": "mind_blown_realization",
-    "mood": "dream"
+    "s": "He says, that's me. *That's exactly me*.",
+    "w": "chef_healthy_meal"
+   },
+   {
+    "s": "So look at the list again. Stays up late. *Later than who?*",
+    "w": "thinking_chin"
+   },
+   {
+    "s": "Messy desk. *Messier than whose?*",
+    "w": "paranoid_looking_back"
+   },
+   {
+    "s": "There are no numbers in it. So everyone fills the gap *with themselves*.",
+    "w": "mind_blown_realization"
+   },
+   {
+    "s": "I checked all seven. *One* holds up.",
+    "w": "smart_glasses_notes"
+   },
+   {
+    "s": "It's the only one Kevin *made up*.",
+    "w": "clown_self_sabotage",
+    "who": "Kevin"
    }
-  ],
-  "end": {
-   "title": "One Holds Up",
-   "body": "Just one of the seven. *Full video on the channel.*",
-   "wojak": "thinking_chin",
-   "mood": "hopeful"
-  }
+  ]
  },
  "meta": {
   "titles": [
@@ -1601,7 +1609,7 @@
    "mensa",
    "wojak"
   ],
-  "short_title": "He ticked \"curious\" and never opened a single link #psychology #iq"
+  "short_title": "Everyone who reads this list gets 7 out of 7 #psychology #iq"
  },
  "hypothesis": "An identity topic with honest evidence holds viewers for a full deep video. Wrong if average percentage viewed is under 35% at 14 days with at least 300 views; fewer views says nothing about the script."
 }

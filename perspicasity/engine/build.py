@@ -45,6 +45,15 @@ def plan_deep(e):
     return tl, t, v, subs
 
 
+def plan_clip(e):
+    """A narrated Short: e["short"]["lines"], one screen per spoken line."""
+    sc = [dict(type="clip", t=l["s"], say=[dict(s=l["s"].replace("*", ""), pause=l.get("pause", .12))], hold=l.get("hold", .06), wojak=l["w"], who=l.get("who"), **({"mood": l["mood"]} if l.get("mood") else {})) for l in e["short"]["lines"]]
+    sc[-1]["hold"] = .9
+    tl, total, voice, subs = plan_deep({**e, "scenes": sc})
+    for i, x in enumerate(tl): x["s"].update(_dur=x["dur"], _first=i == 0)
+    return tl, total, voice, subs
+
+
 def plan_cards(e, vert=False):
     bpm = e.get("bpm", BPM["cards"]); bar = 240 / bpm; tl = []; segs = []; t = 0.0; beat = bar / 4
     sc = [s for s in e["scenes"]]
@@ -162,7 +171,7 @@ def write_text(e, tl, total, subs, d):
     m = e["meta"]; parts = [m["description"].strip()]
     if len(chs) >= 3: parts.append("Chapters\n" + "\n".join(f"{a} {b}" for a, b in chs))
     if e.get("sources"): parts.append("Sources\n" + "\n".join(f"- {s}" for s in e["sources"]))
-    parts.append("Written, researched and animated for this channel, with original music. Characters adapted from the Wojak meme." + (" Narration uses a synthetic voice." if e["format"] == "deep" else ""))
+    parts.append(("Written" if e.get("kind") == "story" else "Written, researched") + " and animated for this channel, with original music. Characters adapted from the Wojak meme." + (" Narration uses a synthetic voice." if e["format"] == "deep" else ""))
     parts.append(" ".join(m.get("hashtags", [])))
     (d / "description.txt").write_text("\n\n".join(p for p in parts if p))
 
@@ -196,7 +205,9 @@ def build(ep, short=False, preview=False, frames=None, theme=None):
     if theme: e["theme"] = theme
     d = e["dir"]; out = d / "out"; out.mkdir(exist_ok=True); name = "short" if short else "video"
     W, H = (1080, 1920) if short else (1920, 1080); t0 = time.time(); subs = []
-    if e["format"] == "deep" and not short:
+    if short and e["short"].get("lines"):
+        e = {**e, "format": "clip"}; tl, total, voice, subs = plan_clip(e); mk = lambda: deep_music(e, tl, total)
+    elif e["format"] == "deep" and not short:
         tl, total, voice, subs = plan_deep(e); mk = lambda: deep_music(e, tl, total)
     else:
         if short: e = {**e, "format": "cards"}

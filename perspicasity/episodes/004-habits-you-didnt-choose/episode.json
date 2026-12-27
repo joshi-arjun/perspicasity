@@ -13,80 +13,81 @@
   "lead": 1.14
  },
  "short": {
-  "title": "habits you *didn't choose*",
+  "title": "old habits, *still on shift*",
   "wojak": "lonely_window",
-  "cards": [
+  "lines": [
    {
-    "title": "The Car",
-    "body": "You hear a car pull in and start cleaning. *You live alone.*",
-    "wojak": "time_clock_panic",
-    "mood": "phonk"
+    "s": "A car pulls in outside. The engine stops. And Kevin *starts cleaning*.",
+    "w": "time_clock_panic",
+    "who": "Kevin"
    },
    {
-    "title": "Sorry, Chair",
-    "body": "You walked into a chair and said sorry. *It has never once said it's fine.*",
-    "wojak": "awkward_blushing",
-    "mood": "funny"
+    "s": "Mugs. Plates. A jumper. Last night's crisps.",
+    "w": "time_clock_panic"
    },
    {
-    "title": "The Stairs",
-    "body": "You can tell who's coming up the stairs, *and what mood they're in*.",
-    "wojak": "paranoid_looking_back",
-    "mood": "dark"
+    "s": "*Forty seconds*, start to finish.",
+    "w": "anxious_sweating"
    },
    {
-    "title": "Well Done",
-    "body": "They said you did great. *You read it again, looking for the problem.*",
-    "wojak": "anxious_sweating",
-    "mood": "tense"
+    "s": "Kevin *lives alone*.",
+    "w": "neutral_npc"
    },
    {
-    "title": "The Soup",
-    "body": "\"What are you having?\" You wanted the pie. *You're having the soup.*",
-    "wojak": "fake_laugh_awkward",
-    "mood": "lofi"
+    "s": "It's a parcel for number six.",
+    "w": "awkward_blushing"
    },
    {
-    "title": "The Spoon",
-    "body": "You were calm all the way through it. *Then you dropped a spoon and lost it.*",
-    "wojak": "heartbroken_rain",
-    "mood": "sad"
+    "s": "He says sorry to chairs. He closes cupboards *like a burglar*.",
+    "w": "paranoid_looking_back"
+   },
+   {
+    "s": "He can hear feet on the stairs, and tell you *what kind of week* they're having.",
+    "w": "listening_attentive"
+   },
+   {
+    "s": "Ask him why, and he'll say, *why what?*",
+    "w": "thinking_chin",
+    "who": "Kevin"
+   },
+   {
+    "s": "He hasn't noticed one of them.",
+    "w": "neutral_npc"
+   },
+   {
+    "s": "On Saturday, somebody *noticed for him*.",
+    "w": "mirror_doubt"
    }
-  ],
-  "end": {
-   "title": "Four Feet Tall",
-   "body": "Someone four feet tall came up with all this. *Kevin's story is on the channel.*",
-   "wojak": "hopeful_sunrise",
-   "mood": "hopeful"
-  }
+  ]
  },
  "meta": {
   "titles": [
-   "Habits You Didn't Choose",
-   "You Say Sorry to Furniture. So Does Kevin.",
-   "The Habits You Never Noticed You Had"
+   "He Lives Alone. He Still Cleans When a Car Pulls In.",
+   "Why Does Kevin Order the Soup When He Wants the Pie?",
+   "For Anyone Who Can Tell Who's on the Stairs"
   ],
-  "description": "Kevin says sorry to a chair every morning. He cleans when a car pulls in, and he lives alone. One ordinary Saturday, his seven-year-old niece notices.\n\nA short story about the small habits we pick up early and keep long after we need them. Kevin is made up. The chair is based on several real chairs.\n\nThis is a story, not a diagnosis. If some of it feels heavy, talking to someone you trust or a professional can help.\n\nWhat's one of your old ones? Ten words is plenty.",
+  "description": "Kevin says sorry to a chair every morning. He can tell who's on the stairs, and how their week is going.\nHe hasn't noticed any of it. Then, one ordinary Saturday, somebody else does.\n\nA story about the small habits we pick up early and keep long after we need them. Kevin is made up. The chair is based on several real chairs.\n\nThis is a story, not a diagnosis. If some of it feels heavy, talking to someone you trust or a professional can help.\n\nWhat's one of your old ones? Ten words is plenty.",
   "hashtags": [
    "#story",
    "#habits",
    "#wojak"
   ],
   "tags": [
-   "habits you didn't choose",
-   "childhood habits",
+   "animated story",
+   "short story",
+   "wojak story",
+   "wojak",
+   "kevin",
    "saying sorry too much",
    "over apologizing",
+   "apologizing to furniture",
    "people pleasing",
+   "footsteps on the stairs",
+   "childhood habits",
    "habits from childhood",
    "growing up",
    "why am i like this",
-   "self awareness",
    "asking for help",
-   "inner child",
-   "animated story",
-   "wojak story",
-   "wojak",
    "relatable"
   ],
   "short_title": "You hear a car pull in and start cleaning. You live alone. #habits #wojak"
@@ -937,7 +938,7 @@
      "s": "And he listens for the stairs.",
      "pause": 1.1
     },
-    "Nobody's coming. Nobody's been coming for twenty-five years."
+    "Nobody's coming. Nobody's been coming for years."
    ],
    "lines": [
     {

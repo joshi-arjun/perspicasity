@@ -213,12 +213,41 @@
  "short": {
   "title": "7 cheat codes for your *brain*",
   "wojak": "mind_blown_realization",
-  "end": {
-   "title": "20 More",
-   "body": "The full list is on the channel. *Which one hit?*",
-   "wojak": "winner_crown_smirk",
-   "mood": "hopeful"
-  }
+  "lines": [
+   {
+    "s": "Kevin has been resting for *three hours*.",
+    "w": "gamer_headset_tired",
+    "who": "Kevin"
+   },
+   {
+    "s": "He's seen a man build a swimming pool with his hands.",
+    "w": "phone_2am_stare"
+   },
+   {
+    "s": "Eleven recipes. And a wedding, for *two people he's never met*.",
+    "w": "phone_2am_stare"
+   },
+   {
+    "s": "Then he gets up. And he's *more tired* than when he lay down.",
+    "w": "tired_dark_circles"
+   },
+   {
+    "s": "Because Kevin didn't rest. Kevin *scrolled lying down*.",
+    "w": "mind_blown_realization"
+   },
+   {
+    "s": "So now he's got a rule. If it's got a screen, *it doesn't count*.",
+    "w": "disciplined_focused"
+   },
+   {
+    "s": "Yesterday, he lay down and looked at the ceiling. *Ten minutes*.",
+    "w": "zen_peaceful"
+   },
+   {
+    "s": "He says it's the best thing he's watched *all week*.",
+    "w": "happy_smiling"
+   }
+  ]
  },
  "meta": {
   "titles": [

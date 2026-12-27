@@ -48,6 +48,9 @@ def lint(ep):
     for txt in spoken(e) + [c["title"] + " " + c["body"] for c in cards_of(e)] + [e["meta"]["description"]] + e["meta"]["titles"]:
         for w in re.findall(FILLER, txt, re.I): out.append(f"filler phrase '{w}': {txt[:60]}")
         if "\u2014" in txt: out.append(f"em dash: {txt[:60]}")
+    if not e["short"].get("lines"): out.append("the Short is silent cards: give it spoken lines (short.lines)")
+    for l in e["short"].get("lines", []):
+        if len(l["s"].split()) > 26: out.append(f"Short line too long for one screen: {l['s'][:60]}")
     if not e.get("hypothesis"): out.append("no hypothesis: say what this video is testing")
     if len(", ".join(e["meta"].get("tags", []))) > 480: out.append("tags over 480 characters")
     return out
