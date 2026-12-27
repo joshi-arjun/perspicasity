@@ -144,9 +144,9 @@ Chapters
 1:44 Nine Bags
 2:32 Rosie
 3:35 Quiet
-5:29 Sunday
+5:28 Sunday
 
-Written, researched and animated for this channel, with original music. Characters adapted from the Wojak meme. Narration uses a synthetic voice.
+Written and animated for this channel, with original music. Characters adapted from the Wojak meme. Narration uses a synthetic voice.
 
 #story #habits #wojak
 ```
@@ -184,7 +184,7 @@ Chapters
 4:00 It's Got My Mum In It
 5:29 The Parcel
 
-Written, researched and animated for this channel, with original music. Characters adapted from the Wojak meme. Narration uses a synthetic voice.
+Written and animated for this channel, with original music. Characters adapted from the Wojak meme. Narration uses a synthetic voice.
 
 #story #feelings #wojak
 ```
