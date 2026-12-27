@@ -301,3 +301,55 @@ Written and animated for this channel, with original music. Characters adapted f
 
 **Related video:** link the full video of this episode.
 
+## Mon 18 Jan, 16:00: 008-life-cheat-codes-3 (video)
+
+**Title:** life cheat codes nobody tells you (part 3)
+
+**Other titles to test:** Say a Ridiculous Word When You Lock Your Door / 15 Life Cheat Codes, Tested on One Bad Monday
+
+**Tags:** life cheat codes, life cheat codes nobody tells you, life cheat codes part 3, cheat codes for life, life hacks, social cheat codes, small talk tips, how to end a conversation, phone call tips, how to remember if you locked the door, forgot someone's name, social skills, animated story, wojak, wojak story, kevin
+
+**Description:**
+
+```
+Fifteen small life cheat codes you can use tomorrow, tested by Kevin on one long Monday. There's one for the phone call you keep putting off, one for getting out of a conversation, and one for asking a name a year too late. One goes wrong. One works far too well.
+Also, there's a goat.
+
+This is a story, and everyone in it is made up. The codes are suggestions, not science.
+
+What's your word for tomorrow morning? Just the word.
+
+Chapters
+0:00 Intro
+0:57 The Meeting
+2:21 The Phone Call
+2:47 Lunch
+3:45 The Post Office
+4:36 The Argument
+5:18 The Sofa
+5:48 Number Six
+8:21 Tuesday
+
+Written and animated for this channel, with original music. Characters adapted from the Wojak meme. Narration uses a synthetic voice.
+
+#lifecheatcodes #lifehacks #wojak
+```
+
+## Tue 19 Jan, 16:00: 008-life-cheat-codes-3 (short)
+
+**Title:** How to lose an argument all at once #lifecheatcodes #wojak
+
+**Description:**
+
+```
+Kevin's sister is right, and he's only just noticed. One cheat code for the next argument you're losing, and what it does to the rest of the family.
+
+This is a story, and everyone in it is made up. The other fourteen codes are in the full video.
+
+Written and animated for this channel, with original music. Characters adapted from the Wojak meme. Narration uses a synthetic voice.
+
+#lifecheatcodes #lifehacks #wojak
+```
+
+**Related video:** link the full video of this episode.
+
