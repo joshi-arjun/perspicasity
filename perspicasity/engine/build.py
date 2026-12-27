@@ -204,25 +204,27 @@ def qa(e, tl, total, mixd, W, H, name):
 
 
 # ---------- main ----------
-def build(ep, short=False, preview=False, frames=None, theme=None):
+def build(ep, short=False, preview=False, frames=None, theme=None, voice=None):
+    """voice: try another narrator; its files go to out-<voice>/ so the originals stay put."""
     e = load(ep)
+    if voice: e["voice"] = voice
     if theme: e["theme"] = theme
-    d = e["dir"]; out = d / "out"; out.mkdir(exist_ok=True); name = "short" if short else "video"
+    d = e["dir"]; out = d / (f"out-{voice}" if voice else "out"); out.mkdir(exist_ok=True); name = "short" if short else "video"
     W, H = (1080, 1920) if short else (1920, 1080); t0 = time.time(); subs = []
     if short and e["short"].get("lines"):
-        e = {**e, "format": "clip"}; tl, total, voice, subs = plan_clip(e); mk = lambda: deep_music(e, tl, total)
+        e = {**e, "format": "clip"}; tl, total, vox, subs = plan_clip(e); mk = lambda: deep_music(e, tl, total)
     elif e["format"] == "deep" and not short:
-        tl, total, voice, subs = plan_deep(e); mk = lambda: deep_music(e, tl, total)
+        tl, total, vox, subs = plan_deep(e); mk = lambda: deep_music(e, tl, total)
     else:
         if short: e = {**e, "format": "cards"}
-        tl, total, segs, bpm = plan_cards(e, short); voice = None; mk = lambda: A.music(segs, bpm)
+        tl, total, segs, bpm = plan_cards(e, short); vox = None; mk = lambda: A.music(segs, bpm)
     number(tl, total)
     chs = chapters(tl, e)
     if frames: sheet(e, tl, total, chs, W, H, out / f"{name}_frames{'_' + theme if theme else ''}.png", frames, 2, 960); return
     for x in tl:          # warm the sprite cache once, before forking
         for n in sprite_names(x["s"]): D.sprite(n, x["s"].get("theme") or e["theme"])
     fx = [(x["t0"] + t, n) for x in tl for t, n in events(x["s"], at_fn(x["starts"], x["dur"]))]
-    mixd = A.mix(voice, mk(), fx, total); D.WAVE = spectrum(voice if voice is not None else mixd, total); sf.write(out / f"{name}.wav", mixd, A.SR)
+    mixd = A.mix(vox, mk(), fx, total); D.WAVE = spectrum(vox if vox is not None else mixd, total); sf.write(out / f"{name}.wav", mixd, A.SR)
     sheet(e, tl, total, chs, W, H, out / f"{name}_sheet.png", cols=5 if not short else 6)
     rep = qa(e, tl, total, mixd, W, H, name); (out / f"{name}_report.json").write_text(json.dumps(rep, indent=1)); print(json.dumps(rep))
     if not short: thumbnail(e, out / "thumbnail.png"); write_text(e, tl, total, subs, out)
@@ -238,5 +240,5 @@ def build(ep, short=False, preview=False, frames=None, theme=None):
 
 
 if __name__ == "__main__":
-    p = argparse.ArgumentParser(); p.add_argument("episode"); p.add_argument("--short", action="store_true"); p.add_argument("--preview", action="store_true"); p.add_argument("--frames"); p.add_argument("--theme")
-    a = p.parse_args(); build(a.episode, a.short, a.preview, [float(x) for x in a.frames.split(",")] if a.frames else None, a.theme)
+    p = argparse.ArgumentParser(); p.add_argument("episode"); p.add_argument("--short", action="store_true"); p.add_argument("--preview", action="store_true"); p.add_argument("--frames"); p.add_argument("--theme"); p.add_argument("--voice")
+    a = p.parse_args(); build(a.episode, a.short, a.preview, [float(x) for x in a.frames.split(",")] if a.frames else None, a.theme, a.voice)

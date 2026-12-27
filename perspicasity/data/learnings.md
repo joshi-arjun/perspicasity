@@ -14,3 +14,5 @@ Newest first. Date, evidence, conclusion, confidence.
 - **2026-12-27, faces:** a child drawn with Kevin's face broke the key scene. Hence the drawn cast.
 - **2026-12-27, listening check:** transcribing the finished files found one real slur ("chat he's" heard as "chattys") in about 440 lines. Avoid ending one word and starting the next on the same sound in a first line.
 - **2026-12-27, voice:** scripts are British, the narrator is American. Samples in two British voices sent to the owner; waiting for their pick.
+- **2026-12-27, part 2 is not a fair test yet:** 6 views in 20 hours while video 1 made about 450 in 17. Its custom thumbnail was never applied (an automatic frame shows). Judge it only after the thumbnail is fixed. *Confidence: high on the thumbnail, none on the video.*
+- **2026-12-27, channel page:** description and keywords were empty; about 2,050 views had brought 9 subscribers. Kit in `channel/`. Compare views per subscriber before and after (now about 228).

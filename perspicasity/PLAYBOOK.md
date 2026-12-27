@@ -46,6 +46,10 @@ See the top of `engine/scenes.py`. One dark material, one accent, the accent at 
 - Do not make videos about real private people, or impersonate anyone.
 - Money, account settings, deleting published videos and changing the channel's name are the owner's decisions.
 
+## After every upload
+- Look at the live thumbnail (`https://i.ytimg.com/vi/<id>/hqdefault.jpg`). If it is an automatic frame, tell the owner at once.
+- Point video 1's pinned comment and end screen at the best current video.
+
 ## Rules added 2026-12-27
 - **Every Short is a spoken mini-scene** (`short.lines`): 28 to 40 seconds, somebody talking, a turn at the end. Silent card Shorts fail lint.
 - **Stories** (`"kind": "story"`) are the third format: one person, one odd fact, one turn. No statistics, so no sources; no diagnosis words anywhere, metadata included.
