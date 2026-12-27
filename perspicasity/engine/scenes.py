@@ -12,7 +12,7 @@ A panel is never empty: until its first line lands it shows the live waveform.
 """
 import math, re
 import skia
-from . import draw as D
+from . import cast, draw as D
 from .draw import THEMES, clamp, draw_text, fit, font, mix, out_back, out_cubic, paint, portrait, prog, rgb, ring, silver_paint, surface, track, wave
 
 L = (60, 60, 740, 880)      # portrait on the left
@@ -145,7 +145,7 @@ def stat(c, s, t, at, theme, W, H, T):
 
 def bars(c, s, t, at, theme, W, H, T):
     th = THEMES[theme]; surface(c, "raised", 60, 60, W - 120, 880, 48, theme); x, w = 140, W - 280; draw_text(c, s["title"], x, 100, w, 110, th["head"], 76, "silver", reveal=prog(t, 0, .4)); note, src = s.get("note"), s.get("source")
-    it = s["items"]; mx = 100 if all(re.fullmatch(r"[\d.]+%", str(i.get("text", ""))) for i in it) else max(i["value"] for i in it) * 1.04; n = len(it); top = 236; room = (694 if note else 850) - top; sl = room / n; bh = min(112, sl - 100); tw = w - 330; pad = 9
+    it = s["items"]; mx = s["max"] if "max" in s else 100 if all(re.fullmatch(r"[\d.]+%", str(i.get("text", ""))) for i in it) else max(i["value"] for i in it) * 1.04; n = len(it); top = 236; room = (694 if note else 850) - top; sl = room / n; bh = min(112, sl - 100); tw = w - 330; pad = 9
     for k, i in enumerate(it):
         a0 = at(i.get("at", 0)); p = prog(t, a0, .9); y = top + k * sl + (sl - bh - 82) / 2; on = clamp(p * 3); hl = i.get("hl")
         draw_text(c, i["label"], x, y, tw, 74, th["body"], 52, th["ink"] if hl else th["soft"], alpha=.45 + .55 * on); y += 82; surface(c, "inset", x, y, tw, bh, int(bh / 2), theme, depth=.8)
@@ -310,6 +310,11 @@ def mug(c, x, y, theme, a=1.0, k=1.0, flip=False):
     th = THEMES[theme]; c.save(); c.translate(x, y); c.scale(-k if flip else k, k); c.drawRoundRect(skia.Rect.MakeXYWH(74, -94, 48, 58), 24, 24, D.stroke(th["mute"], 13, a)); surface(c, "silver", 0, -118, 92, 118, 20, theme, a, .5); c.restore()
 
 
+# "Kevin", in his own handwriting
+NAME = [[(-110, -118), (-114, -88), (-118, -56)], [(-74, -116), (-92, -96), (-114, -86), (-114, -86), (-92, -76), (-68, -56)], [(-60, -74), (-44, -78), (-42, -92), (-56, -90), (-62, -72), (-50, -57), (-32, -62), (-22, -76)],
+        [(-20, -92), (-14, -72), (-8, -57), (-8, -57), (0, -74), (8, -92)], [(27, -90), (25, -72), (32, -57)], [(30, -112), (31, -110)], [(51, -90), (50, -58), (50, -58), (58, -78), (72, -88), (78, -74), (82, -58), (100, -62), (122, -78)]]
+
+
 def prop(c, name, cx, y, k, t, a, theme):
     """Small still lifes in the same black glass and silver, standing on y. a(i) -> 0..1 entrance of piece i."""
     th = THEMES[theme]; c.save(); c.translate(cx, y); c.scale(k, k)
@@ -342,17 +347,45 @@ def prop(c, name, cx, y, k, t, a, theme):
         c.drawCircle(0, -166, 118, D.stroke(th["ink"], 10))
         for x in (-44, 44): c.drawCircle(x, -196, 12, paint(th["ink"]))
         pa = skia.Path(); pa.addArc(skia.Rect.MakeXYWH(-64, -204, 128, 108), 20, 140); c.drawPath(pa, D.stroke(th["ink"], 10))
+    elif name == "dish":   # Dan's dish, on the chair, where it lives now
+        wood = lambda x, y, w, h: c.drawRoundRect(skia.Rect.MakeXYWH(x, y, w, h), 9, 9, silver_paint(theme, y - 500, y + h + 60))   # noqa: E731
+        c.saveLayerAlpha(skia.Rect.MakeXYWH(-220, -400, 440, 410), 105)
+        for x in (-132, 110): wood(x, -372, 22, 262); wood(x, -104, 22, 104)
+        for yy in (-364, -312): wood(-132, yy, 264, 26)
+        wood(-176, -128, 352, 30); c.restore()
+        for x in (-160, 116): surface(c, "silver", x, -196, 44, 20, 10, theme, 1, .4)
+        surface(c, "silver", -130, -210, 260, 80, 20, theme, 1, .6); c.drawLine(-104, -168, 104, -168, D.stroke(th["deep"], 4, .35))
+    elif name == "contract":   # piece 0: the name at the bottom, blacked out until somebody looks
+        p = a(0); c.scale(.9, .9); surface(c, "silver", -168, -420, 336, 420, 12, theme, 1, .7); draw_text(c, "contract", -136, -406, 272, 60, th["head"], 40, th["deep"])
+        for i, w in enumerate((262, 236, 254, 180)): c.drawLine(-134, -322 + i * 38, -134 + w, -322 + i * 38, D.stroke(th["deep"], 9, .26))
+        c.drawLine(-134, -44, 134, -44, D.stroke(th["deep"], 4, .6))
+        if p < 1: c.drawRoundRect(skia.Rect.MakeXYWH(-126 + 250 * p, -106, 250 * (1 - p), 50), 6, 6, paint(th["deep"]))
+        if p > 0:
+            c.save(); c.clipRect(skia.Rect.MakeXYWH(-140, -150, 14 + 250 * p, 140)); q = D.stroke(th["deep"], 7)
+            for l in NAME: c.drawPath(cast.curve(l), q)
+            c.restore()
+    elif name == "toaster":   # the only fire in the video
+        surface(c, "raised", 168, -150, 34, 62, 10, theme, 1, .4)
+        for i, (x, k2) in enumerate(((-70, .82), (4, 1.12), (74, .74))):
+            h = 150 * k2 * (1 + .07 * math.sin(t * 7 + i * 2)); s_ = 7 * math.sin(t * 4 + i); f = skia.Path(); f.moveTo(x - 42 * k2, -214); f.cubicTo(x - 62 * k2, -214 - h * .5, x - 6 + s_, -214 - h * .55, x + s_, -214 - h); f.cubicTo(x + 16 + s_, -214 - h * .6, x + 66 * k2, -214 - h * .45, x + 42 * k2, -214); f.close(); q = paint(th["accent"]); q.setShader(skia.GradientShader.MakeLinear([(0, -214 - h), (0, -200)], [rgb(th["accent"]), rgb(mix(th["accent"], "#000000", .38))])); c.drawPath(f, q)
+        surface(c, "silver", -172, -226, 344, 206, 54, theme); c.drawRoundRect(skia.Rect.MakeXYWH(-122, -222, 244, 14), 7, 7, paint(th["deep"], .85)); c.drawLine(-120, -64, 120, -64, D.stroke(th["deep"], 4, .25))
+        for x in (-130, 82): surface(c, "raised", x, -22, 48, 22, 8, theme, 1, .4)
     c.restore()
 
 
 def props(c, s, t, at, theme, W, H, T):
-    """Objects instead of a face. One item fills the frame; two are compared. steps swap the line underneath."""
+    """Objects instead of a face. One item fills the frame; two are compared. steps swap the line underneath.
+    An item with "wojak" instead of "prop" is a person (or a dog), and its label becomes a name tag."""
     th = THEMES[theme]; surface(c, "raised", 60, 60, W - 120, 880, 48, theme); it = s["items"]; n = len(it); cite = s.get("cite"); draw_text(c, s["title"], 140, 86, W - 280, 110, th["head"], 78, "silver", th["accent"], "center", reveal=prog(t, 0, .4))
     top, bot = 216, 700 if cite else 760; w = (W - 280 - 40 * (n - 1)) / n
     for k, i in enumerate(it):
         x = 140 + k * (w + 40); a0 = at(i.get("at", 0)); p = prog(t, a0, .4) if a0 > 0 else 1; lab = i.get("t"); surface(c, "inset", x, top, w, bot - top, 48, theme)
         ats = i.get("pieces"); a = lambda j: prog(t, at(ats[j]), .3) if ats else p   # noqa: B023
         layer = p < 1
+        if "wojak" in i:
+            m, e = pick(i["wojak"], at, t); c.save(); c.clipRRect(skia.RRect.MakeRectXY(skia.Rect.MakeXYWH(x + 2, top + 2, w - 4, bot - top - 4), 46, 46), skia.ClipOp.kIntersect, True); D.figure(c, m, theme, x + 60, top, w - 120, bot - top, t, max(e, a0), flip=bool(i.get("flip")), fill=.95); c.restore()
+            if lab and p > 0: tag(c, lab, x + 28, top + 26, theme)
+            continue
         if layer: c.saveLayerAlpha(skia.Rect.MakeXYWH(x, top, w, bot - top), int(255 * (.25 + .75 * p)))
         prop(c, i["prop"], x + w / 2, bot - (118 if lab else 44), ((.84 if i["prop"] in ("neat", "messy") else 1.0) if lab else 1.24), t, a, theme)
         if layer: c.restore()

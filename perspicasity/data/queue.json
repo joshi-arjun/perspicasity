@@ -78,5 +78,21 @@
     "title": 0,
     "status": "manual",
     "youtube_id": null
+  },
+  {
+    "episode": "007-how-to-ruin-your-life",
+    "kind": "video",
+    "publish_at": "2027-01-14T16:00:00Z",
+    "title": 0,
+    "status": "manual",
+    "youtube_id": null
+  },
+  {
+    "episode": "007-how-to-ruin-your-life",
+    "kind": "short",
+    "publish_at": "2027-01-15T16:00:00Z",
+    "title": 0,
+    "status": "manual",
+    "youtube_id": null
   }
 ]

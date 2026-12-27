@@ -11,8 +11,9 @@
   "Messaging an old friend (28% in Study 3; 31% and 53% in Study 7): Aknin & Sandstrom (2024). People are surprisingly hesitant to reach out to old friends. Communications Psychology. https://pmc.ncbi.nlm.nih.gov/articles/PMC11332216/"
  ],
  "thumb": {
-  "title": "going *perfectly*",
-  "wojak": "minimalist_frugal_happy"
+  "title": "he'll ruin you *politely*",
+  "wojak": "cast:clive",
+  "fill": 1.0
  },
  "short": {
   "title": "he'll be *busy*",
@@ -20,12 +21,11 @@
   "lines": [
    {
     "s": "There's a dog outside the bank, and it has *Owen's hair*.",
-    "w": "walking_outdoors_sun",
-    "who": "Kevin"
+    "w": "cast:dog:happy"
    },
    {
     "s": "Owen had the next desk at Kevin's old job. They kept a *secret biscuit tin*.",
-    "w": "cast:lampman:happy",
+    "w": "cast:owen:happy",
     "who": "Owen"
    },
    {
@@ -44,7 +44,7 @@
    },
    {
     "s": "The dog stays on his phone for *five months*.",
-    "w": "neutral_npc"
+    "w": "cast:dog"
    },
    {
     "s": "One night in January, at eleven o'clock, *he sends it*.",
@@ -54,18 +54,18 @@
    },
    {
     "s": "Owen answers in *eight seconds*.",
-    "w": "cast:lampman:shocked",
+    "w": "cast:owen:shocked",
     "who": "Owen"
    },
    {
     "s": "It's a photo of a *biscuit tin*.",
-    "w": "cast:lampman:awkward",
+    "w": "cast:tin",
     "who": "Owen",
     "pause": 0.4
    },
    {
     "s": "He says, I've had this since March. *I thought you'd be busy*.",
-    "w": "cast:lampman:smile",
+    "w": "cast:owen:smile",
     "who": "Owen"
    }
   ]
@@ -106,41 +106,43 @@
  "hypothesis": "Evidence inside a story holds viewers better than evidence in a checklist (003, 006) and at least as well as story alone (004, 005). Wrong if average percentage viewed at 14 days is under 40%, or no better than 006, with at least 300 views on each. The 40% is our guess. Click-through rate against 003 and 006 tests the topic separately. Second signal: comments that name a day.",
  "scenes": [
   {
-   "type": "say",
+   "type": "props",
    "say": [
     "Ten past two in the morning, and Kevin's toaster is on fire.",
     "Nobody's hurt. But now there are six neighbours in his kitchen, and one of them has brought a lasagne."
    ],
-   "wojak": [
-    [
-     "red_flag_shocked",
-     0
-    ],
-    [
-     "awkward_blushing",
-     1.3
-    ]
-   ],
-   "lines": [
+   "title": "2:10 AM",
+   "items": [
     {
-     "t": "2:10 AM",
-     "at": 0,
-     "style": "body"
+     "prop": "toaster"
     },
     {
+     "wojak": [
+      [
+       "mind_blown_realization",
+       0
+      ],
+      [
+       "awkward_blushing",
+       1.3
+      ]
+     ],
+     "t": "Kevin",
+     "flip": true
+    }
+   ],
+   "steps": [
+    {
      "t": "the toaster's *on fire*",
-     "at": 0.4,
-     "style": "big"
+     "at": 0.4
     },
     {
      "t": "6 neighbours",
-     "at": 1.45,
-     "style": "body"
+     "at": 1.35
     },
     {
-     "t": "1 *lasagne*",
-     "at": 1.8,
-     "style": "big"
+     "t": "6 neighbours, *1 lasagne*",
+     "at": 1.75
     }
    ],
    "mood": "funny"
@@ -167,7 +169,7 @@
     "name": "Kevin"
    },
    "right": {
-    "wojak": "chad_confident_beard",
+    "wojak": "cast:clive",
     "name": "Clive",
     "at": 1
    },
@@ -192,17 +194,38 @@
    "mood": "funny"
   },
   {
-   "type": "list",
+   "type": "props",
    "say": [
     "He only needs four instructions. They all sound like good manners.",
     "And somebody ordered this. There's a contract, with a name at the bottom.",
     "Whose? Clive won't say. He never discusses clients."
    ],
    "title": "the *quiet* way",
-   "wojak": "chad_confident_beard",
    "items": [
     {
-     "t": "four polite instructions",
+     "wojak": [
+      [
+       "cast:clive",
+       0
+      ],
+      [
+       "cast:clive:pleased",
+       2
+      ]
+     ],
+     "t": "Clive"
+    },
+    {
+     "prop": "contract",
+     "at": 1.15,
+     "pieces": [
+      99
+     ]
+    }
+   ],
+   "steps": [
+    {
+     "t": "*four* polite instructions",
      "at": 0.1
     },
     {
@@ -210,7 +233,7 @@
      "at": 1.2
     },
     {
-     "t": "a name he won't tell you",
+     "t": "a name *he won't tell you*",
      "at": 2.3
     }
    ],
@@ -223,7 +246,7 @@
    ],
    "n": 1,
    "title": "Win the Evening Back",
-   "wojak": "chad_confident_beard",
+   "wojak": "cast:clive",
    "mood": "lofi"
   },
   {
@@ -248,7 +271,16 @@
     "name": "Kevin"
    },
    "right": {
-    "wojak": "chad_confident_beard",
+    "wojak": [
+     [
+      "cast:clive",
+      0
+     ],
+     [
+      "cast:clive:pleased",
+      2.5
+     ]
+    ],
     "name": "Clive"
    },
    "lines": [
@@ -428,7 +460,7 @@
    ],
    "n": 2,
    "title": "Never Name a Day",
-   "wojak": "chad_confident_beard",
+   "wojak": "cast:clive:pleased",
    "mood": "lofi"
   },
   {
@@ -475,28 +507,41 @@
    ]
   },
   {
-   "type": "list",
+   "type": "vs",
    "say": [
     "Clive adores the word soon. If somebody says no, you know where you are.",
     "If they say maybe, you ask again.",
     "But soon sounds exactly like yes. Everyone goes home happy, and nobody's going anywhere."
    ],
-   "title": "Clive's *favourite* word",
-   "wojak": "chad_confident_beard",
-   "items": [
-    {
-     "t": "no: you know where you are",
-     "at": 0.55
-    },
-    {
-     "t": "maybe: you ask again",
-     "at": 1.3
-    },
-    {
-     "t": "soon: sounds like yes",
-     "at": 2.1
-    }
-   ],
+   "left": {
+    "wojak": "cast:dan",
+    "title": "no",
+    "items": [
+     {
+      "t": "you know where you are",
+      "at": 0.55
+     },
+     {
+      "t": "maybe? ask again",
+      "at": 1.3
+     }
+    ]
+   },
+   "right": {
+    "wojak": "cast:clive:pleased",
+    "title": "*soon*",
+    "at": 2,
+    "items": [
+     {
+      "t": "sounds like yes",
+      "at": 2.2
+     },
+     {
+      "t": "nobody's going anywhere",
+      "at": 2.7
+     }
+    ]
+   },
    "mood": "tense"
   },
   {
@@ -509,16 +554,20 @@
    "name": "Priya",
    "wojak": [
     [
-     "happy_smiling",
+     "cast:priya:happy",
      0
+    ],
+    [
+     "happy_smiling",
+     1
     ],
     [
      "winner_crown_smirk",
      1.4
     ],
     [
-     "mirror_doubt",
-     2.4
+     "cast:priya:quiet",
+     2.45
     ]
    ],
    "msgs": [
@@ -535,12 +584,14 @@
     {
      "who": "sys",
      "t": "14 April",
-     "at": 2
+     "at": 2,
+     "dim": true
     },
     {
      "who": "sys",
      "t": "9 June",
-     "at": 2.5
+     "at": 2.5,
+     "dim": true
     },
     {
      "who": "them",
@@ -551,37 +602,43 @@
    "mood": "funny"
   },
   {
-   "type": "say",
+   "type": "props",
    "say": [
     "Meanwhile, the dish has moved in. It lives on the chair.",
     "In July, Kevin walks into the chair. He says sorry to both of them."
    ],
-   "side": "right",
-   "wojak": [
-    [
-     "neutral_npc",
-     0
-    ],
-    [
-     "awkward_blushing",
-     1
-    ]
-   ],
-   "lines": [
+   "title": "the dish lives on *the chair*",
+   "items": [
     {
-     "t": "the dish lives on *the chair*",
-     "at": 0.4,
-     "style": "big"
+     "prop": "dish"
+    },
+    {
+     "wojak": [
+      [
+       "neutral_npc",
+       0
+      ],
+      [
+       "awkward_blushing",
+       1
+      ]
+     ],
+     "t": "Kevin",
+     "flip": true
+    }
+   ],
+   "steps": [
+    {
+     "t": "since January",
+     "at": 0.4
     },
     {
      "t": "\"sorry\"",
-     "at": 1.5,
-     "style": "body"
+     "at": 1.5
     },
     {
-     "t": "\"and *sorry*\"",
-     "at": 1.8,
-     "style": "big"
+     "t": "\"sorry... and *sorry*\"",
+     "at": 1.8
     }
    ],
    "mood": "funny"
@@ -593,51 +650,65 @@
    ],
    "n": 3,
    "title": "Assume They're Busy",
-   "wojak": "chad_confident_beard",
+   "wojak": "cast:clive",
    "mood": "lofi"
   },
   {
-   "type": "say",
+   "type": "props",
    "say": [
     "There's a dog tied up outside the bank, and it has Owen's hair.",
     "Owen had the next desk at Kevin's old job. Four years. They kept a secret biscuit tin, and they had rules about it.",
     "Then the job ended, and they haven't spoken since. Nobody fell out. It just stopped."
    ],
-   "wojak": [
-    [
-     "walking_outdoors_sun",
-     0
-    ],
-    [
-     "cast:lampman:happy",
-     1
-    ],
-    [
-     "lonely_window",
-     2
-    ]
-   ],
-   "lines": [
+   "title": "a dog with *Owen's hair*",
+   "items": [
     {
-     "t": "a dog with *Owen's hair*",
-     "at": 0.5,
-     "style": "big"
+     "wojak": [
+      [
+       "cast:dog:happy",
+       0
+      ],
+      [
+       "cast:dog",
+       2.7
+      ]
+     ],
+     "t": "a dog"
     },
     {
-     "t": "4 years, 1 biscuit tin",
-     "at": 1.5,
-     "style": "body"
+     "wojak": [
+      [
+       "cast:owen:happy",
+       0.55
+      ],
+      [
+       "cast:owen:quiet",
+       2.7
+      ]
+     ],
+     "t": "Owen",
+     "at": 0.55,
+     "flip": true
+    }
+   ],
+   "steps": [
+    {
+     "t": "outside the bank",
+     "at": 0.25
+    },
+    {
+     "t": "4 years, *1 biscuit tin*",
+     "at": 1.5
     },
     {
      "t": "it just *stopped*",
-     "at": 2.7,
-     "style": "big"
+     "at": 2.7
     }
    ],
    "mood": "hopeful"
   },
   {
-   "type": "chat",
+   "type": "stop",
    "say": [
     "So Kevin takes a photo of the dog. He types, saw this and thought of you.",
     "And his thumb stops. He thinks, he'll be busy. If he wanted to talk, he'd have said.",
@@ -646,43 +717,52 @@
      "pause": 0.5
     }
    ],
-   "name": "Owen (old job)",
-   "wojak": [
-    [
-     "camera_memory",
-     0
+   "title": "one photo, *not sent*",
+   "title_at": 0,
+   "left": {
+    "wojak": [
+     [
+      "camera_memory",
+      0
+     ],
+     [
+      "mirror_doubt",
+      1
+     ]
     ],
-    [
-     "mirror_doubt",
-     1
+    "name": "Kevin"
+   },
+   "right": {
+    "wojak": [
+     [
+      "cast:clive",
+      0
+     ],
+     [
+      "cast:clive:pleased",
+      2
+     ]
     ],
-    [
-     "chad_confident_beard",
-     2
-    ]
-   ],
-   "msgs": [
+    "name": "Clive"
+   },
+   "lines": [
     {
-     "who": "sys",
-     "t": "photo: 1 dog",
-     "at": 0.3
+     "who": "left",
+     "t": "saw this and thought of you",
+     "at": 0.55
     },
     {
-     "who": "sys",
-     "t": "\"saw this and thought of you\"",
-     "at": 0.65
-    },
-    {
-     "who": "sys",
+     "who": "left",
      "t": "he'll be busy",
      "at": 1.4
     },
     {
-     "who": "sys",
-     "t": "not sent",
-     "at": 2.5
+     "who": "right",
+     "t": "very *considerate*",
+     "at": 2.4
     }
    ],
+   "steps": [],
    "mood": "sad"
   },
   {
@@ -710,7 +790,7 @@
      1
     ],
     [
-     "chad_confident_beard",
+     "cast:clive",
      2.4
     ]
    ]
@@ -722,7 +802,7 @@
    ],
    "n": 4,
    "title": "Wait Until There's News",
-   "wojak": "chad_confident_beard",
+   "wojak": "cast:clive:pleased",
    "mood": "lofi"
   },
   {
@@ -803,7 +883,7 @@
      0
     ],
     [
-     "chad_confident_beard",
+     "cast:clive",
      1
     ]
    ],
@@ -832,7 +912,6 @@
      "pause": 0.7
     }
    ],
-   "side": "right",
    "wojak": [
     [
      "cast:mum:smile",
@@ -915,7 +994,7 @@
    "mood": "sad"
   },
   {
-   "type": "study",
+   "type": "bars",
    "say": [
     "So Clive writes his annual report. Fires, none. Complaints, none.",
     {
@@ -923,24 +1002,30 @@
      "pause": 0.8
     }
    ],
-   "tag": "annual report",
-   "title": "Kevin: *a very good year*",
-   "points": [
+   "title": "annual report: Kevin",
+   "max": 1,
+   "items": [
     {
-     "t": "fires: *none*",
+     "label": "fires",
+     "value": 0,
+     "text": "none",
      "at": 0.4
     },
     {
-     "t": "complaints: *none*",
+     "label": "complaints",
+     "value": 0,
+     "text": "none",
      "at": 0.75
     },
     {
-     "t": "people in the kitchen: *none*",
-     "at": 1.5
+     "label": "people in the kitchen since January",
+     "value": 0,
+     "text": "none",
+     "at": 1.5,
+     "hl": true
     }
    ],
-   "cite": "Filed by Clive. One lasagne dish outstanding.",
-   "wojak": "chad_confident_beard",
+   "source": "Filed by Clive. One lasagne dish outstanding.",
    "mood": "dark"
   },
   {
@@ -950,7 +1035,7 @@
    ],
    "n": 5,
    "title": "The Onion",
-   "wojak": "listening_attentive",
+   "wojak": "cast:onion",
    "mood": "lofi"
   },
   {
@@ -970,15 +1055,19 @@
    "name": "Dan (across the hall)",
    "wojak": [
     [
-     "phone_2am_stare",
+     "cast:onion",
      0
+    ],
+    [
+     "phone_2am_stare",
+     0.55
     ],
     [
      "happy_smiling",
      1
     ],
     [
-     "chad_confident_beard",
+     "cast:clive:pleased",
      1.35
     ],
     [
@@ -1009,7 +1098,8 @@
     {
      "who": "sys",
      "t": "deleted",
-     "at": 2.8
+     "at": 2.8,
+     "dim": true
     },
     {
      "who": "me",
@@ -1029,7 +1119,16 @@
     "He can do a lot with soon. He can't do anything with Thursday. You leave it alone, and it just turns up."
    ],
    "label": "how much Clive is panicking",
-   "wojak": "chad_confident_beard",
+   "wojak": [
+    [
+     "cast:clive",
+     0
+    ],
+    [
+     "cast:clive:panic",
+     0.12
+    ]
+   ],
    "steps": [
     {
      "v": 0,
@@ -1079,7 +1178,7 @@
     "name": "Kevin"
    },
    "right": {
-    "wojak": "chad_confident_beard",
+    "wojak": "cast:clive:panic",
     "name": "Clive"
    },
    "lines": [
@@ -1118,7 +1217,7 @@
    "mood": "funny"
   },
   {
-   "type": "say",
+   "type": "props",
    "say": [
     "So Clive does something he's never done. He gets out the contract, to see who ordered this. An old boss, maybe. An ex.",
     {
@@ -1126,31 +1225,38 @@
      "pause": 1.0
     }
    ],
-   "wojak": [
-    [
-     "chad_confident_beard",
-     0
-    ],
-    [
-     "mind_blown_realization",
-     1
-    ]
-   ],
-   "lines": [
+   "title": "who *ordered* this?",
+   "title_at": 0,
+   "items": [
     {
-     "t": "who *ordered* this?",
-     "at": 0.4,
-     "style": "big"
+     "prop": "contract",
+     "pieces": [
+      1.25
+     ]
     },
     {
+     "wojak": [
+      [
+       "cast:clive",
+       0
+      ],
+      [
+       "cast:clive:panic",
+       1
+      ]
+     ],
+     "t": "Clive",
+     "flip": true
+    }
+   ],
+   "steps": [
+    {
      "t": "a boss? an ex?",
-     "at": 0.75,
-     "style": "body"
+     "at": 0.75
     },
     {
      "t": "*Kevin* did",
-     "at": 1.3,
-     "style": "big"
+     "at": 1.3
     }
    ],
    "mood": "tense",
@@ -1198,7 +1304,7 @@
    "title": "who *said* what",
    "wojak": [
     [
-     "chad_confident_beard",
+     "cast:clive",
      0
     ],
     [
@@ -1206,8 +1312,8 @@
      1
     ],
     [
-     "chad_confident_beard",
-     2.4
+     "cast:clive:panic",
+     2
     ]
    ],
    "items": [
@@ -1415,11 +1521,15 @@
      1
     ],
     [
-     "cast:lampman:happy",
+     "cast:owen:shocked",
      2
     ],
     [
-     "cast:lampman:awkward",
+     "cast:tin",
+     2.4
+    ],
+    [
+     "cast:owen:awkward",
      3
     ],
     [

@@ -150,7 +150,7 @@ def sheet(e, tl, total, chs, W, H, path, times=None, cols=5, tw=None):
 def thumbnail(e, path):
     """Two things only: a huge lit face and a few huge words. Judge it at 246x138, not at full size."""
     W, H = 1280, 720; t = e["thumb"]; theme = t.get("theme", e["theme"]); th = D.THEMES[theme]; s = skia.Surface(W, H); c = s.getCanvas(); c.drawImage(D.background(theme, W, H), 0, 0)
-    D.portrait(c, t["wojak"], theme, 24, 24, 620, 672, 9, 0, r=44, fill=1.24, pop=True)
+    D.portrait(c, t["wojak"], theme, 24, 24, 620, 672, 9, 0, r=44, fill=t.get("fill", 1.24), pop=True)
     D.draw_text(c, t["title"], 676, 28, 572, 664, "Poppins-Bold", 190, "#ffffff", th["accent"], lead=t.get("lead", 1.05)); s.makeImageSnapshot().save(str(path), skia.kPNG)
 
 

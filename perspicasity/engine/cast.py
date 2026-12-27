@@ -11,6 +11,7 @@ import skia
 VERSION = hashlib.md5(Path(__file__).read_bytes()).hexdigest()[:8]   # redraw cached sprites whenever a drawing changes
 W, H = 920, 820
 INK, SKIN, SHIRT, WHITE = "#0a0a0a", "#ffffff", "#3a3a3a", "#ffffff"
+TIE = "#ff8a3c"   # Clive's tie: a mid grey in every scene, the accent on a thumbnail (draw.POP)
 ALIAS = {"cast:dan": "doomer_hoodie"}   # Dan is one existing sprite, always the same one
 
 
@@ -53,7 +54,12 @@ def curls(pts, body, r=34):
     """A head of curls: a filled shape whose edge is a row of overlapping bumps."""
     out = curve(body, True)
     for n, (x, y) in enumerate(pts): q = skia.Path(); q.addCircle(x, y, r * (1 + .14 * math.sin(n * 2.4))); out = union(out, q)
-    m = skia.PathMeasure(out, True); keep = skia.Path()   # drop the slivers left inside
+    return tidy(out)
+
+
+def tidy(path):
+    """Drop the slivers a union leaves inside."""
+    m = skia.PathMeasure(path, True); keep = skia.Path()
     while True:
         if m.getLength() > 300: m.getSegment(0, m.getLength(), keep, True); keep.close()
         if not m.nextContour(): return keep
@@ -80,6 +86,7 @@ def mouth(p, kind, x, y, w):
     elif kind == "oh": pa = curve([(x - 20, y + 2), (x, y - 12), (x + 20, y), (x + 14, y + 22), (x - 14, y + 22)], True); p.fill(pa, "#1c1c1c"); p.line(pa, 6)
     elif kind == "smile": p.line([(x - w / 2, y - 8), (x - w * .1, y + 6), (x + w * .3, y + 3), (x + w / 2, y - 7)])
     elif kind == "press": p.line([(x - w / 2, y + 3), (x - w * .1, y), (x + w / 2, y + 2)]); p.line([(x - w * .16, y + 17), (x + w * .16, y + 17)], 4)
+    elif kind == "smirk": p.line([(x - w * .44, y + 2), (x - w * .12, y + 10), (x + w * .26, y + 2), (x + w * .56, y - 20)], 7); p.line([(x + w * .5, y - 30), (x + w * .64, y - 24), (x + w * .66, y - 12)], 5)
     elif kind == "aside": p.line([(x - w * .4, y - 4), (x, y + 2), (x + w * .4, y + 6)])
     else: p.line([(x - w / 2, y - 1), (x - w * .1, y + 5), (x + w * .3, y + 4), (x + w / 2, y - 2)])
 
@@ -237,6 +244,103 @@ def onions(p, mood):
     for q in ([(560, 396), (538, 418)], [(586, 396), (574, 416)], [(630, 394), (640, 414)]): p.line(q, 3.5, "#6a6a6a")
 
 
+# ---------- 007: Clive, Owen, and the dog with Owen's hair ----------
+SLIM = [(440, 110), (560, 72), (650, 110), (694, 190), (706, 262), (712, 326), (700, 388), (678, 438), (646, 496), (606, 532), (566, 526), (508, 488), (452, 436), (410, 390), (392, 326), (390, 200)]
+
+
+def clive(p, mood):
+    """Side parting, pencil moustache, suit, clipboard. Panicking is one hair out of place."""
+    hair, shine, suit = "#1d1d1d", "#9a9a9a", "#444444"
+    body(p, "open", suit, wide=46)
+    p.shape([(484, 664), (484, 664), (532, 664), (532, 664), (582, 850), (582, 850), (446, 850), (446, 850)], TIE); p.shape([(468, 612), (468, 612), (550, 610), (550, 610), (534, 672), (534, 672), (484, 674), (484, 674)], TIE)
+    p.shape([(352, 556), (352, 556), (486, 624), (486, 624), (430, 706), (430, 706), (334, 600), (334, 600)], WHITE); p.shape([(604, 548), (604, 548), (536, 622), (536, 622), (590, 694), (590, 694), (634, 596), (634, 596)], WHITE)
+    p.shape([(336, 584), (336, 584), (300, 630), (322, 690), (322, 690), (362, 690), (362, 690), (340, 724), (340, 724), (440, 850), (440, 850), (428, 760), (386, 670)], suit); p.shape([(632, 580), (632, 580), (668, 630), (656, 680), (656, 680), (622, 686), (622, 686), (640, 716), (640, 716), (560, 850), (560, 850), (574, 750), (606, 660)], suit)
+    p.shape(SLIM, SKIN); features(p, mood, lash=0, brow=8, my=436)
+    p.fill([(600, 386), (600, 386), (566, 390), (526, 412), (526, 412), (566, 406), (600, 402), (600, 402)], INK); p.fill([(612, 386), (612, 386), (642, 390), (674, 408), (674, 408), (642, 404), (612, 402), (612, 402)], INK)
+    p.shape([(702, 214), (702, 214), (690, 160), (640, 128), (560, 122), (480, 148), (480, 148), (446, 200), (430, 250), (424, 320), (424, 320), (398, 322), (398, 322), (392, 372), (376, 430), (376, 430), (340, 372), (318, 300), (314, 220), (336, 130), (396, 66), (440, 46), (440, 46), (520, 20), (610, 32), (680, 84), (712, 150)], hair)
+    p.line([(444, 46), (452, 96), (480, 146)], 7, WHITE)
+    for q in ([(470, 62), (560, 48), (640, 84), (688, 146)], [(478, 92), (560, 78), (626, 104), (664, 136)], [(420, 78), (366, 140), (346, 230), (356, 320)], [(434, 110), (396, 170), (380, 250)]): p.line(q, 5, shine)
+    if mood == "panic": p.line([(520, 24), (500, 6), (470, 8)], 6.5)
+    ear(p, -10)
+    p.c.save(); p.c.translate(752, 690); p.c.rotate(8)   # everything is going to plan
+    box = lambda x, y, w, h, r: (lambda q: (q.addRoundRect(skia.Rect.MakeXYWH(x, y, w, h), r, r), q)[1])(skia.Path())
+    p.shape(box(-122, -186, 244, 420, 16), "#6e6e6e", 7); p.shape(box(-100, -154, 200, 400, 4), WHITE, 5); p.shape(box(-52, -206, 104, 44, 12), "#c4c4c4", 6)
+    for y in (-96, -36, 24): p.line([(-76, y + 2), (-62, y + 16), (-36, y - 18)], 9); p.line([(-10, y), (78, y)], 8, "#7a7a7a")
+    for k in range(4): p.shape(box(-150 + (6 if k in (0, 3) else 0), -14 + k * 31, 62, 32, 15), SKIN, 6)
+    p.c.restore()
+
+
+def lock(a, b, w, bend=0):
+    """One tapering lock of hair from a to b."""
+    dx, dy = b[0] - a[0], b[1] - a[1]; n = math.hypot(dx, dy); nx, ny = -dy / n, dx / n; mx, my = (a[0] + b[0]) / 2 + nx * bend, (a[1] + b[1]) / 2 + ny * bend; q = skia.Path()
+    q.moveTo(a[0] + nx * w * .7, a[1] + ny * w * .7); q.quadTo(mx + nx * w, my + ny * w, *b); q.quadTo(mx - nx * w, my - ny * w, a[0] - nx * w * .7, a[1] - ny * w * .7); q.close(); return q
+
+
+MOP, MOPSHADE = "#b2b2b2", "#646464"
+
+
+def mop(p, back=False):
+    """The haircut. Owen has it and so does the dog, line for line: that is the joke, so there is only one of it."""
+    if back: p.shape(union(curve([(330, 200), (560, 60), (750, 200), (760, 380), (560, 420), (320, 420)], True), *(lock(a, b, w, k) for a, b, w, k in (((350, 330), (268, 560), 50, -16), ((390, 360), (344, 600), 46, -10), ((730, 300), (806, 500), 44, 16), ((700, 340), (752, 548), 40, 10)))), MOP); return
+    crown = curve([(300, 290), (286, 200), (330, 100), (420, 40), (540, 16), (660, 40), (744, 110), (776, 200), (764, 260), (700, 214), (600, 206), (480, 214), (420, 260), (380, 330)], True)
+    locks = [((430, 130), (452, 286), 32, 14), ((470, 120), (500, 250), 32, 12), ((520, 120), (556, 262), 32, 14), ((570, 120), (598, 304), 30, 14), ((620, 120), (640, 250), 30, 10), ((660, 130), (690, 262), 30, 8), ((700, 130), (722, 292), 30, -6),   # the fringe
+             ((400, 170), (418, 350), 36, 16), ((370, 200), (384, 444), 42, 22), ((340, 200), (330, 496), 46, 26), ((320, 190), (268, 440), 44, 28), ((310, 160), (232, 356), 40, 26), ((320, 120), (242, 236), 34, 20),   # the near side
+             ((740, 160), (760, 440), 36, -20), ((756, 160), (806, 392), 38, -24), ((750, 130), (828, 268), 34, -20),   # the far side
+             ((380, 70), (296, 104), 28, 14), ((470, 40), (398, 22), 26, 10), ((700, 80), (786, 122), 28, -14), ((600, 40), (668, 14), 24, -10)]   # and the top, which has never been told
+    p.shape(tidy(union(crown, *(lock(*q) for q in locks))), MOP)
+    for q in ([(536, 50), (462, 96), (436, 170), (446, 246)], [(546, 50), (500, 110), (494, 200)], [(560, 52), (546, 130), (554, 220)], [(574, 52), (592, 130), (598, 262)], [(590, 50), (636, 120), (640, 210)], [(606, 48), (680, 120), (694, 220)], [(500, 44), (400, 110), (372, 240), (378, 380)], [(470, 50), (356, 120), (316, 260), (322, 420)],
+              [(420, 66), (314, 150), (276, 290), (278, 390)], [(360, 100), (284, 180), (250, 300)], [(640, 56), (738, 150), (758, 300), (758, 390)], [(690, 76), (776, 180), (800, 330)], [(740, 120), (794, 190), (814, 240)]): p.line(q, 5, MOPSHADE)
+
+
+def owen(p, mood):
+    """Kevin's old colleague, under all that."""
+    mop(p, True); man(p, "smile" if mood == "neutral" else mood, ("collar", "#7c7c7c")); mop(p)
+
+
+def dog(p, mood):
+    """Tied up outside the bank."""
+    mop(p, True); fur, pale = MOP, "#e6e6e6"
+    post = skia.Path(); post.addRoundRect(skia.Rect.MakeXYWH(16, 470, 58, 420), 16, 16); p.shape(post, "#5a5a5a"); p.line([(420, 640), (240, 700), (46, 590)], 13, "#8a8a8a"); p.line([(18, 588), (72, 588)], 13, "#8a8a8a")   # the lead, and what it is tied to
+    p.shape(union(curve([(420, 480), (690, 470), (740, 640), (760, 850), (330, 850), (360, 640)], True), *(lock(a, b, w, k) for a, b, w, k in (((400, 620), (300, 720), 44, 10), ((380, 700), (268, 812), 46, 12), ((710, 600), (792, 700), 42, -10), ((730, 690), (820, 796), 44, -12)))), fur)
+    p.shape(union(curve([(440, 560), (560, 600), (680, 550), (690, 640), (560, 680), (440, 640)], True), *(lock(a, b, 40, 8) for a, b in (((480, 620), (470, 760), ), ((540, 640), (540, 800)), ((600, 640), (612, 770)), ((660, 610), (674, 730))))), pale)
+    p.shape([(430, 540), (430, 540), (560, 596), (700, 536), (700, 536), (708, 572), (708, 572), (560, 640), (424, 580), (424, 580)], "#2a2a2a"); p.dot(572, 646, 27, 27); p.dot(572, 646, 20, 20, WHITE)
+    p.shape([(420, 200), (560, 120), (700, 190), (724, 300), (720, 440), (640, 540), (540, 550), (450, 500), (410, 380)], pale)
+    for x, r in ((512, 20), (646, 17)): p.dot(x, 272, r, r * 1.15); p.dot(x + 5, 264, r * .3, r * .3, WHITE)
+    mop(p)
+    if mood == "happy": q = curve([(596, 470), (596, 470), (668, 462), (668, 462), (676, 540), (646, 580), (610, 560)], True); p.shape(q, "#8c8c8c"); p.line([(634, 480), (642, 540)], 4.5)
+    p.shape(union(curve([(560, 330), (640, 304), (730, 316), (774, 366), (764, 430), (700, 470), (610, 484), (540, 450), (524, 390)], True), lock((560, 440), (530, 520), 34, 8), lock((610, 450), (596, 532), 32, 8)), WHITE)
+    p.shape([(684, 318), (724, 300), (772, 312), (786, 344), (758, 374), (716, 372), (688, 350)], "#1c1c1c"); p.dot(716, 326, 13, 6, "#9a9a9a")
+    p.line([(738, 374), (734, 408), (690, 432), (626, 430), (600, 410)], 6.5)
+    for x, y in ((600, 372), (630, 390), (586, 398), (650, 360)): p.dot(x, y, 4, 4)
+
+
+# ---------- things that turn up ----------
+def step(p, y=640):
+    p.shape([(-30, y), (-30, y), (950, y), (950, y), (950, y + 60), (950, y + 60), (-30, y + 60), (-30, y + 60)], "#8a8a8a"); p.shape([(-30, y + 60), (-30, y + 60), (950, y + 60), (950, y + 60), (950, 860), (950, 860), (-30, 860), (-30, 860)], "#4a4a4a")
+
+
+def onion(p, mood):
+    """One onion, on the stairs."""
+    step(p)
+    for a, b in (((440, 176), (392, 60)), ((460, 176), (470, 30)), ((480, 176), (548, 74))): p.shape(lock(a, b, 22, 6), "#8a8a8a")
+    p.shape([(460, 160), (500, 214), (580, 268), (654, 360), (668, 470), (614, 576), (520, 632), (460, 642), (400, 632), (306, 576), (252, 470), (266, 360), (340, 268), (420, 214)], "#dcdcdc")
+    for q in ([(456, 190), (380, 300), (340, 440), (400, 616)], [(460, 190), (440, 320), (430, 460), (450, 630)], [(466, 190), (520, 310), (540, 450), (500, 624)], [(470, 200), (590, 320), (616, 450), (566, 590)], [(450, 200), (330, 310), (290, 450), (340, 580)]): p.line(q, 5, "#7c7c7c")
+    for x in (430, 460, 492): p.line([(x, 640), (x - 8 + (x - 430) / 4, 658)], 5)
+
+
+def tin(p, mood):
+    """The secret biscuit tin, lid off by an inch."""
+    step(p, 680)
+    box = lambda x, y, w, h, r: (lambda q: (q.addRoundRect(skia.Rect.MakeXYWH(x, y, w, h), r, r), q)[1])(skia.Path())
+    for x in (330, 480): p.dot(x, 346, 92, 92); p.dot(x, 346, 85, 85, "#d2d2d2"); [p.dot(x + a, 346 + b, 7, 7) for a, b in ((-40, -34), (4, -54), (44, -30), (-10, -16))]
+    p.shape(box(192, 380, 536, 322, 22), "#5a5a5a"); p.shape(box(300, 470, 320, 146, 12), WHITE, 5)
+    for x, y in ((372, 540), (460, 540), (548, 540)):
+        p.dot(x, y, 36, 36); p.dot(x, y, 31, 31, "#d2d2d2")
+        for a, b in ((-12, -8), (10, -12), (0, 6), (14, 12), (-12, 14)): p.dot(x + a, y + b, 4, 4)
+    p.shape(box(180, 376, 560, 46, 14), "#6e6e6e")
+    p.c.save(); p.c.translate(632, 262); p.c.rotate(24); p.shape(box(-210, -44, 420, 88, 22), "#8e8e8e"); p.line([(-196, 14), (196, 14)], 5); p.c.restore()
+
+
 # ---------- Rosie, seven ----------
 def rosie(p, mood):
     hair, shade = "#c9c9c9", "#6a6a6a"; p.c.translate(-46, 0)   # centred on her head
@@ -274,11 +378,13 @@ def rosie(p, mood):
 
 
 ADULT = tuple(MOODS)
+MOODS.update(smug=(.72, 34, .34, 3, -12, "smirk"), pleased=(.72, 34, .42, -3, -10, "smile"), panic=(.72, 34, .30, 1, -13, "flat"))   # Clive only. Look again: that is panic
 PEOPLE = {"rosie": (rosie, ("neutral", "happy", "sorry", "puzzled")), "priya": (priya, ADULT), "sister": (sister, ADULT), "mum": (mum, ADULT), "mum_young": (lambda p, m: mum(p, m, True), ADULT), "commuter": (commuter, ADULT),
-          "stranger": (stranger, ADULT), "pyjamas": (pyjamas, ADULT), "friend": (friend, ADULT), "lampman": (lampman, ADULT), "onions": (onions, ADULT)}
+          "stranger": (stranger, ADULT), "pyjamas": (pyjamas, ADULT), "friend": (friend, ADULT), "lampman": (lampman, ADULT), "onions": (onions, ADULT),
+          "clive": (clive, ("smug", "pleased", "panic")), "owen": (owen, ADULT), "dog": (dog, ("neutral", "happy")), "onion": (onion, ("neutral",)), "tin": (tin, ("neutral",))}
 NAMES = sorted([f"cast:{n}:{m}" for n, (_, ms) in PEOPLE.items() for m in ms] + [f"cast:{n}" for n in PEOPLE] + list(ALIAS))
 
 
 def draw(name):
-    _, who, *mood = name.split(":"); s = skia.Surface(W, H); s.getCanvas().clear(0); PEOPLE[who][0](Pen(s.getCanvas()), (mood or ["neutral"])[0])
+    _, who, *mood = name.split(":"); s = skia.Surface(W, H); s.getCanvas().clear(0); PEOPLE[who][0](Pen(s.getCanvas()), (mood or [PEOPLE[who][1][0]])[0])
     return s.makeImageSnapshot().toarray(colorType=skia.kRGBA_8888_ColorType)

@@ -214,9 +214,11 @@ EDGE = 30  # transparent margin added around every sprite so its rim light has r
 CROP = {"book_nerd_stack": (1.22, 1), "boss_angry_pointing": (1.22, 1), "broke_empty_wallet": (1.24, 1), "camera_memory": (1.22, 1), "chef_healthy_meal": (1.3, 1),
         "clown_self_sabotage": (1.28, 0), "coffee_corporate_zombie": (1.28, 1), "gambler_stressed_chart": (1.18, 0), "knight_helmet_chaos": (1.35, 0),
         "laptop_midnight_grind": (1.18, 1), "mind_blown_realization": (1.1, 0), "phone_2am_stare": (1.24, 1), "romantic_rose_nervous": (1.24, 1),
-        "stubborn_arms_crossed": (1.2, 0), "thinking_chin": (1.35, 1), "time_clock_panic": (1.2, 1), "gamer_headset_tired": (1.36, 0), "cast:rosie": (1.36, 0)}
+        "stubborn_arms_crossed": (1.2, 0), "thinking_chin": (1.35, 1), "time_clock_panic": (1.2, 1), "gamer_headset_tired": (1.36, 0), "cast:rosie": (1.36, 0),
+        "cast:clive": (1.22, 1), "cast:dog": (1.32, 0), "cast:tin": (1.24, 0)}
 # The one prop per sprite that may carry the accent (x0, y0, x1, y1 as fractions). Thumbnails only.
-POP = {"clown_self_sabotage": (.50, .36, .78, .58), "stonks_smug_suit": (.5, .72, .68, 1), "winner_crown_smirk": (.25, 0, .7, .27), "romantic_rose_nervous": (.8, .47, .96, .65)}
+POP = {"clown_self_sabotage": (.50, .36, .78, .58), "stonks_smug_suit": (.5, .72, .68, 1), "winner_crown_smirk": (.25, 0, .7, .27), "romantic_rose_nervous": (.8, .47, .96, .65),
+       "cast:clive": (.44, .72, .68, 1), "cast:clive:pleased": (.44, .72, .68, 1)}
 
 
 def _sprite_array(name, th, pop=False, flip=False):
