@@ -6,7 +6,17 @@ In YouTube Studio: Create > Upload, paste, set the thumbnail, then Visibility > 
 
 **Title:** You didn't rest. You scrolled lying down. #wojak #psychology
 
-**Description:** 27 small rules that quietly make life easier: how to get honest answers, stop spiralling at night, rest for real, and become someone people like having around.
+**Description:**
+
+```
+Kevin had a three hour rest and got up more tired. Now he looks at the ceiling. More of these in the full video.
+
+Kevin is made up. The ceiling is real.
+
+Written and animated for this channel, with original music. Characters adapted from the Wojak meme. Narration uses a synthetic voice.
+
+#lifelessons #psychology #wojak
+```
 
 **Related video:** link the full video of this episode.
 
@@ -62,7 +72,17 @@ Written, researched and animated for this channel, with original music. Characte
 
 **Title:** Kevin told everyone he's running a marathon. Kevin has not run. #newyearsresolution
 
-**Description:** Kevin makes the same four resolutions every year and quits by January 9. These are nine fixes based on real studies: the wrong verb, if-then plans, bribing yourself, stale popcorn, why announcing goals can backfire, and what to do after you slip. Where the evidence is weak or mixed, the video says so.
+**Description:**
+
+```
+Kevin told the group chat about the marathon. That was the easy part. Eight more fixes in the full video.
+
+Kevin is made up. The idea comes from Gollwitzer and colleagues (2009) on what happens when other people notice your plans; the full video lists its sources.
+
+Written and animated for this channel, with original music. Characters adapted from the Wojak meme. Narration uses a synthetic voice.
+
+#newyearsresolution #psychology #habits
+```
 
 **Related video:** link the full video of this episode.
 
@@ -113,7 +133,17 @@ Written, researched and animated for this channel, with original music. Characte
 
 **Title:** Everyone who reads this list gets 7 out of 7 #psychology #iq
 
-**Description:** Do a messy desk, late nights and overthinking mean a high IQ? I checked seven "high IQ habits" against published research, and one holds up.
+**Description:**
+
+```
+Kevin's mum got seven out of seven too. The full video checks all seven habits against published research, with sources.
+
+Kevin, his mum and the kebab man are made up.
+
+Written and animated for this channel, with original music. Characters adapted from the Wojak meme. Narration uses a synthetic voice.
+
+#psychology #iq #habits
+```
 
 **Related video:** link the full video of this episode.
 
@@ -155,7 +185,17 @@ Written and animated for this channel, with original music. Characters adapted f
 
 **Title:** You hear a car pull in and start cleaning. You live alone. #habits #wojak
 
-**Description:** Kevin says sorry to a chair every morning. He can tell who's on the stairs, and how their week is going.
+**Description:**
+
+```
+One car, forty seconds, and a very clean flat. The rest of Kevin's Saturday is in the full video.
+
+This is a story. Kevin is made up.
+
+Written and animated for this channel, with original music. Characters adapted from the Wojak meme. Narration uses a synthetic voice.
+
+#story #habits #wojak
+```
 
 **Related video:** link the full video of this episode.
 
@@ -193,7 +233,71 @@ Written and animated for this channel, with original music. Characters adapted f
 
 **Title:** He lost a feeling. It was a bit banana. #relatable #wojak
 
-**Description:** People hand in the feelings they never had a word for. Someone cancels, and you're already in pyjamas. You say goodbye, then both turn left.
+**Description:**
+
+```
+Kevin has lost a feeling, and the only clue is banana. It turns up in the full video.
+
+This is a story. The office and the names are made up.
+
+Written and animated for this channel, with original music. Characters adapted from the Wojak meme. Narration uses a synthetic voice.
+
+#story #feelings #wojak
+```
+
+**Related video:** link the full video of this episode.
+
+## Thu 14 Jan, 16:00: 007-how-to-ruin-your-life (video)
+
+**Title:** How to Ruin Your Life Without Anyone Noticing
+
+**Other titles to test:** The Most Sensible Way to Ruin Your Life / How to Ruin Your Life (It Takes About a Year)
+
+**Tags:** how to ruin your life, ruin your life, animated story, psychology explained, wojak, wojak story, kevin, losing touch with friends, old friends, reaching out to old friends, adult friendship, bedtime procrastination, we should catch up soon, making plans with friends, relatable
+
+**Description:**
+
+```
+A fire is a terrible way to ruin your life. People notice, and they bring lasagne. Clive does it with four polite instructions, and Kevin is having a very good year.
+Then somebody finds an onion on the stairs.
+
+Everyone in the story is made up, including the onion. The two studies are real: one on putting off going to bed, one on messaging an old friend. Both are linked below. The first shows a link, not a cause.
+
+Who have you been saying "soon" to? Send them a message with a day in it, then tell me which day you picked.
+
+Chapters
+0:00 Intro
+0:38 Win the Evening Back
+1:44 Never Name a Day
+2:39 Assume They're Busy
+3:41 Wait Until There's News
+4:54 The Onion
+6:22 Thursday
+
+Sources
+- Putting off bed: Kroese, De Ridder, Evers & Adriaanse (2014). Bedtime procrastination: introducing a new area of procrastination. Frontiers in Psychology. https://pmc.ncbi.nlm.nih.gov/articles/PMC4062817/
+- Messaging an old friend (28% in Study 3; 31% and 53% in Study 7): Aknin & Sandstrom (2024). People are surprisingly hesitant to reach out to old friends. Communications Psychology. https://pmc.ncbi.nlm.nih.gov/articles/PMC11332216/
+
+Written, researched and animated for this channel, with original music. Characters adapted from the Wojak meme. Narration uses a synthetic voice.
+
+#psychology #friendship #wojak
+```
+
+## Fri 15 Jan, 16:00: 007-how-to-ruin-your-life (short)
+
+**Title:** He didn't text his old friend for five months. Then he did. #friendship #wojak
+
+**Description:**
+
+```
+Four years of sharing a biscuit tin, then nothing. Then a dog. Not every message gets a reply, and that happens. The rest of Kevin's year is in the full video.
+
+This is a story. Everyone in it is made up, including the dog.
+
+Written and animated for this channel, with original music. Characters adapted from the Wojak meme. Narration uses a synthetic voice.
+
+#psychology #friendship #wojak
+```
 
 **Related video:** link the full video of this episode.
 

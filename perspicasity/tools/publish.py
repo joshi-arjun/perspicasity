@@ -6,6 +6,7 @@ Uploads are PRIVATE with a scheduled time, so there is always a window to watch 
 """
 import argparse, datetime as dt, json, os
 from pathlib import Path
+from engine.build import short_description
 
 ROOT = Path(__file__).parent.parent; Q = ROOT / "data/queue.json"; UTC = dt.timezone.utc
 SCOPES = ["https://www.googleapis.com/auth/youtube.upload", "https://www.googleapis.com/auth/youtube.force-ssl", "https://www.googleapis.com/auth/yt-analytics.readonly"]
@@ -24,7 +25,7 @@ def due(q, now, hours=48):
 
 def body(e, x, now):
     when = max(dt.datetime.fromisoformat(x["publish_at"]), now + dt.timedelta(minutes=20)); m = e["meta"]; out = ROOT / "episodes" / x["episode"] / "out"
-    title = m["short_title"] if x["kind"] == "short" else m["titles"][x.get("title", 0)]; desc = (out / "description.txt").read_text() if x["kind"] == "video" else m["description"].split("\n")[0] + "\n\nFull video on the channel."
+    title = m["short_title"] if x["kind"] == "short" else m["titles"][x.get("title", 0)]; desc = (out / "description.txt").read_text() if x["kind"] == "video" else short_description(e)
     return dict(snippet=dict(title=title[:100], description=desc[:4900], tags=m.get("tags", []), categoryId="27", defaultLanguage="en", defaultAudioLanguage="en"),
                 status=dict(privacyStatus="private", publishAt=when.astimezone(UTC).strftime("%Y-%m-%dT%H:%M:%SZ"), selfDeclaredMadeForKids=False))
 

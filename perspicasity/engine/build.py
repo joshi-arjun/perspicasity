@@ -159,6 +159,10 @@ def ts(x, sep=","): h, m = int(x // 3600), int(x // 60) % 60; return f"{h:02d}:{
 def clock(x): return f"{int(x // 60)}:{int(x % 60):02d}"
 
 
+def short_description(e):
+    m = e["meta"]; return "\n\n".join([m["short_description"].strip(), "Written and animated for this channel, with original music. Characters adapted from the Wojak meme. Narration uses a synthetic voice.", " ".join(m.get("hashtags", []))]).strip()
+
+
 def write_text(e, tl, total, subs, d):
     if subs:
         out, n = [], 1

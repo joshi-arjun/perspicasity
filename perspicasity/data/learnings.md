@@ -12,4 +12,5 @@ Newest first. Date, evidence, conclusion, confidence.
 - **2026-12-26, owner feedback on design:** heavy type, coloured pills and glows read as amateur. Black, one accent, restrained. *Confidence: high.*
 - **2026-12-27, stories (004, 005 rebuilt):** two cold viewers stayed to the end with no blockers and named a line they would send to family; both had notes only on familiar jokes and on explaining the moral. *Confidence: low until real retention arrives. Compare average view duration of 004 and 005 with 003 and 006.*
 - **2026-12-27, faces:** a child drawn with Kevin's face broke the key scene. Hence the drawn cast.
-
+- **2026-12-27, listening check:** transcribing the finished files found one real slur ("chat he's" heard as "chattys") in about 440 lines. Avoid ending one word and starting the next on the same sound in a first line.
+- **2026-12-27, voice:** scripts are British, the narrator is American. Samples in two British voices sent to the owner; waiting for their pick.

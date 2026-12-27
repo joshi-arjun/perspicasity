@@ -51,6 +51,7 @@ def lint(ep):
     if not e["short"].get("lines"): out.append("the Short is silent cards: give it spoken lines (short.lines)")
     for l in e["short"].get("lines", []):
         if len(l["s"].split()) > 26: out.append(f"Short line too long for one screen: {l['s'][:60]}")
+    if not e["meta"].get("short_description"): out.append("the Short needs its own description (meta.short_description)")
     if not e.get("hypothesis"): out.append("no hypothesis: say what this video is testing")
     if len(", ".join(e["meta"].get("tags", []))) > 480: out.append("tags over 480 characters")
     return out
