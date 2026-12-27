@@ -3,6 +3,7 @@
 s   scene dict from episode.json          t   seconds since scene start      T  seconds since video start
 at  at(i) -> second when narration beat i starts (floats interpolate inside a beat)
 Every element carries "at" (default 0), so visuals land on the words.
+Any "wojak" can be a sprite or a drawn person from cast.py ("cast:rosie", "cast:rosie:happy").
 
 Design rules (obsidian): everything is black glass lit from the top left. What you read sits on raised
 panels, what fills or receives sits in wells cut to pure black, silver is for data. The accent means "now":
@@ -122,7 +123,7 @@ def chat(c, s, t, at, theme, W, H, T):
     for m, (sz, mw, mh) in zip(s["msgs"], hs):
         p = prog(t, at(m.get("at", 0)), .3); me = m["who"] == "me"
         if p <= 0: continue
-        if m["who"] == "sys": draw_text(c, m["t"], x + 60, yy, w - 120, mh, th["body"], 42, th["accent"], align="center", alpha=p); yy += mh + 20; continue
+        if m["who"] == "sys": draw_text(c, m["t"], x + 60, yy, w - 120, mh, th["body"], 42, th["mute" if m.get("dim") else "accent"], align="center", alpha=p); yy += mh + 20; continue
         bw = mw + 64; bx = x + w - 48 - bw if me else x + 48; dy = (1 - out_cubic(p)) * 24; p *= clamp(1 - (y + 172 - yy) / 40)   # scrolled-off bubbles fade, never get sliced
         if p <= 0: yy += mh + 20; continue
         surface(c, "silver" if me else "raised", bx, yy + dy, bw, mh, 36, theme, p * 2, .5); draw_text(c, m["t"], bx + 32, yy + dy + 20, mw + 6, mh - 38, th["body"], sz, th["deep"] if me else th["ink"], alpha=clamp(p * 2), lead=1.2); yy += mh + 20

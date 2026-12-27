@@ -9,7 +9,8 @@
  "intro_label": "Saturday",
  "thumb": {
   "title": "you say sorry to *furniture*",
-  "wojak": "awkward_blushing"
+  "wojak": "awkward_blushing",
+  "lead": 1.14
  },
  "short": {
   "title": "habits you *didn't choose*",
@@ -108,7 +109,7 @@
      0
     ],
     [
-     "neutral_npc",
+     "listening_attentive",
      1.5
     ],
     [
@@ -237,11 +238,11 @@
      1
     ],
     [
-     "listening_attentive",
+     "cast:dan",
      2
     ],
     [
-     "neutral_npc",
+     "lonely_window",
      3
     ]
    ],
@@ -292,7 +293,8 @@
     {
      "who": "sys",
      "t": "read 9:14",
-     "at": 1
+     "at": 1,
+     "dim": true
     },
     {
      "who": "sys",
@@ -323,12 +325,16 @@
    "left": {
     "wojak": [
      [
-      "listening_attentive",
+      "cast:priya",
       0
      ],
      [
-      "thinking_chin",
+      "cast:priya:thinking",
       2
+     ],
+     [
+      "cast:priya:happy",
+      3
      ]
     ],
     "name": "Priya"
@@ -336,7 +342,7 @@
    "right": {
     "wojak": [
      [
-      "neutral_npc",
+      "listening_attentive",
       0
      ],
      [
@@ -396,7 +402,7 @@
      1
     ],
     [
-     "neutral_npc",
+     "minimalist_frugal_happy",
      3
     ]
    ],
@@ -461,12 +467,7 @@
     "name": "Kevin"
    },
    "right": {
-    "wojak": [
-     [
-      "doomer_hoodie",
-      0
-     ]
-    ],
+    "wojak": "cast:dan",
     "name": "Dan",
     "at": 1
    },
@@ -546,7 +547,7 @@
      1
     ],
     [
-     "neutral_npc",
+     "relieved_sigh",
      2
     ]
    ],
@@ -575,7 +576,7 @@
    ],
    "n": 4,
    "title": "Rosie",
-   "wojak": "hopeful_sunrise",
+   "wojak": "cast:rosie:happy",
    "mood": "hopeful"
   },
   {
@@ -588,8 +589,16 @@
    "left": {
     "wojak": [
      [
-      "hopeful_sunrise",
+      "cast:rosie:happy",
       0
+     ],
+     [
+      "cast:rosie",
+      1
+     ],
+     [
+      "cast:rosie:happy",
+      2
      ]
     ],
     "name": "Rosie, 7"
@@ -645,7 +654,7 @@
    "side": "right",
    "wojak": [
     [
-     "listening_attentive",
+     "cast:rosie",
      0
     ],
     [
@@ -685,15 +694,15 @@
    "left": {
     "wojak": [
      [
-      "hopeful_sunrise",
+      "cast:rosie:happy",
       0
      ],
      [
-      "awkward_blushing",
+      "cast:rosie:sorry",
       1
      ],
      [
-      "thinking_chin",
+      "cast:rosie:puzzled",
       3
      ]
     ],
@@ -742,7 +751,7 @@
    "mood": "lofi"
   },
   {
-   "type": "quote",
+   "type": "say",
    "say": [
     {
      "s": "You do.",
@@ -753,16 +762,18 @@
      "pause": 0.6
     }
    ],
+   "side": "right",
+   "wojak": "cast:rosie:puzzled",
    "lines": [
     {
      "t": "\"*you* do\"",
      "at": 0,
-     "size": 170
+     "style": "big"
     },
     {
      "t": "\"I thought it was *the rule*\"",
      "at": 1.5,
-     "size": 110
+     "style": "big"
     }
    ],
    "mood": "dream",
@@ -809,7 +820,7 @@
    ],
    "n": 8,
    "title": "Quiet",
-   "wojak": "tired_dark_circles",
+   "wojak": "cast:sister",
    "mood": "lofi"
   },
   {
@@ -825,12 +836,16 @@
    "left": {
     "wojak": [
      [
-      "disciplined_focused",
+      "cast:sister:quiet",
       0
      ],
      [
-      "listening_attentive",
+      "cast:sister:thinking",
       1
+     ],
+     [
+      "cast:sister:smile",
+      2
      ]
     ],
     "name": "his sister"
@@ -951,7 +966,7 @@
     "Now he's on the kitchen floor, in tears, holding a spoon."
    ],
    "left": {
-    "wojak": "stoic_bearded_hat",
+    "wojak": "disciplined_focused",
     "title": "big things",
     "items": [
      {
@@ -1181,7 +1196,7 @@
     }
    ],
    "side": "right",
-   "wojak": "doomer_hoodie",
+   "wojak": "cast:dan",
    "lines": [
     {
      "t": "Dan brought the *onion*",
@@ -1259,7 +1274,7 @@
      0
     ],
     [
-     "fake_laugh_awkward",
+     "cast:priya:happy",
      1
     ],
     [

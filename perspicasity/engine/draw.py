@@ -6,6 +6,7 @@ import numpy as np
 import skia
 from PIL import Image
 from scipy.ndimage import binary_dilation, binary_opening, distance_transform_edt, gaussian_filter, label
+from . import cast
 
 ROOT = Path(__file__).resolve().parent.parent
 SPRITES = ROOT.parent / "assets" / "wojaks"
@@ -43,7 +44,7 @@ REGIONS = {
     "stubborn_arms_crossed": "skkkkx", "thinking_chin": "sks", "time_clock_panic": "sk",
     "walking_outdoors_sun": "sswss",
 }
-NAMES = sorted(p.stem for p in SPRITES.glob("*.png"))
+NAMES = sorted(p.stem for p in SPRITES.glob("*.png")) + cast.NAMES
 
 
 def rgb(h, a=255):
@@ -213,14 +214,14 @@ EDGE = 30  # transparent margin added around every sprite so its rim light has r
 CROP = {"book_nerd_stack": (1.22, 1), "boss_angry_pointing": (1.22, 1), "broke_empty_wallet": (1.24, 1), "camera_memory": (1.22, 1), "chef_healthy_meal": (1.3, 1),
         "clown_self_sabotage": (1.28, 0), "coffee_corporate_zombie": (1.28, 1), "gambler_stressed_chart": (1.18, 0), "knight_helmet_chaos": (1.35, 0),
         "laptop_midnight_grind": (1.18, 1), "mind_blown_realization": (1.1, 0), "phone_2am_stare": (1.24, 1), "romantic_rose_nervous": (1.24, 1),
-        "stubborn_arms_crossed": (1.2, 0), "thinking_chin": (1.35, 1), "time_clock_panic": (1.2, 1), "gamer_headset_tired": (1.36, 0)}
+        "stubborn_arms_crossed": (1.2, 0), "thinking_chin": (1.35, 1), "time_clock_panic": (1.2, 1), "gamer_headset_tired": (1.36, 0), "cast:rosie": (1.36, 0)}
 # The one prop per sprite that may carry the accent (x0, y0, x1, y1 as fractions). Thumbnails only.
 POP = {"clown_self_sabotage": (.50, .36, .78, .58), "stonks_smug_suit": (.5, .72, .68, 1), "winner_crown_smirk": (.25, 0, .7, .27), "romantic_rose_nervous": (.8, .47, .96, .65)}
 
 
 def _sprite_array(name, th, pop=False, flip=False):
     """Line art -> one lit material. Flipping happens first, so the light always comes from the top left."""
-    im = np.array(Image.open(SPRITES / f"{name}.png").convert("RGBA")).astype(np.float32)
+    drawn = name.startswith("cast:"); im = (cast.draw(name) if drawn else np.array(Image.open(SPRITES / f"{name}.png").convert("RGBA"))).astype(np.float32)
     clear = im[..., 3] < 128
     lab, _ = label(clear)
     area = np.bincount(lab.ravel())
@@ -231,6 +232,7 @@ def _sprite_array(name, th, pop=False, flip=False):
     outside = np.zeros(clear.shape, bool)
     for i in np.unique(lab[0]):
         if i: outside |= lab == i
+    if drawn: outside, ids = clear, []   # the cast is drawn with its colours, there is nothing to guess
     for k, i in enumerate(ids):
         code = codes[k] if k < len(codes) else "w"
         if code == "x": outside |= lab == i; continue
@@ -245,6 +247,7 @@ def _sprite_array(name, th, pop=False, flip=False):
     if name == "angry_crying_rage": v = np.where(v > .9, v, v + .42 * np.clip((out[..., 0] - out[..., 2]) / 220, 0, 1))   # a red face is mid grey, not a shadow
     # black cloth (hoodies, suits) is lifted off the outline so its folds still read on black
     cloth = gaussian_filter(binary_opening((v < .26) & (al > .8), iterations=11).astype(np.float32), 1.5); cloth[: int(H * .5)] *= name in ("doomer_hoodie", "laptop_midnight_grind")
+    if drawn: cloth[:] = 0
     v = v * (1 - cloth) + (hexrgb(th["shirt"])[0] / 255 * .62 + v * .35) * cloth
     v = np.pad(v, ((EDGE, 0), (EDGE, EDGE))); al = np.pad(al, ((EDGE, 0), (EDGE, EDGE)))
     solid = al > .5; lab, n = label(solid)
@@ -271,9 +274,9 @@ def _sprite_array(name, th, pop=False, flip=False):
 
 @lru_cache(None)
 def sprite(name, theme, flip=False, pop=False):
-    CACHE.mkdir(exist_ok=True)
+    CACHE.mkdir(exist_ok=True); name = cast.ALIAS.get(name, name)
     th = THEMES[theme]; pop = pop and name in POP
-    p = CACHE / f"{name}_{REGIONS.get(name, 's')}_{th['shirt'][1:]}{'_' + th['accent'][1:] if pop else ''}{'_f' if flip else ''}_lit9.png"
+    p = CACHE / f"{name.replace(':', '-') + cast.VERSION if name.startswith('cast:') else name}_{REGIONS.get(name, 's')}_{th['shirt'][1:]}{'_' + th['accent'][1:] if pop else ''}{'_f' if flip else ''}_lit9.png"
     if not p.exists():
         tmp = p.with_suffix(f".{np.random.randint(1 << 30)}.png"); im = _sprite_array(name, th, pop, flip)
         Image.fromarray(im).save(tmp)
@@ -288,7 +291,7 @@ def figure(c, name, theme, x, y, w, h, t, enter=0.0, flip=False, fill=.9, pop=Fa
     """Character standing in the box: as large as its props allow, small entrance, then slow breathing."""
     im = sprite(name, theme, flip, pop); p = prog(t, enter, .4)
     if p <= 0: return
-    limit, side = CROP.get(name, (1.5, 0)); side = -side if flip else side; iw, ih = im.width() - 2 * EDGE, im.height() - EDGE
+    limit, side = CROP.get(":".join(name.split(":")[:2]), (1.5, 0)); side = -side if flip else side; iw, ih = im.width() - 2 * EDGE, im.height() - EDGE
     k = min(h * fill / ih, w * limit / iw); y += max(0, ih * k - h * .965)   # fill > 1 zooms in on the face
     sw, sh = iw * k, ih * k; cx = x + w / 2 - side * max(0, sw - w) / 2; q = out_cubic(p); tt = t - enter
     c.save(); c.translate(cx, y + h + (1 - q) * sh * .06 + 5); c.rotate(math.sin(tt * 1.1) * .4)

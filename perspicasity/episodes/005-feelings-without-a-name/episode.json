@@ -17,15 +17,15 @@
    "name": "Friday plans",
    "wojak": [
     [
-     "sleepy_bed_blanket",
+     "cast:pyjamas:quiet",
      0
     ],
     [
-     "fake_laugh_awkward",
+     "cast:pyjamas:awkward",
      1
     ],
     [
-     "relieved_sigh",
+     "cast:pyjamas:happy",
      1.55
     ]
    ],
@@ -108,12 +108,12 @@
    "cite": "Handed in Tuesday, by a man in pyjamas.",
    "wojak": [
     [
-     "relieved_sigh",
+     "cast:pyjamas:happy",
      0
     ],
     [
-     "happy_smiling",
-     1
+     "cast:pyjamas:shifty",
+     1.6
     ]
    ]
   },
@@ -133,7 +133,7 @@
     "He says, I've lost a feeling.",
     "I say, can you describe it? He thinks very hard. He says, it's nice. But it makes me feel guilty.",
     "And it's a bit banana.",
-    "I've been here eleven years. Nobody has ever said banana."
+    "I've been here thirty years. Nobody has ever said banana."
    ],
    "left": {
     "wojak": "stoic_bearded_hat",
@@ -142,7 +142,7 @@
    "right": {
     "wojak": [
      [
-      "neutral_npc",
+      "listening_attentive",
       0
      ],
      [
@@ -204,7 +204,7 @@
      1
     ],
     [
-     "neutral_npc",
+     "listening_attentive",
      2
     ]
    ],
@@ -243,15 +243,15 @@
    "left": {
     "wojak": [
      [
-      "coffee_corporate_zombie",
+      "cast:commuter:neutral",
       0
      ],
      [
-      "mind_blown_realization",
+      "cast:commuter:shocked",
       1.4
      ],
      [
-      "happy_smiling",
+      "cast:commuter:happy",
       3
      ]
     ],
@@ -260,15 +260,15 @@
    "right": {
     "wojak": [
      [
-      "neutral_npc",
+      "cast:stranger:neutral",
       0
      ],
      [
-      "red_flag_shocked",
+      "cast:stranger:shocked",
       1.6
      ],
      [
-      "happy_smiling",
+      "cast:stranger:happy",
       3
      ]
     ],
@@ -323,11 +323,11 @@
    "left": {
     "wojak": [
      [
-      "happy_smiling",
+      "cast:friend:happy",
       0
      ],
      [
-      "fake_laugh_awkward",
+      "cast:friend:awkward",
       1
      ]
     ],
@@ -336,19 +336,19 @@
    "right": {
     "wojak": [
      [
-      "happy_smiling",
+      "cast:lampman:happy",
       0
      ],
      [
-      "anxious_sweating",
+      "cast:lampman:awkward",
       1
      ],
      [
-      "paranoid_looking_back",
+      "cast:lampman:shifty",
       2.5
      ],
      [
-      "broke_empty_wallet",
+      "cast:lampman:quiet",
       3
      ]
     ],
@@ -382,8 +382,9 @@
    "type": "loop",
    "say": [
     "This one comes through the letterbox at midnight. We've got shelves of them.",
-    "You're almost asleep. And your brain says, hey. Remember 2016? When you called your teacher mum?",
-    "And the whole class went, ooooh. And you said, I didn't.",
+    "You're almost asleep. And your brain says, hey. Remember 2016? The job interview?",
+    "You shook everybody's hand, you said thank you for your time, and you walked into a cupboard.",
+    "And you had to decide how long to stay in there.",
     "It's called The Replay. Yours will be different. It'll still come at midnight."
    ],
    "wojak": [
@@ -396,8 +397,12 @@
      1.3
     ],
     [
+     "fake_laugh_awkward",
+     2
+    ],
+    [
      "disgusted_cringe",
-     1.7
+     2.75
     ]
    ],
    "nodes": [
@@ -410,15 +415,15 @@
      "at": 1.45
     },
     {
-     "t": "you called her *mum*",
-     "at": 1.75
+     "t": "\"thank you for your time\"",
+     "at": 2.35
     },
     {
-     "t": "\"I didn't\"",
-     "at": 2.6
+     "t": "a *cupboard*",
+     "at": 2.8
     }
    ],
-   "close": 3.5,
+   "close": 4.5,
    "mood": "tense"
   },
   {
@@ -434,7 +439,7 @@
   {
    "type": "props",
    "say": [
-    "He says, there was something I didn't say. Oh, I've got that. I go straight to the shelf.",
+    "Kevin says, there was something I didn't say. And I think, oh, I've got that one. I go straight to the shelf.",
     "Somebody wrote a whole message. It was honest. It took them forty minutes.",
     "Then they deleted it, and sent, haha yeah.",
     "It's called Almost Sent. It's the heaviest box in the building, and there are two words in it."
@@ -491,7 +496,7 @@
       0
      ],
      [
-      "neutral_npc",
+      "listening_attentive",
       0.5
      ],
      [
@@ -531,9 +536,9 @@
    "say": [
     "We're closed on Sundays. But around five o'clock, something always gets pushed under the door.",
     "Nothing's wrong. You've had a nice lunch. Then the light goes a bit orange, and somewhere, somebody starts ironing.",
-    "And your whole body says, school tomorrow. You haven't been to school in fifteen years."
+    "And the weekend slaps both its knees, and says, right then."
    ],
-   "title": "School Tomorrow",
+   "title": "Right Then",
    "x": "Sunday",
    "y": "how fine you are",
    "points": [
@@ -550,12 +555,12 @@
      0.84
     ],
     [
-     0.72,
-     0.34
+     0.7,
+     0.12
     ],
     [
      1,
-     0.08
+     0.05
     ]
    ],
    "at": 0.9,
@@ -571,18 +576,19 @@
     {
      "t": "somebody's ironing",
      "at": 1.75,
-     "x": 0.62,
-     "y": 0.62,
+     "x": 0.625,
+     "y": 0.48,
      "dx": 330
     },
     {
-     "t": "school tomorrow",
-     "at": 2.2,
+     "t": "\"right then\"",
+     "at": 2.65,
      "x": 0.93,
-     "y": 0.12
+     "y": 0.06
     }
    ],
-   "mood": "dream"
+   "mood": "dream",
+   "hold": 0.5
   },
   {
    "type": "crowd",
@@ -593,26 +599,32 @@
    ],
    "wojak": [
     [
-     "neutral_npc",
+     "cast:onions:neutral",
      0
     ],
     [
-     "mind_blown_realization",
-     1.15
+     "cast:onions:shocked",
+     1
     ],
     [
-     "crying_mask_smiling",
+     "cast:onions:tearful",
      1.5
     ],
     [
-     "awkward_blushing",
+     "cast:onions:awkward",
      2.2
     ]
    ],
    "text": "nineteen again, *holding onions*",
    "text_at": 1.3,
    "at": 1.1,
-   "mood": "sad"
+   "mood": "sad",
+   "extras": [
+    "cast:commuter",
+    "cast:friend",
+    "cast:lampman",
+    "cast:stranger"
+   ]
   },
   {
    "type": "say",
@@ -623,11 +635,11 @@
    "side": "right",
    "wojak": [
     [
-     "heartbroken_rain",
+     "cast:onions:tearful",
      0
     ],
     [
-     "listening_attentive",
+     "cast:onions:smile",
      1
     ]
    ],
@@ -648,6 +660,52 @@
     }
    ],
    "hold": 0.8
+  },
+  {
+   "type": "chat",
+   "say": [
+    "When I get back to the desk, there's a message on the machine. It's Kevin.",
+    "He says, I've remembered something else. There were six of them.",
+    "That's the whole message. I write six on the form, next to banana."
+   ],
+   "name": "Kevin",
+   "wojak": [
+    [
+     "stoic_bearded_hat",
+     0
+    ]
+   ],
+   "msgs": [
+    {
+     "who": "sys",
+     "t": "1 new voicemail",
+     "at": 0.45,
+     "dim": true
+    },
+    {
+     "who": "them",
+     "t": "I've remembered something else",
+     "at": 1.1
+    },
+    {
+     "who": "them",
+     "t": "there were six of them",
+     "at": 1.6
+    },
+    {
+     "who": "sys",
+     "t": "end of message",
+     "at": 2.1,
+     "dim": true
+    },
+    {
+     "who": "me",
+     "t": "banana (?)  six (?)",
+     "at": 2.6
+    }
+   ],
+   "mood": "funny",
+   "hold": 0.5
   },
   {
    "type": "meter",
@@ -695,33 +753,6 @@
    "mood": "chill"
   },
   {
-   "type": "quote",
-   "say": [
-    "And somebody left this on the back step at a party. You go out for some air. The door shuts behind you, and the music goes soft.",
-    "You can hear everyone you like, all at once, and nobody needs you to say anything.",
-    "That's The Back Step. People hand it in, and then they ask if they can visit it."
-   ],
-   "lines": [
-    {
-     "t": "the door shuts. the music goes *soft*",
-     "at": 0.55,
-     "size": 92
-    },
-    {
-     "t": "everyone you like, *all at once*",
-     "at": 1.1,
-     "size": 92
-    },
-    {
-     "t": "The Back Step",
-     "at": 2,
-     "size": 76
-    }
-   ],
-   "mood": "dream",
-   "hold": 0.5
-  },
-  {
    "type": "chapter",
    "say": [
     "Tuesday again. Kevin. He says, it's got my mum in it."
@@ -744,15 +775,15 @@
     "at": 0.6,
     "wojak": [
      [
-      "camera_memory",
+      "cast:mum_young:smile",
       0
      ],
      [
-      "minimalist_frugal_happy",
+      "cast:mum_young:happy",
       1.35
      ],
      [
-      "anxious_sweating",
+      "cast:mum_young:awkward",
       3
      ]
     ],
@@ -801,32 +832,30 @@
    "type": "quote",
    "say": [
     "Kevin says no, she's not in a photo. So I get down the one from the top shelf.",
-    {
-     "s": "One day, your mum or dad put you down, and never picked you up again.",
-     "pause": 1.0
-    },
-    "It wasn't a big day. Nobody noticed. They probably just had shopping to carry.",
-    "I never gave it a clever name. It's The Last Time. People look at it, go quiet, and put it back."
+    "You're walking to the shops with your mum, and you notice you've slowed right down. You're taking little steps.",
+    "She used to do that for you.",
+    "She's telling you about next door's extension. She hasn't noticed. Or she has, and she's not mentioning it either.",
+    "That's Small Steps. I've never had to explain it to anyone."
    ],
    "lines": [
     {
-     "t": "one day they put you down",
-     "at": 1,
-     "size": 92
-    },
-    {
-     "t": "and never *picked you up again*",
+     "t": "you've *slowed down*",
      "at": 1.5,
      "size": 92
     },
     {
-     "t": "nobody noticed",
-     "at": 2.2,
+     "t": "she used to do that *for you*",
+     "at": 2,
+     "size": 92
+    },
+    {
+     "t": "neither of you mentions it",
+     "at": 3.6,
      "size": 72
     },
     {
-     "t": "The Last Time",
-     "at": 3.2,
+     "t": "Small Steps",
+     "at": 4,
      "size": 72
     }
    ],
@@ -837,7 +866,7 @@
    "type": "duo",
    "say": [
     "Kevin looked at that one for a long time. He said, that's the right shelf.",
-    "But mine's got a spoon."
+    "He said, but mine's got a spoon."
    ],
    "left": {
     "wojak": "stoic_bearded_hat",
@@ -850,7 +879,7 @@
       0
      ],
      [
-      "neutral_npc",
+      "listening_attentive",
       1
      ]
     ],
@@ -886,7 +915,7 @@
    "side": "right",
    "wojak": [
     [
-     "drained_withered",
+     "stoic_bearded_hat",
      0
     ],
     [
@@ -924,20 +953,25 @@
    "type": "stat",
    "say": [
     "The label says, Kevin. Aged nine.",
-    "And he goes very still, because he knows the handwriting."
+    "A woman brought it in years ago. She said, he's growing up, and I don't know where to put this.",
+    "Kevin's gone very still. He knows the handwriting."
    ],
    "value": "9",
    "label": "Kevin, *aged nine*",
-   "source": "From the label. Blue biro. His mum's handwriting.",
+   "source": "From the label. Blue biro.",
    "at": 0.35,
    "wojak": [
     [
-     "neutral_npc",
+     "listening_attentive",
      0
     ],
     [
+     "mirror_doubt",
+     1.3
+    ],
+    [
      "mind_blown_realization",
-     1
+     2
     ]
    ],
    "mood": "dream",
@@ -964,11 +998,11 @@
    "left": {
     "wojak": [
      [
-      "minimalist_frugal_happy",
+      "cast:mum:smile",
       0
      ],
      [
-      "happy_smiling",
+      "cast:mum:happy",
       0.6
      ]
     ],
@@ -977,7 +1011,7 @@
    "right": {
     "wojak": [
      [
-      "neutral_npc",
+      "listening_attentive",
       0
      ],
      [
@@ -1027,7 +1061,7 @@
    ],
    "wojak": [
     [
-     "neutral_npc",
+     "listening_attentive",
      0
     ],
     [
@@ -1035,7 +1069,7 @@
      0.6
     ],
     [
-     "happy_smiling",
+     "cast:mum:happy",
      1.5
     ]
    ],
@@ -1129,12 +1163,12 @@
   {
    "type": "crowd",
    "say": [
-    "Yours might not be yoghurt. It might be the biscuits at your gran's. Or an aunt who still buys you anything with a horse on it.",
+    "Yours might not be yoghurt. It might be an aunt who still buys you anything with a horse on it.",
     "Somebody's sending love to your old address. And you keep going back to pick it up."
    ],
    "wojak": [
     [
-     "neutral_npc",
+     "listening_attentive",
      0
     ],
     [
@@ -1150,7 +1184,13 @@
    "text_at": 1,
    "at": 0.4,
    "mood": "hopeful",
-   "hold": 0.8
+   "hold": 0.8,
+   "extras": [
+    "cast:commuter",
+    "cast:onions",
+    "cast:pyjamas",
+    "cast:lampman"
+   ]
   },
   {
    "type": "duo",
@@ -1219,24 +1259,24 @@
    {
     "title": "Cancelled Joy",
     "body": "They cancelled. You typed \"aw no!\" *You were already in pyjamas.*",
-    "wojak": "relieved_sigh",
+    "wojak": "cast:pyjamas:happy",
     "mood": "funny"
    },
    {
     "title": "Both Left",
     "body": "You say a lovely goodbye. Hug and everything. *Then you both turn left.*",
-    "wojak": "awkward_blushing",
+    "wojak": "cast:lampman:awkward",
     "mood": "funny"
    },
    {
     "title": "Four Second Friend",
     "body": "A man gets on the train with a door. You look at a stranger. *Best friends for four seconds.*",
-    "wojak": "mind_blown_realization",
+    "wojak": "cast:commuter:shocked",
     "mood": "chill"
    },
    {
-    "title": "School Tomorrow",
-    "body": "Sunday, 5 pm. Your body says \"school tomorrow.\" *You left fifteen years ago.*",
+    "title": "Right Then",
+    "body": "Sunday, 5 pm. Somebody starts ironing. *The weekend slaps its knees and says \"right then.\"*",
     "wojak": "coffee_corporate_zombie",
     "mood": "dream"
    },
@@ -1256,7 +1296,7 @@
   "end": {
    "title": "It Took A Week",
    "body": "I guessed wrong four times. *Kevin's feeling is in the full video.*",
-   "wojak": "neutral_npc",
+   "wojak": "mirror_doubt",
    "mood": "hopeful"
   }
  },
