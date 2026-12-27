@@ -8,3 +8,5 @@ mido
 kokoro-onnx
 google-api-python-client
 google-auth-oauthlib
+sherpa-onnx
+num2words

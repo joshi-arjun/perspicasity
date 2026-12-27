@@ -1,5 +1,5 @@
 """Public YouTube data without a key: channel uploads, search results, and our own live counts."""
-import json, re, subprocess, urllib.parse, urllib.request
+import json, re, subprocess, time, urllib.parse, urllib.request
 import xml.etree.ElementTree as ET
 
 
@@ -54,7 +54,12 @@ def own(channel_id):
     """Exact public counts for our latest 15 uploads, from the official RSS feed."""
     ns = {"a": "http://www.w3.org/2005/Atom", "y": "http://www.youtube.com/xml/schemas/2015", "m": "http://search.yahoo.com/mrss/"}
     out = []
-    for e in ET.fromstring(get(f"https://www.youtube.com/feeds/videos.xml?channel_id={channel_id}")).findall("a:entry", ns):
+    for k in range(3):
+        x = get(f"https://www.youtube.com/feeds/videos.xml?channel_id={channel_id}")
+        if x.lstrip().startswith("<?xml"): break
+        time.sleep(5 * (k + 1))
+    else: raise SystemExit("YouTube's public feed is not answering (server error). Nothing recorded; try again later.")
+    for e in ET.fromstring(x).findall("a:entry", ns):
         c = e.find("m:group/m:community", ns)
         out.append(dict(id=e.find("y:videoId", ns).text, title=e.find("a:title", ns).text, published=e.find("a:published", ns).text,
                         views=int(c.find("m:statistics", ns).get("views")), likes=int(c.find("m:starRating", ns).get("count"))))

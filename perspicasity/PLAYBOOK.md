@@ -52,3 +52,4 @@ See the top of `engine/scenes.py`. One dark material, one accent, the accent at 
 - **Supporting characters use `cast:` faces** (`engine/cast.py`). Never give two people in one scene the same face.
 - **Kevin has one life.** 34, lives alone, loving mum, niece Rosie (7), neighbour Dan, friend Priya. Check new stories against 004, 005 and 006.
 - **No borrowed internet sayings.** If a viewer can finish the line, rewrite it.
+- **After rendering, run `python -m tools.listen episodes/<slug>`.** It transcribes the finished file and lists lines that don't match the script. Check each one; most are spelling or the recogniser's own slips. It can't judge tone, so a person still listens before the first upload in a new voice.
