@@ -11,7 +11,7 @@ Ranked by expected value. Score = demand seen in the niche x fit with us x how f
 | Feelings with no name | cards | Recognition, no advice | made (005) |
 | The high IQ habits list, checked (was "10 habits of quietly intelligent people") | deep | "High IQ habits" 17.7x, and evidence-led IQ videos also win; typical result is only 1.3x | made (006) |
 | How to ruin your life, sensibly (was "The best ways to ruin your life") | deep | 5.7x on Brofessor; nine channels had a median of 4.6x (0.5x to 550x). Sourced story, for about 14 January | made (007) |
-| **Life cheat codes, part 3, narrated: Kevin tries them for a day** | deep | The only series with evidence here (2,122 and 164 views and climbing) | in progress (008) |
+| **Life cheat codes, part 3, narrated: Kevin tries them for a day** | deep | The only series with evidence here (2,122 and 164 views and climbing) | made (008) |
 | Kevin tries to have one normal conversation | deep | Best demand measured (12 long how-tos, median 1.03M), but the winners teach technique. "Why it feels awkward" gets 2 to 270 on small channels. Must teach something usable; wait for retention on 004 and 005 | next deep candidate |
 | Dating cheat codes for early February | cards | 3.3x, timed for Valentine's. Needs a through-line and a brief by late January | idea |
 | Signs you're doing better than you think | cards | Neighbour of "smarter than you think" 2.7x | idea |
