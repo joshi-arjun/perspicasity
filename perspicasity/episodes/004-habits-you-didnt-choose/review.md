@@ -13,3 +13,9 @@
 - Running threads: the chair, the spoon, "want a hand?", the onion.
 - Rosie's apology is copied from Kevin, so no adult in her life is implied to be at fault.
 - No factual claims, so no sources.
+
+## Final round, 2026-12-27
+- **Cold viewer:** no blockers. Rosie had Kevin's face (drawn cast added); smiley scene cut; moral trimmed.
+- **Packager:** title is now one person and one odd fact, not a self-help list.
+- **Channel reviewer:** SHIP for the video. Shorts HOLD (silent), now narrated. "Twenty-five years" removed: with Kevin's age in 005 it made his mum look like the threat.
+- Not changed: the Sunday ending. The viewer felt finished at the onion, but liked the chair moving.

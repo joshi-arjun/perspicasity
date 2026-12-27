@@ -9,3 +9,6 @@ Newest first. Date, evidence, conclusion, confidence.
 - **2026-12-26, video 1:** 1,407 public views, 37 likes (2.6%), 7 subscribers in 12 days. That is about 1 subscriber per 200 views. Reach is there; reasons to subscribe are not. Try a recurring character and a "next one" promise. *Confidence: low, one video.*
 - **2026-12-26, niche scan:** topics that describe the viewer (invisible scars of childhood 8.9x its channel's median, rare personality traits 9.2x, life cheat codes 29.9x) beat trivia and hobby lists (under 0.4x). *Confidence: medium, about 110 videos on 4 channels, title-level only.*
 - **2026-12-26, owner feedback on design:** heavy type, coloured pills and glows read as amateur. Black, one accent, restrained. *Confidence: high.*
+- **2026-12-27, stories (004, 005 rebuilt):** two cold viewers stayed to the end with no blockers and named a line they would send to family; both had notes only on familiar jokes and on explaining the moral. *Confidence: low until real retention arrives. Compare average view duration of 004 and 005 with 003 and 006.*
+- **2026-12-27, faces:** a child drawn with Kevin's face broke the key scene. Hence the drawn cast.
+

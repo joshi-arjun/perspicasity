@@ -4,7 +4,7 @@ Ranked by expected value. Score = demand seen in the niche x fit with us x how f
 
 | Idea | Format | Why | Status |
 |---|---|---|---|
-| **Rework 004, then 005, as narrated videos with a through-line** | cards | Silent text cards are the biggest monetisation risk. Due before 3 and 8 January | NEXT |
+| **Rework 004, then 005, as narrated videos with a through-line** | cards | Silent text cards are the biggest monetisation risk. Due before 3 and 8 January | done 2026-12-27 |
 | Life cheat codes, part 2 | cards | Follows our only proven video | made (002) |
 | 9 cheat codes for resolutions that survive January | deep | Dated: useless after about 5 Jan | made (003) |
 | Habits you didn't choose | cards | Childhood is the top recent outlier | made (004) |

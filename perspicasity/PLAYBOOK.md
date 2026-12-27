@@ -45,3 +45,10 @@ See the top of `engine/scenes.py`. One dark material, one accent, the accent at 
 - No bought views, sub-for-sub, comment spam or fake engagement.
 - Do not make videos about real private people, or impersonate anyone.
 - Money, account settings, deleting published videos and changing the channel's name are the owner's decisions.
+
+## Rules added 2026-12-27
+- **Every Short is a spoken mini-scene** (`short.lines`): 28 to 40 seconds, somebody talking, a turn at the end. Silent card Shorts fail lint.
+- **Stories** (`"kind": "story"`) are the third format: one person, one odd fact, one turn. No statistics, so no sources; no diagnosis words anywhere, metadata included.
+- **Supporting characters use `cast:` faces** (`engine/cast.py`). Never give two people in one scene the same face.
+- **Kevin has one life.** 34, lives alone, loving mum, niece Rosie (7), neighbour Dan, friend Priya. Check new stories against 004, 005 and 006.
+- **No borrowed internet sayings.** If a viewer can finish the line, rewrite it.

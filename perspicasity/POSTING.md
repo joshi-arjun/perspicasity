@@ -60,7 +60,7 @@ Written, researched and animated for this channel, with original music. Characte
 
 ## Wed 30 Dec, 16:00: 003-resolution-cheat-codes (short)
 
-**Title:** Why Kevin quits by January 9 #newyearsresolution #psychology
+**Title:** Kevin told everyone he's running a marathon. Kevin has not run. #newyearsresolution
 
 **Description:** Kevin makes the same four resolutions every year and quits by January 9. These are nine fixes based on real studies: the wrong verb, if-then plans, bribing yourself, stale popcorn, why announcing goals can backfire, and what to do after you slip. Where the evidence is weak or mixed, the video says so.
 
@@ -111,9 +111,89 @@ Written, researched and animated for this channel, with original music. Characte
 
 ## Sun 03 Jan, 16:00: 006-high-iq-habits (short)
 
-**Title:** He ticked "curious" and never opened a single link #psychology #iq
+**Title:** Everyone who reads this list gets 7 out of 7 #psychology #iq
 
 **Description:** Do a messy desk, late nights and overthinking mean a high IQ? I checked seven "high IQ habits" against published research, and one holds up.
+
+**Related video:** link the full video of this episode.
+
+## Wed 06 Jan, 16:00: 004-habits-you-didnt-choose (video)
+
+**Title:** He Lives Alone. He Still Cleans When a Car Pulls In.
+
+**Other titles to test:** Why Does Kevin Order the Soup When He Wants the Pie? / For Anyone Who Can Tell Who's on the Stairs
+
+**Tags:** animated story, short story, wojak story, wojak, kevin, saying sorry too much, over apologizing, apologizing to furniture, people pleasing, footsteps on the stairs, childhood habits, habits from childhood, growing up, why am i like this, asking for help, relatable
+
+**Description:**
+
+```
+Kevin says sorry to a chair every morning. He can tell who's on the stairs, and how their week is going.
+He hasn't noticed any of it. Then, one ordinary Saturday, somebody else does.
+
+A story about the small habits we pick up early and keep long after we need them. Kevin is made up. The chair is based on several real chairs.
+
+This is a story, not a diagnosis. If some of it feels heavy, talking to someone you trust or a professional can help.
+
+What's one of your old ones? Ten words is plenty.
+
+Chapters
+0:00 Intro
+0:31 Morning
+1:10 Lunch
+1:44 Nine Bags
+2:32 Rosie
+3:35 Quiet
+5:29 Sunday
+
+Written, researched and animated for this channel, with original music. Characters adapted from the Wojak meme. Narration uses a synthetic voice.
+
+#story #habits #wojak
+```
+
+## Thu 07 Jan, 16:00: 004-habits-you-didnt-choose (short)
+
+**Title:** You hear a car pull in and start cleaning. You live alone. #habits #wojak
+
+**Description:** Kevin says sorry to a chair every morning. He can tell who's on the stairs, and how their week is going.
+
+**Related video:** link the full video of this episode.
+
+## Sun 10 Jan, 16:00: 005-feelings-without-a-name (video)
+
+**Title:** I Run a Lost Property Office for Feelings
+
+**Other titles to test:** Lost: One Feeling. Nice, Guilty, a Bit Banana. / Can You Guess the Feeling Kevin Lost?
+
+**Tags:** animated story, short story, wojak story, wojak, kevin, lost property office, lost and found, feelings you can't name, feelings you can't explain, relatable, oddly specific, nostalgia, sunday night feeling, cancelled plans, emotions, late night thoughts, growing up
+
+**Description:**
+
+```
+People hand in the feelings they never had a word for. Someone cancels, and you're already in pyjamas. You say goodbye, then both turn left.
+Then Kevin comes in. He's lost one too. He says it's nice, it makes him feel guilty, and it's a bit banana.
+
+This is a story. The office and the names are made up. The feelings probably aren't.
+
+Which feeling would you hand in? Ten words is plenty.
+
+Chapters
+0:00 Intro
+0:40 Kevin Comes In
+2:17 Kevin Comes Back
+4:00 It's Got My Mum In It
+5:29 The Parcel
+
+Written, researched and animated for this channel, with original music. Characters adapted from the Wojak meme. Narration uses a synthetic voice.
+
+#story #feelings #wojak
+```
+
+## Mon 11 Jan, 16:00: 005-feelings-without-a-name (short)
+
+**Title:** He lost a feeling. It was a bit banana. #relatable #wojak
+
+**Description:** People hand in the feelings they never had a word for. Someone cancels, and you're already in pyjamas. You say goodbye, then both turn left.
 
 **Related video:** link the full video of this episode.
 
