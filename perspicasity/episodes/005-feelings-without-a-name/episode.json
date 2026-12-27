@@ -1,188 +1,1211 @@
 {
  "slug": "005-feelings-without-a-name",
- "format": "cards",
+ "format": "deep",
+ "kind": "story",
  "theme": "obsidian",
+ "voice": "am_michael",
+ "speed": 1.0,
+ "mood": "lofi",
+ "intro_label": "Lost property",
  "scenes": [
   {
-   "type": "opener",
-   "title": "feelings with *no name*",
-   "wojak": "phone_2am_stare",
-   "mood": "dream"
-  },
-  {
-   "type": "card",
-   "title": "Cancelled Joy",
-   "body": "They cancelled. You typed \"aw no!\" *while already in pyjamas*.",
-   "wojak": "relieved_sigh",
-   "mood": "funny",
-   "short": 1
-  },
-  {
-   "type": "card",
-   "title": "Sunday Dread",
-   "body": "It's 5 pm on Sunday. Nothing is wrong. *Something is absolutely wrong.*",
-   "wojak": "coffee_corporate_zombie",
-   "mood": "sad",
-   "short": 2
-  },
-  {
-   "type": "card",
-   "title": "The Replay",
-   "body": "It's midnight. Your brain presents: *that thing you said in 2016*.",
-   "wojak": "sleepy_bed_blanket",
-   "mood": "tense",
-   "short": 3
-  },
-  {
-   "type": "card",
-   "title": "Old House Ache",
-   "body": "You drive past where you grew up. Someone else's curtains. *Who let them do that?*",
-   "wojak": "camera_memory",
-   "mood": "dream"
-  },
-  {
-   "type": "card",
-   "title": "The Last Time",
-   "body": "One day your parents put you down *and never picked you up again*.",
-   "wojak": "crying_mask_smiling",
-   "mood": "sad",
-   "short": 7
-  },
-  {
-   "type": "card",
-   "title": "Goodbye, Same Direction",
-   "body": "You say a proper goodbye. *Then you both walk the same way.*",
-   "wojak": "awkward_blushing",
-   "mood": "funny",
-   "short": 4
-  },
-  {
-   "type": "card",
-   "title": "Stranger Pact",
-   "body": "You and someone on the train saw the same weird thing. *You're best friends for four seconds.*",
-   "wojak": "listening_attentive",
-   "mood": "chill"
-  },
-  {
-   "type": "card",
-   "title": "Arrival Fog",
-   "body": "You finally got it. You waited years. *By Thursday it's just Thursday.*",
-   "wojak": "winner_crown_smirk",
-   "mood": "dark"
-  },
-  {
-   "type": "card",
-   "title": "Hollow Laugh",
-   "body": "You laugh with everyone and suddenly *hear yourself doing it*.",
-   "wojak": "fake_laugh_awkward",
-   "mood": "dream"
-  },
-  {
-   "type": "card",
-   "title": "Song Ambush",
-   "body": "A song comes on in a supermarket and *you're nineteen again, holding onions*.",
-   "wojak": "heartbroken_rain",
-   "mood": "sad",
-   "short": 5
-  },
-  {
-   "type": "card",
-   "title": "Rain Permission",
-   "body": "It's raining, so you don't have to be anywhere. *It feels like a signed note.*",
-   "wojak": "lonely_window",
-   "mood": "lofi"
-  },
-  {
-   "type": "card",
-   "title": "The Fake Phone Check",
-   "body": "You turned the wrong way. So you look at your phone, *act surprised, then turn around*.",
-   "wojak": "paranoid_looking_back",
+   "type": "chat",
+   "say": [
+    "Somebody handed this in on Tuesday. It's the feeling you get when they cancel, and you're already in your pyjamas.",
+    "You type, aw no, such a shame. You have never been happier."
+   ],
+   "name": "Friday plans",
+   "wojak": [
+    [
+     "sleepy_bed_blanket",
+     0
+    ],
+    [
+     "fake_laugh_awkward",
+     1
+    ],
+    [
+     "relieved_sigh",
+     1.55
+    ]
+   ],
+   "msgs": [
+    {
+     "who": "them",
+     "t": "so sorry, can we do another night?",
+     "at": 0.3
+    },
+    {
+     "who": "me",
+     "t": "aw no!! such a shame",
+     "at": 1.1
+    },
+    {
+     "who": "sys",
+     "t": "already in pyjamas",
+     "at": 1.6
+    }
+   ],
    "mood": "funny"
   },
   {
-   "type": "card",
-   "title": "Outgrown",
-   "body": "You meet your old friends and slip into *a person you stopped being*.",
-   "wojak": "mirror_doubt",
-   "mood": "dream"
-  },
-  {
-   "type": "card",
-   "title": "Airport Time",
-   "body": "You're nobody here. Nobody needs you yet. *A beer at 7 am is legal.*",
-   "wojak": "walking_outdoors_sun",
-   "mood": "chill"
-  },
-  {
-   "type": "card",
-   "title": "Proud From Afar",
-   "body": "Someone you lost touch with is doing really well. *You're happy. You say nothing.*",
-   "wojak": "hopeful_sunrise",
-   "mood": "hopeful"
-  },
-  {
-   "type": "card",
-   "title": "The Third Read",
-   "body": "You've read the page three times. *You have not read the page.*",
-   "wojak": "book_nerd_stack",
+   "type": "say",
+   "say": [
+    "I run a lost property office. We don't do umbrellas. We do feelings.",
+    "The kind you've had for years and never had a word for. Each one gets a tag, a name I make up, and a place on the shelf.",
+    "I can usually find the owner in a day. Kevin's took me a week, and I got it wrong four times."
+   ],
+   "side": "right",
+   "wojak": "stoic_bearded_hat",
+   "lines": [
+    {
+     "t": "lost property",
+     "at": 0
+    },
+    {
+     "t": "umbrellas: no",
+     "at": 0.4,
+     "style": "body"
+    },
+    {
+     "t": "*feelings*: yes",
+     "at": 0.7
+    },
+    {
+     "t": "a tag, a made-up name, a shelf",
+     "at": 1.5,
+     "style": "body"
+    },
+    {
+     "t": "still looking for *Kevin's*",
+     "at": 2.3
+    }
+   ],
    "mood": "lofi"
   },
   {
-   "type": "card",
-   "title": "Almost Sent",
-   "body": "You wrote the whole message. It was honest. *You deleted it and sent \"haha yeah.\"*",
-   "wojak": "thinking_chin",
-   "mood": "sad",
-   "short": 6
+   "type": "study",
+   "say": [
+    "Tuesday's went down as Cancelled Joy. It was found on a sofa.",
+    "Contains one entire free evening, and a small amount of guilt."
+   ],
+   "tag": "item 1",
+   "title": "Cancelled Joy",
+   "points": [
+    {
+     "t": "found: *on a sofa*",
+     "at": 0.55
+    },
+    {
+     "t": "contains: *one free evening*",
+     "at": 1.1
+    },
+    {
+     "t": "and: *a little guilt*",
+     "at": 1.6
+    }
+   ],
+   "cite": "Handed in Tuesday, by a man in pyjamas.",
+   "wojak": [
+    [
+     "relieved_sigh",
+     0
+    ],
+    [
+     "happy_smiling",
+     1
+    ]
+   ]
   },
   {
-   "type": "card",
-   "title": "Quiet Room Alarm",
-   "body": "The kids have gone silent. The dog too. *Peace has never sounded so guilty.*",
-   "wojak": "soldier_helmet_alert",
+   "type": "chapter",
+   "say": [
+    "That afternoon, the door opens. It's Kevin."
+   ],
+   "n": 1,
+   "title": "Kevin Comes In",
+   "wojak": "hopeful_sunrise",
+   "mood": "lofi"
+  },
+  {
+   "type": "duo",
+   "say": [
+    "He says, I've lost a feeling.",
+    "I say, can you describe it? He thinks very hard. He says, it's nice. But it makes me feel guilty.",
+    "And it's a bit banana.",
+    "I've been here eleven years. Nobody has ever said banana."
+   ],
+   "left": {
+    "wojak": "stoic_bearded_hat",
+    "name": "me"
+   },
+   "right": {
+    "wojak": [
+     [
+      "neutral_npc",
+      0
+     ],
+     [
+      "thinking_chin",
+      1.2
+     ],
+     [
+      "awkward_blushing",
+      2
+     ]
+    ],
+    "name": "Kevin"
+   },
+   "lines": [
+    {
+     "who": "right",
+     "t": "I've lost a feeling",
+     "at": 0.2
+    },
+    {
+     "who": "left",
+     "t": "can you describe it?",
+     "at": 1
+    },
+    {
+     "who": "right",
+     "t": "nice. but guilty",
+     "at": 1.6
+    },
+    {
+     "who": "right",
+     "t": "a bit *banana*",
+     "at": 2.1
+    },
+    {
+     "who": "left",
+     "t": "banana",
+     "at": 3.6
+    }
+   ],
+   "mood": "funny",
+   "hold": 0.4
+  },
+  {
+   "type": "list",
+   "say": [
+    "Well. Nice, and guilty. That's Cancelled Joy. I got it down for him, and he tried it on.",
+    "He said, no. Nobody cancelled. I was there.",
+    "So I put banana on the form, with a question mark, and I sent him home."
+   ],
+   "title": "claim form: *Kevin*",
+   "wojak": [
+    [
+     "hopeful_sunrise",
+     0
+    ],
+    [
+     "mirror_doubt",
+     1
+    ],
+    [
+     "neutral_npc",
+     2
+    ]
+   ],
+   "items": [
+    {
+     "t": "nice",
+     "at": 0.1,
+     "mark": "check"
+    },
+    {
+     "t": "guilty",
+     "at": 0.25,
+     "mark": "check"
+    },
+    {
+     "t": "somebody cancelled",
+     "at": 1.2,
+     "mark": "x"
+    },
+    {
+     "t": "banana (?)",
+     "at": 2.2,
+     "mark": "x"
+    }
+   ]
+  },
+  {
+   "type": "stop",
+   "say": [
+    "Wednesday. A woman brings one in from the train.",
+    "A man had got on with a door. Just a door. He stood it up in the aisle, and he held on to it.",
+    "She looked at the stranger next to her. He looked at her. Nobody said a word.",
+    "They were best friends for four seconds. Then it was his stop. I've called it the Four Second Friend."
+   ],
+   "title": "the 8:14",
+   "left": {
+    "wojak": [
+     [
+      "coffee_corporate_zombie",
+      0
+     ],
+     [
+      "mind_blown_realization",
+      1.4
+     ],
+     [
+      "happy_smiling",
+      3
+     ]
+    ],
+    "name": "a woman"
+   },
+   "right": {
+    "wojak": [
+     [
+      "neutral_npc",
+      0
+     ],
+     [
+      "red_flag_shocked",
+      1.6
+     ],
+     [
+      "happy_smiling",
+      3
+     ]
+    ],
+    "name": "a stranger",
+    "move": 3.45
+   },
+   "lines": [
+    {
+     "who": "left",
+     "t": "(is that a door)",
+     "at": 2
+    },
+    {
+     "who": "right",
+     "t": "(that's a *door*)",
+     "at": 2.45
+    },
+    {
+     "who": "left",
+     "t": "(on a *train*)",
+     "at": 2.8
+    }
+   ],
+   "steps": [
+    {
+     "t": "a man gets on with a door",
+     "at": 1.1
+    },
+    {
+     "t": "he holds on to it",
+     "at": 1.7
+    },
+    {
+     "t": "nobody speaks",
+     "at": 2.6
+    },
+    {
+     "t": "Four Second Friend",
+     "at": 3.7
+    }
+   ],
+   "mood": "chill"
+  },
+  {
+   "type": "duo",
+   "say": [
+    "Thursday. This one's from outside a restaurant. You say a lovely goodbye. There's a hug. There's a, we must do this more often.",
+    "And then you both turn left.",
+    "You've used up all your goodbye. The man who brought this in couldn't face it. He said, I'm just popping in here, and he went into a shop.",
+    "He had to buy a lamp. I've put it down as Both Left."
+   ],
+   "left": {
+    "wojak": [
+     [
+      "happy_smiling",
+      0
+     ],
+     [
+      "fake_laugh_awkward",
+      1
+     ]
+    ],
+    "name": "your friend"
+   },
+   "right": {
+    "wojak": [
+     [
+      "happy_smiling",
+      0
+     ],
+     [
+      "anxious_sweating",
+      1
+     ],
+     [
+      "paranoid_looking_back",
+      2.5
+     ],
+     [
+      "broke_empty_wallet",
+      3
+     ]
+    ],
+    "name": "you"
+   },
+   "lines": [
+    {
+     "who": "left",
+     "t": "we must do this more often!",
+     "at": 0.6
+    },
+    {
+     "who": "left",
+     "t": "...you're this way too?",
+     "at": 1.1
+    },
+    {
+     "who": "right",
+     "t": "I'm just popping in here",
+     "at": 2.5
+    },
+    {
+     "who": "right",
+     "t": "*one lamp, please*",
+     "at": 3.1
+    }
+   ],
+   "mood": "funny"
+  },
+  {
+   "type": "loop",
+   "say": [
+    "This one comes through the letterbox at midnight. We've got shelves of them.",
+    "You're almost asleep. And your brain says, hey. Remember 2016? When you called your teacher mum?",
+    "And the whole class went, ooooh. And you said, I didn't.",
+    "It's called The Replay. Yours will be different. It'll still come at midnight."
+   ],
+   "wojak": [
+    [
+     "sleepy_bed_blanket",
+     0
+    ],
+    [
+     "phone_2am_stare",
+     1.3
+    ],
+    [
+     "disgusted_cringe",
+     1.7
+    ]
+   ],
+   "nodes": [
+    {
+     "t": "almost asleep",
+     "at": 0.6
+    },
+    {
+     "t": "\"hey. *2016*\"",
+     "at": 1.45
+    },
+    {
+     "t": "you called her *mum*",
+     "at": 1.75
+    },
+    {
+     "t": "\"I didn't\"",
+     "at": 2.6
+    }
+   ],
+   "close": 3.5,
    "mood": "tense"
   },
   {
-   "type": "card",
-   "title": "Same Age",
-   "body": "You realise your parents were *this age* when they were guessing too.",
+   "type": "chapter",
+   "say": [
+    "Friday. Kevin's back, and he's remembered something."
+   ],
+   "n": 2,
+   "title": "Kevin Comes Back",
    "wojak": "mind_blown_realization",
-   "mood": "dream"
-  },
-  {
-   "type": "card",
-   "title": "Empty Fridge Hope",
-   "body": "You check again. *As if someone restocked it out of love.*",
-   "wojak": "broke_empty_wallet",
-   "mood": "funny"
-  },
-  {
-   "type": "card",
-   "title": "The Unread Pile",
-   "body": "You have forty books you haven't opened. *You bought the person who reads them.*",
-   "wojak": "smart_glasses_notes",
    "mood": "lofi"
   },
   {
-   "type": "card",
-   "title": "Party Silence",
-   "body": "You step outside. The music goes soft through the wall. *Best part of the night.*",
-   "wojak": "drained_withered",
+   "type": "props",
+   "say": [
+    "He says, there was something I didn't say. Oh, I've got that. I go straight to the shelf.",
+    "Somebody wrote a whole message. It was honest. It took them forty minutes.",
+    "Then they deleted it, and sent, haha yeah.",
+    "It's called Almost Sent. It's the heaviest box in the building, and there are two words in it."
+   ],
+   "title": "Almost Sent",
+   "items": [
+    {
+     "prop": "words",
+     "t": "what you wrote",
+     "at": 1,
+     "t_at": 1.2
+    },
+    {
+     "prop": "smile",
+     "t": "\"haha yeah\"",
+     "at": 2.4,
+     "t_at": 2.5
+    }
+   ],
+   "steps": [
+    {
+     "t": "\"something I *didn't say*\"",
+     "at": 0.15
+    },
+    {
+     "t": "forty minutes. *honest*",
+     "at": 1.4
+    },
+    {
+     "t": "deleted",
+     "at": 2.1
+    },
+    {
+     "t": "the heaviest box in the building",
+     "at": 3.3
+    }
+   ],
+   "mood": "sad"
+  },
+  {
+   "type": "duo",
+   "say": [
+    "Kevin holds it for a while. He says, no. I did say something. I said, oh, brilliant.",
+    "I said, that's it? He said, well, I had my mouth full."
+   ],
+   "left": {
+    "wojak": "stoic_bearded_hat",
+    "name": "me"
+   },
+   "right": {
+    "wojak": [
+     [
+      "mirror_doubt",
+      0
+     ],
+     [
+      "neutral_npc",
+      0.5
+     ],
+     [
+      "awkward_blushing",
+      1.4
+     ]
+    ],
+    "name": "Kevin"
+   },
+   "lines": [
+    {
+     "who": "right",
+     "t": "I did say something",
+     "at": 0.35
+    },
+    {
+     "who": "right",
+     "t": "\"oh, *brilliant*\"",
+     "at": 0.75
+    },
+    {
+     "who": "left",
+     "t": "that's it?",
+     "at": 1.05
+    },
+    {
+     "who": "right",
+     "t": "I had my mouth full",
+     "at": 1.5
+    }
+   ],
+   "mood": "funny",
+   "hold": 0.5
+  },
+  {
+   "type": "curve",
+   "say": [
+    "We're closed on Sundays. But around five o'clock, something always gets pushed under the door.",
+    "Nothing's wrong. You've had a nice lunch. Then the light goes a bit orange, and somewhere, somebody starts ironing.",
+    "And your whole body says, school tomorrow. You haven't been to school in fifteen years."
+   ],
+   "title": "School Tomorrow",
+   "x": "Sunday",
+   "y": "how fine you are",
+   "points": [
+    [
+     0,
+     0.72
+    ],
+    [
+     0.3,
+     0.92
+    ],
+    [
+     0.55,
+     0.84
+    ],
+    [
+     0.72,
+     0.34
+    ],
+    [
+     1,
+     0.08
+    ]
+   ],
+   "at": 0.9,
+   "dur": 5.5,
+   "labels": [
+    {
+     "t": "nice lunch",
+     "at": 1.2,
+     "x": 0.3,
+     "y": 0.92,
+     "up": false
+    },
+    {
+     "t": "somebody's ironing",
+     "at": 1.75,
+     "x": 0.62,
+     "y": 0.62,
+     "dx": 330
+    },
+    {
+     "t": "school tomorrow",
+     "at": 2.2,
+     "x": 0.93,
+     "y": 0.12
+    }
+   ],
    "mood": "dream"
   },
   {
-   "type": "card",
-   "title": "Final Season",
-   "body": "You slow down near the end of a good book. *If you don't finish, they get to stay.*",
-   "wojak": "romantic_rose_nervous",
+   "type": "crowd",
+   "say": [
+    "Monday. A man comes in from the supermarket, still holding a bag of onions.",
+    "A song had come on by the vegetables. And he was nineteen. Same car, same summer, and everybody in the back still speaking to each other.",
+    "Then a voice said, unexpected item in the bagging area."
+   ],
+   "wojak": [
+    [
+     "neutral_npc",
+     0
+    ],
+    [
+     "mind_blown_realization",
+     1.15
+    ],
+    [
+     "crying_mask_smiling",
+     1.5
+    ],
+    [
+     "awkward_blushing",
+     2.2
+    ]
+   ],
+   "text": "nineteen again, *holding onions*",
+   "text_at": 1.3,
+   "at": 1.1,
+   "mood": "sad"
+  },
+  {
+   "type": "say",
+   "say": [
+    "I wrote Aisle Four on the tag. He asked if he could hang on to it until the song finished.",
+    "I said, take as long as you like."
+   ],
+   "side": "right",
+   "wojak": [
+    [
+     "heartbroken_rain",
+     0
+    ],
+    [
+     "listening_attentive",
+     1
+    ]
+   ],
+   "lines": [
+    {
+     "t": "*Aisle Four*",
+     "at": 0.15
+    },
+    {
+     "t": "\"until the song finishes?\"",
+     "at": 0.6,
+     "style": "body"
+    },
+    {
+     "t": "take as long as you like",
+     "at": 1,
+     "style": "body"
+    }
+   ],
+   "hold": 0.8
+  },
+  {
+   "type": "meter",
+   "say": [
+    "This one's been on the counter since March. You love a show, and there's one episode left.",
+    "There's been one episode left for nine months. You're not busy.",
+    "It's just that if you never watch it, they all still live there."
+   ],
+   "label": "One Left",
+   "wojak": [
+    [
+     "gamer_headset_tired",
+     0
+    ],
+    [
+     "fake_laugh_awkward",
+     1.3
+    ],
+    [
+     "lonely_window",
+     2
+    ]
+   ],
+   "steps": [
+    {
+     "v": 0.2,
+     "t": "you love this show"
+    },
+    {
+     "v": 0.97,
+     "at": 0.5,
+     "t": "one episode left"
+    },
+    {
+     "v": 0.97,
+     "at": 1.2,
+     "t": "still *one left*"
+    },
+    {
+     "v": 0.97,
+     "at": 2.3,
+     "t": "they all still *live there*"
+    }
+   ],
+   "mood": "chill"
+  },
+  {
+   "type": "quote",
+   "say": [
+    "And somebody left this on the back step at a party. You go out for some air. The door shuts behind you, and the music goes soft.",
+    "You can hear everyone you like, all at once, and nobody needs you to say anything.",
+    "That's The Back Step. People hand it in, and then they ask if they can visit it."
+   ],
+   "lines": [
+    {
+     "t": "the door shuts. the music goes *soft*",
+     "at": 0.55,
+     "size": 92
+    },
+    {
+     "t": "everyone you like, *all at once*",
+     "at": 1.1,
+     "size": 92
+    },
+    {
+     "t": "The Back Step",
+     "at": 2,
+     "size": 76
+    }
+   ],
+   "mood": "dream",
+   "hold": 0.5
+  },
+  {
+   "type": "chapter",
+   "say": [
+    "Tuesday again. Kevin. He says, it's got my mum in it."
+   ],
+   "n": 3,
+   "title": "It's Got My Mum In It",
+   "wojak": "listening_attentive",
+   "mood": "lofi"
+  },
+  {
+   "type": "vs",
+   "say": [
+    "So I go to the back, where we keep the big ones.",
+    "You find an old photo of your mum, holding you. She looks so sure of herself. Then you do the maths.",
+    "She's thirty-one. You're thirty-four, and last week you rang her to ask how long chicken keeps.",
+    "She was guessing. She was guessing the whole time. That one's called Same Age."
+   ],
+   "left": {
+    "title": "her, 31",
+    "at": 0.6,
+    "wojak": [
+     [
+      "camera_memory",
+      0
+     ],
+     [
+      "minimalist_frugal_happy",
+      1.35
+     ],
+     [
+      "anxious_sweating",
+      3
+     ]
+    ],
+    "items": [
+     {
+      "t": "looks so sure",
+      "at": 1.4
+     },
+     {
+      "t": "guessing",
+      "at": 3.1
+     }
+    ]
+   },
+   "right": {
+    "title": "you, 34",
+    "at": 2.2,
+    "wojak": [
+     [
+      "thinking_chin",
+      0
+     ],
+     [
+      "phone_2am_stare",
+      2.3
+     ],
+     [
+      "mind_blown_realization",
+      3
+     ]
+    ],
+    "items": [
+     {
+      "t": "\"mum, is this chicken ok?\"",
+      "at": 2.6
+     },
+     {
+      "t": "also guessing",
+      "at": 3.4
+     }
+    ]
+   },
+   "mood": "dream"
+  },
+  {
+   "type": "quote",
+   "say": [
+    "Kevin says no, she's not in a photo. So I get down the one from the top shelf.",
+    {
+     "s": "One day, your mum or dad put you down, and never picked you up again.",
+     "pause": 1.0
+    },
+    "It wasn't a big day. Nobody noticed. They probably just had shopping to carry.",
+    "I never gave it a clever name. It's The Last Time. People look at it, go quiet, and put it back."
+   ],
+   "lines": [
+    {
+     "t": "one day they put you down",
+     "at": 1,
+     "size": 92
+    },
+    {
+     "t": "and never *picked you up again*",
+     "at": 1.5,
+     "size": 92
+    },
+    {
+     "t": "nobody noticed",
+     "at": 2.2,
+     "size": 72
+    },
+    {
+     "t": "The Last Time",
+     "at": 3.2,
+     "size": 72
+    }
+   ],
+   "mood": "sad",
+   "hold": 0.7
+  },
+  {
+   "type": "duo",
+   "say": [
+    "Kevin looked at that one for a long time. He said, that's the right shelf.",
+    "But mine's got a spoon."
+   ],
+   "left": {
+    "wojak": "stoic_bearded_hat",
+    "name": "me"
+   },
+   "right": {
+    "wojak": [
+     [
+      "lonely_window",
+      0
+     ],
+     [
+      "neutral_npc",
+      1
+     ]
+    ],
+    "name": "Kevin"
+   },
+   "lines": [
+    {
+     "who": "right",
+     "t": "that's the right shelf",
+     "at": 0.6
+    },
+    {
+     "who": "right",
+     "t": "mine's got a *spoon*",
+     "at": 1.1
+    },
+    {
+     "who": "left",
+     "t": "...a spoon",
+     "at": 1.8
+    }
+   ],
+   "mood": "chill",
+   "hold": 1.0
+  },
+  {
+   "type": "say",
+   "say": [
+    "I told him I was sorry. I had nothing left to show him. He said, it's all right. It's only small.",
+    "He's halfway out of the door when he sees a parcel under the counter. He says, what about that one?",
+    "I said, no, that's not you. I'd ruled that out on the first day. It's for a child. There's a label."
+   ],
+   "side": "right",
+   "wojak": [
+    [
+     "drained_withered",
+     0
+    ],
+    [
+     "relieved_sigh",
+     0.6
+    ],
+    [
+     "paranoid_looking_back",
+     1.3
+    ],
+    [
+     "stoic_bearded_hat",
+     2
+    ]
+   ],
+   "lines": [
+    {
+     "t": "\"it's only small\"",
+     "at": 0.65,
+     "style": "body"
+    },
+    {
+     "t": "\"what about *that one*?\"",
+     "at": 1.7
+    },
+    {
+     "t": "no. it's for a child",
+     "at": 2.1,
+     "style": "body"
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "type": "stat",
+   "say": [
+    "The label says, Kevin. Aged nine.",
+    "And he goes very still, because he knows the handwriting."
+   ],
+   "value": "9",
+   "label": "Kevin, *aged nine*",
+   "source": "From the label. Blue biro. His mum's handwriting.",
+   "at": 0.35,
+   "wojak": [
+    [
+     "neutral_npc",
+     0
+    ],
+    [
+     "mind_blown_realization",
+     1
+    ]
+   ],
+   "mood": "dream",
+   "hold": 0.8
+  },
+  {
+   "type": "chapter",
+   "say": [
+    "So he sits down, and he tells me."
+   ],
+   "n": 4,
+   "title": "The Parcel",
+   "wojak": "relieved_sigh",
+   "mood": "dream"
+  },
+  {
+   "type": "duo",
+   "say": [
+    "The weekend before all this, he'd gone round to his mum's. She opens the fridge, and she says, I got your favourites in.",
+    "Six banana yoghurts.",
+    "And Kevin did love banana yoghurt. When he was nine. He went off it when he was eleven.",
+    "He's had twenty-three years to mention it."
+   ],
+   "left": {
+    "wojak": [
+     [
+      "minimalist_frugal_happy",
+      0
+     ],
+     [
+      "happy_smiling",
+      0.6
+     ]
+    ],
+    "name": "Mum"
+   },
+   "right": {
+    "wojak": [
+     [
+      "neutral_npc",
+      0
+     ],
+     [
+      "awkward_blushing",
+      1
+     ],
+     [
+      "thinking_chin",
+      2.4
+     ],
+     [
+      "fake_laugh_awkward",
+      3
+     ]
+    ],
+    "name": "Kevin, 34"
+   },
+   "lines": [
+    {
+     "who": "left",
+     "t": "got your *favourites* in!",
+     "at": 0.7
+    },
+    {
+     "who": "left",
+     "t": "6 banana yoghurts",
+     "at": 1
+    },
+    {
+     "who": "right",
+     "t": "...",
+     "at": 2.3
+    },
+    {
+     "who": "right",
+     "t": "oh, *brilliant*",
+     "at": 3.3
+    }
+   ],
+   "mood": "funny"
+  },
+  {
+   "type": "say",
+   "say": [
+    "He could have said so. He got a spoon.",
+    "And he ate the whole thing standing by the fridge, while she watched, looking so pleased."
+   ],
+   "wojak": [
+    [
+     "neutral_npc",
+     0
+    ],
+    [
+     "crying_mask_smiling",
+     0.6
+    ],
+    [
+     "happy_smiling",
+     1.5
+    ]
+   ],
+   "lines": [
+    {
+     "t": "he could have said",
+     "at": 0,
+     "style": "body"
+    },
+    {
+     "t": "he got a *spoon*",
+     "at": 0.55
+    },
+    {
+     "t": "she looked so pleased",
+     "at": 1.6,
+     "style": "body"
+    }
+   ],
+   "mood": "hopeful",
+   "hold": 0.7
+  },
+  {
+   "type": "quote",
+   "say": [
+    "Because it isn't really for him. It's for a boy she's still shopping for.",
+    {
+     "s": "And Kevin's the only one left who can eat it.",
+     "pause": 0.9
+    }
+   ],
+   "lines": [
+    {
+     "t": "there's a boy she's *still shopping for*",
+     "at": 0.45,
+     "size": 96
+    },
+    {
+     "t": "Kevin's the only one left *who can eat it*",
+     "at": 1,
+     "size": 96
+    }
+   ],
+   "hold": 0.9
+  },
+  {
+   "type": "study",
+   "say": [
+    "I got out a fresh tag, and I let him name it. He said, Still Your Favourite.",
+    "Nice, because she remembered.",
+    "Guilty, because he's never told her.",
+    "And banana, because it was banana."
+   ],
+   "tag": "the last item",
+   "title": "*Still Your Favourite*",
+   "points": [
+    {
+     "t": "nice: *she remembered*",
+     "at": 1
+    },
+    {
+     "t": "guilty: *he never told her*",
+     "at": 2
+    },
+    {
+     "t": "banana: *banana*",
+     "at": 3
+    }
+   ],
+   "cite": "Claimed by Kevin, aged 34. Signed for.",
+   "wojak": [
+    [
+     "smart_glasses_notes",
+     0
+    ],
+    [
+     "happy_smiling",
+     1
+    ],
+    [
+     "awkward_blushing",
+     2
+    ],
+    [
+     "relieved_sigh",
+     3
+    ]
+   ],
    "mood": "hopeful"
   },
   {
-   "type": "card",
-   "title": "You Too",
-   "body": "The waiter says \"enjoy your meal.\" You say \"you too.\" *Everyone has. You're fine.*",
-   "wojak": "happy_smiling",
-   "mood": "funny"
+   "type": "crowd",
+   "say": [
+    "Yours might not be yoghurt. It might be the biscuits at your gran's. Or an aunt who still buys you anything with a horse on it.",
+    "Somebody's sending love to your old address. And you keep going back to pick it up."
+   ],
+   "wojak": [
+    [
+     "neutral_npc",
+     0
+    ],
+    [
+     "thinking_chin",
+     0.5
+    ],
+    [
+     "hopeful_sunrise",
+     1
+    ]
+   ],
+   "text": "love, sent to your *old address*",
+   "text_at": 1,
+   "at": 0.4,
+   "mood": "hopeful",
+   "hold": 0.8
+  },
+  {
+   "type": "duo",
+   "say": [
+    "Kevin signs the form. Then he asks if he can leave it on the shelf, in case somebody else comes in for it.",
+    "I said, what if you need it back?",
+    "He said, it's fine. There's five left."
+   ],
+   "left": {
+    "wojak": "stoic_bearded_hat",
+    "name": "me"
+   },
+   "right": {
+    "wojak": [
+     [
+      "relieved_sigh",
+      0
+     ],
+     [
+      "happy_smiling",
+      2
+     ]
+    ],
+    "name": "Kevin"
+   },
+   "lines": [
+    {
+     "who": "right",
+     "t": "can I leave it here?",
+     "at": 0.4
+    },
+    {
+     "who": "left",
+     "t": "what if you need it back?",
+     "at": 1.1
+    },
+    {
+     "who": "right",
+     "t": "there's *five left*",
+     "at": 2.3
+    }
+   ],
+   "mood": "funny",
+   "hold": 0.8
+  },
+  {
+   "type": "cta",
+   "say": [
+    "So what does somebody still buy you, because you loved it once? One word is plenty.",
+    "Subscribe, and I'll keep a shelf free."
+   ],
+   "t": "what do they *still buy you*?",
+   "wojak": "stoic_bearded_hat",
+   "at": 1.05,
+   "hold": 2.4
   }
  ],
  "thumb": {
@@ -190,45 +1213,84 @@
   "wojak": "relieved_sigh"
  },
  "short": {
-  "title": "feelings with *no name*",
-  "wojak": "phone_2am_stare",
+  "title": "lost property, *for feelings*",
+  "wojak": "stoic_bearded_hat",
+  "cards": [
+   {
+    "title": "Cancelled Joy",
+    "body": "They cancelled. You typed \"aw no!\" *You were already in pyjamas.*",
+    "wojak": "relieved_sigh",
+    "mood": "funny"
+   },
+   {
+    "title": "Both Left",
+    "body": "You say a lovely goodbye. Hug and everything. *Then you both turn left.*",
+    "wojak": "awkward_blushing",
+    "mood": "funny"
+   },
+   {
+    "title": "Four Second Friend",
+    "body": "A man gets on the train with a door. You look at a stranger. *Best friends for four seconds.*",
+    "wojak": "mind_blown_realization",
+    "mood": "chill"
+   },
+   {
+    "title": "School Tomorrow",
+    "body": "Sunday, 5 pm. Your body says \"school tomorrow.\" *You left fifteen years ago.*",
+    "wojak": "coffee_corporate_zombie",
+    "mood": "dream"
+   },
+   {
+    "title": "One Left",
+    "body": "One episode left since March. *If you never watch it, they all still live there.*",
+    "wojak": "lonely_window",
+    "mood": "chill"
+   },
+   {
+    "title": "Unclaimed: Kevin's",
+    "body": "\"It's nice. It makes me feel guilty. *And it's a bit banana.*\"",
+    "wojak": "thinking_chin",
+    "mood": "funny"
+   }
+  ],
   "end": {
-   "title": "17 More",
-   "body": "The rest are on the channel. *Which one have you had this week?*",
-   "wojak": "zen_peaceful",
+   "title": "It Took A Week",
+   "body": "I guessed wrong four times. *Kevin's feeling is in the full video.*",
+   "wojak": "neutral_npc",
    "mood": "hopeful"
   }
  },
  "meta": {
   "titles": [
-   "every feeling you can't name be like",
-   "feelings everyone has and nobody talks about",
-   "24 feelings that don't have a name"
+   "Feelings You've Had But Never Had a Word For",
+   "A Lost Property Office for Feelings Nobody Can Name",
+   "They Cancelled. You Smiled. There Should Be a Word for That."
   ],
-  "description": "24 oddly specific feelings that almost everyone has had and almost nobody says out loud. The names are made up. The feelings aren't.\n\nWhich one have you had this week? If you have one I missed, leave it in the comments and it may end up in the next video.",
+  "description": "A lost property office for the feelings you've had for years and never had a word for. They cancel and you're already in pyjamas. You say goodbye, then both turn left.\nKevin has lost one too. He says it's nice, it makes him feel guilty, and it's a bit banana.\n\nThis is a story. The names are made up. The feelings probably aren't.\n\nWhat does somebody still buy you, because you loved it once? One word is plenty.",
   "hashtags": [
-   "#psychology",
    "#relatable",
+   "#feelings",
    "#wojak"
   ],
   "tags": [
    "feelings you can't name",
    "feelings you can't explain",
+   "feelings with no name",
    "relatable",
-   "psychology",
    "human experiences",
    "strange human experiences",
-   "wojak",
-   "wojak meme",
-   "be like",
-   "nostalgia",
    "oddly specific",
+   "nostalgia",
+   "sunday night feeling",
+   "cancelled plans",
    "emotions",
+   "short story",
    "late night thoughts",
-   "deep thoughts",
-   "npc"
+   "growing up",
+   "parents getting older",
+   "wojak"
   ],
-  "short_title": "They cancelled the plans. You smiled. #relatable #wojak"
+  "short_title": "They cancelled. You were already in pyjamas. #relatable #wojak"
  },
- "hypothesis": "Pure recognition with no advice at all. If it beats 002 on likes per view and comments, the channel leans towards \"that's me\" topics."
+ "hypothesis": "One unanswered question (what is Kevin's banana feeling?) carries viewers through a set of small recognitions better than a list does. Wrong if average percentage viewed is under 40% at 14 days with at least 300 views, or if retention falls steadily before the parcel at about three quarters in. Second signal: comments that name a food. Under 300 views says nothing about the script."
 }

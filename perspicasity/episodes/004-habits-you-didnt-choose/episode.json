@@ -1,190 +1,12 @@
 {
  "slug": "004-habits-you-didnt-choose",
- "format": "cards",
+ "format": "deep",
+ "kind": "story",
  "theme": "obsidian",
- "scenes": [
-  {
-   "type": "opener",
-   "title": "habits you *didn't choose*",
-   "wojak": "lonely_window",
-   "mood": "sad"
-  },
-  {
-   "type": "card",
-   "title": "Sorry, Table",
-   "body": "You bumped into a chair and said sorry. *Somewhere you learned you were in the way.*",
-   "wojak": "awkward_blushing",
-   "mood": "funny",
-   "short": 1
-  },
-  {
-   "type": "card",
-   "title": "The Footstep Reader",
-   "body": "You can tell who's coming up the stairs, *and what mood they're in*.",
-   "wojak": "paranoid_looking_back",
-   "mood": "dark",
-   "short": 2
-  },
-  {
-   "type": "card",
-   "title": "Productive Panic",
-   "body": "You hear a car pull in and start cleaning. *You live alone.*",
-   "wojak": "time_clock_panic",
-   "mood": "phonk",
-   "short": 3
-  },
-  {
-   "type": "card",
-   "title": "The Easy Kid",
-   "body": "Everyone said you were \"so mature.\" You were eight. *You were just being quiet.*",
-   "wojak": "neutral_npc",
-   "mood": "sad",
-   "short": 4
-  },
-  {
-   "type": "card",
-   "title": "Cupboard Doors",
-   "body": "You close every cupboard without a sound. *Nobody is asleep.*",
-   "wojak": "disciplined_focused",
-   "mood": "dark",
-   "short": 5
-  },
-  {
-   "type": "card",
-   "title": "What Are You Having?",
-   "body": "You never order first. *You find out what they want, then want that.*",
-   "wojak": "chef_healthy_meal",
-   "mood": "lofi"
-  },
-  {
-   "type": "card",
-   "title": "Nine Bags",
-   "body": "Nine shopping bags, one trip. *You asked for help once and heard about it for years.*",
-   "wojak": "gym_bro_sweatband",
-   "mood": "phonk"
-  },
-  {
-   "type": "card",
-   "title": "The Good News Delay",
-   "body": "Something great happens. You wait before telling anyone, *in case it gets taken back*.",
-   "wojak": "happy_smiling",
-   "mood": "tense"
-  },
-  {
-   "type": "card",
-   "title": "\"We Need To Talk\"",
-   "body": "Four words and your whole life flashes past. *They wanted to discuss dinner.*",
-   "wojak": "red_flag_shocked",
-   "mood": "funny"
-  },
-  {
-   "type": "card",
-   "title": "Family Translator",
-   "body": "You explained mum to dad and dad to mum. *Now you do it at work, for free.*",
-   "wojak": "tired_dark_circles",
-   "mood": "lofi"
-  },
-  {
-   "type": "card",
-   "title": "The Closed Door",
-   "body": "You hide what's on your screen when someone walks in. *It's a recipe.*",
-   "wojak": "laptop_midnight_grind",
-   "mood": "funny"
-  },
-  {
-   "type": "card",
-   "title": "Well Done",
-   "body": "They said you did great. *You read it again, looking for the problem.*",
-   "wojak": "anxious_sweating",
-   "mood": "tense"
-  },
-  {
-   "type": "card",
-   "title": "The Funny Story",
-   "body": "You tell that childhood story as a joke. *Everyone stops laughing before you do.*",
-   "wojak": "clown_self_sabotage",
-   "mood": "dream",
-   "short": 6
-  },
-  {
-   "type": "card",
-   "title": "It Was On Sale",
-   "body": "You bought yourself something nice. *You're already rehearsing how cheap it was.*",
-   "wojak": "broke_empty_wallet",
-   "mood": "funny"
-  },
-  {
-   "type": "card",
-   "title": "The Fast Eater",
-   "body": "You finish first, every time. *Nobody is going to take your plate now.*",
-   "wojak": "smart_glasses_notes",
-   "mood": "lofi"
-  },
-  {
-   "type": "card",
-   "title": "Sick Day Guilt",
-   "body": "You have a fever and you're rehearsing the phone call *so they'll believe you*.",
-   "wojak": "sleepy_bed_blanket",
-   "mood": "tense"
-  },
-  {
-   "type": "card",
-   "title": "Nothing, Really",
-   "body": "They ask what you want. You say \"nothing, really.\" *There's a list. There's always been a list.*",
-   "wojak": "crying_mask_smiling",
-   "mood": "sad"
-  },
-  {
-   "type": "card",
-   "title": "No, Because",
-   "body": "You can't make it on Friday. *You've sent three reasons and a photo of your calendar.*",
-   "wojak": "phone_2am_stare",
-   "mood": "funny"
-  },
-  {
-   "type": "card",
-   "title": "The Cake Moment",
-   "body": "Everyone's singing and they're all looking at you. *You'd rather do the dishes.*",
-   "wojak": "fake_laugh_awkward",
-   "mood": "funny"
-  },
-  {
-   "type": "card",
-   "title": "The Certificate",
-   "body": "You worked four years for that certificate. *It's hanging on their wall.*",
-   "wojak": "stonks_smug_suit",
-   "mood": "dream"
-  },
-  {
-   "type": "card",
-   "title": "The Spoon",
-   "body": "You were calm all the way through it. *Then you dropped a spoon and lost it.*",
-   "wojak": "heartbroken_rain",
-   "mood": "sad",
-   "short": 7
-  },
-  {
-   "type": "card",
-   "title": "Too Quiet",
-   "body": "The house is peaceful and you're waiting for something. *Nothing is coming. It's just quiet.*",
-   "wojak": "zen_peaceful",
-   "mood": "dream"
-  },
-  {
-   "type": "card",
-   "title": "Four Feet Tall",
-   "body": "Someone four feet tall came up with all this. *It was a good plan. You can retire it.*",
-   "wojak": "relieved_sigh",
-   "mood": "hopeful"
-  },
-  {
-   "type": "card",
-   "title": "Oh, That's Old",
-   "body": "Catch one of these this week. Don't fix it. *Just say \"oh, that's old.\"*",
-   "wojak": "hopeful_sunrise",
-   "mood": "hopeful"
-  }
- ],
+ "voice": "am_michael",
+ "speed": 1.0,
+ "mood": "lofi",
+ "intro_label": "Saturday",
  "thumb": {
   "title": "you say sorry to *furniture*",
   "wojak": "awkward_blushing"
@@ -192,43 +14,1324 @@
  "short": {
   "title": "habits you *didn't choose*",
   "wojak": "lonely_window",
+  "cards": [
+   {
+    "title": "The Car",
+    "body": "You hear a car pull in and start cleaning. *You live alone.*",
+    "wojak": "time_clock_panic",
+    "mood": "phonk"
+   },
+   {
+    "title": "Sorry, Chair",
+    "body": "You walked into a chair and said sorry. *It has never once said it's fine.*",
+    "wojak": "awkward_blushing",
+    "mood": "funny"
+   },
+   {
+    "title": "The Stairs",
+    "body": "You can tell who's coming up the stairs, *and what mood they're in*.",
+    "wojak": "paranoid_looking_back",
+    "mood": "dark"
+   },
+   {
+    "title": "Well Done",
+    "body": "They said you did great. *You read it again, looking for the problem.*",
+    "wojak": "anxious_sweating",
+    "mood": "tense"
+   },
+   {
+    "title": "The Soup",
+    "body": "\"What are you having?\" You wanted the pie. *You're having the soup.*",
+    "wojak": "fake_laugh_awkward",
+    "mood": "lofi"
+   },
+   {
+    "title": "The Spoon",
+    "body": "You were calm all the way through it. *Then you dropped a spoon and lost it.*",
+    "wojak": "heartbroken_rain",
+    "mood": "sad"
+   }
+  ],
   "end": {
-   "title": "15 More",
-   "body": "The full list is on the channel. *Which one was you?*",
+   "title": "Four Feet Tall",
+   "body": "Someone four feet tall came up with all this. *Kevin's story is on the channel.*",
    "wojak": "hopeful_sunrise",
    "mood": "hopeful"
   }
  },
  "meta": {
   "titles": [
-   "habits you didn't choose (your childhood did)",
-   "childhood habits you still have and never noticed",
-   "the invisible things childhood left in you"
+   "Habits You Didn't Choose",
+   "You Say Sorry to Furniture. So Does Kevin.",
+   "The Habits You Never Noticed You Had"
   ],
-  "description": "22 small habits a lot of adults carry around from growing up, and what each one might have been for. These are common experiences, not a diagnosis. If some of them are heavy, talking to someone you trust or a professional genuinely helps.\n\nWhich one did you recognise first? Tell me the name in the comments.",
+  "description": "Kevin says sorry to a chair every morning. He cleans when a car pulls in, and he lives alone. One ordinary Saturday, his seven-year-old niece notices.\n\nA short story about the small habits we pick up early and keep long after we need them. Kevin is made up. The chair is based on several real chairs.\n\nThis is a story, not a diagnosis. If some of it feels heavy, talking to someone you trust or a professional can help.\n\nWhat's one of your old ones? Ten words is plenty.",
   "hashtags": [
-   "#psychology",
-   "#childhood",
+   "#story",
+   "#habits",
    "#wojak"
   ],
   "tags": [
-   "childhood trauma signs",
+   "habits you didn't choose",
    "childhood habits",
-   "invisible scars of childhood",
-   "psychology",
+   "saying sorry too much",
+   "over apologizing",
    "people pleasing",
-   "hyper independence",
-   "wojak",
-   "wojak meme",
-   "be like",
-   "inner child",
-   "overthinking",
-   "self awareness",
+   "habits from childhood",
+   "growing up",
    "why am i like this",
-   "self improvement",
-   "healing"
+   "self awareness",
+   "asking for help",
+   "inner child",
+   "animated story",
+   "wojak story",
+   "wojak",
+   "relatable"
   ],
-  "short_title": "You say sorry to furniture. Here's why. #psychology #wojak"
+  "short_title": "You hear a car pull in and start cleaning. You live alone. #habits #wojak"
  },
- "hypothesis": "Topics that describe the viewer beat topics that instruct them. The top recent outlier in the niche is about childhood. Tests recognition against advice (002)."
+ "hypothesis": "One narrated day with a turn holds viewers better than a list of the same habits. Wrong if average percentage viewed is under 40% at 14 days with at least 300 views. Also watch whether comments name a habit, which would show the last question works; fewer views says nothing about the script.",
+ "scenes": [
+  {
+   "type": "say",
+   "say": [
+    {
+     "s": "Kevin has just said sorry to a chair.",
+     "pause": 0.5
+    },
+    "He walked into it, said sorry, and carried on making toast.",
+    "He does this every morning. The chair has never once said it's fine."
+   ],
+   "wojak": [
+    [
+     "awkward_blushing",
+     0
+    ],
+    [
+     "neutral_npc",
+     1.5
+    ],
+    [
+     "mirror_doubt",
+     2.5
+    ]
+   ],
+   "mood": "funny",
+   "lines": [
+    {
+     "t": "\"sorry\"",
+     "at": 0,
+     "style": "big"
+    },
+    {
+     "t": "to a *chair*",
+     "at": 0.6,
+     "style": "big"
+    },
+    {
+     "t": "every morning",
+     "at": 2,
+     "style": "body"
+    },
+    {
+     "t": "no reply so far",
+     "at": 2.45,
+     "style": "body"
+    }
+   ]
+  },
+  {
+   "type": "props",
+   "say": [
+    "Outside, a car pulls in. The engine stops.",
+    "And Kevin starts cleaning. Mugs, plates, a jumper, last night's crisps. Forty seconds, start to finish.",
+    {
+     "s": "Kevin lives alone.",
+     "pause": 0.6
+    },
+    "It's a parcel for number six."
+   ],
+   "title": "a car *pulls in*",
+   "items": [
+    {
+     "prop": "messy",
+     "t": "8:04 AM",
+     "pieces": [
+      0,
+      0,
+      0,
+      0,
+      99
+     ]
+    },
+    {
+     "prop": "neat",
+     "t": "8:05 AM",
+     "at": 1.6
+    }
+   ],
+   "steps": [
+    {
+     "t": "the engine stops",
+     "at": 0.5
+    },
+    {
+     "t": "*40 seconds*",
+     "at": 1.1
+    },
+    {
+     "t": "he lives *alone*",
+     "at": 2
+    },
+    {
+     "t": "it's a parcel for number six",
+     "at": 3
+    }
+   ]
+  },
+  {
+   "type": "quote",
+   "say": [
+    "Kevin has a lot of habits like this. He hasn't noticed one of them.",
+    "Today, somebody's going to notice for him."
+   ],
+   "lines": [
+    {
+     "t": "he hasn't noticed *one*",
+     "at": 0,
+     "size": 110
+    },
+    {
+     "t": "somebody *will*",
+     "at": 1,
+     "size": 130
+    }
+   ],
+   "mood": "lofi"
+  },
+  {
+   "type": "chapter",
+   "say": [
+    "Nine o'clock. Kevin's on the sofa with a book, and someone's on the stairs."
+   ],
+   "n": 9,
+   "title": "Morning",
+   "wojak": "book_nerd_stack"
+  },
+  {
+   "type": "list",
+   "say": [
+    "He doesn't look up. He doesn't need to.",
+    "Slow, keys already out. That's Mrs Bell from upstairs, and she's had good news.",
+    "Two steps at a time, then a stop. That's Dan, across the hall. Dan is not having a good week.",
+    "Kevin learned this in a bedroom at the top of some stairs. He thinks everybody can read the weather through a door."
+   ],
+   "title": "who's on the *stairs*?",
+   "wojak": [
+    [
+     "book_nerd_stack",
+     0
+    ],
+    [
+     "paranoid_looking_back",
+     1
+    ],
+    [
+     "listening_attentive",
+     2
+    ],
+    [
+     "neutral_npc",
+     3
+    ]
+   ],
+   "items": [
+    {
+     "t": "slow, keys out: Mrs Bell, good news",
+     "at": 1
+    },
+    {
+     "t": "two at a time: Dan, bad week",
+     "at": 2
+    },
+    {
+     "t": "the weather, through a door",
+     "at": 3.55
+    }
+   ],
+   "mood": "dark"
+  },
+  {
+   "type": "chat",
+   "say": [
+    "His phone buzzes. It's his manager. Great work this week. Smiley face.",
+    "Kevin reads it again. This week?",
+    "What was wrong with last week? By the time he's worked it out, his tea's gone cold."
+   ],
+   "name": "Kevin's manager",
+   "wojak": [
+    [
+     "happy_smiling",
+     0
+    ],
+    [
+     "thinking_chin",
+     1
+    ],
+    [
+     "anxious_sweating",
+     2
+    ]
+   ],
+   "msgs": [
+    {
+     "who": "them",
+     "t": "Great work this week :)",
+     "at": 0.4
+    },
+    {
+     "who": "sys",
+     "t": "read 9:14",
+     "at": 1
+    },
+    {
+     "who": "sys",
+     "t": "read again 9:15",
+     "at": 2
+    }
+   ],
+   "mood": "funny"
+  },
+  {
+   "type": "chapter",
+   "say": [
+    "One o'clock. Kevin's meeting Priya for lunch. He got there early, and read the whole menu twice."
+   ],
+   "n": 1,
+   "title": "Lunch",
+   "wojak": "smart_glasses_notes",
+   "mood": "lofi"
+  },
+  {
+   "type": "duo",
+   "say": [
+    "What are you having? says Kevin. That's how Kevin orders.",
+    "You go first. No, you. No, honestly, you.",
+    "Priya thinks she'll have the soup.",
+    "Oh, says Kevin. I was going to get the soup."
+   ],
+   "left": {
+    "wojak": [
+     [
+      "listening_attentive",
+      0
+     ],
+     [
+      "thinking_chin",
+      2
+     ]
+    ],
+    "name": "Priya"
+   },
+   "right": {
+    "wojak": [
+     [
+      "neutral_npc",
+      0
+     ],
+     [
+      "fake_laugh_awkward",
+      1
+     ],
+     [
+      "happy_smiling",
+      3
+     ]
+    ],
+    "name": "Kevin"
+   },
+   "lines": [
+    {
+     "who": "right",
+     "t": "what are you having?",
+     "at": 0
+    },
+    {
+     "who": "left",
+     "t": "no, you go first",
+     "at": 1
+    },
+    {
+     "who": "left",
+     "t": "the soup, I think",
+     "at": 2.3
+    },
+    {
+     "who": "right",
+     "t": "oh! I was going to get *the soup*",
+     "at": 3.2
+    }
+   ],
+   "mood": "funny"
+  },
+  {
+   "type": "say",
+   "say": [
+    {
+     "s": "He was not going to get the soup. He wanted the pie.",
+     "pause": 0.5
+    },
+    "But there was a kitchen table once, and some nights it was hard to tell how dinner was going to go.",
+    "Nobody ever got into trouble for wanting what everyone else wanted.",
+    "The soup's all right. It's soup."
+   ],
+   "side": "right",
+   "wojak": [
+    [
+     "crying_mask_smiling",
+     0
+    ],
+    [
+     "lonely_window",
+     1
+    ],
+    [
+     "neutral_npc",
+     3
+    ]
+   ],
+   "lines": [
+    {
+     "t": "he wanted the *pie*",
+     "at": 0.5,
+     "style": "big"
+    },
+    {
+     "t": "some nights were hard to read",
+     "at": 1.45,
+     "style": "body"
+    },
+    {
+     "t": "soup was *safe*",
+     "at": 2.3,
+     "style": "big"
+    },
+    {
+     "t": "it's soup.",
+     "at": 3.3,
+     "style": "body"
+    }
+   ],
+   "mood": "dream"
+  },
+  {
+   "type": "chapter",
+   "say": [
+    "Three o'clock. His niece is coming for tea, so Kevin's been to the shop. He has nine bags."
+   ],
+   "n": 3,
+   "title": "Nine Bags",
+   "wojak": "gym_bro_sweatband",
+   "mood": "phonk"
+  },
+  {
+   "type": "stop",
+   "say": [
+    "Nine bags, two hands, three flights of stairs. One trip.",
+    "Dan's on the landing. Want a hand with those?",
+    "No no, I've got it, says Kevin. Through the bag in his teeth.",
+    "Then an onion gets out. It goes down all three flights, one step at a time. They both watch it leave."
+   ],
+   "title": "the *stairs*",
+   "left": {
+    "wojak": [
+     [
+      "gym_bro_sweatband",
+      0
+     ],
+     [
+      "fake_laugh_awkward",
+      2
+     ],
+     [
+      "red_flag_shocked",
+      3
+     ]
+    ],
+    "name": "Kevin"
+   },
+   "right": {
+    "wojak": [
+     [
+      "doomer_hoodie",
+      0
+     ]
+    ],
+    "name": "Dan",
+    "at": 1
+   },
+   "lines": [
+    {
+     "who": "left",
+     "t": "one trip.",
+     "at": 0.6
+    },
+    {
+     "who": "right",
+     "t": "want a hand with those?",
+     "at": 1.35
+    },
+    {
+     "who": "left",
+     "t": "no no, I've got it",
+     "at": 2
+    },
+    {
+     "who": "right",
+     "t": "...",
+     "at": 3
+    },
+    {
+     "who": "right",
+     "t": "was that an onion?",
+     "at": 3.7
+    }
+   ],
+   "steps": [],
+   "mood": "funny"
+  },
+  {
+   "type": "quote",
+   "say": [
+    "Somebody helped him once, when he was small. He heard about it until Easter.",
+    "So he worked out that it's cheaper to carry things."
+   ],
+   "lines": [
+    {
+     "t": "one favour",
+     "at": 0,
+     "size": 84
+    },
+    {
+     "t": "he heard about it *until Easter*",
+     "at": 0.6,
+     "size": 104
+    },
+    {
+     "t": "it's cheaper to *carry things*",
+     "at": 1.2,
+     "size": 104
+    }
+   ],
+   "mood": "dream"
+  },
+  {
+   "type": "meter",
+   "say": [
+    "He puts it all away. Eleven cupboard doors, and you can't hear one of them. He does the last inch with a finger.",
+    {
+     "s": "Then a carrier bag rustles. He stops, and waits.",
+     "pause": 0.5
+    },
+    "Nobody's asleep. It's half past three in the afternoon."
+   ],
+   "label": "noise Kevin is making",
+   "wojak": [
+    [
+     "disciplined_focused",
+     0
+    ],
+    [
+     "paranoid_looking_back",
+     1
+    ],
+    [
+     "neutral_npc",
+     2
+    ]
+   ],
+   "steps": [
+    {
+     "v": 0,
+     "t": "11 cupboard doors"
+    },
+    {
+     "v": 0.04,
+     "at": 1,
+     "t": "a bag rustled"
+    },
+    {
+     "v": 0,
+     "at": 2,
+     "t": "nobody's asleep"
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "type": "chapter",
+   "say": [
+    "Four o'clock. This is Rosie. She's seven, she's about four feet tall, and she has news about a snail."
+   ],
+   "n": 4,
+   "title": "Rosie",
+   "wojak": "hopeful_sunrise",
+   "mood": "hopeful"
+  },
+  {
+   "type": "duo",
+   "say": [
+    "What do you want for tea? says Kevin. Pancakes, says Rosie, before he's finished the question.",
+    "Then she drops her spoon. It hits the tiles, and Kevin's shoulders go up round his ears.",
+    "Rosie's still talking about the snail."
+   ],
+   "left": {
+    "wojak": [
+     [
+      "hopeful_sunrise",
+      0
+     ]
+    ],
+    "name": "Rosie, 7"
+   },
+   "right": {
+    "wojak": [
+     [
+      "happy_smiling",
+      0
+     ],
+     [
+      "red_flag_shocked",
+      1.4
+     ],
+     [
+      "mirror_doubt",
+      2
+     ]
+    ],
+    "name": "Kevin"
+   },
+   "lines": [
+    {
+     "who": "right",
+     "t": "what do you want for...",
+     "at": 0.1
+    },
+    {
+     "who": "left",
+     "t": "*pancakes*",
+     "at": 0.45
+    },
+    {
+     "who": "left",
+     "t": "(drops spoon)",
+     "at": 1.05
+    },
+    {
+     "who": "left",
+     "t": "so anyway, the snail",
+     "at": 2
+    }
+   ],
+   "mood": "funny"
+  },
+  {
+   "type": "say",
+   "say": [
+    "She didn't freeze. She didn't check his face to see what kind of noise it was.",
+    "She just got another spoon.",
+    "Kevin thinks about that for slightly longer than he means to."
+   ],
+   "side": "right",
+   "wojak": [
+    [
+     "listening_attentive",
+     0
+    ],
+    [
+     "thinking_chin",
+     2
+    ]
+   ],
+   "lines": [
+    {
+     "t": "she didn't check his *face*",
+     "at": 0.45,
+     "style": "big"
+    },
+    {
+     "t": "she got another spoon",
+     "at": 1,
+     "style": "body"
+    }
+   ],
+   "mood": "dream"
+  },
+  {
+   "type": "stop",
+   "say": [
+    "Now she's showing him how the snail walks. It's a whole body thing. And she goes backwards into the chair.",
+    {
+     "s": "Sorry, says Rosie. To the chair.",
+     "pause": 0.8
+    },
+    "Kevin laughs. You don't have to say sorry to a chair.",
+    {
+     "s": "Rosie looks at him as if he's the one who's seven.",
+     "pause": 0.5
+    }
+   ],
+   "title": "the *chair*",
+   "left": {
+    "wojak": [
+     [
+      "hopeful_sunrise",
+      0
+     ],
+     [
+      "awkward_blushing",
+      1
+     ],
+     [
+      "thinking_chin",
+      3
+     ]
+    ],
+    "name": "Rosie, 7"
+   },
+   "right": {
+    "wojak": [
+     [
+      "happy_smiling",
+      0
+     ],
+     [
+      "listening_attentive",
+      1
+     ],
+     [
+      "happy_smiling",
+      2
+     ]
+    ],
+    "name": "Kevin"
+   },
+   "lines": [
+    {
+     "who": "left",
+     "t": "so this is how it *walks*",
+     "at": 0.2
+    },
+    {
+     "who": "left",
+     "t": "sorry, chair",
+     "at": 1
+    },
+    {
+     "who": "right",
+     "t": "you don't have to say sorry to a chair",
+     "at": 2.3
+    },
+    {
+     "who": "left",
+     "t": "...",
+     "at": 3
+    }
+   ],
+   "steps": [],
+   "mood": "lofi"
+  },
+  {
+   "type": "quote",
+   "say": [
+    {
+     "s": "You do.",
+     "pause": 1.0
+    },
+    {
+     "s": "You do it every time. I thought it was the rule.",
+     "pause": 0.6
+    }
+   ],
+   "lines": [
+    {
+     "t": "\"*you* do\"",
+     "at": 0,
+     "size": 170
+    },
+    {
+     "t": "\"I thought it was *the rule*\"",
+     "at": 1.5,
+     "size": 110
+    }
+   ],
+   "mood": "dream",
+   "hold": 0.9
+  },
+  {
+   "type": "say",
+   "say": [
+    "Kevin opens his mouth to say something an uncle would say. Nothing's in there.",
+    "So he makes another pancake. Then he makes nine more."
+   ],
+   "wojak": [
+    [
+     "mind_blown_realization",
+     0
+    ],
+    [
+     "chef_healthy_meal",
+     1
+    ]
+   ],
+   "lines": [
+    {
+     "t": "something wise:",
+     "at": 0.1,
+     "style": "body"
+    },
+    {
+     "t": "(nothing)",
+     "at": 0.65,
+     "style": "big"
+    },
+    {
+     "t": "*10* more pancakes",
+     "at": 1.2,
+     "style": "big"
+    }
+   ]
+  },
+  {
+   "type": "chapter",
+   "say": [
+    "Eight o'clock. Kevin's sister comes to take Rosie home, and stays to help with the dishes."
+   ],
+   "n": 8,
+   "title": "Quiet",
+   "wojak": "tired_dark_circles",
+   "mood": "lofi"
+  },
+  {
+   "type": "duo",
+   "say": [
+    "Same childhood, same kitchen, same stairs. Two grown adults, putting plates away like burglars.",
+    {
+     "s": "Kevin nearly says something. So does she.",
+     "pause": 0.6
+    },
+    "Text me when you're home, he says."
+   ],
+   "left": {
+    "wojak": [
+     [
+      "disciplined_focused",
+      0
+     ],
+     [
+      "listening_attentive",
+      1
+     ]
+    ],
+    "name": "his sister"
+   },
+   "right": {
+    "wojak": [
+     [
+      "disciplined_focused",
+      0
+     ],
+     [
+      "thinking_chin",
+      1
+     ],
+     [
+      "relieved_sigh",
+      2
+     ]
+    ],
+    "name": "Kevin"
+   },
+   "lines": [
+    {
+     "who": "left",
+     "t": "(closes cupboard, silently)",
+     "at": 0.35
+    },
+    {
+     "who": "right",
+     "t": "(closes cupboard, silently)",
+     "at": 0.65
+    },
+    {
+     "who": "left",
+     "t": "...",
+     "at": 1.5
+    },
+    {
+     "who": "right",
+     "t": "text me when you're home",
+     "at": 2
+    }
+   ]
+  },
+  {
+   "type": "say",
+   "say": [
+    "Then the door shuts, and it's just him. The flat's warm. Everything's put away. It's a nice evening.",
+    "And Kevin is sitting very still, waiting for something. He couldn't tell you what."
+   ],
+   "side": "right",
+   "wojak": [
+    [
+     "zen_peaceful",
+     0
+    ],
+    [
+     "paranoid_looking_back",
+     1
+    ]
+   ],
+   "lines": [
+    {
+     "t": "warm. tidy. *quiet*.",
+     "at": 0.3,
+     "style": "big"
+    },
+    {
+     "t": "too quiet",
+     "at": 1,
+     "style": "hl"
+    },
+    {
+     "t": "waiting for something",
+     "at": 1.4,
+     "style": "body"
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "type": "quote",
+   "say": [
+    {
+     "s": "He gets up to make tea, and he drops a spoon.",
+     "pause": 0.9
+    },
+    {
+     "s": "And he listens for the stairs.",
+     "pause": 1.1
+    },
+    "Nobody's coming. Nobody's been coming for twenty-five years."
+   ],
+   "lines": [
+    {
+     "t": "he drops a *spoon*",
+     "at": 0.5,
+     "size": 120
+    },
+    {
+     "t": "he listens for the *stairs*",
+     "at": 1,
+     "size": 100
+    },
+    {
+     "t": "nobody's coming",
+     "at": 2,
+     "size": 120
+    }
+   ],
+   "mood": "dream",
+   "hold": 0.9
+  },
+  {
+   "type": "vs",
+   "say": [
+    "Kevin didn't cry when he lost his job. He didn't cry when Hannah moved out. He carried her boxes down for her. One trip.",
+    "Now he's on the kitchen floor, in tears, holding a spoon."
+   ],
+   "left": {
+    "wojak": "stoic_bearded_hat",
+    "title": "big things",
+    "items": [
+     {
+      "t": "the job: fine",
+      "at": 0.1
+     },
+     {
+      "t": "Hannah: fine",
+      "at": 0.4
+     },
+     {
+      "t": "her boxes: one trip",
+      "at": 0.7
+     }
+    ]
+   },
+   "right": {
+    "wojak": "heartbroken_rain",
+    "title": "a spoon",
+    "at": 1,
+    "items": [
+     {
+      "t": "not fine",
+      "at": 1.4
+     }
+    ]
+   },
+   "mood": "sad",
+   "hold": 0.7
+  },
+  {
+   "type": "list",
+   "say": [
+    "And from down there, he can see the whole day. It wasn't random.",
+    "A car pulling in used to mean forty seconds to get ready.",
+    "The stairs told him what kind of night it was going to be.",
+    "And sorry, if you said it fast enough, worked on nearly everybody. So he started saying it to everything."
+   ],
+   "title": "what they were *for*",
+   "wojak": [
+    [
+     "heartbroken_rain",
+     0
+    ],
+    [
+     "thinking_chin",
+     1
+    ],
+    [
+     "mind_blown_realization",
+     3
+    ]
+   ],
+   "items": [
+    {
+     "t": "the car: 40 seconds' warning",
+     "at": 1
+    },
+    {
+     "t": "the stairs: what kind of night",
+     "at": 2
+    },
+    {
+     "t": "sorry: worked on everybody",
+     "at": 3
+    }
+   ],
+   "mood": "dream"
+  },
+  {
+   "type": "quote",
+   "say": [
+    "They were plans. Good ones. And somebody had to come up with them.",
+    {
+     "s": "He was four feet tall.",
+     "pause": 0.8
+    },
+    "He had no money, no car, and no say in anything. And he got Kevin all the way here."
+   ],
+   "lines": [
+    {
+     "t": "somebody made a *plan*",
+     "at": 0,
+     "size": 100
+    },
+    {
+     "t": "he was *four feet tall*",
+     "at": 1,
+     "size": 126
+    },
+    {
+     "t": "he got Kevin here",
+     "at": 2.6,
+     "size": 90
+    }
+   ],
+   "mood": "hopeful",
+   "hold": 0.8
+  },
+  {
+   "type": "meter",
+   "say": [
+    "Nobody ever told him he could clock off.",
+    {
+     "s": "So Kevin picks up the spoon, holds it out, and drops it. On purpose.",
+     "pause": 0.6
+    },
+    "It's unbelievably loud.",
+    {
+     "s": "He waits. The stairs stay quiet.",
+     "pause": 0.5
+    },
+    "So he does it again."
+   ],
+   "label": "noise Kevin is making",
+   "wojak": [
+    [
+     "lonely_window",
+     0
+    ],
+    [
+     "disciplined_focused",
+     1
+    ],
+    [
+     "red_flag_shocked",
+     2
+    ],
+    [
+     "listening_attentive",
+     3
+    ],
+    [
+     "happy_smiling",
+     4
+    ]
+   ],
+   "steps": [
+    {
+     "v": 0,
+     "t": "still on duty"
+    },
+    {
+     "v": 0.9,
+     "at": 1.75,
+     "t": "clang"
+    },
+    {
+     "v": 0,
+     "at": 3,
+     "t": "nobody came"
+    },
+    {
+     "v": 1,
+     "at": 4.3,
+     "t": "*clang*"
+    }
+   ],
+   "mood": "hopeful"
+  },
+  {
+   "type": "chat",
+   "say": [
+    "His phone buzzes. It's Dan, across the hall. You all right in there?",
+    "Kevin types, all good. Then he deletes it.",
+    "Bit of a day, he writes. Dropped a spoon.",
+    {
+     "s": "Want a hand?",
+     "pause": 0.9
+    },
+    "Go on then."
+   ],
+   "name": "Dan (across the hall)",
+   "wojak": [
+    [
+     "phone_2am_stare",
+     0
+    ],
+    [
+     "mirror_doubt",
+     1
+    ],
+    [
+     "awkward_blushing",
+     3
+    ],
+    [
+     "relieved_sigh",
+     4
+    ]
+   ],
+   "msgs": [
+    {
+     "who": "them",
+     "t": "you all right in there?",
+     "at": 0.55
+    },
+    {
+     "who": "sys",
+     "t": "\"all good\" deleted",
+     "at": 1.5
+    },
+    {
+     "who": "me",
+     "t": "bit of a day. dropped a spoon",
+     "at": 2
+    },
+    {
+     "who": "them",
+     "t": "want a hand?",
+     "at": 3
+    },
+    {
+     "who": "me",
+     "t": "go on then",
+     "at": 4
+    }
+   ],
+   "hold": 0.5
+  },
+  {
+   "type": "say",
+   "say": [
+    {
+     "s": "Dan brought the onion.",
+     "pause": 1.0
+    }
+   ],
+   "side": "right",
+   "wojak": "doomer_hoodie",
+   "lines": [
+    {
+     "t": "Dan brought the *onion*",
+     "at": 0,
+     "style": "big"
+    }
+   ],
+   "mood": "funny",
+   "hold": 0.6
+  },
+  {
+   "type": "chapter",
+   "say": [
+    "Sunday. Eight o'clock. Toast."
+   ],
+   "n": 8,
+   "title": "Sunday",
+   "wojak": "walking_outdoors_sun",
+   "mood": "lofi"
+  },
+  {
+   "type": "say",
+   "say": [
+    {
+     "s": "Kevin walks into the chair. Sorry, he says.",
+     "pause": 0.8
+    },
+    "And this time, he hears it.",
+    "He doesn't tell himself off. He doesn't make a plan. He just says, oh. That's old."
+   ],
+   "wojak": [
+    [
+     "awkward_blushing",
+     0
+    ],
+    [
+     "listening_attentive",
+     1
+    ],
+    [
+     "relieved_sigh",
+     2.6
+    ]
+   ],
+   "lines": [
+    {
+     "t": "\"sorry\"",
+     "at": 0.55,
+     "style": "big"
+    },
+    {
+     "t": "he hears it",
+     "at": 1,
+     "style": "body"
+    },
+    {
+     "t": "\"oh. that's *old*.\"",
+     "at": 2.65,
+     "style": "big"
+    }
+   ],
+   "mood": "hopeful"
+  },
+  {
+   "type": "list",
+   "say": [
+    "Then a car pulls in, and he's wiped half the counter before he catches that one.",
+    "And on Tuesday he's having lunch with Priya, and there's a fair chance he'll have the soup.",
+    "That's fine. They've had the job since he was six. You don't clear a desk like that in one weekend."
+   ],
+   "title": "still on the *payroll*",
+   "wojak": [
+    [
+     "time_clock_panic",
+     0
+    ],
+    [
+     "fake_laugh_awkward",
+     1
+    ],
+    [
+     "zen_peaceful",
+     2
+    ]
+   ],
+   "items": [
+    {
+     "t": "the car: caught it halfway",
+     "at": 0.5
+    },
+    {
+     "t": "the soup: probably Tuesday",
+     "at": 1.4
+    },
+    {
+     "t": "one at a time",
+     "at": 2.7
+    }
+   ]
+  },
+  {
+   "type": "quote",
+   "say": [
+    "He did move the chair, though. About four inches.",
+    "Three years, he's been walking into that chair. Turns out it moves."
+   ],
+   "lines": [
+    {
+     "t": "he moved the *chair*",
+     "at": 0,
+     "size": 120
+    },
+    {
+     "t": "4 inches",
+     "at": 0.6,
+     "size": 84
+    },
+    {
+     "t": "turns out it *moves*",
+     "at": 1.6,
+     "size": 120
+    }
+   ],
+   "mood": "hopeful",
+   "hold": 1.0
+  },
+  {
+   "type": "cta",
+   "say": [
+    "What's one of your old ones? Ten words is plenty, and it doesn't need a sad story. Some people just apologise to furniture.",
+    "If it turns up this week, you don't have to fix it either. Just say, oh, that's old.",
+    "And if you'd like to know how Tuesday goes, subscribe."
+   ],
+   "t": "what's one of your *old* ones?",
+   "wojak": [
+    [
+     "listening_attentive",
+     0
+    ],
+    [
+     "relieved_sigh",
+     1
+    ],
+    [
+     "happy_smiling",
+     2
+    ]
+   ],
+   "at": 2.5,
+   "hold": 2.2
+  }
+ ]
 }

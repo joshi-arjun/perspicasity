@@ -36,6 +36,6 @@ strategist ─ brief.md
 8. **Queue** in `data/queue.json` with a sensible UTC time, commit and push to the working branch.
 9. **Improve the line.** Save `review.md` in the episode folder: verdicts, what changed because of each agent, notes rejected and why. If the same note has now appeared in two episodes, turn it into a rule in `PLAYBOOK.md` or a check in `tools/lint.py`, so no agent has to catch it again. If an agent changed nothing useful in three episodes running, say so and propose removing it.
 
-Two videos can go through in parallel if they are in different folders, but only one `art-director` may run at a time: it edits the shared engine.
+Two videos can go through in parallel if they are in different folders. Tell each agent to keep helper scripts in its own named scratch folder (two writers once overwrote each other's `mk.py`). But only one `art-director` may run at a time: it edits the shared engine.
 
 The agents are models. Real audience numbers outrank every opinion here, including yours.
