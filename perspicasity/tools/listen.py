@@ -1,7 +1,7 @@
 """Listen to finished videos: transcribe every spoken line from the delivered file and compare it with the script.
 
 Catches mispronounced words, words lost under the music, and files that are older than their script.
-python -m tools.listen episodes/<slug> [...]      Speech recognition is Whisper small.en, run locally.
+python -m tools.listen episodes/<slug> [...] [--voice=bm_george]      Speech recognition is Whisper small.en, run locally.
 A listed line is a place to check, not proof of an error: the recogniser mishears too. It cannot judge tone.
 """
 import difflib, multiprocessing as mp, re, subprocess, sys, tarfile, urllib.request
@@ -43,10 +43,11 @@ def audio(path):
     return np.frombuffer(raw, np.float32)
 
 
-def check(ep):
+def check(ep, voice=None):
     e = B.load(ep); jobs = []
+    if voice: e["voice"] = voice
     for name, plan in (("short", B.plan_clip), ("video", B.plan_deep)):
-        f = e["dir"] / "out" / f"{name}.mp4"
+        f = e["dir"] / (f"out-{voice}" if voice else "out") / f"{name}.mp4"
         if name == "video" and e["format"] != "deep" or not f.exists(): continue
         _, total, _, subs = plan(e); a = audio(f)
         if abs(len(a) / SR - total) > .3: print(f"{f}: OUT OF DATE, {len(a) / SR:.1f}s but the script makes {total:.1f}s"); continue
@@ -54,7 +55,7 @@ def check(ep):
     return jobs
 
 
-def main(eps):
+def main(eps, voice=None):
     d = MODELS / NAME
     if not d.exists():
         tar = MODELS / "asr.tar.bz2"; urllib.request.urlretrieve(URL, tar)
@@ -62,7 +63,7 @@ def main(eps):
         tar.unlink()
     with mp.get_context("spawn").Pool(mp.cpu_count()) as pool:
         for ep in eps:
-            jobs = check(ep); got = pool.map(hear, [j[3] for j in jobs], chunksize=4); bad = 0; print(f"\n{ep}: {len(jobs)} lines")
+            jobs = check(ep, voice); got = pool.map(hear, [j[3] for j in jobs], chunksize=4); bad = 0; print(f"\n{ep}: {len(jobs)} lines")
             for (name, t0, txt, _), h in zip(jobs, got):
                 a, b = norm(txt), norm(h)
                 if "".join(a) == "".join(b): continue
@@ -71,4 +72,4 @@ def main(eps):
             print(f"  {len(jobs) - bad} of {len(jobs)} lines heard exactly as written")
 
 
-if __name__ == "__main__": main(sys.argv[1:])
+if __name__ == "__main__": main([a for a in sys.argv[1:] if not a.startswith("--voice=")], next((a[8:] for a in sys.argv if a.startswith("--voice=")), None))

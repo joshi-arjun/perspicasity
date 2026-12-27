@@ -16,3 +16,4 @@ Newest first. Date, evidence, conclusion, confidence.
 - **2026-12-27, voice:** scripts are British, the narrator is American. Samples in two British voices sent to the owner; waiting for their pick.
 - **2026-12-27, part 2 is not a fair test yet:** 6 views in 20 hours while video 1 made about 450 in 17. Its custom thumbnail was never applied (an automatic frame shows). Judge it only after the thumbnail is fixed. *Confidence: high on the thumbnail, none on the video.*
 - **2026-12-27, channel page:** description and keywords were empty; about 2,050 views had brought 9 subscribers. Kit in `channel/`. Compare views per subscriber before and after (now about 228).
+- **2026-12-27, British voice (bm_george) for 002 to 007:** rendered to `out-bm_george/`, 3 to 5% longer, understood by the transcriber about as well as the American one. If the owner picks it: set `"voice": "bm_george"` in each episode, rebuild, then rerun the posting sheet, because chapter times change.
