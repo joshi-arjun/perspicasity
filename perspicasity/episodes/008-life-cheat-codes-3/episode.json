@@ -499,7 +499,7 @@
    "say": [
     "Then Dan sends him a photo. It's a note from downstairs. My birthday, eight tonight, number six. Everyone welcome.",
     "Are you going? says Dan. Are you? says Kevin. Dan says, there'll be loads of people there.",
-    "Kevin's known the man from number six for a year. They've been to the pub. And he's got no idea what his name is. It's too late to ask."
+    "Kevin's known him for a year, and he's got no idea what his name is. It's too late to ask."
    ],
    "name": "Dan (across the hall)",
    "wojak": [
@@ -558,8 +558,8 @@
   {
    "type": "say",
    "say": [
-    "You're not scared of the phone call. You're scared of the first ten words.",
-    "So write those down, and just read them out. Hello, it's Kevin from number five, and my tap's dripping.",
+    "The landlord isn't the hard bit. The hard bit is hello.",
+    "So write down your first ten words, and just read them out. Hello, it's Kevin from number five, and my tap's dripping.",
     {
      "s": "The landlord says, I know. I can hear it.",
      "pause": 0.4
@@ -1303,7 +1303,7 @@
   {
    "type": "crowd",
    "say": [
-    "Then he sees the room. Twelve chairs. Four bowls of crisps. And nobody.",
+    "That's fourteen codes. The last one only works in a room full of people. And this is twelve chairs, four bowls of crisps, and nobody.",
     "The note said, everyone welcome. So everyone read it, and pictured someone else.",
     {
      "s": "Kevin does his coat back up. And the other Kevin says, oh. No, that's all right. Thanks for coming.",
@@ -1748,7 +1748,7 @@
    "type": "cta",
    "say": [
     "What's your word for tomorrow morning? Leave it in the comments. Just the word.",
-    "The landlord's coming on Wednesday about the tap. If you want to know how that goes, subscribe."
+    "And Kevin's got more Mondays than he's got codes. Subscribe, and we'll find him some more."
    ],
    "t": "what's *your* word?",
    "wojak": [
