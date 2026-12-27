@@ -1,0 +1,1772 @@
+{
+ "slug": "008-life-cheat-codes-3",
+ "format": "deep",
+ "kind": "story",
+ "theme": "obsidian",
+ "voice": "am_michael",
+ "speed": 1.0,
+ "mood": "lofi",
+ "intro_label": "Monday",
+ "thumb": {
+  "title": "lock the door. say *\"pelican\"*",
+  "wojak": "smug_shades",
+  "lead": 1.05
+ },
+ "short": {
+  "title": "lose it *all at once*",
+  "wojak": "stubborn_arms_crossed",
+  "lines": [
+   {
+    "s": "Kevin's arguing with his sister, and he's just noticed *she's right*.",
+    "w": "red_flag_shocked",
+    "who": "Kevin"
+   },
+   {
+    "s": "Most people lose an argument *a bit at a time*.",
+    "w": "stubborn_arms_crossed"
+   },
+   {
+    "s": "Well, you never said. Well, it wasn't clear. Well, *who even owns a diary?*",
+    "w": "angry_crying_rage",
+    "who": "Kevin"
+   },
+   {
+    "s": "It takes all night. So here's the cheat code. *Lose it all at once*.",
+    "w": "thinking_chin"
+   },
+   {
+    "s": "You're right. I said I'd book the lunch, *and I didn't*. I'll do it now.",
+    "w": "relieved_sigh",
+    "who": "Kevin",
+    "pause": 0.4
+   },
+   {
+    "s": "And that's it. There's *nothing left* to argue with.",
+    "w": "smug_shades"
+   },
+   {
+    "s": "His sister goes very quiet. Then she says, *are you ill?*",
+    "w": "cast:sister:shocked",
+    "who": "his sister",
+    "pause": 0.4
+   },
+   {
+    "s": "Four minutes later, *his mum rings*.",
+    "w": "awkward_blushing",
+    "who": "Kevin"
+   },
+   {
+    "s": "She says, your sister tells me *you agreed with her*.",
+    "w": "cast:mum:shifty",
+    "who": "Mum",
+    "pause": 0.5
+   },
+   {
+    "s": "She says, stay there. *I'm bringing soup*.",
+    "w": "cast:mum:awkward",
+    "who": "Mum"
+   }
+  ]
+ },
+ "meta": {
+  "titles": [
+   "life cheat codes nobody tells you (part 3)",
+   "Say a Ridiculous Word When You Lock Your Door",
+   "15 Life Cheat Codes, Tested on One Bad Monday"
+  ],
+  "description": "Fifteen small life cheat codes you can use tomorrow, tested by Kevin on one long Monday. There's one for the phone call you keep putting off, one for getting out of a conversation, and one for asking a name a year too late. One goes wrong. One works far too well.\nAlso, there's a goat.\n\nThis is a story, and everyone in it is made up. The codes are suggestions, not science.\n\nWhat's your word for tomorrow morning? Just the word.",
+  "hashtags": [
+   "#lifecheatcodes",
+   "#lifehacks",
+   "#wojak"
+  ],
+  "tags": [
+   "life cheat codes",
+   "life cheat codes nobody tells you",
+   "life cheat codes part 3",
+   "cheat codes for life",
+   "life hacks",
+   "social cheat codes",
+   "small talk tips",
+   "how to end a conversation",
+   "phone call tips",
+   "how to remember if you locked the door",
+   "forgot someone's name",
+   "social skills",
+   "animated story",
+   "wojak",
+   "wojak story",
+   "kevin"
+  ],
+  "short_title": "How to lose an argument in nine seconds #lifecheatcodes #wojak",
+  "short_description": "Kevin's sister is right, and he's only just noticed. One cheat code for the next argument you're losing, and what it does to the rest of the family.\n\nThis is a story, and everyone in it is made up. The other fourteen codes are in the full video."
+ },
+ "hypothesis": "The series title brings the clicks, and narration plus one running story (the goat, the name, the hats) brings watch time and subscribers. Compare with part 2 at the same age: average view duration in minutes, and views per subscriber. Wrong if average view duration at 14 days is under 3 minutes with at least 300 views, or if views per subscriber is no better than part 2. The 3 minutes is our guess. Second signal: one-word comments.",
+ "scenes": [
+  {
+   "type": "say",
+   "say": [
+    "Kevin locks his front door, and he says, pelican.",
+    "Out loud, to the door. Because by eleven o'clock, his brain's going to ask if he locked it. And nobody remembers a key.",
+    "But you do remember saying pelican. New word every morning, or it stops working."
+   ],
+   "wojak": [
+    [
+     "disciplined_focused",
+     0
+    ],
+    [
+     "paranoid_looking_back",
+     1.35
+    ],
+    [
+     "smug_shades",
+     2
+    ]
+   ],
+   "lines": [
+    {
+     "t": "The Lock Word",
+     "at": 0,
+     "style": "hl"
+    },
+    {
+     "t": "lock the door. say something *ridiculous*",
+     "at": 0.45,
+     "style": "big"
+    },
+    {
+     "t": "new word every morning",
+     "at": 2.45,
+     "style": "body"
+    }
+   ],
+   "mood": "funny"
+  },
+  {
+   "type": "stop",
+   "say": [
+    "Dan, from across the hall, has heard all of it. He says, pelican?",
+    "Kevin says, it's a cheat code. I've got fifteen. And it's Monday, so I'm going to need them.",
+    "One of them goes wrong. And one works so well, it's a problem."
+   ],
+   "title": "fifteen codes, *one Monday*",
+   "left": {
+    "wojak": [
+     [
+      "awkward_blushing",
+      0
+     ],
+     [
+      "smug_shades",
+      1
+     ]
+    ],
+    "name": "Kevin"
+   },
+   "right": {
+    "wojak": "cast:dan",
+    "name": "Dan"
+   },
+   "lines": [
+    {
+     "who": "right",
+     "t": "pelican?",
+     "at": 0.7
+    },
+    {
+     "who": "left",
+     "t": "it's a *cheat code*",
+     "at": 1.1
+    },
+    {
+     "who": "left",
+     "t": "I've got fifteen",
+     "at": 1.4
+    },
+    {
+     "who": "right",
+     "t": "...of those?",
+     "at": 2.2
+    }
+   ],
+   "steps": [],
+   "mood": "funny"
+  },
+  {
+   "type": "list",
+   "say": [
+    "On the bus, he's writing an email. Hope you're well. Just a quick one. I know it's a busy time. That's three paragraphs.",
+    "And then, right at the bottom, can I have Friday off?",
+    "So write it the way you always do. Then move your last line to the top. Your last line is the email."
+   ],
+   "title": "The Last Line Is *The Email*",
+   "wojak": [
+    [
+     "phone_2am_stare",
+     0
+    ],
+    [
+     "awkward_blushing",
+     1
+    ],
+    [
+     "mind_blown_realization",
+     2
+    ]
+   ],
+   "items": [
+    {
+     "t": "hope you're well!",
+     "at": 0.15,
+     "mark": "x"
+    },
+    {
+     "t": "just a quick one",
+     "at": 0.35,
+     "mark": "x"
+    },
+    {
+     "t": "I know it's a busy time",
+     "at": 0.55,
+     "mark": "x"
+    },
+    {
+     "t": "can I have Friday off? (move to top)",
+     "at": 1.4,
+     "mark": "check"
+    }
+   ],
+   "mood": "lofi"
+  },
+  {
+   "type": "stop",
+   "say": [
+    "He looks up from his phone, and there's something going on with a goat.",
+    "I can't tell you now, we've got a meeting. Remind me about the goat."
+   ],
+   "title": "the number 9 bus",
+   "left": {
+    "wojak": [
+     [
+      "neutral_npc",
+      0
+     ],
+     [
+      "mind_blown_realization",
+      0.6
+     ]
+    ],
+    "name": "Kevin"
+   },
+   "right": {
+    "wojak": [
+     [
+      "cast:pyjamas:shocked",
+      0.6
+     ]
+    ],
+    "name": "somebody",
+    "at": 0.6
+   },
+   "lines": [
+    {
+     "who": "left",
+     "t": "is that a...",
+     "at": 0.75
+    },
+    {
+     "who": "right",
+     "t": "*don't look at it*",
+     "at": 1.3
+    }
+   ],
+   "steps": [],
+   "mood": "tense"
+  },
+  {
+   "type": "chapter",
+   "say": [
+    "Nine o'clock. The meeting. Kevin has the best story of his life, and nobody's letting him tell it."
+   ],
+   "n": 9,
+   "title": "The Meeting",
+   "wojak": "coffee_corporate_zombie",
+   "mood": "lofi"
+  },
+  {
+   "type": "stop",
+   "say": [
+    "He gets as far as, so I'm on the bus. And his manager starts talking over him.",
+    "Don't fight for it. Give your story a name, and let them go. You go. Then remind me about the goat.",
+    "Now you're not the one waiting to finish. They are."
+   ],
+   "title": "Remind Me About *The Goat*",
+   "left": {
+    "wojak": [
+     [
+      "happy_smiling",
+      0
+     ],
+     [
+      "fake_laugh_awkward",
+      0.6
+     ],
+     [
+      "smug_shades",
+      1.6
+     ]
+    ],
+    "name": "Kevin"
+   },
+   "right": {
+    "wojak": [
+     [
+      "cast:lampman",
+      0
+     ],
+     [
+      "cast:lampman:thinking",
+      2
+     ]
+    ],
+    "name": "his manager"
+   },
+   "lines": [
+    {
+     "who": "left",
+     "t": "so I'm on the bus...",
+     "at": 0.1
+    },
+    {
+     "who": "right",
+     "t": "right, slide one!",
+     "at": 0.65
+    },
+    {
+     "who": "left",
+     "t": "you go. then remind me about *the goat*",
+     "at": 1.55
+    },
+    {
+     "who": "right",
+     "t": "what goat?",
+     "at": 2.2
+    }
+   ],
+   "steps": [],
+   "mood": "funny"
+  },
+  {
+   "type": "say",
+   "say": [
+    "Slide four. The numbers look wrong. He could say, that's wrong. But then somebody in the room has to lose.",
+    "So he says, what am I missing? If it's him who's wrong, he finds out quietly.",
+    "And if it's them, so do they. It was last year's slide."
+   ],
+   "side": "right",
+   "wojak": [
+    [
+     "stubborn_arms_crossed",
+     0
+    ],
+    [
+     "thinking_chin",
+     1
+    ],
+    [
+     "relieved_sigh",
+     2
+    ]
+   ],
+   "lines": [
+    {
+     "t": "\"that's wrong\"",
+     "at": 0.35,
+     "style": "body"
+    },
+    {
+     "t": "What Am I Missing?",
+     "at": 1.05,
+     "style": "hl"
+    },
+    {
+     "t": "you're wrong? you find out quietly",
+     "at": 1.5,
+     "style": "body"
+    },
+    {
+     "t": "they're wrong? *so do they*",
+     "at": 2,
+     "style": "big"
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "type": "chat",
+   "say": [
+    "In the work chat, there's a message. Can somebody look at the printer? It's been there eleven days.",
+    "Somebody is nobody. Everyone reads it, and pictures someone else. So put one name on it.",
+    "Sunil, could you look at the printer? It's fixed by ten. Sunil says, I thought somebody was doing it."
+   ],
+   "name": "Work",
+   "wojak": [
+    [
+     "neutral_npc",
+     0
+    ],
+    [
+     "thinking_chin",
+     1
+    ],
+    [
+     "cast:friend",
+     2
+    ],
+    [
+     "cast:friend:awkward",
+     2.6
+    ]
+   ],
+   "msgs": [
+    {
+     "who": "them",
+     "t": "can somebody look at the printer?",
+     "at": 0.3
+    },
+    {
+     "who": "sys",
+     "t": "11 days ago. seen by 14",
+     "at": 0.75,
+     "dim": true
+    },
+    {
+     "who": "sys",
+     "t": "Put A Name On It",
+     "at": 1.05
+    },
+    {
+     "who": "me",
+     "t": "Sunil, could you look at the printer?",
+     "at": 2.05
+    },
+    {
+     "who": "them",
+     "t": "done! I thought somebody was doing it",
+     "at": 2.6
+    }
+   ],
+   "mood": "funny"
+  },
+  {
+   "type": "say",
+   "say": [
+    "Eleven o'clock. Right on time, Kevin's brain says, did we lock the door?",
+    {
+     "s": "Pelican.",
+     "pause": 0.6
+    },
+    "And Kevin gets on with his day."
+   ],
+   "side": "right",
+   "wojak": [
+    [
+     "anxious_sweating",
+     0
+    ],
+    [
+     "zen_peaceful",
+     1
+    ]
+   ],
+   "lines": [
+    {
+     "t": "did we lock the door?",
+     "at": 0.5,
+     "style": "body"
+    },
+    {
+     "t": "*pelican*",
+     "at": 1,
+     "style": "big"
+    }
+   ],
+   "mood": "chill"
+  },
+  {
+   "type": "chat",
+   "say": [
+    "Then Dan sends him a photo. It's a note from downstairs. My birthday, eight tonight, number six. Everyone welcome.",
+    "Are you going? says Dan. Are you? says Kevin. Dan says, there'll be loads of people there.",
+    "Kevin's known the man from number six for a year. They've been to the pub. And he's got no idea what his name is. It's too late to ask."
+   ],
+   "name": "Dan (across the hall)",
+   "wojak": [
+    [
+     "cast:dan",
+     0
+    ],
+    [
+     "paranoid_looking_back",
+     1.4
+    ],
+    [
+     "anxious_sweating",
+     2
+    ]
+   ],
+   "msgs": [
+    {
+     "who": "them",
+     "t": "my birthday, 8 tonight, number 6. everyone welcome",
+     "at": 0.4
+    },
+    {
+     "who": "them",
+     "t": "are you going?",
+     "at": 1.05
+    },
+    {
+     "who": "me",
+     "t": "are you?",
+     "at": 1.4
+    },
+    {
+     "who": "them",
+     "t": "there'll be loads of people",
+     "at": 1.7
+    },
+    {
+     "who": "sys",
+     "t": "what is his name?",
+     "at": 2.6
+    }
+   ],
+   "mood": "lofi"
+  },
+  {
+   "type": "chapter",
+   "say": [
+    "Twelve o'clock. The phone call. Kevin's tap has been dripping for nineteen days, and he still hasn't rung the landlord."
+   ],
+   "n": 12,
+   "title": "The Phone Call",
+   "wojak": "time_clock_panic",
+   "mood": "tense"
+  },
+  {
+   "type": "say",
+   "say": [
+    "You're not scared of the phone call. You're scared of the first ten words.",
+    "So write those down, and just read them out. Hello, it's Kevin from number five, and my tap's dripping.",
+    {
+     "s": "The landlord says, I know. I can hear it.",
+     "pause": 0.4
+    },
+    "It took two minutes. He'd been dreading it since the third."
+   ],
+   "wojak": [
+    [
+     "anxious_sweating",
+     0
+    ],
+    [
+     "smart_glasses_notes",
+     1
+    ],
+    [
+     "awkward_blushing",
+     2
+    ],
+    [
+     "relieved_sigh",
+     3
+    ]
+   ],
+   "lines": [
+    {
+     "t": "The First Ten Words",
+     "at": 0.45,
+     "style": "hl"
+    },
+    {
+     "t": "write them down. *read them out*",
+     "at": 1,
+     "style": "big"
+    },
+    {
+     "t": "\"it's Kevin from number five, and my tap's dripping\"",
+     "at": 1.45,
+     "style": "body"
+    },
+    {
+     "t": "\"I can hear it\"",
+     "at": 2.4,
+     "style": "body"
+    }
+   ],
+   "mood": "funny"
+  },
+  {
+   "type": "chapter",
+   "say": [
+    "One o'clock. Lunch with Priya. This is the one that goes wrong."
+   ],
+   "n": 1,
+   "title": "Lunch",
+   "wojak": "cast:priya:happy",
+   "mood": "lofi"
+  },
+  {
+   "type": "stop",
+   "say": [
+    "Kevin always says, no, you go first. Then he has whatever she's having. He's eaten a lot of soup.",
+    "So here's the code. Order first. Go first, and you get what you want. Go second, and you get what's polite.",
+    "Kevin goes first. He says, the pie, please. It feels incredible.",
+    {
+     "s": "And the waiter says, lucky you. That's the last one.",
+     "pause": 0.5
+    }
+   ],
+   "title": "Order *First*",
+   "left": {
+    "wojak": [
+     [
+      "fake_laugh_awkward",
+      0
+     ],
+     [
+      "disciplined_focused",
+      1
+     ],
+     [
+      "winner_crown_smirk",
+      2
+     ],
+     [
+      "red_flag_shocked",
+      3.5
+     ]
+    ],
+    "name": "Kevin"
+   },
+   "right": {
+    "wojak": [
+     [
+      "cast:priya",
+      0
+     ],
+     [
+      "cast:priya:quiet",
+      3.5
+     ]
+    ],
+    "name": "Priya"
+   },
+   "lines": [
+    {
+     "who": "left",
+     "t": "no, *you* go first",
+     "at": 0.1
+    },
+    {
+     "who": "right",
+     "t": "soup, I think",
+     "at": 0.5
+    },
+    {
+     "who": "left",
+     "t": "going first",
+     "at": 1.2
+    },
+    {
+     "who": "left",
+     "t": "the *pie*, please",
+     "at": 2.2
+    },
+    {
+     "who": "right",
+     "t": "...oh",
+     "at": 3.6
+    }
+   ],
+   "steps": [],
+   "mood": "funny"
+  },
+  {
+   "type": "say",
+   "say": [
+    "Priya's been thinking about that pie since Thursday.",
+    "So there's a second half to this one. If it's the last one, ask for two forks."
+   ],
+   "wojak": [
+    [
+     "cast:priya:quiet",
+     0
+    ],
+    [
+     "cast:priya:happy",
+     1.6
+    ]
+   ],
+   "lines": [
+    {
+     "t": "since Thursday",
+     "at": 0.55,
+     "style": "body"
+    },
+    {
+     "t": "last one? *two forks*",
+     "at": 1.4,
+     "style": "big"
+    }
+   ],
+   "mood": "chill"
+  },
+  {
+   "type": "chat",
+   "say": [
+    "Meanwhile, the goat's got out. Everyone at work wants to know. His manager's moved a meeting for it.",
+    "So at three o'clock, there are eleven people in the kitchen. And Kevin says, I'm on the bus, and a goat gets on. By itself.",
+    {
+     "s": "And they all lean in. And Kevin says, and then it was my stop.",
+     "pause": 0.7
+    },
+    "That's the one that works too well. Don't name a goat until you've got an ending."
+   ],
+   "name": "Work",
+   "wojak": [
+    [
+     "cast:lampman:happy",
+     0
+    ],
+    [
+     "happy_smiling",
+     1
+    ],
+    [
+     "awkward_blushing",
+     2.5
+    ],
+    [
+     "disgusted_cringe",
+     3
+    ]
+   ],
+   "msgs": [
+    {
+     "who": "them",
+     "t": "what goat?",
+     "at": 0.15
+    },
+    {
+     "who": "them",
+     "t": "WHAT GOAT",
+     "at": 0.45
+    },
+    {
+     "who": "them",
+     "t": "moved the 3 o'clock. for goat",
+     "at": 0.75
+    },
+    {
+     "who": "me",
+     "t": "so a goat gets on. by itself",
+     "at": 1.6
+    },
+    {
+     "who": "them",
+     "t": "AND THEN??",
+     "at": 2.1
+    },
+    {
+     "who": "me",
+     "t": "and then it was my stop",
+     "at": 2.6
+    },
+    {
+     "who": "sys",
+     "t": "11 people left the kitchen",
+     "at": 3.1,
+     "dim": true
+    }
+   ],
+   "mood": "funny"
+  },
+  {
+   "type": "chapter",
+   "say": [
+    "Five o'clock. The post office. Kevin's collecting a parcel, and so is everybody else."
+   ],
+   "n": 5,
+   "title": "The Post Office",
+   "wojak": "drained_withered",
+   "mood": "lofi"
+  },
+  {
+   "type": "duo",
+   "say": [
+    "The woman in front turns round and says, how are you? And if he says fine, that's the end of that.",
+    "So say fine, and add one small true thing. Fine. I've just bought a mop.",
+    "She says, what sort? And they're off. She's moving house on Saturday. There's a piano."
+   ],
+   "left": {
+    "wojak": [
+     [
+      "cast:commuter",
+      0
+     ],
+     [
+      "cast:commuter:happy",
+      2
+     ]
+    ],
+    "name": "in the queue"
+   },
+   "right": {
+    "wojak": [
+     [
+      "neutral_npc",
+      0
+     ],
+     [
+      "minimalist_frugal_happy",
+      1
+     ]
+    ],
+    "name": "Kevin"
+   },
+   "lines": [
+    {
+     "who": "left",
+     "t": "how are you?",
+     "at": 0.35
+    },
+    {
+     "who": "right",
+     "t": "fine.",
+     "at": 0.75
+    },
+    {
+     "who": "right",
+     "t": "I've just bought a *mop*",
+     "at": 1.6
+    },
+    {
+     "who": "left",
+     "t": "ooh. what sort?",
+     "at": 2.05
+    },
+    {
+     "who": "left",
+     "t": "there's a piano",
+     "at": 2.75
+    }
+   ],
+   "mood": "chill"
+  },
+  {
+   "type": "say",
+   "say": [
+    "That one's called Fine, And A Mop. But now he's got the other problem. How do you get out of a conversation?",
+    "Pick something they told you, and wish them luck with it. Good luck with the piano.",
+    "It says, I was listening. It also says goodbye."
+   ],
+   "side": "right",
+   "wojak": [
+    [
+     "listening_attentive",
+     0
+    ],
+    [
+     "happy_smiling",
+     1
+    ]
+   ],
+   "lines": [
+    {
+     "t": "Fine, And A Mop",
+     "at": 0.1,
+     "style": "hl"
+    },
+    {
+     "t": "Good Luck With The Piano",
+     "at": 1.6,
+     "style": "hl"
+    },
+    {
+     "t": "\"I was listening\" and \"*goodbye*\"",
+     "at": 2.2,
+     "style": "big"
+    }
+   ],
+   "mood": "chill"
+  },
+  {
+   "type": "meter",
+   "say": [
+    "He gets his parcel. The label says, Kevin, number six. He's at number five. They always get that wrong.",
+    "So he opens it on the bus. It's twelve party hats.",
+    {
+     "s": "Kevin didn't order any party hats.",
+     "pause": 0.5
+    }
+   ],
+   "label": "how sure Kevin is it's his",
+   "wojak": [
+    [
+     "smug_shades",
+     0
+    ],
+    [
+     "thinking_chin",
+     1.6
+    ],
+    [
+     "neutral_npc",
+     2
+    ]
+   ],
+   "steps": [
+    {
+     "v": 1,
+     "t": "\"Kevin, number 6\""
+    },
+    {
+     "v": 0.9,
+     "at": 0.65,
+     "t": "right name, wrong number"
+    },
+    {
+     "v": 0.4,
+     "at": 1.5,
+     "t": "12 party hats"
+    },
+    {
+     "v": 0.3,
+     "at": 2.2,
+     "t": "\"did I?\""
+    }
+   ],
+   "mood": "funny"
+  },
+  {
+   "type": "chapter",
+   "say": [
+    "Six o'clock. The argument. Somebody was meant to book Mum's birthday lunch."
+   ],
+   "n": 6,
+   "title": "The Argument",
+   "wojak": "cast:sister:quiet",
+   "mood": "tense"
+  },
+  {
+   "type": "chat",
+   "say": [
+    "It starts with one message from his sister. By ten past, they're both using full stops.",
+    "So, a rule. If you have to scroll up to find out what you're angry about, stop typing, and ring."
+   ],
+   "name": "his sister",
+   "wojak": [
+    [
+     "cast:sister:quiet",
+     0
+    ],
+    [
+     "angry_crying_rage",
+     0.6
+    ],
+    [
+     "phone_2am_stare",
+     1
+    ]
+   ],
+   "msgs": [
+    {
+     "who": "them",
+     "t": "did you book lunch?",
+     "at": 0.1
+    },
+    {
+     "who": "me",
+     "t": "I thought you were",
+     "at": 0.35
+    },
+    {
+     "who": "them",
+     "t": "Fine.",
+     "at": 0.6
+    },
+    {
+     "who": "me",
+     "t": "Fine.",
+     "at": 0.8
+    },
+    {
+     "who": "sys",
+     "t": "If You're Scrolling, Ring",
+     "at": 1.5
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "type": "stop",
+   "say": [
+    "So he rings. And about a minute in, Kevin notices something awful. She's right.",
+    "Most people lose an argument a bit at a time. It takes all night. So lose it all at once. You're right. I said I'd book it, and I didn't.",
+    {
+     "s": "There's a long silence. Then she says, are you ill?",
+     "pause": 0.5
+    },
+    {
+     "s": "Four minutes later, his mum rings. She says, your sister's worried about you.",
+     "pause": 0.3
+    }
+   ],
+   "title": "Lose It *All At Once*",
+   "left": {
+    "wojak": [
+     [
+      "stubborn_arms_crossed",
+      0
+     ],
+     [
+      "red_flag_shocked",
+      0.7
+     ],
+     [
+      "relieved_sigh",
+      1.6
+     ],
+     [
+      "awkward_blushing",
+      3
+     ]
+    ],
+    "name": "Kevin"
+   },
+   "right": {
+    "wojak": [
+     [
+      "cast:sister:thinking",
+      0
+     ],
+     [
+      "cast:sister:shocked",
+      2
+     ],
+     [
+      "cast:mum:awkward",
+      3
+     ]
+    ],
+    "name": "family"
+   },
+   "lines": [
+    {
+     "who": "right",
+     "t": "you said you'd do it",
+     "at": 0.35
+    },
+    {
+     "who": "left",
+     "t": "oh no",
+     "at": 0.8
+    },
+    {
+     "who": "left",
+     "t": "you're right. I said I'd do it, and I *didn't*",
+     "at": 1.6
+    },
+    {
+     "who": "right",
+     "t": "...are you ill?",
+     "at": 2.5
+    },
+    {
+     "who": "right",
+     "t": "your sister's worried about you",
+     "at": 3.5
+    }
+   ],
+   "steps": [],
+   "mood": "funny"
+  },
+  {
+   "type": "chapter",
+   "say": [
+    "Half past seven. The sofa. The party's in half an hour, and Kevin's found three reasons not to go."
+   ],
+   "n": 7,
+   "title": "The Sofa",
+   "wojak": "sleepy_bed_blanket",
+   "mood": "lofi"
+  },
+  {
+   "type": "list",
+   "say": [
+    "He's tired. It's raining. He'd have to go up a whole flight of stairs.",
+    "But never ask a sofa if you're going out. The sofa always says no.",
+    "Stand up, put your coat on, and then decide. If it's still no, fine. That's you talking, and not the sofa."
+   ],
+   "title": "Decide With Your *Coat On*",
+   "wojak": [
+    [
+     "sleepy_bed_blanket",
+     0
+    ],
+    [
+     "stubborn_arms_crossed",
+     1
+    ],
+    [
+     "walking_outdoors_sun",
+     2
+    ]
+   ],
+   "items": [
+    {
+     "t": "tired",
+     "at": 0.05,
+     "mark": "x"
+    },
+    {
+     "t": "raining (it's indoors)",
+     "at": 0.3,
+     "mark": "x"
+    },
+    {
+     "t": "stairs",
+     "at": 0.7,
+     "mark": "x"
+    },
+    {
+     "t": "coat on. *now* decide",
+     "at": 2.1,
+     "mark": "check"
+    }
+   ],
+   "mood": "funny"
+  },
+  {
+   "type": "say",
+   "say": [
+    "Coat on. Still a bit no. But he's standing up now, and he's holding twelve party hats."
+   ],
+   "wojak": [
+    [
+     "thinking_chin",
+     0
+    ],
+    [
+     "relieved_sigh",
+     0.6
+    ]
+   ],
+   "lines": [
+    {
+     "t": "still a bit no",
+     "at": 0.25,
+     "style": "body"
+    },
+    {
+     "t": "*12* party hats",
+     "at": 0.75,
+     "style": "big"
+    }
+   ],
+   "mood": "hopeful"
+  },
+  {
+   "type": "chapter",
+   "say": [
+    "Eight o'clock. Number six."
+   ],
+   "n": 8,
+   "title": "Number Six",
+   "wojak": "cast:onions",
+   "mood": "lofi"
+  },
+  {
+   "type": "say",
+   "say": [
+    "First thing, on the doorstep, he says when he's leaving. Lovely to see you. I can stay till nine.",
+    "Now if you go at nine, nobody minds. And if you're still there at ten, it's a compliment."
+   ],
+   "side": "right",
+   "wojak": [
+    [
+     "happy_smiling",
+     0
+    ],
+    [
+     "smug_shades",
+     1
+    ]
+   ],
+   "lines": [
+    {
+     "t": "Book Your Exit At The Door",
+     "at": 0.3,
+     "style": "hl"
+    },
+    {
+     "t": "\"I can stay till nine\"",
+     "at": 0.7,
+     "style": "big"
+    },
+    {
+     "t": "stay later? it's a *compliment*",
+     "at": 1.5,
+     "style": "big"
+    }
+   ],
+   "mood": "chill"
+  },
+  {
+   "type": "stop",
+   "say": [
+    "Then the name. If you've left it too long, do it in one go. I should know this by now, and I don't. What's your name?",
+    "It's ten bad seconds. Or you can call him mate until one of you moves out.",
+    {
+     "s": "The man says, it's Kevin.",
+     "pause": 0.8
+    },
+    {
+     "s": "Kevin looks at the label. Kevin, number six. He says, I think I've opened your hats.",
+     "pause": 0.6
+    }
+   ],
+   "title": "*Ask Late*, Ask Once",
+   "left": {
+    "wojak": [
+     [
+      "anxious_sweating",
+      0
+     ],
+     [
+      "fake_laugh_awkward",
+      1
+     ],
+     [
+      "mind_blown_realization",
+      2.4
+     ],
+     [
+      "awkward_blushing",
+      3.5
+     ]
+    ],
+    "name": "Kevin"
+   },
+   "right": {
+    "wojak": [
+     [
+      "cast:onions",
+      0
+     ],
+     [
+      "cast:onions:smile",
+      2
+     ]
+    ],
+    "name": "number six"
+   },
+   "lines": [
+    {
+     "who": "left",
+     "t": "I should know this by now, and I don't",
+     "at": 0.4
+    },
+    {
+     "who": "left",
+     "t": "what's your *name*?",
+     "at": 0.8
+    },
+    {
+     "who": "right",
+     "t": "it's *Kevin*",
+     "at": 2.3
+    },
+    {
+     "who": "left",
+     "t": "I think I've opened your hats",
+     "at": 3.6
+    }
+   ],
+   "steps": [],
+   "mood": "funny",
+   "hold": 0.4
+  },
+  {
+   "type": "crowd",
+   "say": [
+    "Then he sees the room. Twelve chairs. Four bowls of crisps. And nobody.",
+    "The note said, everyone welcome. So everyone read it, and pictured someone else.",
+    {
+     "s": "Kevin does his coat back up. And the other Kevin says, oh. No, that's all right. Thanks for coming.",
+     "pause": 0.8
+    }
+   ],
+   "wojak": [
+    [
+     "cast:onions:smile",
+     0
+    ],
+    [
+     "cast:onions:quiet",
+     2.3
+    ]
+   ],
+   "text": "everyone welcome",
+   "text_at": 0.1,
+   "at": 0.75,
+   "extras": [
+    "cast:dan",
+    "cast:pyjamas",
+    "cast:stranger",
+    "cast:friend"
+   ],
+   "mood": "sad",
+   "hold": 0.5
+  },
+  {
+   "type": "duo",
+   "say": [
+    "But Kevin's only going as far as the landing. He knocks. Dan. It's Kevin's birthday. Are you coming?",
+    "Dan says, it's your birthday?",
+    "He knocks upstairs. Mrs Bell, do you like crisps? He does every door in the building, and he puts a name on every one."
+   ],
+   "left": {
+    "wojak": [
+     [
+      "cast:dan",
+      0
+     ]
+    ],
+    "name": "Dan"
+   },
+   "right": {
+    "wojak": [
+     [
+      "disciplined_focused",
+      0
+     ],
+     [
+      "fake_laugh_awkward",
+      1
+     ],
+     [
+      "winner_crown_smirk",
+      2
+     ]
+    ],
+    "name": "Kevin"
+   },
+   "lines": [
+    {
+     "who": "right",
+     "t": "*Dan*. it's Kevin's birthday",
+     "at": 0.55
+    },
+    {
+     "who": "left",
+     "t": "it's your birthday?",
+     "at": 1.2
+    },
+    {
+     "who": "right",
+     "t": "Mrs Bell, do you like crisps?",
+     "at": 2.2
+    },
+    {
+     "who": "right",
+     "t": "Put A Name On It",
+     "at": 2.75
+    }
+   ],
+   "mood": "hopeful"
+  },
+  {
+   "type": "props",
+   "say": [
+    "By half past, there's nobody left without a hat. And they all say the same thing. I thought somebody else was coming.",
+    "Then the other Kevin says, funny thing, this morning. I was on the bus.",
+    {
+     "s": "And Dan walks in with a lasagne, and everybody cheers. And he says, doesn't matter.",
+     "pause": 0.8
+    }
+   ],
+   "title": "number six, *8:30 PM*",
+   "items": [
+    {
+     "prop": "dish",
+     "at": 2.15
+    },
+    {
+     "wojak": [
+      [
+       "cast:onions:happy",
+       0
+      ],
+      [
+       "cast:onions",
+       1
+      ],
+      [
+       "cast:onions:quiet",
+       2.6
+      ]
+     ],
+     "t": "Kevin (6)",
+     "flip": true
+    }
+   ],
+   "steps": [
+    {
+     "t": "12 hats, 12 people",
+     "at": 0.2
+    },
+    {
+     "t": "\"I thought *somebody else* was coming\"",
+     "at": 0.65
+    },
+    {
+     "t": "\"funny thing, this morning...\"",
+     "at": 1.2
+    },
+    {
+     "t": "\"doesn't matter\"",
+     "at": 2.7
+    }
+   ],
+   "mood": "hopeful",
+   "hold": 0.4
+  },
+  {
+   "type": "quote",
+   "say": [
+    "Kevin knows that one. He's been saying doesn't matter since nine o'clock this morning.",
+    "So this is the last code. When somebody gets talked over, hand it back to them.",
+    {
+     "s": "Kevin says, you were on the bus.",
+     "pause": 0.8
+    }
+   ],
+   "lines": [
+    {
+     "t": "Hand It Back",
+     "at": 1.3,
+     "size": 90
+    },
+    {
+     "t": "\"you were *on the bus*\"",
+     "at": 2.1,
+     "size": 130
+    }
+   ],
+   "mood": "dream",
+   "hold": 0.3
+  },
+  {
+   "type": "stop",
+   "say": [
+    "The other Kevin says, oh. Well. There was a goat.",
+    {
+     "s": "Dan looks at Kevin. Dan's had four messages today about a goat.",
+     "pause": 0.5
+    },
+    {
+     "s": "And Kevin says, a goat?",
+     "pause": 1.0
+    }
+   ],
+   "title": "*number six*",
+   "left": {
+    "wojak": [
+     [
+      "listening_attentive",
+      0
+     ],
+     [
+      "mind_blown_realization",
+      0.75
+     ],
+     [
+      "happy_smiling",
+      2.2
+     ]
+    ],
+    "name": "Kevin"
+   },
+   "right": {
+    "wojak": [
+     [
+      "cast:onions",
+      0
+     ],
+     [
+      "cast:dan",
+      1
+     ],
+     [
+      "cast:onions:happy",
+      2
+     ]
+    ],
+    "name": "the party"
+   },
+   "lines": [
+    {
+     "who": "right",
+     "t": "well. there was a *goat*",
+     "at": 0.5
+    },
+    {
+     "who": "right",
+     "t": "(Dan looks at Kevin)",
+     "at": 1.1
+    },
+    {
+     "who": "left",
+     "t": "a *goat*?",
+     "at": 2.3
+    }
+   ],
+   "steps": [],
+   "mood": "hopeful",
+   "hold": 0.5
+  },
+  {
+   "type": "curve",
+   "say": [
+    "So he tells it. It gets on by the school, all by itself. A man in a nice coat gets off, looking very upset.",
+    "And two stops later, the goat puts its nose on the bell.",
+    {
+     "s": "The bus stops at the garden centre. The doors open. The goat gets off.",
+     "pause": 0.4
+    },
+    {
+     "s": "And the driver says, see you Monday.",
+     "pause": 1.0
+    }
+   ],
+   "title": "the number 9 bus, *with an ending*",
+   "x": "the number 9 bus",
+   "y": "how good it is",
+   "points": [
+    [
+     0,
+     0.12
+    ],
+    [
+     0.3,
+     0.4
+    ],
+    [
+     0.45,
+     0.3
+    ],
+    [
+     0.72,
+     0.68
+    ],
+    [
+     1,
+     0.95
+    ]
+   ],
+   "at": 0.1,
+   "dur": 15,
+   "labels": [
+    {
+     "t": "goat gets on",
+     "at": 0.35,
+     "x": 0.16,
+     "y": 0.25,
+     "dx": 60
+    },
+    {
+     "t": "Kevin gets off",
+     "at": 0.7,
+     "x": 0.45,
+     "y": 0.3,
+     "up": false
+    },
+    {
+     "t": "it rings the bell",
+     "at": 1.5,
+     "x": 0.72,
+     "y": 0.68,
+     "dx": -120
+    },
+    {
+     "t": "\"see you Monday\"",
+     "at": 3.3,
+     "x": 0.98,
+     "y": 0.8,
+     "up": false
+    }
+   ],
+   "mood": "funny",
+   "hold": 0.4
+  },
+  {
+   "type": "duo",
+   "say": [
+    "The whole room goes. Mrs Bell has to hold on to a chair.",
+    "At twenty to eleven, Kevin finds his coat. The other Kevin says, you said nine.",
+    {
+     "s": "Kevin says, I know.",
+     "pause": 0.7
+    },
+    "Then he looks at the glasses. All of them. He says, good luck with the washing-up.",
+    {
+     "s": "And he takes his coat off again.",
+     "pause": 0.8
+    }
+   ],
+   "left": {
+    "wojak": [
+     [
+      "cast:onions:happy",
+      0
+     ],
+     [
+      "cast:onions:smile",
+      1
+     ]
+    ],
+    "name": "the other Kevin"
+   },
+   "right": {
+    "wojak": [
+     [
+      "happy_smiling",
+      0
+     ],
+     [
+      "relieved_sigh",
+      2
+     ],
+     [
+      "awkward_blushing",
+      3.6
+     ],
+     [
+      "minimalist_frugal_happy",
+      4
+     ]
+    ],
+    "name": "Kevin"
+   },
+   "lines": [
+    {
+     "who": "left",
+     "t": "(laughing)",
+     "at": 0.2
+    },
+    {
+     "who": "left",
+     "t": "you said *nine*",
+     "at": 1.7
+    },
+    {
+     "who": "right",
+     "t": "I know",
+     "at": 2.4
+    },
+    {
+     "who": "right",
+     "t": "good luck with the washing-up",
+     "at": 3.65
+    },
+    {
+     "who": "right",
+     "t": "(coat off)",
+     "at": 4.3
+    }
+   ],
+   "mood": "hopeful",
+   "hold": 0.4
+  },
+  {
+   "type": "chapter",
+   "say": [
+    "Tuesday. Eight o'clock."
+   ],
+   "n": 8,
+   "title": "Tuesday",
+   "wojak": "hopeful_sunrise",
+   "mood": "lofi"
+  },
+  {
+   "type": "quote",
+   "say": [
+    "Kevin locks his front door, and he says, trombone.",
+    {
+     "s": "Across the hall, Dan locks his. He says, walrus.",
+     "pause": 0.5
+    },
+    {
+     "s": "And upstairs, at number six, there's a click.",
+     "pause": 0.8
+    },
+    {
+     "s": "Goat.",
+     "pause": 1.2
+    }
+   ],
+   "lines": [
+    {
+     "t": "\"trombone\"",
+     "at": 0.7,
+     "size": 96
+    },
+    {
+     "t": "\"walrus\"",
+     "at": 1.7,
+     "size": 96
+    },
+    {
+     "t": "(click)",
+     "at": 2.6,
+     "size": 72
+    },
+    {
+     "t": "\"*goat*\"",
+     "at": 3,
+     "size": 150
+    }
+   ],
+   "mood": "hopeful",
+   "hold": 0.5
+  },
+  {
+   "type": "cta",
+   "say": [
+    "What's your word for tomorrow morning? Leave it in the comments. Just the word.",
+    "The landlord's coming on Wednesday about the tap. If you want to know how that goes, subscribe."
+   ],
+   "t": "what's *your* word?",
+   "wojak": [
+    [
+     "listening_attentive",
+     0
+    ],
+    [
+     "awkward_blushing",
+     1
+    ],
+    [
+     "happy_smiling",
+     1.6
+    ]
+   ],
+   "at": 1.7,
+   "hold": 2.2
+  }
+ ]
+}
