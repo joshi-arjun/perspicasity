@@ -76,7 +76,7 @@
    "The Most Sensible Way to Ruin Your Life",
    "How to Ruin Your Life (It Takes About a Year)"
   ],
-  "description": "A fire is a terrible way to ruin your life. People notice, and they bring lasagne. Clive does it with four polite instructions, and Kevin is having a very good year.\nThen somebody finds an onion on the stairs.\n\nKevin, Clive and the onion are made up. The two studies are real: one on putting off going to bed, one on messaging an old friend. Both are linked below. The first shows a link, not a cause.\n\nWho have you been saying \"soon\" to? Send them a message with a day in it, then tell me which day you picked.",
+  "description": "A fire is a terrible way to ruin your life. People notice, and they bring lasagne. Clive does it with four polite instructions, and Kevin is having a very good year.\nThen somebody finds an onion on the stairs.\n\nEveryone in the story is made up, including the onion. The two studies are real: one on putting off going to bed, one on messaging an old friend. Both are linked below. The first shows a link, not a cause.\n\nWho have you been saying \"soon\" to? Send them a message with a day in it, then tell me which day you picked.",
   "hashtags": [
    "#psychology",
    "#friendship",
@@ -275,7 +275,7 @@
    "type": "curve",
    "say": [
     "What he's earned is a video of a man restoring a gate. And it is lovely. They sand it. They find the original hinges.",
-    "By one in the morning, he's watching the same man do a second gate. He's not even enjoying this one.",
+    "By one in the morning, it's a second gate. Same man. Same sandpaper.",
     "Kevin lives on the third floor. He's never had a gate."
    ],
    "title": "the evening Kevin *won back*",
@@ -334,8 +334,8 @@
   {
    "type": "study",
    "say": [
-    "Annoyingly, there's something to this. In one survey of a hundred and seventy-seven people, the ones who kept going to bed later than they meant to, for no good reason, said they slept less.",
-    "It's only a survey, so it can't prove which came first. It didn't ask about gates."
+    "Clive keeps a file on this. A hundred and seventy-seven people. The ones who kept putting off bed, for no good reason, said they slept less.",
+    "It's a survey, so it can't prove which came first. It didn't ask about gates."
    ],
    "tag": "instruction 1",
    "title": "Going to bed *later than you meant to*",
@@ -688,7 +688,7 @@
   {
    "type": "stat",
    "say": [
-    "Clive has a study about this. Four hundred and fifty-three people each picked an old friend. Somebody they'd be happy to talk to, and who they thought would like to hear from them.",
+    "Clive has a study about not pressing send. Four hundred and fifty-three people each picked an old friend. Somebody they'd be happy to talk to, and who they thought would like to hear from them.",
     "They had the contact details. They wrote the message. They were encouraged to send it. And about twenty-eight in a hundred said they did.",
     "There's another experiment in the same paper. But Clive's put his mug on that page."
    ],
@@ -793,8 +793,8 @@
   {
    "type": "list",
    "say": [
-    "When he's got a better job, he'll ring. When the flat's painted. When he's been somewhere with a waterfall.",
-    "Clive has no study for this one. He's just very fond of it."
+    "When he's got a better job, he'll ring. When he's been somewhere with a waterfall.",
+    "Clive has no study for this one, or for soon. He's just very fond of them both."
    ],
    "title": "ring Mum *when*...",
    "wojak": [
@@ -813,12 +813,8 @@
      "at": 0.1
     },
     {
-     "t": "the flat's painted",
-     "at": 0.45
-    },
-    {
      "t": "a waterfall",
-     "at": 0.75
+     "at": 0.5
     }
    ],
    "mood": "dream"
@@ -1367,9 +1363,9 @@
   {
    "type": "bars",
    "say": [
-    "Now, that page under Clive's mug. In a later experiment, on one British campus, about half the people spent three minutes messaging friends they already talk to. The other half scrolled.",
+    "Now, that page under Clive's mug. On one British campus, half the people spent three minutes messaging friends they already talk to. The other half scrolled.",
     "Then everyone was encouraged to message somebody they'd lost touch with. After scrolling, thirty-one in a hundred said they did.",
-    "After a bit of practice, fifty-three. It's one study. But you can see why he had his mug on it."
+    "After the practice, fifty-three. It's one study. But Kevin's just had a whole dinner's practice."
    ],
    "title": "who messaged the *old* friend?",
    "items": [
@@ -1524,7 +1520,11 @@
    "type": "meter",
    "say": [
     "He hasn't changed that much. On Monday he stayed up for a third gate.",
-    "On Tuesday he told the man from number six they must have a drink soon, and he shut his door.",
+    "On Tuesday he messaged somebody from school. Nothing came back. That happens. He had his tea.",
+    {
+     "s": "On Wednesday he told the man from number six they must have a drink soon, and he shut his door.",
+     "pause": 0.3
+    },
     {
      "s": "Then he opened it again, and said, Friday?",
      "pause": 0.6
@@ -1537,12 +1537,16 @@
      0
     ],
     [
-     "fake_laugh_awkward",
+     "neutral_npc",
      1
     ],
     [
-     "happy_smiling",
+     "fake_laugh_awkward",
      2
+    ],
+    [
+     "happy_smiling",
+     3
     ]
    ],
    "steps": [
@@ -1556,13 +1560,18 @@
      "t": "a *third* gate"
     },
     {
-     "v": 0.04,
-     "at": 1.45,
+     "v": 0.2,
+     "at": 1.4,
+     "t": "no reply. that's allowed"
+    },
+    {
+     "v": 0.08,
+     "at": 2.5,
      "t": "\"we must have a drink soon\""
     },
     {
      "v": 0.34,
-     "at": 2.6,
+     "at": 3.5,
      "t": "\"...*Friday*?\""
     }
    ],
@@ -1614,9 +1623,9 @@
   {
    "type": "cta",
    "say": [
-    "So who have you been saying soon to? Send them one message, with a day in it.",
-    "Then come and tell me which day you picked. That's the whole comment.",
-    "And subscribe, if you want to know whether Dan ever gets that dish back."
+    "So who have you been saying soon to? Send them one message, with a day in it. The day's our idea, not the study's.",
+    "If nobody comes to mind, you can have the man from number six. He's free on Friday.",
+    "Tell me which day you picked. That's the whole comment. And subscribe, if you want to know whether Dan ever gets that dish back."
    ],
    "t": "who gets *a day*?",
    "wojak": [
