@@ -1,0 +1,1640 @@
+{
+ "slug": "007-how-to-ruin-your-life",
+ "format": "deep",
+ "theme": "obsidian",
+ "voice": "am_michael",
+ "speed": 1.0,
+ "mood": "lofi",
+ "intro_label": "The wrong way",
+ "sources": [
+  "Putting off bed: Kroese, De Ridder, Evers & Adriaanse (2014). Bedtime procrastination: introducing a new area of procrastination. Frontiers in Psychology. https://pmc.ncbi.nlm.nih.gov/articles/PMC4062817/",
+  "Messaging an old friend (28% in Study 3; 31% and 53% in Study 7): Aknin & Sandstrom (2024). People are surprisingly hesitant to reach out to old friends. Communications Psychology. https://pmc.ncbi.nlm.nih.gov/articles/PMC11332216/"
+ ],
+ "thumb": {
+  "title": "going *perfectly*",
+  "wojak": "minimalist_frugal_happy"
+ },
+ "short": {
+  "title": "he'll be *busy*",
+  "wojak": "camera_memory",
+  "lines": [
+   {
+    "s": "There's a dog outside the bank, and it has *Owen's hair*.",
+    "w": "walking_outdoors_sun",
+    "who": "Kevin"
+   },
+   {
+    "s": "Owen had the next desk at Kevin's old job. They kept a *secret biscuit tin*.",
+    "w": "cast:lampman:happy",
+    "who": "Owen"
+   },
+   {
+    "s": "They haven't spoken since. Nobody fell out. *It just stopped*.",
+    "w": "lonely_window"
+   },
+   {
+    "s": "So Kevin takes a photo. He types, *saw this and thought of you*.",
+    "w": "camera_memory",
+    "who": "Kevin"
+   },
+   {
+    "s": "Then he thinks, he'll be busy. If he wanted to talk, *he'd have said*.",
+    "w": "mirror_doubt",
+    "who": "Kevin"
+   },
+   {
+    "s": "The dog stays on his phone for *five months*.",
+    "w": "neutral_npc"
+   },
+   {
+    "s": "One night in January, at eleven o'clock, *he sends it*.",
+    "w": "phone_2am_stare",
+    "who": "Kevin",
+    "pause": 0.4
+   },
+   {
+    "s": "Owen answers in *eight seconds*.",
+    "w": "cast:lampman:shocked",
+    "who": "Owen"
+   },
+   {
+    "s": "It's a photo of a *biscuit tin*.",
+    "w": "cast:lampman:awkward",
+    "who": "Owen",
+    "pause": 0.4
+   },
+   {
+    "s": "He says, I've had this since March. *I thought you'd be busy*.",
+    "w": "cast:lampman:smile",
+    "who": "Owen"
+   }
+  ]
+ },
+ "meta": {
+  "titles": [
+   "How to Ruin Your Life Without Anyone Noticing",
+   "The Most Sensible Way to Ruin Your Life",
+   "How to Ruin Your Life (It Takes About a Year)"
+  ],
+  "description": "A fire is a terrible way to ruin your life. People notice, and they bring lasagne. Clive does it with four polite instructions, and Kevin is having a very good year.\nThen somebody finds an onion on the stairs.\n\nKevin, Clive and the onion are made up. The two studies are real: one on putting off going to bed, one on messaging an old friend. Both are linked below. The first shows a link, not a cause.\n\nWho have you been saying \"soon\" to? Send them a message with a day in it, then tell me which day you picked.",
+  "hashtags": [
+   "#psychology",
+   "#friendship",
+   "#wojak"
+  ],
+  "tags": [
+   "how to ruin your life",
+   "ruin your life",
+   "animated story",
+   "psychology explained",
+   "wojak",
+   "wojak story",
+   "kevin",
+   "losing touch with friends",
+   "old friends",
+   "reaching out to old friends",
+   "friendship in your 30s",
+   "adult friendship",
+   "bedtime procrastination",
+   "revenge bedtime procrastination",
+   "we should catch up soon",
+   "making plans with friends",
+   "relatable"
+  ],
+  "short_title": "He didn't text his old friend for five months. Then he did. #friendship #wojak"
+ },
+ "hypothesis": "Evidence inside a story holds viewers better than evidence in a checklist (003, 006) and at least as well as story alone (004, 005). Wrong if average percentage viewed at 14 days is under 40%, or no better than 006, with at least 300 views on each. The 40% is our guess. Click-through rate against 003 and 006 tests the topic separately. Second signal: comments that name a day.",
+ "scenes": [
+  {
+   "type": "say",
+   "say": [
+    "Ten past two in the morning, and Kevin's toaster is on fire.",
+    "Nobody's hurt. But now there are six neighbours in his kitchen, and one of them has brought a lasagne."
+   ],
+   "wojak": [
+    [
+     "red_flag_shocked",
+     0
+    ],
+    [
+     "awkward_blushing",
+     1.3
+    ]
+   ],
+   "lines": [
+    {
+     "t": "2:10 AM",
+     "at": 0,
+     "style": "body"
+    },
+    {
+     "t": "the toaster's *on fire*",
+     "at": 0.4,
+     "style": "big"
+    },
+    {
+     "t": "6 neighbours",
+     "at": 1.45,
+     "style": "body"
+    },
+    {
+     "t": "1 *lasagne*",
+     "at": 1.8,
+     "style": "big"
+    }
+   ],
+   "mood": "funny"
+  },
+  {
+   "type": "stop",
+   "say": [
+    "As a way to ruin your life, it's hopeless. People notice. They bring food.",
+    "The man by the fridge is Clive. He ruins lives for a living, and he's never needed a fire.",
+    "His way takes a year, and it looks like a man having a nice quiet week."
+   ],
+   "title": "how *not* to do it",
+   "left": {
+    "wojak": [
+     [
+      "awkward_blushing",
+      0
+     ],
+     [
+      "mirror_doubt",
+      1.4
+     ]
+    ],
+    "name": "Kevin"
+   },
+   "right": {
+    "wojak": "chad_confident_beard",
+    "name": "Clive",
+    "at": 1
+   },
+   "lines": [
+    {
+     "who": "left",
+     "t": "sorry, everyone",
+     "at": 0.2
+    },
+    {
+     "who": "right",
+     "t": "fires bring *lasagne*",
+     "at": 1.45
+    },
+    {
+     "who": "right",
+     "t": "give me a year",
+     "at": 2.2
+    }
+   ],
+   "steps": [],
+   "mood": "funny"
+  },
+  {
+   "type": "list",
+   "say": [
+    "He only needs four instructions. They all sound like good manners.",
+    "And somebody ordered this. There's a contract, with a name at the bottom.",
+    "Whose? Clive won't say. He never discusses clients."
+   ],
+   "title": "the *quiet* way",
+   "wojak": "chad_confident_beard",
+   "items": [
+    {
+     "t": "four polite instructions",
+     "at": 0.1
+    },
+    {
+     "t": "one contract",
+     "at": 1.2
+    },
+    {
+     "t": "a name he won't tell you",
+     "at": 2.3
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "type": "chapter",
+   "say": [
+    "February. Instruction one. Win the evening back."
+   ],
+   "n": 1,
+   "title": "Win the Evening Back",
+   "wojak": "chad_confident_beard",
+   "mood": "lofi"
+  },
+  {
+   "type": "stop",
+   "say": [
+    "Kevin got in at seven. He ate dinner over the sink, and he answered one email, which had five more inside it.",
+    "Now it's eleven, and the day hasn't had a single nice bit in it. So he sits down and he says, no. I've earned this.",
+    "Clive writes it down. He says, you have."
+   ],
+   "title": "the *sofa*, 11 PM",
+   "left": {
+    "wojak": [
+     [
+      "coffee_corporate_zombie",
+      0
+     ],
+     [
+      "disciplined_focused",
+      1.5
+     ]
+    ],
+    "name": "Kevin"
+   },
+   "right": {
+    "wojak": "chad_confident_beard",
+    "name": "Clive"
+   },
+   "lines": [
+    {
+     "who": "left",
+     "t": "six emails",
+     "at": 0.6
+    },
+    {
+     "who": "left",
+     "t": "no. I've *earned* this",
+     "at": 1.75
+    },
+    {
+     "who": "right",
+     "t": "you have",
+     "at": 2.55
+    }
+   ],
+   "steps": [],
+   "mood": "chill"
+  },
+  {
+   "type": "curve",
+   "say": [
+    "What he's earned is a video of a man restoring a gate. And it is lovely. They sand it. They find the original hinges.",
+    "By one in the morning, he's watching the same man do a second gate. He's not even enjoying this one.",
+    "Kevin lives on the third floor. He's never had a gate."
+   ],
+   "title": "the evening Kevin *won back*",
+   "x": "11 PM to 1 AM",
+   "y": "how nice it is",
+   "points": [
+    [
+     0,
+     0.45
+    ],
+    [
+     0.25,
+     0.93
+    ],
+    [
+     0.5,
+     0.8
+    ],
+    [
+     0.72,
+     0.25
+    ],
+    [
+     1,
+     0.07
+    ]
+   ],
+   "at": 0.1,
+   "dur": 11,
+   "labels": [
+    {
+     "t": "gate one",
+     "at": 0.75,
+     "x": 0.25,
+     "y": 0.93,
+     "up": false
+    },
+    {
+     "t": "gate two",
+     "at": 1.4,
+     "x": 0.72,
+     "y": 0.25,
+     "up": false,
+     "dx": -230
+    },
+    {
+     "t": "he has no gate",
+     "at": 2.5,
+     "x": 0.97,
+     "y": 0.075,
+     "dx": 0
+    }
+   ],
+   "mood": "dream"
+  },
+  {
+   "type": "study",
+   "say": [
+    "Annoyingly, there's something to this. In one survey of a hundred and seventy-seven people, the ones who kept going to bed later than they meant to, for no good reason, said they slept less.",
+    "It's only a survey, so it can't prove which came first. It didn't ask about gates."
+   ],
+   "tag": "instruction 1",
+   "title": "Going to bed *later than you meant to*",
+   "points": [
+    {
+     "t": "177 people, one online survey",
+     "at": 0.2
+    },
+    {
+     "t": "more putting it off, *less sleep*",
+     "at": 0.8
+    },
+    {
+     "t": "a link, *not proof of a cause*",
+     "at": 1.3
+    }
+   ],
+   "cite": "Kroese et al. (2014), Frontiers in Psychology",
+   "wojak": [
+    [
+     "smart_glasses_notes",
+     0
+    ],
+    [
+     "sleepy_bed_blanket",
+     1.5
+    ]
+   ]
+  },
+  {
+   "type": "duo",
+   "say": [
+    "Saturday, ten o'clock. Dan from across the hall knocks. Do you want to get breakfast?",
+    "Kevin's wearing one sock. He says, I can't, I was up really late.",
+    "Dan says, ooh. Doing what?",
+    {
+     "s": "And Kevin has to say, gates.",
+     "pause": 0.6
+    }
+   ],
+   "left": {
+    "wojak": "cast:dan",
+    "name": "Dan"
+   },
+   "right": {
+    "wojak": [
+     [
+      "sleepy_bed_blanket",
+      0
+     ],
+     [
+      "tired_dark_circles",
+      1
+     ],
+     [
+      "awkward_blushing",
+      3
+     ]
+    ],
+    "name": "Kevin"
+   },
+   "lines": [
+    {
+     "who": "left",
+     "t": "breakfast?",
+     "at": 0.6
+    },
+    {
+     "who": "right",
+     "t": "I can't, I was up late",
+     "at": 1.4
+    },
+    {
+     "who": "left",
+     "t": "ooh. doing what?",
+     "at": 2
+    },
+    {
+     "who": "right",
+     "t": "*gates*",
+     "at": 3.5
+    }
+   ],
+   "mood": "funny"
+  },
+  {
+   "type": "chapter",
+   "say": [
+    "April. Instruction two. Never name a day."
+   ],
+   "n": 2,
+   "title": "Never Name a Day",
+   "wojak": "chad_confident_beard",
+   "mood": "lofi"
+  },
+  {
+   "type": "duo",
+   "say": [
+    "Remember the lasagne? That was Dan's. Kevin still has the dish.",
+    "They meet on the stairs, and Kevin says, we must do dinner. I'll bring your dish back.",
+    "Dan says, definitely. Soon. Kevin says, soon. Definitely.",
+    "And they both mean it. That's what's so good about it."
+   ],
+   "left": {
+    "wojak": "cast:dan",
+    "name": "Dan"
+   },
+   "right": {
+    "wojak": [
+     [
+      "awkward_blushing",
+      0
+     ],
+     [
+      "happy_smiling",
+      1
+     ]
+    ],
+    "name": "Kevin"
+   },
+   "lines": [
+    {
+     "who": "right",
+     "t": "we must do dinner!",
+     "at": 1.4
+    },
+    {
+     "who": "left",
+     "t": "definitely. soon",
+     "at": 2.1
+    },
+    {
+     "who": "right",
+     "t": "*soon*. definitely",
+     "at": 2.6
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "say": [
+    "Clive adores the word soon. If somebody says no, you know where you are.",
+    "If they say maybe, you ask again.",
+    "But soon sounds exactly like yes. Everyone goes home happy, and nobody's going anywhere."
+   ],
+   "title": "Clive's *favourite* word",
+   "wojak": "chad_confident_beard",
+   "items": [
+    {
+     "t": "no: you know where you are",
+     "at": 0.55
+    },
+    {
+     "t": "maybe: you ask again",
+     "at": 1.3
+    },
+    {
+     "t": "soon: sounds like yes",
+     "at": 2.1
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "type": "chat",
+   "say": [
+    "He's got one going with Priya as well. She says, it's been ages! Pie soon?",
+    "Kevin says, yes! Soon! And he puts three pies.",
+    "That was the fourteenth of April. In June, she sends a pie back."
+   ],
+   "name": "Priya",
+   "wojak": [
+    [
+     "happy_smiling",
+     0
+    ],
+    [
+     "winner_crown_smirk",
+     1.4
+    ],
+    [
+     "mirror_doubt",
+     2.4
+    ]
+   ],
+   "msgs": [
+    {
+     "who": "them",
+     "t": "it's been AGES! pie soon?",
+     "at": 0.5
+    },
+    {
+     "who": "me",
+     "t": "YES! soon! pie pie pie",
+     "at": 1.1
+    },
+    {
+     "who": "sys",
+     "t": "14 April",
+     "at": 2
+    },
+    {
+     "who": "sys",
+     "t": "9 June",
+     "at": 2.5
+    },
+    {
+     "who": "them",
+     "t": "pie",
+     "at": 2.75
+    }
+   ],
+   "mood": "funny"
+  },
+  {
+   "type": "say",
+   "say": [
+    "Meanwhile, the dish has moved in. It lives on the chair.",
+    "In July, Kevin walks into the chair. He says sorry to both of them."
+   ],
+   "side": "right",
+   "wojak": [
+    [
+     "neutral_npc",
+     0
+    ],
+    [
+     "awkward_blushing",
+     1
+    ]
+   ],
+   "lines": [
+    {
+     "t": "the dish lives on *the chair*",
+     "at": 0.4,
+     "style": "big"
+    },
+    {
+     "t": "\"sorry\"",
+     "at": 1.5,
+     "style": "body"
+    },
+    {
+     "t": "\"and *sorry*\"",
+     "at": 1.8,
+     "style": "big"
+    }
+   ],
+   "mood": "funny"
+  },
+  {
+   "type": "chapter",
+   "say": [
+    "August. Instruction three. Assume they're busy."
+   ],
+   "n": 3,
+   "title": "Assume They're Busy",
+   "wojak": "chad_confident_beard",
+   "mood": "lofi"
+  },
+  {
+   "type": "say",
+   "say": [
+    "There's a dog tied up outside the bank, and it has Owen's hair.",
+    "Owen had the next desk at Kevin's old job. Four years. They kept a secret biscuit tin, and they had rules about it.",
+    "Then the job ended, and they haven't spoken since. Nobody fell out. It just stopped."
+   ],
+   "wojak": [
+    [
+     "walking_outdoors_sun",
+     0
+    ],
+    [
+     "cast:lampman:happy",
+     1
+    ],
+    [
+     "lonely_window",
+     2
+    ]
+   ],
+   "lines": [
+    {
+     "t": "a dog with *Owen's hair*",
+     "at": 0.5,
+     "style": "big"
+    },
+    {
+     "t": "4 years, 1 biscuit tin",
+     "at": 1.5,
+     "style": "body"
+    },
+    {
+     "t": "it just *stopped*",
+     "at": 2.7,
+     "style": "big"
+    }
+   ],
+   "mood": "hopeful"
+  },
+  {
+   "type": "chat",
+   "say": [
+    "So Kevin takes a photo of the dog. He types, saw this and thought of you.",
+    "And his thumb stops. He thinks, he'll be busy. If he wanted to talk, he'd have said.",
+    {
+     "s": "Clive looks up from his clipboard. Very considerate, he says.",
+     "pause": 0.5
+    }
+   ],
+   "name": "Owen (old job)",
+   "wojak": [
+    [
+     "camera_memory",
+     0
+    ],
+    [
+     "mirror_doubt",
+     1
+    ],
+    [
+     "chad_confident_beard",
+     2
+    ]
+   ],
+   "msgs": [
+    {
+     "who": "sys",
+     "t": "photo: 1 dog",
+     "at": 0.3
+    },
+    {
+     "who": "sys",
+     "t": "\"saw this and thought of you\"",
+     "at": 0.65
+    },
+    {
+     "who": "sys",
+     "t": "he'll be busy",
+     "at": 1.4
+    },
+    {
+     "who": "sys",
+     "t": "not sent",
+     "at": 2.5
+    }
+   ],
+   "mood": "sad"
+  },
+  {
+   "type": "stat",
+   "say": [
+    "Clive has a study about this. Four hundred and fifty-three people each picked an old friend. Somebody they'd be happy to talk to, and who they thought would like to hear from them.",
+    "They had the contact details. They wrote the message. They were encouraged to send it. And about twenty-eight in a hundred said they did.",
+    "There's another experiment in the same paper. But Clive's put his mug on that page."
+   ],
+   "value": "28%",
+   "label": "sent the message *they'd just written*",
+   "at": 1.65,
+   "source": "Aknin & Sandstrom (2024), Communications Psychology. Study 3, 453 people, self-reported",
+   "wojak": [
+    [
+     "smart_glasses_notes",
+     0
+    ],
+    [
+     "phone_2am_stare",
+     0.6
+    ],
+    [
+     "mirror_doubt",
+     1
+    ],
+    [
+     "chad_confident_beard",
+     2.4
+    ]
+   ]
+  },
+  {
+   "type": "chapter",
+   "say": [
+    "October. Instruction four. Wait until there's news."
+   ],
+   "n": 4,
+   "title": "Wait Until There's News",
+   "wojak": "chad_confident_beard",
+   "mood": "lofi"
+  },
+  {
+   "type": "duo",
+   "say": [
+    "Kevin's mum rings on Sundays. She says, so, what's new?",
+    "And Kevin looks around his flat for something new. There's a sponge.",
+    "He says, not much, really. And he can hear how that sounds.",
+    "So he decides he'll ring her next time. When he's got something to tell her."
+   ],
+   "left": {
+    "wojak": [
+     [
+      "cast:mum:happy",
+      0
+     ],
+     [
+      "cast:mum:smile",
+      2
+     ]
+    ],
+    "name": "Mum"
+   },
+   "right": {
+    "wojak": [
+     [
+      "listening_attentive",
+      0
+     ],
+     [
+      "paranoid_looking_back",
+      1
+     ],
+     [
+      "fake_laugh_awkward",
+      2
+     ],
+     [
+      "thinking_chin",
+      3
+     ]
+    ],
+    "name": "Kevin"
+   },
+   "lines": [
+    {
+     "who": "left",
+     "t": "so, what's *new*?",
+     "at": 0.5
+    },
+    {
+     "who": "right",
+     "t": "(a sponge)",
+     "at": 1.65
+    },
+    {
+     "who": "right",
+     "t": "not much, really",
+     "at": 2.1
+    },
+    {
+     "who": "right",
+     "t": "I'll ring when there's news",
+     "at": 3.4
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "say": [
+    "When he's got a better job, he'll ring. When the flat's painted. When he's been somewhere with a waterfall.",
+    "Clive has no study for this one. He's just very fond of it."
+   ],
+   "title": "ring Mum *when*...",
+   "wojak": [
+    [
+     "thinking_chin",
+     0
+    ],
+    [
+     "chad_confident_beard",
+     1
+    ]
+   ],
+   "items": [
+    {
+     "t": "a better job",
+     "at": 0.1
+    },
+    {
+     "t": "the flat's painted",
+     "at": 0.45
+    },
+    {
+     "t": "a waterfall",
+     "at": 0.75
+    }
+   ],
+   "mood": "dream"
+  },
+  {
+   "type": "say",
+   "say": [
+    "In November, she leaves him a message. It goes, only me. The heron's back. He's had one of next door's fish, and they're pretending it was the cat. I'm having soup. Bye, love.",
+    {
+     "s": "Kevin plays it three times.",
+     "pause": 0.5
+    },
+    {
+     "s": "There's no news in it at all.",
+     "pause": 0.7
+    }
+   ],
+   "side": "right",
+   "wojak": [
+    [
+     "cast:mum:smile",
+     0
+    ],
+    [
+     "cast:mum:shifty",
+     0.45
+    ],
+    [
+     "cast:mum:happy",
+     0.8
+    ],
+    [
+     "relieved_sigh",
+     1
+    ],
+    [
+     "thinking_chin",
+     2
+    ]
+   ],
+   "lines": [
+    {
+     "t": "\"only me\"",
+     "at": 0.12,
+     "style": "body"
+    },
+    {
+     "t": "the *heron's* back",
+     "at": 0.25,
+     "style": "big"
+    },
+    {
+     "t": "soup",
+     "at": 0.8,
+     "style": "body"
+    },
+    {
+     "t": "played *3 times*",
+     "at": 1.2,
+     "style": "big"
+    }
+   ],
+   "mood": "hopeful"
+  },
+  {
+   "type": "crowd",
+   "say": [
+    "By December, it's going beautifully. The bills are paid. The plant's alive. Kevin owns a salad spinner.",
+    "Ask anyone who knows him. Kevin? Oh, Kevin's fine. I must see him soon.",
+    {
+     "s": "Nobody's worried about Kevin. That's how Clive knows it's working.",
+     "pause": 0.8
+    }
+   ],
+   "wojak": [
+    [
+     "zen_peaceful",
+     0
+    ],
+    [
+     "minimalist_frugal_happy",
+     0.5
+    ],
+    [
+     "lonely_window",
+     2
+    ]
+   ],
+   "text": "nobody's *worried* about Kevin",
+   "text_at": 2,
+   "at": 1.6,
+   "extras": [
+    "cast:dan",
+    "cast:priya",
+    "cast:mum",
+    "cast:sister"
+   ],
+   "mood": "sad"
+  },
+  {
+   "type": "study",
+   "say": [
+    "So Clive writes his annual report. Fires, none. Complaints, none.",
+    {
+     "s": "People in the kitchen since January. None.",
+     "pause": 0.8
+    }
+   ],
+   "tag": "annual report",
+   "title": "Kevin: *a very good year*",
+   "points": [
+    {
+     "t": "fires: *none*",
+     "at": 0.4
+    },
+    {
+     "t": "complaints: *none*",
+     "at": 0.75
+    },
+    {
+     "t": "people in the kitchen: *none*",
+     "at": 1.5
+    }
+   ],
+   "cite": "Filed by Clive. One lasagne dish outstanding.",
+   "wojak": "chad_confident_beard",
+   "mood": "dark"
+  },
+  {
+   "type": "chapter",
+   "say": [
+    "And then it's January again, and there's an onion on the stairs."
+   ],
+   "n": 5,
+   "title": "The Onion",
+   "wojak": "listening_attentive",
+   "mood": "lofi"
+  },
+  {
+   "type": "chat",
+   "say": [
+    "Dan sends a photo of it. He says, is this one of yours?",
+    "Kevin types, haha yeah. And Clive relaxes. Nobody's ever had to do anything after a haha yeah.",
+    {
+     "s": "Then Kevin looks at the dish. It's been on that chair for a year. And he deletes it.",
+     "pause": 0.4
+    },
+    {
+     "s": "He writes, it's mine. Are you in on Thursday?",
+     "pause": 0.9
+    }
+   ],
+   "name": "Dan (across the hall)",
+   "wojak": [
+    [
+     "phone_2am_stare",
+     0
+    ],
+    [
+     "happy_smiling",
+     1
+    ],
+    [
+     "chad_confident_beard",
+     1.35
+    ],
+    [
+     "mirror_doubt",
+     2
+    ],
+    [
+     "disciplined_focused",
+     3
+    ]
+   ],
+   "msgs": [
+    {
+     "who": "them",
+     "t": "photo: 1 onion",
+     "at": 0.2
+    },
+    {
+     "who": "them",
+     "t": "is this one of yours?",
+     "at": 0.6
+    },
+    {
+     "who": "sys",
+     "t": "\"haha yeah\"",
+     "at": 1.1
+    },
+    {
+     "who": "sys",
+     "t": "deleted",
+     "at": 2.8
+    },
+    {
+     "who": "me",
+     "t": "it's mine. are you in on Thursday?",
+     "at": 3.3
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "type": "meter",
+   "say": [
+    {
+     "s": "Clive is panicking. This is what that looks like.",
+     "pause": 0.7
+    },
+    "He can do a lot with soon. He can't do anything with Thursday. You leave it alone, and it just turns up."
+   ],
+   "label": "how much Clive is panicking",
+   "wojak": "chad_confident_beard",
+   "steps": [
+    {
+     "v": 0,
+     "t": "Clive"
+    },
+    {
+     "v": 1,
+     "at": 0.12,
+     "t": "Clive, *panicking*"
+    },
+    {
+     "v": 1,
+     "at": 1.1,
+     "t": "soon: no problem"
+    },
+    {
+     "v": 1,
+     "at": 1.5,
+     "t": "*Thursday*: turns up"
+    }
+   ],
+   "mood": "funny"
+  },
+  {
+   "type": "stop",
+   "say": [
+    "He says to Kevin, you'll be tired by Thursday. Kevin says, probably.",
+    "He says, Dan might be busy. Kevin says, he's just said seven o'clock.",
+    "You haven't got any news, says Clive. And Kevin says, I've got an onion."
+   ],
+   "title": "Clive's *last* try",
+   "left": {
+    "wojak": [
+     [
+      "listening_attentive",
+      0
+     ],
+     [
+      "thinking_chin",
+      1
+     ],
+     [
+      "happy_smiling",
+      2.5
+     ]
+    ],
+    "name": "Kevin"
+   },
+   "right": {
+    "wojak": "chad_confident_beard",
+    "name": "Clive"
+   },
+   "lines": [
+    {
+     "who": "right",
+     "t": "you'll be tired",
+     "at": 0.2
+    },
+    {
+     "who": "left",
+     "t": "probably",
+     "at": 0.7
+    },
+    {
+     "who": "right",
+     "t": "he might be busy",
+     "at": 1.1
+    },
+    {
+     "who": "left",
+     "t": "he said *seven*",
+     "at": 1.55
+    },
+    {
+     "who": "right",
+     "t": "you've got no news",
+     "at": 2.1
+    },
+    {
+     "who": "left",
+     "t": "I've got an *onion*",
+     "at": 2.65
+    }
+   ],
+   "steps": [],
+   "mood": "funny"
+  },
+  {
+   "type": "say",
+   "say": [
+    "So Clive does something he's never done. He gets out the contract, to see who ordered this. An old boss, maybe. An ex.",
+    {
+     "s": "It's Kevin's handwriting.",
+     "pause": 1.0
+    }
+   ],
+   "wojak": [
+    [
+     "chad_confident_beard",
+     0
+    ],
+    [
+     "mind_blown_realization",
+     1
+    ]
+   ],
+   "lines": [
+    {
+     "t": "who *ordered* this?",
+     "at": 0.4,
+     "style": "big"
+    },
+    {
+     "t": "a boss? an ex?",
+     "at": 0.75,
+     "style": "body"
+    },
+    {
+     "t": "*Kevin* did",
+     "at": 1.3,
+     "style": "big"
+    }
+   ],
+   "mood": "tense",
+   "hold": 0.4
+  },
+  {
+   "type": "quote",
+   "say": [
+    "It's dated last January. Ten past three in the morning. The toaster's still warm, and six people have just gone back to bed.",
+    {
+     "s": "Under, what would you like, he'd put: I don't want to be any trouble.",
+     "pause": 1.0
+    }
+   ],
+   "lines": [
+    {
+     "t": "January, 3:10 AM",
+     "at": 0.1,
+     "size": 76
+    },
+    {
+     "t": "the toaster's still warm",
+     "at": 0.5,
+     "size": 76
+    },
+    {
+     "t": "\"I don't want to be *any trouble*\"",
+     "at": 1.45,
+     "size": 118
+    }
+   ],
+   "mood": "sad",
+   "hold": 0.7
+  },
+  {
+   "type": "list",
+   "say": [
+    "Clive goes back through his notes. I've earned this. We must do dinner.",
+    "He'll be busy. I'll ring when there's news.",
+    {
+     "s": "They're all in quotation marks. The only thing Clive ever came up with was, very considerate.",
+     "pause": 0.4
+    }
+   ],
+   "title": "who *said* what",
+   "wojak": [
+    [
+     "chad_confident_beard",
+     0
+    ],
+    [
+     "mirror_doubt",
+     1
+    ],
+    [
+     "chad_confident_beard",
+     2.4
+    ]
+   ],
+   "items": [
+    {
+     "t": "Kevin: \"I've earned this\"",
+     "at": 0.4
+    },
+    {
+     "t": "Kevin: \"we must do dinner\"",
+     "at": 0.75
+    },
+    {
+     "t": "Kevin: \"he'll be busy\"",
+     "at": 1.05
+    },
+    {
+     "t": "Kevin: \"when there's news\"",
+     "at": 1.5
+    }
+   ],
+   "mood": "dream"
+  },
+  {
+   "type": "chapter",
+   "say": [
+    "Thursday. Seven o'clock. Dan has two chairs, and he's wiped them both."
+   ],
+   "n": 6,
+   "title": "Thursday",
+   "wojak": "cast:dan",
+   "mood": "hopeful"
+  },
+  {
+   "type": "duo",
+   "say": [
+    "It's a bit awkward. They've finished the weather by ten past.",
+    "Kevin says, I washed the dish. Dan says, thank you. Kevin says, twice.",
+    {
+     "s": "Then it goes so quiet, they can both hear the fridge.",
+     "pause": 0.7
+    }
+   ],
+   "left": {
+    "wojak": "cast:dan",
+    "name": "Dan"
+   },
+   "right": {
+    "wojak": [
+     [
+      "fake_laugh_awkward",
+      0
+     ],
+     [
+      "awkward_blushing",
+      1
+     ]
+    ],
+    "name": "Kevin"
+   },
+   "lines": [
+    {
+     "who": "left",
+     "t": "cold, isn't it",
+     "at": 0.4
+    },
+    {
+     "who": "right",
+     "t": "I washed the dish",
+     "at": 1.1
+    },
+    {
+     "who": "left",
+     "t": "thank you",
+     "at": 1.5
+    },
+    {
+     "who": "right",
+     "t": "twice",
+     "at": 1.8
+    },
+    {
+     "who": "left",
+     "t": "(fridge)",
+     "at": 2.6
+    }
+   ],
+   "mood": "funny"
+  },
+  {
+   "type": "stop",
+   "say": [
+    "And Dan says, do you know what the best night in this building was? Your toaster.",
+    "He says, six of us in your kitchen in our dressing gowns, eating cold lasagne with one fork. I'd never even met the man from number six.",
+    "Kevin says, I thought I was being a nuisance.",
+    {
+     "s": "Dan says, you were. It was brilliant.",
+     "pause": 1.0
+    }
+   ],
+   "title": "the best night *in the building*",
+   "left": {
+    "wojak": [
+     [
+      "listening_attentive",
+      0
+     ],
+     [
+      "mirror_doubt",
+      2
+     ],
+     [
+      "relieved_sigh",
+      3.5
+     ]
+    ],
+    "name": "Kevin"
+   },
+   "right": {
+    "wojak": "cast:dan",
+    "name": "Dan"
+   },
+   "lines": [
+    {
+     "who": "right",
+     "t": "your *toaster*",
+     "at": 0.7
+    },
+    {
+     "who": "right",
+     "t": "six of us, one fork",
+     "at": 1.4
+    },
+    {
+     "who": "left",
+     "t": "I thought I was a nuisance",
+     "at": 2.1
+    },
+    {
+     "who": "right",
+     "t": "you were.",
+     "at": 3.1
+    },
+    {
+     "who": "right",
+     "t": "it was *brilliant*",
+     "at": 3.5
+    }
+   ],
+   "steps": [],
+   "mood": "hopeful",
+   "hold": 0.6
+  },
+  {
+   "type": "bars",
+   "say": [
+    "Now, that page under Clive's mug. In a later experiment, on one British campus, about half the people spent three minutes messaging friends they already talk to. The other half scrolled.",
+    "Then everyone was encouraged to message somebody they'd lost touch with. After scrolling, thirty-one in a hundred said they did.",
+    "After a bit of practice, fifty-three. It's one study. But you can see why he had his mug on it."
+   ],
+   "title": "who messaged the *old* friend?",
+   "items": [
+    {
+     "label": "after scrolling",
+     "value": 31,
+     "text": "31%",
+     "at": 1.6
+    },
+    {
+     "label": "after messaging current friends first",
+     "value": 53,
+     "text": "53%",
+     "at": 2.2,
+     "hl": true
+    }
+   ],
+   "note": {
+    "t": "3 minutes each, then: *message an old friend*",
+    "at": 0.72
+   },
+   "source": "Aknin & Sandstrom (2024), Communications Psychology. Study 7, 194 people, self-reported",
+   "mood": "lofi"
+  },
+  {
+   "type": "chat",
+   "say": [
+    "Eleven o'clock that night. Kevin should be in bed. He finds the dog.",
+    "Saw this and thought of you. Five months late. Send.",
+    {
+     "s": "Owen answers in eight seconds. It's a photo of a biscuit tin.",
+     "pause": 0.5
+    },
+    {
+     "s": "He says, I've had this since March. I thought you'd be busy.",
+     "pause": 1.0
+    }
+   ],
+   "name": "Owen (old job)",
+   "wojak": [
+    [
+     "phone_2am_stare",
+     0
+    ],
+    [
+     "disciplined_focused",
+     1
+    ],
+    [
+     "cast:lampman:happy",
+     2
+    ],
+    [
+     "cast:lampman:awkward",
+     3
+    ],
+    [
+     "relieved_sigh",
+     3.7
+    ]
+   ],
+   "msgs": [
+    {
+     "who": "me",
+     "t": "photo: 1 dog",
+     "at": 0.7
+    },
+    {
+     "who": "me",
+     "t": "saw this and thought of you",
+     "at": 1.05
+    },
+    {
+     "who": "them",
+     "t": "photo: 1 biscuit tin",
+     "at": 2.4
+    },
+    {
+     "who": "them",
+     "t": "had this since March",
+     "at": 3.15
+    },
+    {
+     "who": "them",
+     "t": "thought you'd be busy",
+     "at": 3.6
+    }
+   ],
+   "mood": "hopeful",
+   "hold": 0.6
+  },
+  {
+   "type": "duo",
+   "say": [
+    "On Sunday, he rings his mum. She says, so, what's new?",
+    {
+     "s": "Kevin says, nothing.",
+     "pause": 0.5
+    },
+    {
+     "s": "And she says, go on, then.",
+     "pause": 0.9
+    }
+   ],
+   "left": {
+    "wojak": [
+     [
+      "cast:mum:happy",
+      0
+     ],
+     [
+      "cast:mum:smile",
+      2
+     ]
+    ],
+    "name": "Mum"
+   },
+   "right": {
+    "wojak": [
+     [
+      "listening_attentive",
+      0
+     ],
+     [
+      "happy_smiling",
+      1
+     ]
+    ],
+    "name": "Kevin"
+   },
+   "lines": [
+    {
+     "who": "left",
+     "t": "so, what's new?",
+     "at": 0.6
+    },
+    {
+     "who": "right",
+     "t": "*nothing*",
+     "at": 1.3
+    },
+    {
+     "who": "left",
+     "t": "go on, then",
+     "at": 2.2
+    }
+   ],
+   "mood": "hopeful",
+   "hold": 0.5
+  },
+  {
+   "type": "meter",
+   "say": [
+    "He hasn't changed that much. On Monday he stayed up for a third gate.",
+    "On Tuesday he told the man from number six they must have a drink soon, and he shut his door.",
+    {
+     "s": "Then he opened it again, and said, Friday?",
+     "pause": 0.6
+    }
+   ],
+   "label": "how much Kevin's changed",
+   "wojak": [
+    [
+     "sleepy_bed_blanket",
+     0
+    ],
+    [
+     "fake_laugh_awkward",
+     1
+    ],
+    [
+     "happy_smiling",
+     2
+    ]
+   ],
+   "steps": [
+    {
+     "v": 0.3,
+     "t": "one Thursday"
+    },
+    {
+     "v": 0.12,
+     "at": 0.6,
+     "t": "a *third* gate"
+    },
+    {
+     "v": 0.04,
+     "at": 1.45,
+     "t": "\"we must have a drink soon\""
+    },
+    {
+     "v": 0.34,
+     "at": 2.6,
+     "t": "\"...*Friday*?\""
+    }
+   ],
+   "mood": "funny"
+  },
+  {
+   "type": "stop",
+   "say": [
+    "And the dish? Kevin did take it back.",
+    {
+     "s": "Dan sent him home with it. There's lasagne in it.",
+     "pause": 0.8
+    }
+   ],
+   "title": "the *dish*",
+   "left": {
+    "wojak": [
+     [
+      "happy_smiling",
+      0
+     ],
+     [
+      "mind_blown_realization",
+      1.5
+     ]
+    ],
+    "name": "Kevin"
+   },
+   "right": {
+    "wojak": "cast:dan",
+    "name": "Dan"
+   },
+   "lines": [
+    {
+     "who": "left",
+     "t": "here's your dish",
+     "at": 0.4
+    },
+    {
+     "who": "right",
+     "t": "here's your *lasagne*",
+     "at": 1.5
+    }
+   ],
+   "steps": [],
+   "mood": "funny",
+   "hold": 0.4
+  },
+  {
+   "type": "cta",
+   "say": [
+    "So who have you been saying soon to? Send them one message, with a day in it.",
+    "Then come and tell me which day you picked. That's the whole comment.",
+    "And subscribe, if you want to know whether Dan ever gets that dish back."
+   ],
+   "t": "who gets *a day*?",
+   "wojak": [
+    [
+     "listening_attentive",
+     0
+    ],
+    [
+     "phone_2am_stare",
+     0.6
+    ],
+    [
+     "happy_smiling",
+     1
+    ]
+   ],
+   "at": 2.1,
+   "hold": 2.2
+  }
+ ]
+}
