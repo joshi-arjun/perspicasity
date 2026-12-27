@@ -28,11 +28,14 @@ def hear(a):
     r = recogniser(); s = r.create_stream(); s.accept_waveform(SR, np.pad(a, (SR // 5, SR // 2))); r.decode_stream(s); return s.result.text.strip()
 
 
+US = {"mum": "mom", "mums": "moms", "pyjamas": "pajamas", "yoghurt": "yogurt", "yoghurts": "yogurts", "favourite": "favorite", "favourites": "favorites", "cancelled": "canceled", "practise": "practice", "apologise": "apologize"}   # spelling, not speech
+
+
 def norm(t):
     t = t.lower().replace("\u2019", "'").replace("%", " percent").replace("p.m.", "p m").replace("$", "")
     t = re.sub(r"(\d),(\d{3})", r"\1\2", t); t = re.sub(r"\b(1[89]|20)(\d\d)\b", lambda m: num2words(int(m[0]), to="year"), t)
     t = re.sub(r"\b(\d+)(st|nd|rd|th)\b", lambda m: num2words(int(m[1]), to="ordinal"), t); t = re.sub(r"\d+", lambda m: " " + num2words(int(m[0])) + " ", t)
-    return [w for w in re.sub(r"[^a-z' ]", " ", t).replace("'", "").split() if w != "and"]
+    return [US.get(w, w) for w in re.sub(r"[^a-z' ]", " ", t).replace("'", "").split() if w != "and"]
 
 
 def audio(path):
