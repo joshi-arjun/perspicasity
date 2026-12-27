@@ -261,7 +261,7 @@ Written and animated for this channel, with original music. Characters adapted f
 A fire is a terrible way to ruin your life. People notice, and they bring lasagne. Clive does it with four polite instructions, and Kevin is having a very good year.
 Then somebody finds an onion on the stairs.
 
-Everyone in the story is made up, including the onion. The two studies are real: one on putting off going to bed, one on messaging an old friend. Both are linked below. The first shows a link, not a cause.
+Everyone in the story is made up, including the onion. The two studies are real: one on putting off going to bed, one on messaging an old friend. Both are linked below. The first shows a link, not a cause. In the second, people reported for themselves whether they pressed send.
 
 Who have you been saying "soon" to? Send them a message with a day in it, then tell me which day you picked.
 
