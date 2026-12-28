@@ -55,8 +55,9 @@
     "w": "neutral_npc"
    },
    {
-    "s": "On Saturday, somebody *noticed for him*.",
-    "w": "mirror_doubt"
+    "s": "Outside, another car pulls in. *Mugs. Plates.*",
+    "w": "time_clock_panic",
+    "who": "Kevin"
    }
   ]
  },
