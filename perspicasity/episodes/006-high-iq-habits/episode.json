@@ -1536,46 +1536,159 @@
    {
     "s": "Kevin's found a list. Seven habits of people with a *high IQ*.",
     "w": "phone_2am_stare",
-    "who": "Kevin"
+    "who": "Kevin",
+    "look": "list",
+    "title": "7 high *IQ* habits",
+    "rows": [
+     "curious about everything",
+     "messy desk",
+     "stays up late",
+     "overthinks",
+     "talks to himself",
+     "would rather be alone",
+     "laughs at dark jokes"
+    ]
    },
    {
     "s": "He gets seven out of seven. Three minutes later, *it's in his bio*.",
     "w": "winner_crown_smirk",
-    "who": "Kevin"
+    "who": "Kevin",
+    "look": "list",
+    "title": "7 high IQ habits",
+    "rows": [
+     "curious about everything",
+     "messy desk",
+     "stays up late",
+     "overthinks",
+     "talks to himself",
+     "would rather be alone",
+     "laughs at dark jokes"
+    ],
+    "cols": [
+     {
+      "wojak": "winner_crown_smirk",
+      "at": 0.02
+     }
+    ]
    },
    {
     "s": "He sends it to his mum. She says, that's me. All seven. *Especially the desk*.",
     "w": "cast:mum:happy",
-    "who": "Mum"
+    "who": "Mum",
+    "look": "phone",
+    "name": "Mum",
+    "wojak_top": "cast:mum",
+    "cap": "He sends it to his mum.",
+    "msgs": [
+     {
+      "who": "me",
+      "t": "7 high IQ habits",
+      "at": 0
+     },
+     {
+      "who": "them",
+      "t": "that's me",
+      "at": 0.42
+     },
+     {
+      "who": "them",
+      "t": "all seven",
+      "at": 0.6
+     },
+     {
+      "who": "them",
+      "t": "especially the desk",
+      "at": 0.76
+     }
+    ]
    },
    {
     "s": "He reads it to the man in the kebab shop. The man *puts down the knife*.",
-    "w": "chef_healthy_meal"
+    "w": "chef_healthy_meal",
+    "look": "object",
+    "object": "kebab"
    },
    {
     "s": "He says, that's me. *That's exactly me*.",
-    "w": "chef_healthy_meal"
+    "w": "chef_healthy_meal",
+    "look": "face",
+    "flip": true,
+    "text": "top"
    },
    {
     "s": "So look at the list again. Stays up late. *Later than who?*",
-    "w": "thinking_chin"
+    "w": "thinking_chin",
+    "look": "type"
    },
    {
     "s": "Messy desk. *Messier than whose?*",
-    "w": "paranoid_looking_back"
+    "w": "paranoid_looking_back",
+    "look": "object",
+    "object": "desk"
    },
    {
     "s": "There are no numbers in it. So everyone fills the gap *with themselves*.",
-    "w": "mind_blown_realization"
+    "w": "mind_blown_realization",
+    "look": "list",
+    "rows": [
+     "curious about everything",
+     "messy desk",
+     "stays up late",
+     "overthinks",
+     "talks to himself",
+     "would rather be alone",
+     "laughs at dark jokes"
+    ],
+    "title": "7 high IQ habits",
+    "cols": [
+     {
+      "wojak": "winner_crown_smirk",
+      "at": -1
+     },
+     {
+      "wojak": "cast:mum:happy",
+      "at": 0.05
+     },
+     {
+      "wojak": "chef_healthy_meal",
+      "at": 0.45
+     }
+    ]
    },
    {
     "s": "I checked all seven. *One* holds up. Being curious.",
-    "w": "smart_glasses_notes"
+    "w": "smart_glasses_notes",
+    "look": "list",
+    "rows": [
+     "curious about everything",
+     "messy desk",
+     "stays up late",
+     "overthinks",
+     "talks to himself",
+     "would rather be alone",
+     "laughs at dark jokes"
+    ],
+    "title": "7 high IQ habits",
+    "keep": 0,
+    "keep_at": 0.45
    },
    {
     "s": "Kevin ticked that one too. He never checked *the other six*.",
     "w": "winner_crown_smirk",
-    "who": "Kevin"
+    "who": "Kevin",
+    "look": "profile",
+    "name": "Kevin",
+    "bio": [
+     {
+      "t": "high IQ"
+     },
+     {
+      "t": "7 out of 7"
+     },
+     {
+      "t": "curious"
+     }
+    ]
    }
   ]
  },

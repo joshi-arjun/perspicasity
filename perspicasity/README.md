@@ -9,6 +9,8 @@ Turns a script into a finished YouTube video, a vertical Short, a thumbnail, cap
 .venv/bin/python -m engine.build episodes/005-feelings-without-a-name --short
 ```
 
+**Staging a Short.** Each line in `short.lines` may carry `"look"`: `frame` (default, with the player bar), `face`, `lie`, `phone`, `feed`, `ring`, `profile`, `two`, `split`, `list`, `object` or `type`. The fields each look takes are listed at the top of `engine/shorts.py`, and its drawn things are in `OBJECTS` there. Pick looks to suit the story: no two Shorts share a sequence, a first frame or a last picture, and `cap` may trim the on-screen words when a bubble carries the rest.
+
 `--preview` takes under a minute and gives a contact sheet, thumbnail and quality report. Files land in the episode's `out/` folder.
 
 | Where | What |

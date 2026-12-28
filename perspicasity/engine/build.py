@@ -10,6 +10,7 @@ import soundfile as sf
 from . import audio as A
 from . import draw as D
 from .scenes import SCENES, code_of, events, footer, player, sprite_names
+from .shorts import stage
 
 FPS = 30
 BPM = {"cards": 100, "deep": 84, "short": 100}
@@ -47,7 +48,7 @@ def plan_deep(e):
 
 def plan_clip(e):
     """A narrated Short: e["short"]["lines"], one screen per spoken line."""
-    sc = [dict(type="clip", t=l["s"], say=[dict(s=l["s"].replace("*", ""), pause=l.get("pause", .12))], hold=l.get("hold", .06), wojak=l["w"], who=l.get("who"), **({"mood": l["mood"]} if l.get("mood") else {})) for l in e["short"]["lines"]]
+    ls = e["short"]["lines"]; sc = [dict(v, type="clip", t=l["s"], say=[dict(s=l["s"].replace("*", ""), pause=l.get("pause", .12))], hold=l.get("hold", .06), wojak=l["w"], who=l.get("who"), **({"mood": l["mood"]} if l.get("mood") else {})) for l, v in zip(ls, stage(ls))]
     sc[-1]["hold"] = .9
     tl, total, voice, subs = plan_deep({**e, "scenes": sc})
     for i, x in enumerate(tl): x["s"].update(_dur=x["dur"], _first=i == 0)

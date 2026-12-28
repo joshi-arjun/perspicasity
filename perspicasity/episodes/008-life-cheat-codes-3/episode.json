@@ -19,52 +19,113 @@
    {
     "s": "Kevin's arguing with his sister, and he's just noticed *she's right*.",
     "w": "red_flag_shocked",
-    "who": "Kevin"
+    "who": "Kevin",
+    "look": "split",
+    "left": {
+     "wojak": "red_flag_shocked"
+    },
+    "right": {
+     "wojak": "cast:sister:thinking"
+    }
    },
    {
     "s": "Most people lose an argument *a bit at a time*.",
-    "w": "stubborn_arms_crossed"
+    "w": "stubborn_arms_crossed",
+    "look": "object",
+    "object": "flag",
+    "inch": true
    },
    {
     "s": "Well, you never said. Well, it wasn't clear. Well, *who even owns a diary?*",
     "w": "angry_crying_rage",
-    "who": "Kevin"
+    "who": "Kevin",
+    "look": "phone",
+    "name": "his sister",
+    "wojak_top": "cast:sister",
+    "cap": "",
+    "msgs": [
+     {
+      "who": "them",
+      "t": "you said you'd book the lunch",
+      "at": 0
+     },
+     {
+      "who": "me",
+      "t": "well, you never said",
+      "at": 0.04
+     },
+     {
+      "who": "me",
+      "t": "well, it wasn't clear",
+      "at": 0.32
+     },
+     {
+      "who": "me",
+      "t": "well, who even owns a diary?",
+      "at": 0.6
+     }
+    ]
    },
    {
     "s": "It takes all night. So here's the cheat code. *Lose it all at once*.",
-    "w": "thinking_chin"
+    "w": "thinking_chin",
+    "look": "object",
+    "object": "flag",
+    "up": 0.7
    },
    {
     "s": "You're right. I said I'd book the lunch, *and I didn't*. I'll do it now.",
     "w": "relieved_sigh",
     "who": "Kevin",
-    "pause": 0.4
+    "pause": 0.4,
+    "look": "face"
    },
    {
     "s": "And that's it. There's *nothing left* to argue with.",
-    "w": "minimalist_frugal_happy+shades"
+    "w": "minimalist_frugal_happy+shades",
+    "look": "type"
    },
    {
     "s": "His sister goes very quiet. Then she says, *are you ill?*",
     "w": "cast:sister:shocked",
     "who": "his sister",
-    "pause": 0.4
+    "pause": 0.4,
+    "look": "split",
+    "left": {
+     "wojak": "relieved_sigh"
+    },
+    "right": {
+     "wojak": "cast:sister:shocked"
+    },
+    "speaker": "right"
    },
    {
     "s": "Four minutes later, *his mum rings*.",
-    "w": "awkward_blushing",
-    "who": "Kevin"
+    "w": "cast:mum:happy",
+    "who": "Kevin",
+    "look": "ring",
+    "name": "Mum"
    },
    {
     "s": "She says, your sister tells me *you agreed with her*.",
     "w": "cast:mum:shifty",
     "who": "Mum",
-    "pause": 0.5
+    "pause": 0.5,
+    "look": "split",
+    "left": {
+     "wojak": "awkward_blushing"
+    },
+    "right": {
+     "wojak": "cast:mum:shifty"
+    },
+    "speaker": "right"
    },
    {
     "s": "She says, stay there. *I'm bringing soup*.",
     "w": "cast:mum:awkward",
-    "who": "Mum"
+    "who": "Mum",
+    "look": "object",
+    "object": "soup"
    }
   ]
  },

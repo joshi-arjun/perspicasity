@@ -18,46 +18,70 @@
   "lines": [
    {
     "s": "A car pulls in outside. The engine stops. And Kevin *starts cleaning*.",
-    "w": "time_clock_panic",
-    "who": "Kevin"
+    "w": "paranoid_looking_back",
+    "who": "Kevin",
+    "look": "object",
+    "object": "car",
+    "off": 0.42
    },
    {
     "s": "Mugs. Plates. A jumper. Last night's crisps.",
-    "w": "time_clock_panic"
+    "w": "time_clock_panic",
+    "look": "object",
+    "object": "tidy"
    },
    {
     "s": "*Forty seconds*, start to finish.",
-    "w": "anxious_sweating"
+    "w": "anxious_sweating",
+    "look": "face",
+    "zoom": 1.15
    },
    {
     "s": "Kevin *lives alone*.",
-    "w": "neutral_npc"
+    "w": "neutral_npc",
+    "look": "object",
+    "object": "alone"
    },
    {
     "s": "It's a parcel for number six.",
-    "w": "awkward_blushing"
+    "w": "awkward_blushing",
+    "look": "object",
+    "object": "peephole"
    },
    {
     "s": "He says sorry to chairs. He closes cupboards *like a burglar*.",
-    "w": "paranoid_looking_back"
+    "w": "paranoid_looking_back",
+    "look": "two",
+    "left": {
+     "wojak": "awkward_blushing"
+    },
+    "right": {
+     "object": "chair"
+    }
    },
    {
     "s": "He can hear feet on the stairs, and tell you *what kind of week* they're having.",
-    "w": "listening_attentive"
+    "w": "listening_attentive",
+    "look": "face",
+    "text": "top"
    },
    {
     "s": "Ask him why, and he'll say, *why what?*",
     "w": "thinking_chin",
-    "who": "Kevin"
+    "who": "Kevin",
+    "look": "frame"
    },
    {
     "s": "He hasn't noticed one of them.",
-    "w": "neutral_npc"
+    "w": "neutral_npc",
+    "look": "type"
    },
    {
     "s": "Outside, another car pulls in. *Mugs. Plates.*",
-    "w": "time_clock_panic",
-    "who": "Kevin"
+    "w": "paranoid_looking_back",
+    "who": "Kevin",
+    "look": "object",
+    "object": "car"
    }
   ]
  },

@@ -216,36 +216,78 @@
   "lines": [
    {
     "s": "Kevin has been resting for *three hours*.",
-    "w": "gamer_headset_tired",
-    "who": "Kevin"
+    "w": "phone_2am_stare",
+    "who": "Kevin",
+    "look": "lie"
    },
    {
     "s": "He's seen a man build a swimming pool with his hands.",
-    "w": "phone_2am_stare"
+    "w": "phone_2am_stare",
+    "look": "feed",
+    "items": [
+     {
+      "draw": "pan",
+      "t": "recipe 9",
+      "at": 0
+     },
+     {
+      "draw": "pool",
+      "t": "man digs pool",
+      "at": 0.12
+     }
+    ]
    },
    {
     "s": "Eleven recipes. And a wedding, for *two people he's never met*.",
-    "w": "phone_2am_stare"
+    "w": "phone_2am_stare",
+    "look": "feed",
+    "items": [
+     {
+      "draw": "pan",
+      "t": "recipe 10",
+      "at": 0
+     },
+     {
+      "draw": "pan",
+      "t": "recipe 11",
+      "at": 0.16
+     },
+     {
+      "draw": "wedding",
+      "t": "somebody's wedding",
+      "at": 0.42
+     }
+    ]
    },
    {
     "s": "Then he gets up. And he's *more tired* than when he lay down.",
-    "w": "tired_dark_circles"
+    "w": "tired_dark_circles",
+    "look": "face",
+    "zoom": 1.12
    },
    {
     "s": "Because Kevin didn't rest. Kevin *scrolled lying down*.",
-    "w": "mind_blown_realization"
+    "w": "mind_blown_realization",
+    "look": "type",
+    "size": 150
    },
    {
     "s": "So now he's got a rule. If it's got a screen, *it doesn't count*.",
-    "w": "disciplined_focused"
+    "w": "disciplined_focused",
+    "look": "object",
+    "object": "facedown"
    },
    {
     "s": "Yesterday, he lay down and looked at the ceiling. *Ten minutes*.",
-    "w": "zen_peaceful"
+    "w": "zen_peaceful",
+    "look": "lie",
+    "text": "top"
    },
    {
     "s": "He says it's the best thing he's watched *all week*.",
-    "w": "happy_smiling"
+    "w": "happy_smiling",
+    "look": "frame",
+    "object": "ceiling"
    }
   ]
  },

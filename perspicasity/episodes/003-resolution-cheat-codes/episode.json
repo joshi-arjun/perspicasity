@@ -1511,47 +1511,118 @@
    {
     "s": "Kevin tells the group chat, I'm *training for a marathon*.",
     "w": "winner_crown_smirk",
-    "who": "Kevin"
+    "who": "Kevin",
+    "look": "phone",
+    "name": "the boys",
+    "cap": "Kevin tells the group chat",
+    "msgs": [
+     {
+      "who": "sys",
+      "t": "1 January",
+      "at": 0
+     },
+     {
+      "who": "them",
+      "face": "cast:friend:happy",
+      "t": "happy new year",
+      "at": 0
+     },
+     {
+      "who": "them",
+      "face": "cast:stranger",
+      "t": "any resolutions?",
+      "at": 0
+     },
+     {
+      "who": "me",
+      "t": "I'm training for a marathon",
+      "at": 0
+     }
+    ]
    },
    {
     "s": "Everybody loses their minds. So proud of you. *Legend*.",
-    "w": "happy_smiling"
+    "w": "happy_smiling",
+    "look": "phone",
+    "name": "the boys",
+    "cap": "Everybody *loses their minds*.",
+    "msgs": [
+     {
+      "who": "them",
+      "face": "cast:dan",
+      "t": "WHAT",
+      "at": 0.08
+     },
+     {
+      "who": "them",
+      "face": "cast:friend:happy",
+      "t": "so proud of you",
+      "at": 0.45
+     },
+     {
+      "who": "them",
+      "face": "cast:stranger",
+      "t": "legend",
+      "at": 0.8
+     }
+    ]
    },
    {
     "s": "And Kevin feels amazing. Kevin feels like *a runner*.",
-    "w": "winner_crown_smirk"
+    "w": "winner_crown_smirk",
+    "look": "face"
    },
    {
     "s": "Kevin has *not run*.",
-    "w": "neutral_npc"
+    "w": "neutral_npc",
+    "look": "object",
+    "object": "shoes"
    },
    {
     "s": "Some researchers think being seen gives you *an early taste* of already being that person.",
-    "w": "smart_glasses_notes"
+    "w": "smart_glasses_notes",
+    "look": "frame"
    },
    {
     "s": "It can feel like you got paid *before the job*.",
-    "w": "mind_blown_realization"
+    "w": "mind_blown_realization",
+    "look": "object",
+    "object": "medal"
    },
    {
     "s": "Other studies find that telling people helps. So here's what's *safe either way*.",
-    "w": "thinking_chin"
+    "w": "thinking_chin",
+    "look": "face",
+    "text": "top"
    },
    {
     "s": "Don't share the intention. *Share the receipt*.",
-    "w": "disciplined_focused"
+    "w": "disciplined_focused",
+    "look": "object",
+    "object": "receipt"
    },
    {
     "s": "Not, I'm going to run. Just, *I ran*.",
-    "w": "gym_bro_sweatband"
+    "w": "gym_bro_sweatband",
+    "look": "type"
    },
    {
     "s": "So Kevin types, *I ran*.",
-    "w": "phone_2am_stare"
+    "w": "phone_2am_stare",
+    "look": "phone",
+    "name": "the boys",
+    "cap": "So Kevin types",
+    "draft": {
+     "t": "I ran",
+     "at": 0.3,
+     "dur": 0.35
+    }
    },
    {
     "s": "*To the fridge*.",
-    "w": "clown_self_sabotage"
+    "w": "gym_bro_sweatband",
+    "look": "object",
+    "object": "fridge"
    }
   ]
  },

@@ -21,52 +21,164 @@
   "lines": [
    {
     "s": "There's a dog outside the bank, and it has *Owen's hair*.",
-    "w": "cast:dog:happy"
+    "w": "cast:dog:happy",
+    "look": "face"
    },
    {
     "s": "Owen had the next desk at Kevin's old job. They kept a *secret biscuit tin*.",
     "w": "cast:owen:happy",
-    "who": "Owen"
+    "who": "Owen",
+    "look": "two",
+    "left": {
+     "wojak": "cast:owen:happy"
+    },
+    "right": {
+     "wojak": "happy_smiling"
+    },
+    "between": "tin"
    },
    {
     "s": "They haven't spoken since. Nobody fell out. *It just stopped*.",
-    "w": "lonely_window"
+    "w": "lonely_window",
+    "look": "two",
+    "left": {
+     "wojak": "cast:owen",
+     "gone": 0.55
+    },
+    "right": {
+     "wojak": "lonely_window"
+    }
    },
    {
     "s": "So Kevin takes a photo. He types, *saw this and thought of you*.",
     "w": "camera_memory",
-    "who": "Kevin"
+    "who": "Kevin",
+    "look": "phone",
+    "name": "Owen (old job)",
+    "wojak_top": "cast:owen",
+    "cap": "So Kevin takes a photo. He types",
+    "draft": {
+     "t": "saw this and thought of you",
+     "at": 0.45,
+     "dur": 0.4,
+     "wojak": "cast:dog:happy",
+     "shot": 0.12
+    },
+    "msgs": [
+     {
+      "who": "them",
+      "t": "tin's empty",
+      "at": 0
+     },
+     {
+      "who": "me",
+      "t": "on it",
+      "at": 0
+     }
+    ]
    },
    {
     "s": "Then he thinks, he'll be busy. If he wanted to talk, *he'd have said*.",
     "w": "mirror_doubt",
-    "who": "Kevin"
+    "who": "Kevin",
+    "look": "face",
+    "text": "top"
    },
    {
     "s": "The dog stays on his phone for *five months*.",
-    "w": "cast:dog"
+    "w": "cast:dog",
+    "look": "phone",
+    "name": "Owen (old job)",
+    "wojak_top": "cast:owen",
+    "draft": {
+     "t": "saw this and thought of you",
+     "wojak": "cast:dog"
+    },
+    "msgs": [
+     {
+      "who": "sys",
+      "t": "September",
+      "at": 0.1
+     },
+     {
+      "who": "sys",
+      "t": "October",
+      "at": 0.27
+     },
+     {
+      "who": "sys",
+      "t": "November",
+      "at": 0.44000000000000006
+     },
+     {
+      "who": "sys",
+      "t": "December",
+      "at": 0.61
+     },
+     {
+      "who": "sys",
+      "t": "January",
+      "at": 0.78
+     }
+    ]
    },
    {
     "s": "One night in January, at eleven o'clock, *he sends it*.",
     "w": "phone_2am_stare",
     "who": "Kevin",
-    "pause": 0.4
+    "pause": 0.4,
+    "look": "frame"
    },
    {
     "s": "Owen answers in *eight seconds*.",
     "w": "cast:owen:shocked",
-    "who": "Owen"
+    "who": "Owen",
+    "look": "face",
+    "flip": true
    },
    {
     "s": "It's a photo of a *biscuit tin*.",
     "w": "cast:tin",
     "who": "Owen",
-    "pause": 0.4
+    "pause": 0.4,
+    "look": "object",
+    "object": "tin_full"
    },
    {
     "s": "He says, I've had this since March. *I thought you'd be busy*.",
     "w": "cast:owen:smile",
-    "who": "Owen"
+    "who": "Owen",
+    "look": "phone",
+    "name": "Owen",
+    "wojak_top": "cast:owen",
+    "cap": "",
+    "msgs": [
+     {
+      "who": "me",
+      "wojak": "cast:dog:happy",
+      "at": 0
+     },
+     {
+      "who": "me",
+      "t": "saw this and thought of you",
+      "at": 0
+     },
+     {
+      "who": "them",
+      "wojak": "cast:tin",
+      "at": 0
+     },
+     {
+      "who": "them",
+      "t": "I've had this since March",
+      "at": 0.12
+     },
+     {
+      "who": "them",
+      "t": "I thought you'd be busy",
+      "at": 0.55
+     }
+    ]
    }
   ]
  },

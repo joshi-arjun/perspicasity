@@ -1263,51 +1263,105 @@
    {
     "s": "I run a lost property office. We don't do umbrellas. *We do feelings*.",
     "w": "stoic_bearded_hat",
-    "who": "me"
+    "who": "me",
+    "look": "object",
+    "object": "counter"
    },
    {
     "s": "Kevin comes in. He says, *I've lost one*.",
     "w": "lonely_window",
-    "who": "Kevin"
+    "who": "Kevin",
+    "look": "two",
+    "left": {
+     "wojak": "lonely_window"
+    },
+    "right": {
+     "wojak": "stoic_bearded_hat"
+    },
+    "speaker": "left",
+    "cap": "I've *lost one*."
    },
    {
     "s": "I say, can you describe it?",
     "w": "stoic_bearded_hat",
-    "who": "me"
+    "who": "me",
+    "look": "two",
+    "left": {
+     "wojak": "lonely_window"
+    },
+    "right": {
+     "wojak": "stoic_bearded_hat"
+    },
+    "speaker": "right",
+    "cap": "can you describe it?"
    },
    {
     "s": "He says, it's nice. But it makes me feel *guilty*.",
     "w": "thinking_chin",
-    "who": "Kevin"
+    "who": "Kevin",
+    "look": "face"
    },
    {
     "s": "And it's a bit *banana*.",
     "w": "awkward_blushing",
-    "who": "Kevin"
+    "who": "Kevin",
+    "look": "object",
+    "object": "banana"
    },
    {
     "s": "I've been here thirty years. Nobody has *ever* said banana.",
     "w": "stoic_bearded_hat",
-    "who": "me"
+    "who": "me",
+    "look": "face",
+    "zoom": 1.1,
+    "text": "top"
    },
    {
     "s": "So I try him with Cancelled Joy. That's when they cancel, and you're *already in your pyjamas*.",
-    "w": "cast:pyjamas:happy"
+    "w": "cast:pyjamas:happy",
+    "who": "Cancelled Joy",
+    "look": "frame"
    },
    {
     "s": "He says, no. Nobody cancelled. *I was there*.",
     "w": "neutral_npc",
-    "who": "Kevin"
+    "who": "Kevin",
+    "look": "two",
+    "left": {
+     "wojak": "neutral_npc"
+    },
+    "right": {
+     "wojak": "stoic_bearded_hat"
+    },
+    "speaker": "left",
+    "cap": "no. Nobody cancelled. *I was there*."
    },
    {
     "s": "It took me a week. I got it wrong *four times*.",
     "w": "stoic_bearded_hat",
-    "who": "me"
+    "who": "me",
+    "look": "list",
+    "title": "not his",
+    "rows": [
+     "Cancelled Joy",
+     "Almost Sent",
+     "Same Age",
+     "Small Steps"
+    ],
+    "cols": [
+     {
+      "mark": "x",
+      "at": 0.5,
+      "dur": 0.45
+     }
+    ]
    },
    {
     "s": "It was under the counter *the whole time*.",
     "w": "stoic_bearded_hat",
-    "who": "me"
+    "who": "me",
+    "look": "object",
+    "object": "under"
    }
   ]
  },
