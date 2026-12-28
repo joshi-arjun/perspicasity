@@ -343,7 +343,7 @@ Written, researched and animated for this channel, with original music. Characte
 
 ## Tue 19 Jan, 16:00: 006-high-iq-habits (short)
 
-**Title:** Everyone who reads this list gets 7 out of 7 #psychology #iq
+**Title:** He got 7 out of 7 on a high IQ list. So did the kebab man. #psychology #iq
 
 **Description:**
 
