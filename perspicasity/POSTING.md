@@ -31,37 +31,38 @@ Written and animated for this channel, with original music. Characters adapted f
 **Description:**
 
 ```
-Kevin makes the same four resolutions every year and quits by January 9. These are nine fixes based on real studies: the wrong verb, if-then plans, bribing yourself, stale popcorn, why announcing goals can backfire, and what to do after you slip. Where the evidence is weak or mixed, the video says so.
+It's 11:58 on New Year's Eve, and Kevin is about to tell the group chat about his marathon. These are nine fixes for his resolution, based on real studies: why announcing a goal can backfire (and what to share instead), the wrong verb, if-then plans, bribing yourself, stale popcorn, counting one thing, and what to do after you slip. Where the evidence is weak or mixed, the video says so.
 
 Do one of them once, then leave the receipt in the comments.
 
 Chapters
 0:00 Intro
-0:48 The Wrong Verb
-1:24 A Goal With No Address
-2:05 Bribe Yourself
-2:49 Week-Old Popcorn
-3:38 Stop Announcing It
-4:25 Count One Thing
-5:08 The What-The-Hell Effect
-5:55 The 21-Day Myth
-6:33 Put Money On It
-7:16 Bonus: You Already Blew It
+0:10 Don't Tell Anyone
+1:34 The Wrong Verb
+2:09 A Goal With No Address
+2:49 Bribe Yourself
+3:28 Week-Old Popcorn
+4:23 Count One Thing
+5:02 The What-The-Hell Effect
+5:46 The 21-Day Myth
+6:22 Put Money On It
+7:08 Bonus: You Already Blew It
+7:58 Back To Kevin
 
 Sources
+- Gollwitzer, Sheeran, Michalski & Seifert (2009). When Intentions Go Public. Psychological Science, 20(5), 612-618. https://pubmed.ncbi.nlm.nih.gov/19389130/
+- Epton, Currie & Armitage (2017). Unique effects of setting goals on behavior change. Journal of Consulting and Clinical Psychology. Cited for evidence that public goals can help.
 - Oscarsson, Carlbring, Andersson & Rozental (2020). A large-scale experiment on New Year's resolutions. PLOS ONE. https://pmc.ncbi.nlm.nih.gov/articles/PMC7725288
 - Gollwitzer & Sheeran (2006). Implementation intentions and goal achievement. Advances in Experimental Social Psychology, 38, 69-119.
 - Milkman, Minson & Volpp (2014). Holding the Hunger Games Hostage at the Gym. Management Science, 60(2). https://pubmed.ncbi.nlm.nih.gov/25843979/
 - Neal, Wood, Wu & Kurlander (2011). The Pull of the Past. Personality and Social Psychology Bulletin.
-- Gollwitzer, Sheeran, Michalski & Seifert (2009). When Intentions Go Public. Psychological Science, 20(5), 612-618. https://pubmed.ncbi.nlm.nih.gov/19389130/
 - Harkin et al. (2016). Does monitoring goal progress promote goal attainment? Psychological Bulletin, 142(2), 198-229. https://eprints.whiterose.ac.uk/91437/
 - Herman & Mack (1975). Restrained and unrestrained eating. Journal of Personality, 43(4), 647-660.
+- Tomiyama, Moskovich, Haltom, Ju & Mann (2009). Consumption After a Diet Violation: Disinhibition or Compensation? Psychological Science.
 - Lally et al. (2010). How are habits formed. European Journal of Social Psychology. https://www.ucl.ac.uk/news/2009/aug/how-long-does-it-take-form-habit
+- Giné, Karlan & Zinman (2010). Put Your Money Where Your Butt Is. American Economic Journal: Applied Economics, 2(4), 213-235.
 - Dai, Milkman & Riis (2014). The Fresh Start Effect. Management Science.
 - Norcross, Mrykalo & Blagys (2002). Auld Lang Syne. Journal of Clinical Psychology, 58(4), 397-405. https://pubmed.ncbi.nlm.nih.gov/11920693/
-- Tomiyama, Moskovich, Haltom, Ju & Mann (2009). Consumption After a Diet Violation: Disinhibition or Compensation? Psychological Science.
-- Giné, Karlan & Zinman (2010). Put Your Money Where Your Butt Is. American Economic Journal: Applied Economics, 2(4), 213-235.
-- Epton, Currie & Armitage (2017). Unique effects of setting goals on behavior change. Journal of Consulting and Clinical Psychology. Cited for evidence that public goals can help.
 
 Written, researched and animated for this channel, with original music. Characters adapted from the Wojak meme. Narration uses a synthetic voice.
 
