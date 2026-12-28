@@ -1,6 +1,6 @@
 # Posting sheet
 
-In YouTube Studio: Create > Upload, paste, set the thumbnail, then Visibility > Schedule. Audience: not made for kids. Times are UTC.
+In YouTube Studio: Create > Upload, paste, set the thumbnail, then Visibility > Schedule. Audience: not made for kids. On long videos, add an end screen: Subscribe, plus one video. Times are UTC.
 
 ## Sun 27 Dec, 16:00: 002-life-cheat-codes-2 (short)
 
@@ -86,63 +86,60 @@ Written and animated for this channel, with original music. Characters adapted f
 
 **Related video:** link the full video of this episode.
 
-## Sat 02 Jan, 16:00: 006-high-iq-habits (video)
+## Sat 02 Jan, 16:00: 008-life-cheat-codes-3 (video)
 
-**Title:** 7 "High IQ" Habits. Only One Holds Up.
+**Title:** life cheat codes nobody tells you (part 3)
 
-**Other titles to test:** Do Smart People Really Stay Up Late? / Before You Put "High IQ" in Your Bio
+**Other titles to test:** Say a Ridiculous Word When You Lock Your Door / 15 Life Cheat Codes, Tested on One Bad Monday
 
-**Tags:** high iq habits, signs of high intelligence, high iq, signs you are smart, intelligence, psychology explained, messy desk intelligence, night owl iq, overthinking, talking to yourself, dark humor intelligence, barnum effect, forer effect, curiosity, mensa, wojak
+**Tags:** life cheat codes, life cheat codes nobody tells you, life cheat codes part 3, cheat codes for life, life hacks, social cheat codes, small talk tips, how to end a conversation, phone call tips, how to remember if you locked the door, forgot someone's name, social skills, animated story, wojak, wojak story, kevin
 
 **Description:**
 
 ```
-Do a messy desk, late nights and overthinking mean a high IQ? I checked seven "high IQ habits" against published research, and one holds up.
-Kevin ticked all seven and put it in his bio. Here is how big each link really is, and where the evidence is thin.
+Fifteen small life cheat codes you can use tomorrow, tested by Kevin on one long Monday. There's one for the phone call you keep putting off, one for getting out of a conversation, and one for asking a name a year too late. One goes wrong. One works far too well.
+Also, there's a goat.
 
-These are patterns across groups. None of them can tell you your own IQ.
+This is a story, and everyone in it is made up. The codes are suggestions, not science.
 
-What was the last thing that made you stop and say, hang on? Ten words is plenty.
+What's your word for tomorrow morning? Just the word.
 
 Chapters
 0:00 Intro
-1:05 The Dead Pile
-2:24 The Tiny Pile
-3:30 The Unsettled Pile
-5:30 Everyone Gets 7/7
-6:59 The One That Holds Up
+0:57 The Meeting
+2:21 The Phone Call
+2:47 Lunch
+3:45 The Post Office
+4:36 The Argument
+5:18 The Sofa
+5:48 Number Six
+8:21 Tuesday
 
-Sources
-- Messy desk: Manzi, Durmysheva, Pinegar, Rogers & Ramos (2019). Workspace Disorder Does Not Influence Creativity and Executive Functions. Frontiers in Psychology. https://pmc.ncbi.nlm.nih.gov/articles/PMC6340966/
-- Talking to yourself: Ren, Wang & Jarrold (2016). Individual Differences in Frequency of Inner Speech. Frontiers in Psychology. https://pmc.ncbi.nlm.nih.gov/articles/PMC5089968/
-- Worry and being alone: Stanek & Ones (2023). Meta-analytic relations between personality and cognitive ability. PNAS. https://pmc.ncbi.nlm.nih.gov/articles/PMC10266031/
-- Staying up late: Ujma et al. (2020). The relationship between chronotype and intelligence: the importance of work timing. Scientific Reports. https://pmc.ncbi.nlm.nih.gov/articles/PMC7188801/
-- Dark jokes: Willinger et al. (2017). Cognitive and emotional demands of black humour processing. Cognitive Processing. https://pmc.ncbi.nlm.nih.gov/articles/PMC5383683/
-- Forer's average score: Barberia, Tubau, Matute & Rodríguez-Ferreiro (2018). A short educational intervention diminishes causal illusions. PLOS ONE. https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0191907
-- Forer's 1948 experiment and its wording: https://en.wikipedia.org/wiki/Barnum_effect (we could not open the 1949 paper)
-- Smarter than average: Heck, Simons & Chabris (2018). PLOS ONE. https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0200103
-- Curiosity: The Relationship of Need for Cognition and Typical Intellectual Engagement with Intelligence and Executive Functions (2025). Journal of Intelligence. https://pmc.ncbi.nlm.nih.gov/articles/PMC12653876/
-- The bus stop numbers are our own arithmetic: 0.5 + asin(r) / pi, which assumes both traits follow a bell curve. r = -.07 gives 48, .075 gives 52, .23 gives 57.
+Written and animated for this channel, with original music. Characters adapted from the Wojak meme. Narration uses a synthetic voice.
 
-Written, researched and animated for this channel, with original music. Characters adapted from the Wojak meme. Narration uses a synthetic voice.
-
-#psychology #iq #habits
+#lifecheatcodes #lifehacks #wojak
 ```
 
-## Sun 03 Jan, 16:00: 006-high-iq-habits (short)
+**Once it is live:**
 
-**Title:** Everyone who reads this list gets 7 out of 7 #psychology #iq
+- Pin a comment on part 1 and on part 2: `part 3 is out. it has a goat in it:` and the link
+- In Studio, open part 1 and part 2, then Editor > End screen, and add part 3 as a specific video
+- Put parts 1, 2 and 3 in one playlist called `life cheat codes`
+
+## Sun 03 Jan, 16:00: 008-life-cheat-codes-3 (short)
+
+**Title:** How to lose an argument all at once #lifecheatcodes #wojak
 
 **Description:**
 
 ```
-Kevin's mum got seven out of seven too. The full video checks all seven habits against published research, with sources.
+Kevin's sister is right, and he's only just noticed. One cheat code for the next argument you're losing, and what it does to the rest of the family.
 
-Kevin, his mum and the kebab man are made up.
+This is a story, and everyone in it is made up. The other fourteen codes are in the full video.
 
 Written and animated for this channel, with original music. Characters adapted from the Wojak meme. Narration uses a synthetic voice.
 
-#psychology #iq #habits
+#lifecheatcodes #lifehacks #wojak
 ```
 
 **Related video:** link the full video of this episode.
@@ -301,54 +298,63 @@ Written and animated for this channel, with original music. Characters adapted f
 
 **Related video:** link the full video of this episode.
 
-## Mon 18 Jan, 16:00: 008-life-cheat-codes-3 (video)
+## Mon 18 Jan, 16:00: 006-high-iq-habits (video)
 
-**Title:** life cheat codes nobody tells you (part 3)
+**Title:** 7 "High IQ" Habits. Only One Holds Up.
 
-**Other titles to test:** Say a Ridiculous Word When You Lock Your Door / 15 Life Cheat Codes, Tested on One Bad Monday
+**Other titles to test:** Do Smart People Really Stay Up Late? / Before You Put "High IQ" in Your Bio
 
-**Tags:** life cheat codes, life cheat codes nobody tells you, life cheat codes part 3, cheat codes for life, life hacks, social cheat codes, small talk tips, how to end a conversation, phone call tips, how to remember if you locked the door, forgot someone's name, social skills, animated story, wojak, wojak story, kevin
+**Tags:** high iq habits, signs of high intelligence, high iq, signs you are smart, intelligence, psychology explained, messy desk intelligence, night owl iq, overthinking, talking to yourself, dark humor intelligence, barnum effect, forer effect, curiosity, mensa, wojak
 
 **Description:**
 
 ```
-Fifteen small life cheat codes you can use tomorrow, tested by Kevin on one long Monday. There's one for the phone call you keep putting off, one for getting out of a conversation, and one for asking a name a year too late. One goes wrong. One works far too well.
-Also, there's a goat.
+Do a messy desk, late nights and overthinking mean a high IQ? I checked seven "high IQ habits" against published research, and one holds up.
+Kevin ticked all seven and put it in his bio. Here is how big each link really is, and where the evidence is thin.
 
-This is a story, and everyone in it is made up. The codes are suggestions, not science.
+These are patterns across groups. None of them can tell you your own IQ.
 
-What's your word for tomorrow morning? Just the word.
+What was the last thing that made you stop and say, hang on? Ten words is plenty.
 
 Chapters
 0:00 Intro
-0:57 The Meeting
-2:21 The Phone Call
-2:47 Lunch
-3:45 The Post Office
-4:36 The Argument
-5:18 The Sofa
-5:48 Number Six
-8:21 Tuesday
+1:05 The Dead Pile
+2:24 The Tiny Pile
+3:30 The Unsettled Pile
+5:30 Everyone Gets 7/7
+6:59 The One That Holds Up
 
-Written and animated for this channel, with original music. Characters adapted from the Wojak meme. Narration uses a synthetic voice.
+Sources
+- Messy desk: Manzi, Durmysheva, Pinegar, Rogers & Ramos (2019). Workspace Disorder Does Not Influence Creativity and Executive Functions. Frontiers in Psychology. https://pmc.ncbi.nlm.nih.gov/articles/PMC6340966/
+- Talking to yourself: Ren, Wang & Jarrold (2016). Individual Differences in Frequency of Inner Speech. Frontiers in Psychology. https://pmc.ncbi.nlm.nih.gov/articles/PMC5089968/
+- Worry and being alone: Stanek & Ones (2023). Meta-analytic relations between personality and cognitive ability. PNAS. https://pmc.ncbi.nlm.nih.gov/articles/PMC10266031/
+- Staying up late: Ujma et al. (2020). The relationship between chronotype and intelligence: the importance of work timing. Scientific Reports. https://pmc.ncbi.nlm.nih.gov/articles/PMC7188801/
+- Dark jokes: Willinger et al. (2017). Cognitive and emotional demands of black humour processing. Cognitive Processing. https://pmc.ncbi.nlm.nih.gov/articles/PMC5383683/
+- Forer's average score: Barberia, Tubau, Matute & Rodríguez-Ferreiro (2018). A short educational intervention diminishes causal illusions. PLOS ONE. https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0191907
+- Forer's 1948 experiment and its wording: https://en.wikipedia.org/wiki/Barnum_effect (we could not open the 1949 paper)
+- Smarter than average: Heck, Simons & Chabris (2018). PLOS ONE. https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0200103
+- Curiosity: The Relationship of Need for Cognition and Typical Intellectual Engagement with Intelligence and Executive Functions (2025). Journal of Intelligence. https://pmc.ncbi.nlm.nih.gov/articles/PMC12653876/
+- The bus stop numbers are our own arithmetic: 0.5 + asin(r) / pi, which assumes both traits follow a bell curve. r = -.07 gives 48, .075 gives 52, .23 gives 57.
 
-#lifecheatcodes #lifehacks #wojak
+Written, researched and animated for this channel, with original music. Characters adapted from the Wojak meme. Narration uses a synthetic voice.
+
+#psychology #iq #habits
 ```
 
-## Tue 19 Jan, 16:00: 008-life-cheat-codes-3 (short)
+## Tue 19 Jan, 16:00: 006-high-iq-habits (short)
 
-**Title:** How to lose an argument all at once #lifecheatcodes #wojak
+**Title:** Everyone who reads this list gets 7 out of 7 #psychology #iq
 
 **Description:**
 
 ```
-Kevin's sister is right, and he's only just noticed. One cheat code for the next argument you're losing, and what it does to the rest of the family.
+Kevin's mum got seven out of seven too. The full video checks all seven habits against published research, with sources.
 
-This is a story, and everyone in it is made up. The other fourteen codes are in the full video.
+Kevin, his mum and the kebab man are made up.
 
 Written and animated for this channel, with original music. Characters adapted from the Wojak meme. Narration uses a synthetic voice.
 
-#lifecheatcodes #lifehacks #wojak
+#psychology #iq #habits
 ```
 
 **Related video:** link the full video of this episode.

@@ -99,7 +99,12 @@
    "kevin"
   ],
   "short_title": "How to lose an argument all at once #lifecheatcodes #wojak",
-  "short_description": "Kevin's sister is right, and he's only just noticed. One cheat code for the next argument you're losing, and what it does to the rest of the family.\n\nThis is a story, and everyone in it is made up. The other fourteen codes are in the full video."
+  "short_description": "Kevin's sister is right, and he's only just noticed. One cheat code for the next argument you're losing, and what it does to the rest of the family.\n\nThis is a story, and everyone in it is made up. The other fourteen codes are in the full video.",
+  "after": [
+   "Pin a comment on part 1 and on part 2: `part 3 is out. it has a goat in it:` and the link",
+   "In Studio, open part 1 and part 2, then Editor > End screen, and add part 3 as a specific video",
+   "Put parts 1, 2 and 3 in one playlist called `life cheat codes`"
+  ]
  },
  "hypothesis": "The series title brings the clicks, and narration plus one running story (the goat, the name, the hats) brings watch time and subscribers. Compare with part 2 at the same age: average view duration in minutes, and views per subscriber. Wrong if average view duration at 14 days is under 3 minutes with at least 300 views, or if views per subscriber is no better than part 2. The 3 minutes is our guess. Second signal: one-word comments.",
  "scenes": [
