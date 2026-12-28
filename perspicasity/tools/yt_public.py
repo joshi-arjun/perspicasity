@@ -46,7 +46,7 @@ def search(q, n=18):
     out = []
     for v in walk(initial(get("https://www.youtube.com/results?search_query=" + urllib.parse.quote(q))), "videoRenderer"):
         g = lambda k: v.get(k, {}).get("simpleText", "")
-        out.append(dict(title="".join(r["text"] for r in v["title"]["runs"]), views=num(g("shortViewCountText")), age_days=days(g("publishedTimeText")), length=g("lengthText"), channel=v.get("ownerText", {}).get("runs", [{}])[0].get("text", "")))
+        out.append(dict(id=v.get("videoId", ""), title="".join(r["text"] for r in v["title"]["runs"]), views=num(g("shortViewCountText")), age_days=days(g("publishedTimeText")), length=g("lengthText"), channel=v.get("ownerText", {}).get("runs", [{}])[0].get("text", "")))
     return out[:n]
 
 
