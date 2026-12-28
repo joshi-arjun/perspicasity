@@ -7,46 +7,184 @@
  "mood": "lofi",
  "scenes": [
   {
-   "type": "say",
+   "type": "chat",
    "say": [
-    "This is Kevin.",
-    "It's December thirty-first, eleven fifty-eight p m, and Kevin is about to become a completely different person."
+    "December thirty-first, eleven fifty-eight p m. Kevin's one tap away from telling eleven people he's running a marathon.",
+    "He really, really shouldn't."
    ],
+   "name": "the boys",
    "wojak": [
     [
-     "neutral_npc",
+     "phone_2am_stare",
      0
     ],
     [
      "winner_crown_smirk",
-     1.3
+     0.55
+    ],
+    [
+     "paranoid_looking_back",
+     1
     ]
    ],
-   "lines": [
+   "msgs": [
     {
-     "t": "this is *Kevin*",
-     "at": 0,
-     "style": "big"
-    },
-    {
+     "who": "sys",
      "t": "11:58 PM",
-     "at": 1,
-     "style": "hl"
+     "at": 0.02,
+     "dim": true
     },
     {
-     "t": "about to become a *different person*",
-     "at": 1.5,
-     "style": "body"
+     "who": "them",
+     "t": "any resolutions?",
+     "at": 0.3
+    },
+    {
+     "who": "me",
+     "t": "I'm running a MARATHON",
+     "at": 0.7
+    },
+    {
+     "who": "sys",
+     "t": "not sent yet",
+     "at": 1.05
     }
    ],
    "mood": "funny"
   },
   {
+   "type": "chapter",
+   "say": [
+    "Number one. Don't tell anyone."
+   ],
+   "n": 1,
+   "title": "Don't Tell Anyone",
+   "wojak": "boss_angry_pointing"
+  },
+  {
+   "type": "chat",
+   "say": [
+    "This is last year. Same message, same marathon.",
+    "Everybody loses their minds. So proud of you. Legend.",
+    "And Kevin feels amazing. Kevin feels like a runner. Kevin has not run."
+   ],
+   "name": "the boys",
+   "wojak": [
+    [
+     "phone_2am_stare",
+     0
+    ],
+    [
+     "awkward_blushing",
+     1
+    ],
+    [
+     "winner_crown_smirk",
+     2
+    ]
+   ],
+   "msgs": [
+    {
+     "who": "sys",
+     "t": "last year",
+     "at": 0.05,
+     "dim": true
+    },
+    {
+     "who": "me",
+     "t": "training for a MARATHON this year",
+     "at": 0.35
+    },
+    {
+     "who": "them",
+     "t": "WHAT",
+     "at": 1
+    },
+    {
+     "who": "them",
+     "t": "so proud of you man",
+     "at": 1.4
+    },
+    {
+     "who": "them",
+     "t": "legend",
+     "at": 1.8
+    },
+    {
+     "who": "sys",
+     "t": "distance run so far: 0 km",
+     "at": 2.7
+    }
+   ]
+  },
+  {
+   "type": "study",
+   "say": [
+    "In a set of experiments, when other people noticed what someone planned to do for an identity goal, like becoming a lawyer, committed people then did less of it.",
+    "The researchers' theory is that being seen gives you an early taste of already being that person. It can feel like getting paid before the job."
+   ],
+   "title": "Being noticed can *replace* the work",
+   "points": [
+    {
+     "t": "goal gets noticed → people act on it *less*",
+     "at": 0.3
+    },
+    {
+     "t": "you feel like you're already there",
+     "at": 1
+    },
+    {
+     "t": "like being paid before the job",
+     "at": 1.6
+    }
+   ],
+   "cite": "Gollwitzer, Sheeran, Michalski & Seifert, 2009"
+  },
+  {
+   "type": "duo",
+   "say": [
+    "The evidence is mixed. Other research finds that public goals can help. So do the version that's safe either way. Don't share the intention. Share the receipt.",
+    "Not, I'm going to run. Just, I ran.",
+    "Same group chat. The applause just comes after the work, not before it."
+   ],
+   "left": {
+    "wojak": "fake_laugh_awkward",
+    "name": "December Kevin"
+   },
+   "right": {
+    "wojak": "tired_dark_circles",
+    "name": "February Kevin"
+   },
+   "lines": [
+    {
+     "who": "left",
+     "t": "I'm *going* to run a marathon",
+     "at": 1
+    },
+    {
+     "who": "right",
+     "t": "ran 2 km. hated it.",
+     "at": 1.55
+    },
+    {
+     "who": "right",
+     "t": "*now* you can clap",
+     "at": 2.45
+    }
+   ],
+   "code": {
+    "n": 1,
+    "t": "Share The Receipt",
+    "at": 0.84
+   },
+   "mood": "lofi"
+  },
+  {
    "type": "list",
    "say": [
-    "Gym every day.",
+    "And that's only line one.",
     "No sugar.",
-    "Read fifty books.",
+    "No phone in bed.",
     "And learn Japanese, for some reason."
    ],
    "title": "Kevin's new personality",
@@ -60,7 +198,7 @@
      1
     ],
     [
-     "book_nerd_stack",
+     "sleepy_bed_blanket",
      2
     ],
     [
@@ -70,27 +208,28 @@
    ],
    "items": [
     {
-     "t": "gym every single day",
-     "at": 0
+     "t": "run a marathon",
+     "at": 0.2
     },
     {
      "t": "no sugar, ever",
      "at": 1
     },
     {
-     "t": "read 50 books",
+     "t": "no phone in bed",
      "at": 2
     },
     {
      "t": "learn Japanese (???)",
      "at": 3
     }
-   ]
+   ],
+   "mood": "funny"
   },
   {
    "type": "say",
    "say": [
-    "By January ninth, Kevin will be eating cereal for dinner, watching a video about discipline."
+    "By January ninth, he'll be eating cereal for dinner, watching a video about discipline."
    ],
    "wojak": [
     [
@@ -118,7 +257,7 @@
   {
    "type": "stat",
    "say": [
-    "Now, you've probably heard that basically nobody keeps their resolution.",
+    "Now, you've probably heard that nobody keeps these.",
     "But when Swedish researchers followed about a thousand people, fifty-five percent of the ones who replied said they were still on track a full year later."
    ],
    "value": "55%",
@@ -141,7 +280,7 @@
    "say": [
     "So resolutions aren't broken.",
     "Kevin's resolution is broken.",
-    "Here are nine ways to fix it, based on actual studies. Starting with one word he uses in every single goal. Stop."
+    "Eight more fixes, based on actual studies."
    ],
    "lines": [
     {
@@ -155,7 +294,7 @@
      "size": 150
     },
     {
-     "t": "9 fixes, based on actual studies",
+     "t": "8 more fixes, based on actual studies",
      "at": 2,
      "size": 80
     }
@@ -164,9 +303,9 @@
   {
    "type": "chapter",
    "say": [
-    "Number one. The wrong verb."
+    "Number two. The wrong verb."
    ],
-   "n": 1,
+   "n": 2,
    "title": "The Wrong Verb",
    "wojak": "disgusted_cringe",
    "mood": "lofi"
@@ -174,20 +313,20 @@
   {
    "type": "vs",
    "say": [
-    "Look at how Kevin writes his goals. Stop eating junk. Quit scrolling.",
-    "Everything is about not doing something. Which leaves him sitting in a chair, actively not doing things."
+    "Look at that list again. No sugar. No phone in bed.",
+    "Half of it is about not doing something. Which leaves him sitting in a chair, actively not doing things."
    ],
    "left": {
-    "title": "QUIT",
+    "title": "STOP",
     "wojak": "stubborn_arms_crossed",
     "at": 0,
     "items": [
      {
-      "t": "stop eating junk",
-      "at": 0.4
+      "t": "no sugar, ever",
+      "at": 0.45
      },
      {
-      "t": "quit scrolling",
+      "t": "no phone in bed",
       "at": 0.7
      }
     ]
@@ -265,26 +404,31 @@
      "at": 1.35,
      "style": "hl"
     }
-   ]
+   ],
+   "code": {
+    "n": 2,
+    "t": "Swap A Stop For A Start",
+    "at": 1.4
+   }
   },
   {
    "type": "chapter",
    "say": [
-    "Number two. A goal with no address."
+    "Number three. A goal with no address."
    ],
-   "n": 2,
+   "n": 3,
    "title": "A Goal With No Address",
    "wojak": "paranoid_looking_back"
   },
   {
    "type": "duo",
    "say": [
-    "Ask Kevin when he's going to the gym, and he'll say, this week.",
+    "Last January, Dan asked Kevin when he was going for this run. Kevin said, this week.",
     "This week is not a time. It's a hiding place."
    ],
    "left": {
-    "wojak": "listening_attentive",
-    "name": "you"
+    "wojak": "cast:dan",
+    "name": "Dan"
    },
    "right": {
     "wojak": [
@@ -303,7 +447,7 @@
     {
      "who": "left",
      "t": "when are you going?",
-     "at": 0
+     "at": 0.3
     },
     {
      "who": "right",
@@ -327,7 +471,7 @@
    "say": [
     "Psychologists have a fix called an if-then plan. If it's this moment, then I do this thing.",
     "Researchers pooled ninety-four tests of this, and found a medium to large boost in people actually reaching their goals.",
-    "You still have to want it. You just don't have to decide again, at the exact moment you're most tired."
+    "You still have to want it. You just don't have to decide again when you're tired."
    ],
    "title": "If X happens, *then* I do Y",
    "points": [
@@ -383,14 +527,19 @@
      "at": 1,
      "style": "hl"
     }
-   ]
+   ],
+   "code": {
+    "n": 3,
+    "t": "When This Happens, I Do That",
+    "at": 0.35
+   }
   },
   {
    "type": "chapter",
    "say": [
-    "Number three. Bribe yourself."
+    "Number four. Bribe yourself."
    ],
-   "n": 3,
+   "n": 4,
    "title": "Bribe Yourself",
    "wojak": "stonks_smug_suit",
    "mood": "funny"
@@ -398,7 +547,7 @@
   {
    "type": "say",
    "say": [
-    "In one study, researchers gave people addictive audiobooks. Page turners. The Hunger Games.",
+    "In one study, researchers gave people addictive audiobooks. The Hunger Games.",
     "The catch? The iPod stayed locked at the gym. You want to know who dies, you get on the treadmill."
    ],
    "wojak": [
@@ -433,7 +582,7 @@
    "type": "bars",
    "say": [
     "Early on, those people went fifty-one percent more often than the control group.",
-    "To be fair, it faded. Especially after Thanksgiving. So treat it as a way to get started, and refresh the bribe."
+    "To be fair, it faded, especially after Thanksgiving. So keep refreshing the bribe."
    ],
    "title": "gym visits, early weeks",
    "items": [
@@ -460,105 +609,138 @@
   {
    "type": "list",
    "say": [
-    "The recipe is simple. Take something you should do, and chain it to something you'd do anyway.",
-    "Good podcast? Only on walks.",
-    "Favourite show? Only while folding laundry.",
-    "Fancy coffee? Only at the desk, with the scary document open."
+    "So chain something you should do to something you'd do anyway.",
+    "The good biscuits? They live in the box with the tax return.",
+    "And Priya's voice notes about her cousin's wedding, which is going very badly? Only on a walk."
    ],
-   "title": "should + want",
    "wojak": [
     [
-     "coffee_corporate_zombie",
+     "thinking_chin",
      0
     ],
     [
-     "walking_outdoors_sun",
+     "coffee_corporate_zombie",
      1
     ],
     [
-     "minimalist_frugal_happy",
+     "cast:priya:happy",
      2
     ],
     [
-     "coffee_corporate_zombie",
-     3
+     "walking_outdoors_sun",
+     2.7
     ]
    ],
    "items": [
     {
-     "t": "good podcast → only on walks",
+     "t": "good biscuits → only with the tax return",
      "at": 1,
      "mark": "check"
     },
     {
-     "t": "favourite show → only with laundry",
-     "at": 2,
-     "mark": "check"
-    },
-    {
-     "t": "fancy coffee → only with the scary document",
-     "at": 3,
+     "t": "Priya's wedding gossip → only on a walk",
+     "at": 2.6,
      "mark": "check"
     }
-   ]
+   ],
+   "code": {
+    "n": 4,
+    "t": "Chain The Treat To The Task",
+    "at": 0.5
+   }
   },
   {
    "type": "chapter",
    "say": [
-    "Number four. Week-old popcorn."
+    "Number five. Week-old popcorn."
    ],
-   "n": 4,
+   "n": 5,
    "title": "Week-Old Popcorn",
    "wojak": "disgusted_cringe",
    "mood": "lofi"
   },
   {
-   "type": "study",
+   "type": "stop",
    "say": [
-    "Researchers handed cinema-goers free popcorn. Some got a fresh bag. Some got popcorn that was seven days old.",
-    "People who didn't usually eat popcorn at the movies ate much less of the stale stuff. Reasonable.",
-    "But the regulars ate about the same amount either way. It tasted bad. They just kept going."
+    "Researchers handed cinema-goers free popcorn. Some got a fresh bag. Some, let's say Kevin and Priya, got popcorn that was seven days old.",
+    "Priya doesn't usually eat popcorn at the movies. People like her ate much less of the stale stuff. Reasonable.",
+    "Kevin always does. And the regulars ate about the same amount either way. It tasted bad. They just kept going."
    ],
-   "title": "The *stale popcorn* experiment",
-   "points": [
+   "title": "the *stale popcorn* experiment",
+   "left": {
+    "wojak": [
+     [
+      "happy_smiling",
+      0
+     ],
+     [
+      "listening_attentive",
+      1
+     ],
+     [
+      "neutral_npc",
+      2
+     ]
+    ],
+    "name": "always has popcorn"
+   },
+   "right": {
+    "wojak": [
+     [
+      "cast:priya",
+      0
+     ],
+     [
+      "cast:priya:shocked",
+      0.85
+     ],
+     [
+      "cast:priya:quiet",
+      1.4
+     ]
+    ],
+    "name": "hardly ever does"
+   },
+   "lines": [
     {
-     "t": "non-regulars ate much *less*",
-     "at": 1
+     "who": "left",
+     "t": "ooh, free popcorn",
+     "at": 0.3
     },
     {
-     "t": "regulars ate it *anyway*",
-     "at": 2
+     "who": "right",
+     "t": "this is a *week* old",
+     "at": 0.85
     },
     {
-     "t": "it still tasted bad to them",
-     "at": 2.5
+     "who": "right",
+     "t": "no thank you",
+     "at": 1.45
+    },
+    {
+     "who": "left",
+     "t": "it's horrible",
+     "at": 2.45
+    },
+    {
+     "who": "left",
+     "t": "(still eating)",
+     "at": 2.8
     }
    ],
-   "cite": "Neal, Wood, Wu & Kurlander, 2011",
-   "wojak": [
-    [
-     "smart_glasses_notes",
-     0
-    ],
-    [
-     "disgusted_cringe",
-     1
-    ],
-    [
-     "neutral_npc",
-     2
-    ]
-   ]
+   "steps": [],
+   "source": "Neal, Wood, Wu & Kurlander, 2011",
+   "mood": "funny"
   },
   {
    "type": "quote",
    "say": [
     "Then they ran it again with different people, in a meeting room. There, even the regulars ate about half as much stale popcorn as fresh.",
-    "Same kind of habit. Same bad popcorn. Different room."
+    "Same bad popcorn. Different room."
    ],
    "lines": [
     {
-     "t": "same habit. same bad popcorn.",
+     "t": "same bad popcorn",
      "at": 1,
      "size": 96
     },
@@ -573,12 +755,16 @@
    "type": "say",
    "say": [
     "So before you fix your willpower, fix the room.",
-    "Phone charges in the kitchen. Running shoes in front of the door. Guitar on the bed, so you have to physically move your dream to go to sleep."
+    "The TV remote lives inside a running shoe. The crisps go on top of the wardrobe, behind the Christmas tree. Guitar on the bed, so you have to physically move your dream to go to sleep."
    ],
    "wojak": [
     [
      "zen_peaceful",
      0
+    ],
+    [
+     "thinking_chin",
+     1
     ],
     [
      "sleepy_bed_blanket",
@@ -587,136 +773,26 @@
    ],
    "lines": [
     {
-     "t": "fix the *room*",
-     "at": 0,
-     "style": "big"
-    },
-    {
-     "t": "phone charges in the kitchen",
+     "t": "remote lives in a *running shoe*",
      "at": 1,
      "style": "body"
     },
     {
-     "t": "shoes block the door",
-     "at": 1.25,
+     "t": "crisps: behind the Christmas tree",
+     "at": 1.27,
      "style": "body"
     },
     {
      "t": "guitar lives on the bed",
-     "at": 1.5,
+     "at": 1.55,
      "style": "body"
     }
-   ]
-  },
-  {
-   "type": "chapter",
-   "say": [
-    "Number five. Stop announcing it."
    ],
-   "n": 5,
-   "title": "Stop Announcing It",
-   "wojak": "boss_angry_pointing",
-   "mood": "tense"
-  },
-  {
-   "type": "chat",
-   "say": [
-    "Kevin tells the group chat he's training for a marathon.",
-    "Everybody loses their minds. So proud of you. Legend.",
-    "And Kevin feels amazing. Kevin feels like a runner. Kevin has not run."
-   ],
-   "name": "the boys",
-   "wojak": [
-    [
-     "phone_2am_stare",
-     0
-    ],
-    [
-     "awkward_blushing",
-     1
-    ],
-    [
-     "winner_crown_smirk",
-     2
-    ]
-   ],
-   "msgs": [
-    {
-     "who": "me",
-     "t": "training for a MARATHON this year",
-     "at": 0.3
-    },
-    {
-     "who": "them",
-     "t": "WHAT",
-     "at": 1
-    },
-    {
-     "who": "them",
-     "t": "so proud of you man",
-     "at": 1.3
-    },
-    {
-     "who": "them",
-     "t": "legend",
-     "at": 1.7
-    },
-    {
-     "who": "sys",
-     "t": "distance run so far: 0 km",
-     "at": 2.7
-    }
-   ]
-  },
-  {
-   "type": "study",
-   "say": [
-    "In a set of experiments, when other people noticed what someone planned to do for an identity goal, like becoming a lawyer, committed people then did less of it.",
-    "The researchers' theory is that being seen gives you an early taste of already being that person. It can feel like you got paid before the job."
-   ],
-   "title": "Being noticed can *replace* the work",
-   "points": [
-    {
-     "t": "goal gets noticed → people act on it *less*",
-     "at": 0.3
-    },
-    {
-     "t": "you feel like you're already there",
-     "at": 1
-    },
-    {
-     "t": "like being paid before the job",
-     "at": 1.6
-    }
-   ],
-   "cite": "Gollwitzer, Sheeran, Michalski & Seifert, 2009"
-  },
-  {
-   "type": "duo",
-   "say": [
-    "To be fair, other research finds that public goals can help. So here's the version that's safe either way. Don't share the intention. Share the receipt.",
-    "Not, I'm going to run. Just, I ran."
-   ],
-   "left": {
-    "wojak": "fake_laugh_awkward",
-    "name": "December Kevin"
-   },
-   "right": {
-    "wojak": "tired_dark_circles",
-    "name": "February Kevin"
-   },
-   "lines": [
-    {
-     "who": "left",
-     "t": "I'm *going* to run a marathon",
-     "at": 0.6
-    },
-    {
-     "who": "right",
-     "t": "ran 2 km. hated it.",
-     "at": 1.4
-    }
-   ]
+   "code": {
+    "n": 5,
+    "t": "Fix The Room First",
+    "at": 0.55
+   }
   },
   {
    "type": "chapter",
@@ -785,26 +861,25 @@
   {
    "type": "list",
    "say": [
-    "And it worked better under two conditions.",
-    "When it was physically written down.",
+    "It worked better when it was physically written down.",
     "And when it was reported to someone else.",
-    "Which, if you ask me, is the receipt again."
+    "That's the receipt from number one. What you did, not what you're going to do."
    ],
    "title": "tracking works better when...",
    "items": [
     {
      "t": "it's physically written down",
-     "at": 1,
+     "at": 0.4,
      "mark": "check"
     },
     {
      "t": "you report it to someone",
-     "at": 2,
+     "at": 1.3,
      "mark": "check"
     },
     {
-     "t": "so: *show the receipt*",
-     "at": 3.2
+     "t": "so: *what you did*, not what you'll do",
+     "at": 2.3
     }
    ],
    "wojak": [
@@ -814,11 +889,11 @@
     ],
     [
      "listening_attentive",
-     2
+     1
     ],
     [
      "smug_shades",
-     3
+     2
     ]
    ]
   },
@@ -841,20 +916,25 @@
    "lines": [
     {
      "t": "paper calendar. *red pen.*",
-     "at": 0,
+     "at": 0.1,
      "style": "big"
     },
     {
      "t": "one X per walk",
-     "at": 0.6,
-     "style": "hl"
+     "at": 0.65,
+     "style": "body"
     },
     {
      "t": "the journal can stay closed",
      "at": 1.35,
      "style": "body"
     }
-   ]
+   ],
+   "code": {
+    "n": 6,
+    "t": "Count One Thing On Paper",
+    "at": 0.1
+   }
   },
   {
    "type": "chapter",
@@ -869,7 +949,7 @@
   {
    "type": "say",
    "say": [
-    "That is the real name. Psychologists named it that.",
+    "That is its real name.",
     "Kevin eats one biscuit. The day is now ruined. So, logically, Kevin eats the other nineteen."
    ],
    "wojak": [
@@ -905,66 +985,136 @@
    ]
   },
   {
-   "type": "study",
+   "type": "stop",
    "say": [
-    "In the classic experiment, people who were watching what they ate got a milkshake first, and then went on to eat more ice cream afterwards, not less.",
-    "Everyone else did the sensible thing and ate less.",
-    "Now, when later researchers followed people through normal life, that binge mostly didn't show up. So it isn't a law. It's a trap you're allowed to walk past."
+    "In the classic experiment, people who were watching what they ate got a milkshake first, and then went on to eat more ice cream, not less.",
+    "In normal life, later researchers found, that mostly didn't happen. So it's not a law. It's a trap you're allowed to walk past."
    ],
-   "title": "Milkshake, *then* ice cream",
-   "points": [
-    {
-     "t": "watching their diet: milkshake → *more* ice cream",
-     "at": 0.4
-    },
-    {
-     "t": "everyone else → less",
-     "at": 1
-    },
-    {
-     "t": "in daily life it mostly *didn't happen*",
-     "at": 2
-    },
-    {
-     "t": "not a law. *a trap*",
-     "at": 2.65
-    }
-   ],
-   "cite": "Herman & Mack, 1975. See also Tomiyama et al., 2009"
-  },
-  {
-   "type": "say",
-   "say": [
-    "And that's the useful part. The biscuit can't make you eat the rest. If anything does, it's the story about the biscuit.",
-    "The day isn't ruined. You had a biscuit."
-   ],
-   "wojak": [
-    [
-     "thinking_chin",
-     0
+   "title": "milkshake, *then* ice cream",
+   "left": {
+    "wojak": [
+     [
+      "happy_smiling",
+      0
+     ],
+     [
+      "clown_self_sabotage",
+      0.6
+     ],
+     [
+      "relieved_sigh",
+      1.55
+     ]
     ],
-    [
-     "relieved_sigh",
-     1
-    ]
-   ],
+    "name": "Kevin"
+   },
+   "right": {
+    "wojak": [
+     [
+      "cast:stranger",
+      0
+     ],
+     [
+      "cast:stranger:thinking",
+      1
+     ]
+    ],
+    "name": "a researcher"
+   },
    "lines": [
     {
-     "t": "not the biscuit",
-     "at": 0,
-     "style": "big"
+     "who": "right",
+     "t": "milkshake?",
+     "at": 0.3
     },
     {
-     "t": "the *story* about the biscuit",
-     "at": 0.5,
-     "style": "big"
+     "who": "left",
+     "t": "well, *that's* today ruined",
+     "at": 0.52
     },
     {
-     "t": "the day isn't ruined. you had a biscuit.",
-     "at": 1,
-     "style": "body"
+     "who": "left",
+     "t": "all the ice cream, please",
+     "at": 0.75
+    },
+    {
+     "who": "right",
+     "t": "you can also just... stop",
+     "at": 1.5
     }
-   ]
+   ],
+   "steps": [],
+   "source": "Herman & Mack, 1975. Daily life: Tomiyama et al., 2009"
+  },
+  {
+   "type": "duo",
+   "say": [
+    "So change the sentence you say next. One biscuit, take two. Kevin rings his mum. He says, I've ruined the whole day.",
+    "She says, how many have you had? One. Well, then you've had one.",
+    "The day isn't ruined. You had a biscuit."
+   ],
+   "left": {
+    "wojak": [
+     [
+      "cast:mum",
+      0
+     ],
+     [
+      "cast:mum:thinking",
+      1
+     ],
+     [
+      "cast:mum:happy",
+      1.7
+     ]
+    ],
+    "name": "his mum"
+   },
+   "right": {
+    "wojak": [
+     [
+      "anxious_sweating",
+      0
+     ],
+     [
+      "awkward_blushing",
+      1.4
+     ],
+     [
+      "relieved_sigh",
+      2
+     ]
+    ],
+    "name": "Kevin"
+   },
+   "lines": [
+    {
+     "who": "right",
+     "t": "I've *ruined* today",
+     "at": 0.75
+    },
+    {
+     "who": "left",
+     "t": "how many?",
+     "at": 1.1
+    },
+    {
+     "who": "right",
+     "t": "one",
+     "at": 1.5
+    },
+    {
+     "who": "left",
+     "t": "then you've had *one*",
+     "at": 1.68
+    }
+   ],
+   "code": {
+    "n": 7,
+    "t": "You Had A Biscuit. That's All.",
+    "at": 2
+   },
+   "mood": "lofi"
   },
   {
    "type": "chapter",
@@ -1016,7 +1166,7 @@
     "The range went from eighteen, to two hundred and fifty-four."
    ],
    "title": "how automatic does it feel? (illustration)",
-   "x": "days",
+   "x": "days (Lally et al., 2010)",
    "y": "automatic",
    "at": 0.2,
    "dur": 5.5,
@@ -1083,12 +1233,17 @@
      "size": 92
     }
    ],
-   "mood": "hopeful"
+   "mood": "hopeful",
+   "code": {
+    "n": 8,
+    "t": "Miss One Day, Then Carry On",
+    "at": 1.1
+   }
   },
   {
    "type": "meter",
    "say": [
-    "So the streak was never the point. If you're at day thirty and you miss one, you don't go back to zero.",
+    "So if you're at day thirty and you miss one, you don't go back to zero.",
     "You go back to day thirty, slightly annoyed."
    ],
    "wojak": [
@@ -1109,7 +1264,7 @@
     },
     {
      "v": 0.03,
-     "at": 0.35,
+     "at": 0.6,
      "t": "what Kevin thinks happens"
     },
     {
@@ -1130,100 +1285,157 @@
    "mood": "tense"
   },
   {
-   "type": "say",
+   "type": "stop",
    "say": [
     "In the Philippines, a bank offered smokers a strange deal. Put your own money in an account. In six months, take a nicotine test.",
-    "Pass, and you get it back. Fail, and it goes to charity."
+    "Pass, and you get it back. Fail, and it goes to charity.",
+    "For every hundred smokers who were offered that deal, about three more passed than in a group that never got the offer.",
+    "And it held up in a surprise test at twelve months. Kevin has never held anything up for twelve months."
    ],
-   "wojak": [
-    [
-     "stonks_smug_suit",
-     0
+   "title": "a bet *on yourself*",
+   "left": {
+    "wojak": [
+     [
+      "listening_attentive",
+      0
+     ],
+     [
+      "gambler_stressed_chart",
+      1.5
+     ],
+     [
+      "thinking_chin",
+      2
+     ],
+     [
+      "awkward_blushing",
+      3.6
+     ]
     ],
-    [
-     "gambler_stressed_chart",
-     1.4
-    ]
-   ],
+    "name": "a smoker"
+   },
+   "right": {
+    "wojak": [
+     [
+      "cast:commuter",
+      0
+     ],
+     [
+      "cast:commuter:happy",
+      1
+     ]
+    ],
+    "name": "the bank"
+   },
    "lines": [
     {
+     "who": "right",
      "t": "deposit *your own* money",
-     "at": 0.35,
-     "style": "big"
+     "at": 0.4
     },
     {
-     "t": "pass → you get it back",
-     "at": 1,
-     "style": "body"
+     "who": "left",
+     "t": "and if I pass?",
+     "at": 0.75
     },
     {
-     "t": "fail → it goes to charity",
-     "at": 1.45,
-     "style": "body"
-    }
-   ]
-  },
-  {
-   "type": "study",
-   "say": [
-    "Count everyone who was offered that deal, including the ones who said no, and about three more in every hundred passed than in the group that never got the offer.",
-    "That sounds small, until you hear that it held up in a surprise test at twelve months. Kevin has never held anything up for twelve months."
-   ],
-   "title": "Offered a bet *on themselves*",
-   "points": [
-    {
-     "t": "about 3 more in 100 passed",
-     "at": 0.3
-    },
-    {
-     "t": "most people *said no* to the deal",
+     "who": "right",
+     "t": "you get it back",
      "at": 1
     },
     {
-     "t": "still there in a surprise test",
-     "at": 1.5
-    }
-   ],
-   "cite": "Giné, Karlan & Zinman, 2010",
-   "wojak": [
-    [
-     "smart_glasses_notes",
-     0
-    ],
-    [
-     "soldier_helmet_alert",
-     1
-    ]
-   ]
-  },
-  {
-   "type": "say",
-   "say": [
-    "You don't need a bank. Give a friend forty dollars, and one instruction.",
-    "If I don't send you a photo by Sunday, buy yourself something nice."
-   ],
-   "wojak": [
-    [
-     "broke_empty_wallet",
-     0
-    ],
-    [
-     "king_cape_calm",
-     1
-    ]
-   ],
-   "lines": [
-    {
-     "t": "give a friend *$40*",
-     "at": 0,
-     "style": "big"
+     "who": "left",
+     "t": "and if I don't?",
+     "at": 1.4
     },
     {
-     "t": "no photo by Sunday? they keep it.",
-     "at": 1,
-     "style": "hl"
+     "who": "right",
+     "t": "*charity*",
+     "at": 1.7
+    },
+    {
+     "who": "right",
+     "t": "about *3 more in 100* passed",
+     "at": 2.4
+    },
+    {
+     "who": "right",
+     "t": "still there at 12 months",
+     "at": 3.35
     }
-   ]
+   ],
+   "steps": [
+    {
+     "t": "counts everyone offered it",
+     "at": 2.4
+    }
+   ],
+   "source": "Giné, Karlan & Zinman, 2010. Most people offered the deal said no."
+  },
+  {
+   "type": "duo",
+   "say": [
+    "You don't need a bank. Kevin gives Dan forty dollars, and one instruction.",
+    "If I don't send you a photo by Sunday, buy yourself something nice.",
+    "Dan says, a photo of what? Kevin says, I can't tell you. That's number one.",
+    {
+     "s": "Dan has already started looking at waffle makers.",
+     "pause": 0.3
+    }
+   ],
+   "left": {
+    "wojak": "cast:dan",
+    "name": "Dan"
+   },
+   "right": {
+    "wojak": [
+     [
+      "broke_empty_wallet",
+      0
+     ],
+     [
+      "king_cape_calm",
+      1
+     ],
+     [
+      "paranoid_looking_back",
+      2.4
+     ],
+     [
+      "anxious_sweating",
+      3
+     ]
+    ],
+    "name": "Kevin"
+   },
+   "lines": [
+    {
+     "who": "right",
+     "t": "no photo? *keep it*",
+     "at": 1.1
+    },
+    {
+     "who": "left",
+     "t": "a photo of what?",
+     "at": 2.1
+    },
+    {
+     "who": "right",
+     "t": "I can't tell you",
+     "at": 2.5
+    },
+    {
+     "who": "left",
+     "t": "(waffle makers)",
+     "at": 3.3
+    }
+   ],
+   "code": {
+    "n": 9,
+    "t": "Bet $40 On Yourself",
+    "at": 0.7
+   },
+   "mood": "funny"
   },
   {
    "type": "chapter",
@@ -1232,7 +1444,7 @@
    ],
    "n": "+",
    "title": "Bonus: You Already Blew It",
-   "wojak": "doomer_hoodie",
+   "wojak": "drained_withered",
    "mood": "sad"
   },
   {
@@ -1243,7 +1455,7 @@
    ],
    "wojak": [
     [
-     "drained_withered",
+     "sleepy_bed_blanket",
      0
     ],
     [
@@ -1275,10 +1487,9 @@
     "Researchers checked students' gym records, and found visits jump after almost any date that feels like a clean page.",
     "A new week.",
     "A new month.",
-    "A new semester.",
     "Even the day after most birthdays. Not the twenty-first. For reasons."
    ],
-   "title": "when people go back to the gym",
+   "title": "gym visits jump on... (Dai et al., 2014)",
    "wojak": [
     [
      "thinking_chin",
@@ -1290,7 +1501,7 @@
     ],
     [
      "gym_bro_sweatband",
-     4
+     3
     ]
    ],
    "items": [
@@ -1305,13 +1516,8 @@
      "mark": "check"
     },
     {
-     "t": "a new semester",
-     "at": 3,
-     "mark": "check"
-    },
-    {
      "t": "right after most birthdays",
-     "at": 4,
+     "at": 3,
      "mark": "check"
     }
    ]
@@ -1319,7 +1525,7 @@
   {
    "type": "bars",
    "say": [
-    "And a clean page is worth using. One study compared people who made a resolution with people who wanted the same change, but never made one.",
+    "One study compared people who made a resolution with people who wanted the same change, but never made one.",
     "Six months later, forty-six percent of the first group were still going. In the second group? Four.",
     "They weren't randomly assigned, so some of that is just motivation. But still. Four."
    ],
@@ -1366,15 +1572,27 @@
    ]
   },
   {
+   "type": "chapter",
+   "say": [
+    "Eleven fifty-nine."
+   ],
+   "n": "11:59",
+   "title": "Back To Kevin",
+   "wojak": "phone_2am_stare",
+   "mood": "hopeful"
+  },
+  {
    "type": "say",
    "say": [
-    "So. Back to Kevin. Same guy, same night, eleven fifty-eight p m.",
-    "He crosses out all four goals, and writes one."
+    "Same guy, same night, thumb still over send.",
+    {
+     "s": "He deletes it. All four goals. Then he gets some paper, and writes one.",
+     "pause": 0.3
+    }
    ],
-   "mood": "hopeful",
    "wojak": [
     [
-     "neutral_npc",
+     "phone_2am_stare",
      0
     ],
     [
@@ -1384,13 +1602,13 @@
    ],
    "lines": [
     {
-     "t": "11:58 PM, *take two*",
-     "at": 0,
+     "t": "message *deleted*",
+     "at": 1,
      "style": "big"
     },
     {
      "t": "four goals → one",
-     "at": 1,
+     "at": 1.45,
      "style": "hl"
     }
    ]
@@ -1398,8 +1616,8 @@
   {
    "type": "list",
    "say": [
-    "When I close my laptop on Monday, I put my shoes on, and walk while my podcast plays.",
-    "I write it on the wall.",
+    "When I close my laptop on Monday, I put my shoes on, and walk while Priya's voice note plays.",
+    "I put one red X on the calendar.",
     "I tell nobody until I've done ten.",
     "And if I miss one, I've missed one."
    ],
@@ -1424,12 +1642,12 @@
    ],
    "items": [
     {
-     "t": "laptop closes → shoes on → podcast",
+     "t": "laptop closes → shoes on → Priya's gossip",
      "at": 0.2,
      "mark": "check"
     },
     {
-     "t": "write it on the wall",
+     "t": "one red X",
      "at": 1,
      "mark": "check"
     },
@@ -1465,6 +1683,47 @@
    ]
   },
   {
+   "type": "chat",
+   "say": [
+    "And the group chat gets one photo. A calendar, with ten red crosses on it.",
+    "Somebody types, since when? And somebody else types, legend."
+   ],
+   "name": "the boys",
+   "wojak": [
+    [
+     "walking_outdoors_sun",
+     0
+    ],
+    [
+     "happy_smiling",
+     1.5
+    ]
+   ],
+   "msgs": [
+    {
+     "who": "sys",
+     "t": "February",
+     "at": 0.05,
+     "dim": true
+    },
+    {
+     "who": "me",
+     "t": "(photo: a calendar, 10 red X's)",
+     "at": 0.35
+    },
+    {
+     "who": "them",
+     "t": "since WHEN",
+     "at": 1.15
+    },
+    {
+     "who": "them",
+     "t": "legend",
+     "at": 1.75
+    }
+   ]
+  },
+  {
    "type": "cta",
    "say": [
     "Pick one of the nine. Don't tell me which. Do it once, then come back and leave the receipt in the comments.",
@@ -1486,19 +1745,19 @@
   }
  ],
  "sources": [
+  "Gollwitzer, Sheeran, Michalski & Seifert (2009). When Intentions Go Public. Psychological Science, 20(5), 612-618. https://pubmed.ncbi.nlm.nih.gov/19389130/",
+  "Epton, Currie & Armitage (2017). Unique effects of setting goals on behavior change. Journal of Consulting and Clinical Psychology. Cited for evidence that public goals can help.",
   "Oscarsson, Carlbring, Andersson & Rozental (2020). A large-scale experiment on New Year's resolutions. PLOS ONE. https://pmc.ncbi.nlm.nih.gov/articles/PMC7725288",
   "Gollwitzer & Sheeran (2006). Implementation intentions and goal achievement. Advances in Experimental Social Psychology, 38, 69-119.",
   "Milkman, Minson & Volpp (2014). Holding the Hunger Games Hostage at the Gym. Management Science, 60(2). https://pubmed.ncbi.nlm.nih.gov/25843979/",
   "Neal, Wood, Wu & Kurlander (2011). The Pull of the Past. Personality and Social Psychology Bulletin.",
-  "Gollwitzer, Sheeran, Michalski & Seifert (2009). When Intentions Go Public. Psychological Science, 20(5), 612-618. https://pubmed.ncbi.nlm.nih.gov/19389130/",
   "Harkin et al. (2016). Does monitoring goal progress promote goal attainment? Psychological Bulletin, 142(2), 198-229. https://eprints.whiterose.ac.uk/91437/",
   "Herman & Mack (1975). Restrained and unrestrained eating. Journal of Personality, 43(4), 647-660.",
-  "Lally et al. (2010). How are habits formed. European Journal of Social Psychology. https://www.ucl.ac.uk/news/2009/aug/how-long-does-it-take-form-habit",
-  "Dai, Milkman & Riis (2014). The Fresh Start Effect. Management Science.",
-  "Norcross, Mrykalo & Blagys (2002). Auld Lang Syne. Journal of Clinical Psychology, 58(4), 397-405. https://pubmed.ncbi.nlm.nih.gov/11920693/",
   "Tomiyama, Moskovich, Haltom, Ju & Mann (2009). Consumption After a Diet Violation: Disinhibition or Compensation? Psychological Science.",
+  "Lally et al. (2010). How are habits formed. European Journal of Social Psychology. https://www.ucl.ac.uk/news/2009/aug/how-long-does-it-take-form-habit",
   "Giné, Karlan & Zinman (2010). Put Your Money Where Your Butt Is. American Economic Journal: Applied Economics, 2(4), 213-235.",
-  "Epton, Currie & Armitage (2017). Unique effects of setting goals on behavior change. Journal of Consulting and Clinical Psychology. Cited for evidence that public goals can help."
+  "Dai, Milkman & Riis (2014). The Fresh Start Effect. Management Science.",
+  "Norcross, Mrykalo & Blagys (2002). Auld Lang Syne. Journal of Clinical Psychology, 58(4), 397-405. https://pubmed.ncbi.nlm.nih.gov/11920693/"
  ],
  "thumb": {
   "title": "don't tell *anyone*",
@@ -1632,7 +1891,7 @@
    "Why Kevin Quits By January 9 (You Don't Have To)",
    "Don't Tell Anyone Your New Year's Resolution"
   ],
-  "description": "Kevin makes the same four resolutions every year and quits by January 9. These are nine fixes based on real studies: the wrong verb, if-then plans, bribing yourself, stale popcorn, why announcing goals can backfire, and what to do after you slip. Where the evidence is weak or mixed, the video says so.\n\nDo one of them once, then leave the receipt in the comments.",
+  "description": "It's 11:58 on New Year's Eve, and Kevin is about to tell the group chat about his marathon. These are nine fixes for his resolution, based on real studies: why announcing a goal can backfire (and what to share instead), the wrong verb, if-then plans, bribing yourself, stale popcorn, counting one thing, and what to do after you slip. Where the evidence is weak or mixed, the video says so.\n\nDo one of them once, then leave the receipt in the comments.",
   "hashtags": [
    "#newyearsresolution",
    "#psychology",

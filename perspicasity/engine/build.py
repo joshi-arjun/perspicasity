@@ -95,9 +95,12 @@ def chapters(tl, e):
     return out
 
 
+def counted(s): return not isinstance(s.get("n"), str)   # a chapter numbered with text ("+", "11:59") is a bonus or an ending, outside the count
+
+
 def number(tl, total):
     """Give scenes their place in the video: track numbers, chapter fraction, total length."""
-    cards = [x for x in tl if x["s"]["type"] == "card"]; ch = [x for x in tl if x["s"]["type"] == "chapter"]
+    cards = [x for x in tl if x["s"]["type"] == "card"]; ch = [x for x in tl if x["s"]["type"] == "chapter" and counted(x["s"])]
     codes = max([q["n"] for x in tl for q in code_of(x["s"])], default=0)
     for x in tl: x["s"] = {**x["s"], "_total": total, "_codes": codes}
     for g, ty in ((cards, "card"), (ch, "chapter")):
@@ -111,7 +114,9 @@ def frame(c, e, tl, total, chs, T, W, H):
     x = tl[k]; s = x["s"]; theme = s.get("theme") or e["theme"]; t = T - x["t0"]
     c.drawImage(D.background(theme, W, H), 0, 0); SCENES[s["type"]](c, s, t, at_fn(x["starts"], x["dur"]), theme, W, H, T)
     if e["format"] == "deep":
-        cur = [c_ for c_ in chs if c_[0] <= T + 1e-6]; footer(c, theme, W, H, T, total, f"{len(cur)} of {len(chs)}   {cur[-1][1]}" if cur else e.get("intro_label", "Intro"))
+        cur = [c_ for c_ in chs if c_[0] <= T + 1e-6]; num = [y["t0"] for y in tl if y["s"]["type"] == "chapter" and counted(y["s"])]
+        label = e.get("intro_label", "Intro") if not cur else f"{sum(a <= T + 1e-6 for a in num)} of {len(num)}   {cur[-1][1]}" if cur[-1][0] in num else cur[-1][1]
+        footer(c, theme, W, H, T, total, label)
 
 
 def spectrum(x, total):
