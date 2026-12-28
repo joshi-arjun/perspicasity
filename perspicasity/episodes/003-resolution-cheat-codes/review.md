@@ -20,3 +20,5 @@ Rejected: cutting 21 against 66 days as overused. It stays because the new versi
 **Round 2, against the papers.** Neal, Oscarsson and Harkin read in full. FAIL, one line: the smoking deal wrongly implied that people who refused it benefited. Fixed, with four smaller wordings (popcorn groups were different people, tracking was mostly reported rather than public, the audiobook effect faded, noticed intentions).
 
 Not opened, so still resting on abstracts or summaries: Gine 2010, Lally 2010, Dai 2014, Gollwitzer & Sheeran 2006, Herman & Mack 1975.
+
+**Round 3 (2026-12-28), restructure.** Cold viewer found the first code at 0:48 and the thumbnail's promise at 3:38. "Don't tell anyone" is now code 1 at 0:11, studies became scenes, code plates added, and a new ending in the group chat. Fact-checker: narration passed; one on-screen bubble failed ("no thank you" from Priya, since people who refused popcorn were excluded) and was fixed, plus "a week old" and an advice line spoken by a researcher. Second cold viewer: click and hook held; three number-heavy lines simplified afterwards, with the figures left on screen. Those three lines were checked by the producer only.

@@ -120,7 +120,7 @@
   {
    "type": "study",
    "say": [
-    "In a set of experiments, when other people noticed what someone planned to do for an identity goal, like becoming a lawyer, committed people then did less of it.",
+    "In a set of experiments, people who really wanted to become something, like a lawyer, did less about it once somebody had noticed their plans.",
     "The researchers' theory is that being seen gives you an early taste of already being that person. It can feel like getting paid before the job."
    ],
    "title": "Being noticed can *replace* the work",
@@ -470,7 +470,7 @@
    "type": "study",
    "say": [
     "Psychologists have a fix called an if-then plan. If it's this moment, then I do this thing.",
-    "Researchers pooled ninety-four tests of this, and found a medium to large boost in people actually reaching their goals.",
+    "Across ninety-four tests, people with a plan like that did noticeably better at reaching their goals.",
     "You still have to want it. You just don't have to decide again when you're tired."
    ],
    "title": "If X happens, *then* I do Y",
@@ -709,12 +709,12 @@
     },
     {
      "who": "right",
-     "t": "this is a *week* old",
+     "t": "this tastes *really* old",
      "at": 0.85
     },
     {
      "who": "right",
-     "t": "no thank you",
+     "t": "I'll leave most of it",
      "at": 1.45
     },
     {
@@ -841,7 +841,7 @@
    "type": "stat",
    "say": [
     "Which is a shame, because tracking has some of the best evidence on this list.",
-    "A hundred and thirty-eight experiments, almost twenty thousand people. Getting them to track progress made them more likely to reach the goal."
+    "Getting people to track their progress made them more likely to reach the goal."
    ],
    "value": "138",
    "label": "experiments say *tracking works*",
@@ -1038,8 +1038,8 @@
      "at": 0.75
     },
     {
-     "who": "right",
-     "t": "you can also just... stop",
+     "who": "left",
+     "t": "hang on. *do I have to?*",
      "at": 1.5
     }
    ],
