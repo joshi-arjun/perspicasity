@@ -12,6 +12,39 @@
   "wojak": "minimalist_frugal_happy+shades",
   "lead": 1.05
  },
+ "thumb_b": {
+  "title": "15 cheat codes",
+  "size": 100,
+  "tiles": [
+   {
+    "t": "remind me about the goat",
+    "wide": 2,
+    "art": "goat",
+    "hot": true
+   },
+   {
+    "t": "the lock word",
+    "art": "pelican"
+   },
+   {
+    "t": "lose it all at once",
+    "art": "flag"
+   },
+   {
+    "t": "order first",
+    "art": "pie"
+   },
+   {
+    "t": "fine, and a mop",
+    "art": "mop"
+   },
+   {
+    "t": "what am I missing?",
+    "wojak": "thinking_chin",
+    "fill": 1.15
+   }
+  ]
+ },
  "short": {
   "title": "lose it *all at once*",
   "wojak": "stubborn_arms_crossed",
@@ -165,7 +198,8 @@
    "Pin a comment on part 1 and on part 2: `part 3 is out. it has a goat in it:` and the link",
    "In Studio, open part 1 and part 2, then Editor > End screen, and add part 3 as a specific video",
    "Put parts 1, 2 and 3 in one playlist called `life cheat codes`"
-  ]
+  ],
+  "thumbnail": "thumbnail_b.png"
  },
  "hypothesis": "The series title brings the clicks, and narration plus one running story (the goat, the name, the hats) brings watch time and subscribers. Compare with part 2 at the same age: average view duration in minutes, and views per subscriber. Wrong if average view duration at 14 days is under 3 minutes with at least 300 views, or if views per subscriber is no better than part 2. The 3 minutes is our guess. Second signal: one-word comments.",
  "scenes": [

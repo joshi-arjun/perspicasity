@@ -24,6 +24,8 @@ Written and animated for this channel, with original music. Characters adapted f
 
 **Title:** 9 Cheat Codes To Actually Keep Your Resolution
 
+**Thumbnail:** `episodes/003-resolution-cheat-codes/out/thumbnail.png`
+
 **Other titles to test:** Why Kevin Quits By January 9 (You Don't Have To) / Don't Tell Anyone Your New Year's Resolution
 
 **Tags:** new years resolution, new year's resolutions, how to keep your resolution, habits, how to build habits, psychology explained, implementation intentions, temptation bundling, what the hell effect, 21 days habit, 66 days habit, self improvement, discipline, motivation, wojak, life cheat codes, procrastination, goal setting
@@ -91,6 +93,8 @@ Written and animated for this channel, with original music. Characters adapted f
 
 **Title:** life cheat codes nobody tells you (part 3)
 
+**Thumbnail:** `episodes/008-life-cheat-codes-3/out/thumbnail_b.png` (to compare later: `thumbnail.png`)
+
 **Other titles to test:** Say a Ridiculous Word When You Lock Your Door / 15 Life Cheat Codes, Tested on One Bad Monday
 
 **Tags:** life cheat codes, life cheat codes nobody tells you, life cheat codes part 3, cheat codes for life, life hacks, social cheat codes, small talk tips, how to end a conversation, phone call tips, how to remember if you locked the door, forgot someone's name, social skills, animated story, wojak, wojak story, kevin
@@ -147,9 +151,11 @@ Written and animated for this channel, with original music. Characters adapted f
 
 ## Wed 06 Jan, 16:00: 004-habits-you-didnt-choose (video)
 
-**Title:** He Lives Alone. He Still Cleans When a Car Pulls In.
+**Title:** You Didn't Choose These Habits. Your Childhood Did.
 
-**Other titles to test:** Why Does Kevin Order the Soup When He Wants the Pie? / For Anyone Who Can Tell Who's on the Stairs
+**Thumbnail:** `episodes/004-habits-you-didnt-choose/out/thumbnail.png`
+
+**Other titles to test:** He Lives Alone. He Still Cleans When a Car Pulls In. / Why Does Kevin Order the Soup When He Wants the Pie?
 
 **Tags:** animated story, short story, wojak story, wojak, kevin, saying sorry too much, over apologizing, apologizing to furniture, people pleasing, footsteps on the stairs, childhood habits, habits from childhood, growing up, why am i like this, asking for help, relatable
 
@@ -199,9 +205,11 @@ Written and animated for this channel, with original music. Characters adapted f
 
 ## Sun 10 Jan, 16:00: 005-feelings-without-a-name (video)
 
-**Title:** I Run a Lost Property Office for Feelings
+**Title:** You've Felt This. There's No Word for It.
 
-**Other titles to test:** Lost: One Feeling. Nice, Guilty, a Bit Banana. / Can You Guess the Feeling Kevin Lost?
+**Thumbnail:** `episodes/005-feelings-without-a-name/out/thumbnail.png` (to compare later: `thumbnail_b.png`)
+
+**Other titles to test:** I Run a Lost Property Office for Feelings / Lost: One Feeling. Nice, Guilty, a Bit Banana.
 
 **Tags:** animated story, short story, wojak story, wojak, kevin, lost property office, lost and found, feelings you can't name, feelings you can't explain, relatable, oddly specific, nostalgia, sunday night feeling, cancelled plans, emotions, late night thoughts, growing up
 
@@ -248,6 +256,8 @@ Written and animated for this channel, with original music. Characters adapted f
 ## Thu 14 Jan, 16:00: 007-how-to-ruin-your-life (video)
 
 **Title:** How to Ruin Your Life Without Anyone Noticing
+
+**Thumbnail:** `episodes/007-how-to-ruin-your-life/out/thumbnail.png`
 
 **Other titles to test:** The Most Sensible Way to Ruin Your Life / How to Ruin Your Life (It Takes About a Year)
 
@@ -302,6 +312,8 @@ Written and animated for this channel, with original music. Characters adapted f
 ## Mon 18 Jan, 16:00: 006-high-iq-habits (video)
 
 **Title:** 7 "High IQ" Habits. Only One Holds Up.
+
+**Thumbnail:** `episodes/006-high-iq-habits/out/thumbnail_b.png` (to compare later: `thumbnail.png`)
 
 **Other titles to test:** Do Smart People Really Stay Up Late? / Before You Put "High IQ" in Your Bio
 

@@ -1529,6 +1529,41 @@
   "title": "messy desk = *genius?*",
   "wojak": "winner_crown_smirk"
  },
+ "thumb_b": {
+  "title": "high IQ habits?",
+  "size": 92,
+  "tiles": [
+   {
+    "t": "curious",
+    "art": "lens"
+   },
+   {
+    "t": "messy desk",
+    "art": "mugs"
+   },
+   {
+    "t": "up late",
+    "art": "moon",
+    "hot": true
+   },
+   {
+    "t": "overthinks",
+    "wojak": "gambler_stressed_chart"
+   },
+   {
+    "t": "talks to self",
+    "art": "selves"
+   },
+   {
+    "t": "dark jokes",
+    "art": "skull"
+   },
+   {
+    "t": "alone",
+    "art": "alone"
+   }
+  ]
+ },
  "short": {
   "title": "he ticked \"curious\" and *never opened a single link*",
   "wojak": "phone_2am_stare",
@@ -1723,7 +1758,8 @@
    "wojak"
   ],
   "short_title": "He got 7 out of 7 on a high IQ list. So did the kebab man. #psychology #iq",
-  "short_description": "Kevin's mum got seven out of seven too. The full video checks all seven habits against published research, with sources.\n\nKevin, his mum and the kebab man are made up."
+  "short_description": "Kevin's mum got seven out of seven too. The full video checks all seven habits against published research, with sources.\n\nKevin, his mum and the kebab man are made up.",
+  "thumbnail": "thumbnail_b.png"
  },
  "hypothesis": "An identity topic with honest evidence holds viewers for a full deep video. Wrong if average percentage viewed is under 35% at 14 days with at least 300 views; fewer views says nothing about the script."
 }

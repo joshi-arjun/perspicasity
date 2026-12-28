@@ -1256,6 +1256,39 @@
   "title": "they cancelled. you *smiled*",
   "wojak": "cast:pyjamas:happy"
  },
+ "thumb_b": {
+  "title": "unclaimed feelings",
+  "wide": 2,
+  "size": 124,
+  "tiles": [
+   {
+    "t": "cancelled joy",
+    "wojak": "cast:pyjamas:happy",
+    "fill": 1.2
+   },
+   {
+    "t": "banana?",
+    "art": "banana",
+    "hot": true
+   },
+   {
+    "t": "the replay",
+    "art": "cupboard"
+   },
+   {
+    "t": "almost sent",
+    "art": "unsent"
+   },
+   {
+    "t": "same age",
+    "art": "photo"
+   },
+   {
+    "t": "aisle four",
+    "wojak": "cast:onion"
+   }
+  ]
+ },
  "short": {
   "title": "lost property, *for feelings*",
   "wojak": "stoic_bearded_hat",

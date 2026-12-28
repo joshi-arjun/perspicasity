@@ -1,6 +1,6 @@
-"""python -m engine.build episodes/<slug> [--short] [--preview] [--frames 1.5,20,...]
+"""python -m engine.build episodes/<slug> [--short] [--preview] [--frames 1.5,20,...] [--thumb-b]
 
-episode.json -> video.mp4, thumbnail.png, captions.srt, sheet.png, report.json, description.txt
+episode.json -> video.mp4, thumbnail.png, thumbnail_b.png (if it has "thumb_b"; --thumb-b draws only that), captions.srt, sheet.png, report.json, description.txt
 """
 import argparse, json, math, multiprocessing as mp, os, shutil, subprocess, sys, time
 from pathlib import Path
@@ -9,6 +9,7 @@ import skia
 import soundfile as sf
 from . import audio as A
 from . import draw as D
+from .grid import thumbnail_b
 from .scenes import SCENES, code_of, events, footer, player, sprite_names
 from .shorts import stage
 
@@ -235,6 +236,7 @@ def build(ep, short=False, preview=False, frames=None, theme=None, voice=None):
     sheet(e, tl, total, chs, W, H, out / f"{name}_sheet.png", cols=5 if not short else 6)
     rep = qa(e, tl, total, mixd, W, H, name); (out / f"{name}_report.json").write_text(json.dumps(rep, indent=1)); print(json.dumps(rep))
     if not short: thumbnail(e, out / "thumbnail.png"); write_text(e, tl, total, subs, out)
+    if not short and e.get("thumb_b"): thumbnail_b(e, out / "thumbnail_b.png")
     if preview: return rep
     n = int(total * FPS); N = os.cpu_count(); parts = N * 3; cut = [n * i // parts for i in range(parts + 1)]; tmp = out / f"tmp_{name}"; tmp.mkdir(exist_ok=True)
     jobs = [(e, tl, total, chs, cut[i], cut[i + 1], W, H, str(tmp / f"{i:03d}.mp4"), "veryfast", 19) for i in range(parts)]
@@ -247,5 +249,7 @@ def build(ep, short=False, preview=False, frames=None, theme=None, voice=None):
 
 
 if __name__ == "__main__":
-    p = argparse.ArgumentParser(); p.add_argument("episode"); p.add_argument("--short", action="store_true"); p.add_argument("--preview", action="store_true"); p.add_argument("--frames"); p.add_argument("--theme"); p.add_argument("--voice")
-    a = p.parse_args(); build(a.episode, a.short, a.preview, [float(x) for x in a.frames.split(",")] if a.frames else None, a.theme, a.voice)
+    p = argparse.ArgumentParser(); p.add_argument("episode"); p.add_argument("--short", action="store_true"); p.add_argument("--preview", action="store_true"); p.add_argument("--frames"); p.add_argument("--theme"); p.add_argument("--voice"); p.add_argument("--thumb-b", action="store_true")
+    a = p.parse_args()
+    if a.thumb_b: e = load(a.episode); (e["dir"] / "out").mkdir(exist_ok=True); thumbnail_b(e, e["dir"] / "out/thumbnail_b.png"); sys.exit()
+    build(a.episode, a.short, a.preview, [float(x) for x in a.frames.split(",")] if a.frames else None, a.theme, a.voice)
