@@ -9,7 +9,7 @@ Do verify your phone now at https://www.youtube.com/verify, so custom thumbnails
 
 ## 2. Send video 1's viewers somewhere
 Video 1 gained about 450 views in 17 hours on 26 and 27 December, roughly 600 a day. On **video 1**:
-- **End screen** (Studio > video 1 > Editor > End screen): add "Best for viewer" and a Subscribe button over the last seconds. Later, swap "Best for viewer" for a Kevin story.
+- **End screen** (Studio > video 1 > Editor > End screen): add part 2 as a specific video and a Subscribe button over the last seconds. Swap part 2 for part 3 on Jan 2.
 - **Pinned comment**, posted from the channel:
 
 ```
@@ -17,7 +17,7 @@ Part 2 is up: https://www.youtube.com/watch?v=nAkF58nzeNs
 Which one are you stealing first?
 ```
 
-- After Jan 6, edit the pinned comment to point to "He Lives Alone. He Still Cleans When a Car Pulls In."
+- On Jan 2, change the pinned comment and the end screen to point to part 3 (steps in `POSTING.md`).
 
 ## 3. Channel page (Studio > Customization)
 - **Banner:** `banner.png`
