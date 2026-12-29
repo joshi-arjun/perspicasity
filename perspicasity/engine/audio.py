@@ -33,7 +33,11 @@ def kokoro():
     return _k
 
 
+TAKES = Path(__file__).resolve().parent.parent / "recording" / "takes"   # the owner's own voice, cut into lines by tools/narrate.py; never committed
+
+
 def _tts_path(text, voice, speed):
+    if voice == "me": return TAKES / (hashlib.sha1(text.replace("*", "").encode()).hexdigest()[:20] + ".wav")
     d = CACHE / "tts"; d.mkdir(parents=True, exist_ok=True)
     return d / (hashlib.sha1(f"{voice}|{speed}|{text.replace('*', '')}".encode()).hexdigest()[:20] + ".wav")
 
@@ -44,7 +48,7 @@ def _speak_job(a): speak(*a)
 def prefetch(lines, voice, speed):
     """Synthesise missing lines across processes (one thread each beats one process with all threads)."""
     todo = [(t, voice, speed) for t in dict.fromkeys(lines) if not _tts_path(t, voice, speed).exists()]
-    if len(todo) < 4: return
+    if len(todo) < 4 or voice == "me": return
     os.environ["TTS_THREADS"] = "1"
     with multiprocessing.get_context("spawn").Pool(min(os.cpu_count(), 4)) as p: p.map(_speak_job, todo, chunksize=2)
 
@@ -52,6 +56,7 @@ def prefetch(lines, voice, speed):
 def speak(text, voice, speed):
     """Returns mono float audio at SR, trimmed, cached by content."""
     text = text.replace("*", ""); p = _tts_path(text, voice, speed)
+    if voice == "me" and not p.exists(): raise SystemExit(f"Not recorded yet: {text}\nRun python -m tools.narrate to see every missing line.")
     if not p.exists():
         a, sr = kokoro().create(text, voice=voice, speed=speed, lang="en-gb" if voice[0] == "b" else "en-us")
         nz = np.where(np.abs(a) > .008)[0]
