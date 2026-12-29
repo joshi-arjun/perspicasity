@@ -427,7 +427,7 @@
    "In Studio, open part 1 and part 2, then Editor > End screen, and add part 3 as a specific video",
    "Put parts 1, 2 and 3 in one playlist called `life cheat codes`"
   ],
-  "thumbnail": "thumbnail_b.png"
+  "thumbnail": "thumbnail.png"
  },
  "hypothesis": "The series title brings the clicks, and narration plus one running story (the goat, the name, the hats) brings watch time and subscribers. Compare with part 2 at the same age: average view duration in minutes, and views per subscriber. Wrong if average view duration at 14 days is under 3 minutes with at least 300 views, or if views per subscriber is no better than part 2. The 3 minutes is our guess. Second signal: one-word comments.",
  "scenes": [
