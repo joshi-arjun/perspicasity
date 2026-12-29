@@ -1616,29 +1616,30 @@
      },
      {
       "say": "you go first",
-      "x": 860,
+      "x": 1090,
       "y": 300,
       "at": 1,
       "size": 72,
-      "until": 2
+      "until": 2,
+      "side": "right"
      },
      {
       "say": "no, you",
-      "x": 1090,
+      "x": 860,
       "y": 480,
       "at": 1.3,
-      "side": "right",
       "size": 72,
       "until": 2
      },
      {
       "say": "no, honestly, you",
-      "x": 890,
+      "x": 1030,
       "y": 660,
       "at": 1.55,
       "size": 72,
       "w": 640,
-      "until": 2
+      "until": 2,
+      "side": "right"
      },
      {
       "say": "the soup, I think",

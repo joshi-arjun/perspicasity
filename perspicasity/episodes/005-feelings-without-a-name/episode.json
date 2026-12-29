@@ -769,6 +769,28 @@
       "at": 2.2,
       "rot": -10
      }
+    ],
+    "items": [
+     {
+      "t": "nice",
+      "at": 0.1,
+      "mark": "check"
+     },
+     {
+      "t": "guilty",
+      "at": 0.25,
+      "mark": "check"
+     },
+     {
+      "t": "somebody cancelled",
+      "at": 1.2,
+      "mark": "x"
+     },
+     {
+      "t": "banana",
+      "at": 2.2,
+      "mark": "?"
+     }
     ]
    }
   },

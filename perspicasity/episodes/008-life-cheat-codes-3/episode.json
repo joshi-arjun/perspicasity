@@ -2873,6 +2873,39 @@
     "n": 11,
     "t": "Lose It All At Once",
     "at": 1.5
+   },
+   "classic": {
+    "lines": [
+     {
+      "who": "right",
+      "t": "you said you'd do it",
+      "at": 0.35,
+      "until": 3
+     },
+     {
+      "who": "left",
+      "t": "oh no",
+      "at": 0.8,
+      "until": 3
+     },
+     {
+      "who": "left",
+      "t": "you're right. I said I'd do it, and I *didn't*",
+      "at": 1.6,
+      "until": 3
+     },
+     {
+      "who": "right",
+      "t": "...are you ill?",
+      "at": 2.5,
+      "until": 3
+     },
+     {
+      "who": "right",
+      "t": "your sister's worried about you",
+      "at": 3.5
+     }
+    ]
    }
   },
   {
@@ -2895,7 +2928,8 @@
       "t": "are you still watching?",
       "button": "yes"
      }
-    ]
+    ],
+    "bar": "half past 7. The Sofa"
    }
   },
   {
@@ -3950,6 +3984,48 @@
       "y": 640,
       "k": 1.5,
       "at": 2.35
+     }
+    ],
+    "right": {
+     "wojak": [
+      [
+       "cast:onions+hat",
+       0
+      ],
+      [
+       "cast:dan+hat",
+       1.0
+      ],
+      [
+       "cast:onions:happy+hat",
+       2
+      ]
+     ],
+     "name": "the party"
+    },
+    "lines": [
+     {
+      "who": "right",
+      "t": "well. there was a *goat*",
+      "at": 0.5,
+      "until": 1
+     },
+     {
+      "who": "left",
+      "t": "a *goat*?",
+      "at": 2.3
+     }
+    ],
+    "draw": [
+     {
+      "t": "(Dan looks at Kevin)",
+      "x": 960,
+      "y": 420,
+      "w": 700,
+      "h": 160,
+      "size": 64,
+      "at": 1.1,
+      "until": 2
      }
     ]
    }

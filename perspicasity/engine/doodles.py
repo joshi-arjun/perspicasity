@@ -744,8 +744,8 @@ def iron(c, i, p):
 @bit
 def onionbag(c, i, p):
     """A net of onions."""
-    for x, y in ((-70, -60), (10, -56), (84, -64), (-34, -140), (50, -144), (6, -214)): shape(c, cast.curve([(x, y + 48), (x - 52, y + 10), (x - 34, y - 40), (x, y - 62), (x + 34, y - 40), (x + 52, y + 10)], True), "#f0a63c", 8)
-    q = cast.curve([(-24, -330), (-120, -180), (-150, -60), (-90, 0), (90, 0), (150, -60), (120, -180), (24, -330)], True); c.save(); c.clipPath(q); [(c.drawLine(k * 44, 0, k * 44 + 330, -330, pen(4, RED, 0)), c.drawLine(k * 44, 0, k * 44 - 330, -330, pen(4, RED, 0))) for k in range(-11, 12)]; c.restore(); c.drawPath(q, pen(8, RED, .5)); shape(c, box(-44, -390, 88, 64), RED, 8)
+    for x, y in ((-70, -60), (10, -56), (84, -64), (-34, -140), (50, -144), (6, -214)): shape(c, cast.curve([(x, y + 48), (x - 52, y + 10), (x - 34, y - 40), (x, y - 62), (x + 34, y - 40), (x + 52, y + 10)], True), "#c98d55", 8); [line(c, (x, y - 52), (x + d, y - 8), (x, y + 40), w=4, color="#7d4a22", smooth=True) for d in (-30, 0, 30)]; line(c, (x, y - 60), (x + 6, y - 84), w=8, color="#7d4a22")
+    q = cast.curve([(-24, -330), (-120, -180), (-150, -60), (-90, 0), (90, 0), (150, -60), (120, -180), (24, -330)], True); c.save(); c.clipPath(q); [(c.drawLine(k * 44, 0, k * 44 + 330, -330, pen(4, RED, 0)), c.drawLine(k * 44, 0, k * 44 - 330, -330, pen(4, RED, 0))) for k in range(-11, 12)]; c.restore(); c.drawPath(q, pen(8, RED, .5)); shape(c, box(-130, -410, 260, 84), "#ffffff", 8); text(c, "ONIONS", 0, -368, 240, 74, 54)
 
 
 @bit

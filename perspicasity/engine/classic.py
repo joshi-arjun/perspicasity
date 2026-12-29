@@ -191,7 +191,7 @@ def talk(c, s, p, x0=600, x1=1320, y0=214, y1=1050):
     """Everything said so far, in order, top to bottom. Too much of it, and the oldest leaves."""
     ls = [l for l in s.get("lines", [])]; hs = []
     for l in ls: z, rows = D.fit(l["t"], FONT, 600, 330, 56, lead=1.18); hs.append((z, max(m for _, m in rows), len(rows) * z * 1.18 + 44))
-    shown = [n for n, l in enumerate(ls) if p(l.get("at", 0))]; tot = lambda ns: sum(hs[n][2] + 22 for n in ns)
+    shown = [n for n, l in enumerate(ls) if p(l.get("at", 0)) and not ("until" in l and p(l["until"]))]; tot = lambda ns: sum(hs[n][2] + 22 for n in ns)
     while len(shown) > 1 and tot(shown) > y1 - y0: shown = shown[1:]
     y = y0 + (max(0, (y1 - y0) - tot(range(len(ls)))) / 2 if tot(range(len(ls))) < y1 - y0 else 0)
     for n in shown:
@@ -279,7 +279,7 @@ def rows(c, items, p, x, y, w, h, size=66, num=True):
                 c.save(); c.translate(x + 42, yy + rh / 2)
                 if m == "check": BITS["tick"](c, {"w": 70}, p)
                 elif m == "x": BITS["cross"](c, {"w": 60, "h": 60, "pen": 12}, p)
-                elif m != "none": put(c, f"{k + 1}." if m == "num" else "-", -46, -60, 92, 120, z)
+                elif m != "none": put(c, "?" if m == "?" else f"{k + 1}." if m == "num" else "-", -46, -60, 92, 120, z)
                 c.restore(); put(c, i["t"], x + 108, yy, w - 112, rh, z, align="left", lead=1.14, cut="cut" in i and p(i["cut"]))
 
 
@@ -346,8 +346,9 @@ def curve(c, s, p, T):
 def meter(c, s, p, T):
     kevin(c, s, p); st = [q for q in s["steps"] if p(q.get("at", 0))]; v, cap = st[-1]["v"], [q["t"] for q in st if q.get("t")][-1:]; x, y, w, h = 900, 400, 940, 150; put(c, s["label"] + ":", x, 270, w, 100, 58)
     c.drawRect(rect(x, y, max(6, w * v), h), fill(s.get("color", GREEN if v > .3 and s.get("label", "").startswith("habit") else RED))); shape(c, box(x, y, w, h), None, 8)
-    with pop(c, x + w / 2, 660, p.t(st[-1].get("at", 0))): put(c, f"{round(v * 100)}%", x, 580, w, 150, 120)
-    for q in cap: put(c, q, x, 760, w, 220, 68, under=True)
+    if not s.get("plain"):   # "plain": no number, for a bar that only illustrates
+        with pop(c, x + w / 2, 660, p.t(st[-1].get("at", 0))): put(c, f"{round(v * 100)}%", x, 580, w, 150, 120)
+    for q in cap: put(c, q, x, 640 if s.get("plain") else 760, w, 220, 76 if s.get("plain") else 68, under=True)
 
 
 def cta(c, s, p, T):

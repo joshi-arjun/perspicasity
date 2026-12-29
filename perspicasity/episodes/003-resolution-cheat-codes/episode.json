@@ -1122,7 +1122,24 @@
     "t": "then it faded. *refresh the bribe.*",
     "at": 1.35
    },
-   "source": "Milkman, Minson & Volpp, 2014. The effect declined over time."
+   "source": "Milkman, Minson & Volpp, 2014. The effect declined over time.",
+   "classic": {
+    "items": [
+     {
+      "label": "control group",
+      "value": 100,
+      "text": "baseline",
+      "at": 0.2
+     },
+     {
+      "label": "held hostage by a book",
+      "value": 151,
+      "text": "+51%",
+      "at": 0.5,
+      "hl": true
+     }
+    ]
+   }
   },
   {
    "type": "list",
@@ -2323,7 +2340,27 @@
      "at": 1,
      "t": "what actually happens"
     }
-   ]
+   ],
+   "classic": {
+    "plain": true,
+    "label": "habit strength (illustration)",
+    "steps": [
+     {
+      "v": 0.62,
+      "t": "day 30"
+     },
+     {
+      "v": 0.03,
+      "at": 0.6,
+      "t": "what Kevin thinks happens"
+     },
+     {
+      "v": 0.62,
+      "at": 1,
+      "t": "what actually happens: *day 30, slightly annoyed*"
+     }
+    ]
+   }
   },
   {
    "type": "chapter",
