@@ -2,7 +2,7 @@
  "slug": "004-habits-you-didnt-choose",
  "format": "deep",
  "kind": "story",
- "theme": "obsidian",
+ "theme": "classic",
  "voice": "am_michael",
  "speed": 1.0,
  "mood": "lofi",
@@ -10,7 +10,37 @@
  "thumb": {
   "title": "you say sorry to *furniture*",
   "wojak": "awkward_blushing",
-  "lead": 1.14
+  "lead": 1.14,
+  "classic": {
+   "title": "he says sorry to chairs",
+   "wojak": "awkward_blushing",
+   "bar_h": 190,
+   "bar_size": 116,
+   "pos": [
+    270,
+    500
+   ],
+   "draw": [
+    {
+     "d": "seat",
+     "x": 985,
+     "y": 712,
+     "k": 1.12,
+     "at": 0,
+     "eyes": [
+      -1,
+      0
+     ]
+    },
+    {
+     "say": "sorry",
+     "x": 640,
+     "y": 300,
+     "at": 0,
+     "size": 96
+    }
+   ]
+  }
  },
  "short": {
   "title": "old habits, *still on shift*",
@@ -22,31 +52,172 @@
     "who": "Kevin",
     "look": "object",
     "object": "car",
-    "off": 0.42
+    "off": 0.42,
+    "classic": {
+     "blank": 1,
+     "draw": [
+      {
+       "d": "car",
+       "x": 600,
+       "y": 1010,
+       "k": 1.0,
+       "at": 0.15,
+       "flip": 1
+      },
+      {
+       "d": "desk",
+       "x": 540,
+       "y": 1016,
+       "k": 1,
+       "at": 0,
+       "h": 24
+      },
+      {
+       "wojak": [
+        [
+         "listening_attentive",
+         0
+        ],
+        [
+         "paranoid_looking_back",
+         0.42
+        ],
+        [
+         "anxious_sweating",
+         0.7
+        ]
+       ],
+       "x": 540,
+       "h": 900,
+       "at": 0,
+       "y": 1922
+      }
+     ]
+    }
    },
    {
     "s": "Mugs. Plates. A jumper. Last night's crisps.",
     "w": "time_clock_panic",
     "look": "object",
-    "object": "tidy"
+    "object": "tidy",
+    "classic": {
+     "blank": 1,
+     "draw": [
+      {
+       "d": "mug",
+       "x": 230,
+       "y": 900,
+       "k": 1.6,
+       "at": 0
+      },
+      {
+       "d": "dishes",
+       "x": 800,
+       "y": 900,
+       "k": 0.62,
+       "at": 0.25,
+       "n": 8
+      },
+      {
+       "d": "jumper",
+       "x": 210,
+       "y": 1330,
+       "k": 0.7,
+       "at": 0.45
+      },
+      {
+       "wojak": "anxious_sweating",
+       "x": 540,
+       "h": 960,
+       "at": 0,
+       "y": 1922
+      },
+      {
+       "d": "crisps",
+       "x": 880,
+       "y": 1880,
+       "k": 1.2,
+       "at": 0.7
+      }
+     ]
+    }
    },
    {
     "s": "*Forty seconds*, start to finish.",
     "w": "anxious_sweating",
     "look": "face",
-    "zoom": 1.15
+    "zoom": 1.15,
+    "classic": {
+     "look": "face"
+    }
    },
    {
     "s": "Kevin *lives alone*.",
     "w": "neutral_npc",
     "look": "object",
-    "object": "alone"
+    "object": "alone",
+    "classic": {
+     "blank": 1,
+     "draw": [
+      {
+       "d": "desk",
+       "x": 540,
+       "y": 1500,
+       "k": 1,
+       "at": 0
+      },
+      {
+       "wojak": "neutral_npc",
+       "x": 330,
+       "h": 560,
+       "at": 0,
+       "y": 1480
+      },
+      {
+       "d": "seat",
+       "x": 800,
+       "y": 1482,
+       "k": 1.3,
+       "at": 0.3,
+       "eyes": [
+        -1,
+        0
+       ]
+      },
+      {
+       "d": "desk",
+       "x": 540,
+       "y": 1480,
+       "k": 1,
+       "at": 0
+      },
+      {
+       "d": "mug",
+       "x": 420,
+       "y": 1462,
+       "k": 0.8,
+       "at": 0
+      }
+     ]
+    }
    },
    {
     "s": "It's a parcel for number six.",
     "w": "awkward_blushing",
     "look": "object",
-    "object": "peephole"
+    "object": "peephole",
+    "classic": {
+     "blank": 1,
+     "draw": [
+      {
+       "d": "fisheye",
+       "x": 540,
+       "y": 1190,
+       "k": 1.15,
+       "at": 0
+      }
+     ]
+    }
    },
    {
     "s": "He says sorry to chairs. He closes cupboards *like a burglar*.",
@@ -57,31 +228,204 @@
     },
     "right": {
      "object": "chair"
+    },
+    "classic": {
+     "blank": 1,
+     "draw": [
+      {
+       "wojak": [
+        [
+         "awkward_blushing",
+         0
+        ],
+        [
+         "paranoid_looking_back",
+         0.5
+        ]
+       ],
+       "x": 290,
+       "h": 760,
+       "at": 0,
+       "y": 1922
+      },
+      {
+       "d": "seat",
+       "x": 830,
+       "y": 1880,
+       "k": 1.3,
+       "at": 0,
+       "eyes": [
+        -1,
+        0
+       ],
+       "hit": 0.1
+      },
+      {
+       "say": "sorry",
+       "x": 560,
+       "y": 800,
+       "at": 0.12,
+       "size": 130,
+       "until": 0.5
+      },
+      {
+       "say": "shh",
+       "x": 620,
+       "y": 800,
+       "at": 0.5,
+       "size": 130
+      }
+     ]
     }
    },
    {
     "s": "He can hear feet on the stairs, and tell you *what kind of week* they're having.",
     "w": "listening_attentive",
     "look": "face",
-    "text": "top"
+    "text": "top",
+    "classic": {
+     "blank": 1,
+     "draw": [
+      {
+       "d": "knock",
+       "x": 720,
+       "y": 1500,
+       "k": 1.15,
+       "at": 0,
+       "feet": 1
+      },
+      {
+       "wojak": "listening_attentive",
+       "x": 250,
+       "h": 660,
+       "at": 0,
+       "y": 1922
+      },
+      {
+       "t": "bad week",
+       "x": 790,
+       "y": 1600,
+       "w": 560,
+       "h": 200,
+       "size": 96,
+       "at": 0.6,
+       "color": "#e8000d"
+      }
+     ]
+    }
    },
    {
     "s": "Ask him why, and he'll say, *why what?*",
     "w": "thinking_chin",
     "who": "Kevin",
-    "look": "frame"
+    "look": "frame",
+    "classic": {
+     "look": "face"
+    }
    },
    {
     "s": "He hasn't noticed one of them.",
     "w": "neutral_npc",
-    "look": "type"
+    "look": "type",
+    "classic": {
+     "blank": 1,
+     "draw": [
+      {
+       "wojak": "neutral_npc",
+       "x": 540,
+       "h": 1150,
+       "at": 0,
+       "y": 1922
+      },
+      {
+       "d": "note",
+       "x": 560,
+       "y": 960,
+       "k": 1.5,
+       "at": 0,
+       "t": "sorry",
+       "rot": -8
+      },
+      {
+       "d": "note",
+       "x": 230,
+       "y": 1640,
+       "k": 1.5,
+       "at": 0.2,
+       "t": "car!!",
+       "rot": -6
+      },
+      {
+       "d": "note",
+       "x": 600,
+       "y": 1730,
+       "k": 1.5,
+       "at": 0.4,
+       "t": "shh",
+       "rot": 4
+      },
+      {
+       "d": "note",
+       "x": 880,
+       "y": 1600,
+       "k": 1.5,
+       "at": 0.6,
+       "t": "stairs",
+       "rot": 8
+      }
+     ]
+    }
    },
    {
     "s": "Outside, another car pulls in. *Mugs. Plates.*",
     "w": "paranoid_looking_back",
     "who": "Kevin",
     "look": "object",
-    "object": "car"
+    "object": "car",
+    "classic": {
+     "blank": 1,
+     "draw": [
+      {
+       "d": "car",
+       "x": 600,
+       "y": 1010,
+       "k": 1.0,
+       "at": 0,
+       "flip": 1
+      },
+      {
+       "d": "desk",
+       "x": 540,
+       "y": 1016,
+       "k": 1,
+       "at": 0,
+       "h": 24
+      },
+      {
+       "wojak": [
+        [
+         "paranoid_looking_back",
+         0
+        ],
+        [
+         "anxious_sweating",
+         0.5
+        ]
+       ],
+       "x": 540,
+       "h": 900,
+       "at": 0,
+       "y": 1922
+      },
+      {
+       "d": "cloth",
+       "x": 820,
+       "y": 1780,
+       "k": 1.7,
+       "at": 0.5
+      }
+     ]
+    }
    }
   ]
  },
@@ -143,23 +487,238 @@
     60
    ],
    "put": [
-    {"wojak": [["awkward_blushing", 0], ["listening_attentive", 1.45]], "until": 2.3, "x": 440, "y": 970, "h": 700, "jolts": [{"at": 0, "dx": -16}], "moves": [{"at": 1.3, "x": 1350, "dur": 1.5, "ease": "walk"}]},
-    {"wojak": "mirror_doubt", "at": 2.3, "x": 1350, "y": 970, "h": 700, "flip": 1},
-    {"draw": "chair", "x": 900, "y": 1190, "k": 2.0, "jolts": [{"at": 0, "dx": 34, "sfx": "thud"}]},
-    {"draw": "toaster", "x": 1735, "y": 770, "k": 0.95, "pop": 1.8},
-    {"draw": "counter", "x": 1200, "y": 768, "w": 900}
+    {
+     "wojak": [
+      [
+       "awkward_blushing",
+       0
+      ],
+      [
+       "listening_attentive",
+       1.45
+      ]
+     ],
+     "until": 2.3,
+     "x": 440,
+     "y": 970,
+     "h": 700,
+     "jolts": [
+      {
+       "at": 0,
+       "dx": -16
+      }
+     ],
+     "moves": [
+      {
+       "at": 1.3,
+       "x": 1350,
+       "dur": 1.5,
+       "ease": "walk"
+      }
+     ]
+    },
+    {
+     "wojak": "mirror_doubt",
+     "at": 2.3,
+     "x": 1350,
+     "y": 970,
+     "h": 700,
+     "flip": 1
+    },
+    {
+     "draw": "chair",
+     "x": 900,
+     "y": 1190,
+     "k": 2.0,
+     "jolts": [
+      {
+       "at": 0,
+       "dx": 34,
+       "sfx": "thud"
+      }
+     ]
+    },
+    {
+     "draw": "toaster",
+     "x": 1735,
+     "y": 770,
+     "k": 0.95,
+     "pop": 1.8
+    },
+    {
+     "draw": "counter",
+     "x": 1200,
+     "y": 768,
+     "w": 900
+    }
    ],
    "shade": [
-    {"at": 2.3, "x": 900, "y": 560, "r": 1200, "a": 0.62}
+    {
+     "at": 2.3,
+     "x": 900,
+     "y": 560,
+     "r": 1200,
+     "a": 0.62
+    }
    ],
    "cues": [
-    {"at": 1.8, "sfx": "pop"}
+    {
+     "at": 1.8,
+     "sfx": "pop"
+    }
    ],
    "lines": [
-    {"t": "\"sorry\"", "at": 0, "until": 1.25, "x": 740, "y": 110, "w": 620, "size": 150},
-    {"t": "no reply so far", "at": 2.5, "x": 560, "y": 130, "w": 800, "size": 108}
+    {
+     "t": "\"sorry\"",
+     "at": 0,
+     "until": 1.25,
+     "x": 740,
+     "y": 110,
+     "w": 620,
+     "size": 150
+    },
+    {
+     "t": "no reply so far",
+     "at": 2.5,
+     "x": 560,
+     "y": 130,
+     "w": 800,
+     "size": 108
+    }
    ],
-   "mood": "funny"
+   "mood": "funny",
+   "classic": {
+    "bar": [
+     [
+      "man walks into chair",
+      0
+     ],
+     [
+      "Saturday",
+      1
+     ],
+     [
+      "no reply so far",
+      2
+     ]
+    ],
+    "lines": [],
+    "shots": [
+     {
+      "set": "kitchen",
+      "opt": {
+       "win": 1400,
+       "day": 1
+      },
+      "put": [
+       {
+        "wojak": "awkward_blushing",
+        "x": 520,
+        "y": 985,
+        "h": 770
+       }
+      ]
+     },
+     {
+      "at": 1.3,
+      "set": "kitchen",
+      "opt": {
+       "win": 60,
+       "day": 1
+      },
+      "put": [
+       {
+        "wojak": "listening_attentive",
+        "x": 1120,
+        "y": 985,
+        "h": 720
+       },
+       {
+        "draw": "toaster",
+        "x": 1620,
+        "y": 770,
+        "k": 1.15,
+        "pop": 1.6
+       },
+       {
+        "draw": "counter",
+        "x": 1370,
+        "y": 768,
+        "w": 700
+       }
+      ]
+     },
+     {
+      "at": 2.3,
+      "set": "plain",
+      "put": [
+       {
+        "wojak": "mirror_doubt",
+        "x": 430,
+        "y": 985,
+        "h": 740
+       }
+      ]
+     }
+    ],
+    "draw": [
+     {
+      "d": "seat",
+      "x": 1300,
+      "y": 1060,
+      "k": 1.4,
+      "at": 0,
+      "eyes": [
+       -1,
+       0
+      ],
+      "hit": 0,
+      "until": 1.3
+     },
+     {
+      "say": "sorry",
+      "x": 960,
+      "y": 325,
+      "at": 0.02,
+      "size": 120,
+      "until": 1.3
+     },
+     {
+      "d": "seat",
+      "x": 520,
+      "y": 1060,
+      "k": 1.4,
+      "at": 1.3,
+      "eyes": [
+       1,
+       0
+      ],
+      "until": 2.3
+     },
+     {
+      "d": "seat",
+      "x": 1330,
+      "y": 1070,
+      "k": 1.85,
+      "at": 2.3,
+      "eyes": [
+       -1,
+       0
+      ],
+      "blink": 2.62
+     }
+    ],
+    "fx": [
+     {
+      "type": "punch",
+      "x": 860,
+      "y": 280,
+      "k": 1.25,
+      "at": 0,
+      "until": 0.45
+     }
+    ]
+   }
   },
   {
    "type": "stage",
@@ -349,7 +908,248 @@
       }
      ]
     }
-   ]
+   ],
+   "classic": {
+    "bar": [
+     [
+      "Saturday. a car pulls in",
+      0
+     ],
+     [
+      "40 seconds",
+      1
+     ],
+     [
+      "Kevin lives alone",
+      2
+     ],
+     [
+      "it's for number six",
+      3
+     ]
+    ],
+    "shots": [
+     {
+      "set": "plain",
+      "light": [
+       1200,
+       420,
+       1000,
+       40
+      ],
+      "put": [
+       {
+        "draw": "street",
+        "x": 985,
+        "y": 80,
+        "k": 0.92,
+        "come": 0,
+        "off": 0.62
+       },
+       {
+        "wojak": "paranoid_looking_back",
+        "x": 520,
+        "y": 980,
+        "h": 760
+       }
+      ]
+     },
+     {
+      "at": 1,
+      "set": "kitchen",
+      "opt": {
+       "win": 1330,
+       "top": 600
+      },
+      "light": [
+       900,
+       420,
+       1100,
+       52
+      ],
+      "put": [
+       {
+        "wojak": "anxious_sweating",
+        "x": 330,
+        "y": 900,
+        "h": 700,
+        "moves": [
+         {
+          "at": 1.12,
+          "x": 520,
+          "dur": 0.4
+         },
+         {
+          "at": 1.24,
+          "x": 800,
+          "dur": 0.4
+         },
+         {
+          "at": 1.34,
+          "x": 1180,
+          "dur": 0.45
+         },
+         {
+          "at": 1.47,
+          "x": 1420,
+          "dur": 0.4
+         },
+         {
+          "at": 1.62,
+          "x": 960,
+          "dur": 0.6
+         }
+        ]
+       }
+      ],
+      "cues": [
+       {
+        "at": 1.2,
+        "sfx": "swish"
+       },
+       {
+        "at": 1.29,
+        "sfx": "swish"
+       },
+       {
+        "at": 1.38,
+        "sfx": "swish"
+       },
+       {
+        "at": 1.52,
+        "sfx": "swish"
+       }
+      ],
+      "lines": []
+     },
+     {
+      "at": 2,
+      "set": "flat",
+      "light": [
+       960,
+       380,
+       900,
+       34
+      ],
+      "put": [
+       {
+        "draw": "lamp",
+        "x": 960,
+        "y": 180,
+        "k": 0.72
+       },
+       {
+        "wojak": "minimalist_frugal_happy",
+        "x": 960,
+        "y": 640,
+        "h": 360
+       },
+       {
+        "draw": "table",
+        "x": 960,
+        "y": 620,
+        "w": 640,
+        "h": 190,
+        "cloth": 1
+       },
+       {
+        "draw": "mug",
+        "x": 1130,
+        "y": 620,
+        "k": 0.6
+       }
+      ]
+     },
+     {
+      "at": 3,
+      "set": "plain",
+      "light": [
+       960,
+       480,
+       900,
+       44
+      ],
+      "put": [
+       {
+        "draw": "peephole",
+        "x": 960,
+        "y": 470,
+        "k": 0.92
+       }
+      ]
+     }
+    ],
+    "draw": [
+     {
+      "d": "desk",
+      "x": 960,
+      "y": 840,
+      "k": 1,
+      "at": 1,
+      "until": 2
+     },
+     {
+      "d": "mug",
+      "x": 330,
+      "y": 824,
+      "k": 1.15,
+      "at": 1,
+      "until": 1.2
+     },
+     {
+      "d": "dishes",
+      "x": 640,
+      "y": 824,
+      "k": 0.6,
+      "at": 1,
+      "n": 6,
+      "until": 1.29
+     },
+     {
+      "d": "jumper",
+      "x": 1130,
+      "y": 830,
+      "k": 1.1,
+      "at": 1,
+      "until": 1.38
+     },
+     {
+      "d": "crisps",
+      "x": 1580,
+      "y": 824,
+      "k": 1,
+      "at": 1,
+      "until": 1.52
+     },
+     {
+      "d": "cloth",
+      "x": 960,
+      "y": 826,
+      "k": 1.3,
+      "at": 1.52,
+      "until": 2
+     },
+     {
+      "d": "seat",
+      "x": 600,
+      "y": 905,
+      "k": 0.95,
+      "at": 2,
+      "eyes": [
+       1,
+       0
+      ],
+      "until": 3
+     },
+     {
+      "d": "fisheye",
+      "x": 960,
+      "y": 635,
+      "k": 1,
+      "at": 3
+     }
+    ]
+   }
   },
   {
    "type": "quote",
@@ -369,7 +1169,79 @@
      "size": 130
     }
    ],
-   "mood": "lofi"
+   "mood": "lofi",
+   "classic": {
+    "type": "say",
+    "lines": [],
+    "wojak": null,
+    "cite": null,
+    "source": null,
+    "bar": [
+     [
+      "he hasn't noticed one of them",
+      0
+     ],
+     [
+      "today, somebody will",
+      1
+     ]
+    ],
+    "draw": [
+     {
+      "wojak": "neutral_npc",
+      "x": 610,
+      "h": 800,
+      "at": 0
+     },
+     {
+      "d": "note",
+      "x": 625,
+      "y": 400,
+      "k": 0.95,
+      "at": 0,
+      "t": "sorry",
+      "rot": -9,
+      "size": 50
+     },
+     {
+      "d": "note",
+      "x": 320,
+      "y": 900,
+      "k": 1.25,
+      "at": 0.2,
+      "t": "shh",
+      "rot": -8,
+      "size": 64
+     },
+     {
+      "d": "note",
+      "x": 650,
+      "y": 985,
+      "k": 1.25,
+      "at": 0.4,
+      "t": "car!!",
+      "rot": 3,
+      "size": 54
+     },
+     {
+      "d": "note",
+      "x": 940,
+      "y": 960,
+      "k": 1.25,
+      "at": 0.6,
+      "t": "I've got it",
+      "rot": 9,
+      "size": 48
+     },
+     {
+      "wojak": "cast:rosie",
+      "x": 1500,
+      "h": 1050,
+      "at": 1,
+      "y": 1420
+     }
+    ]
+   }
   },
   {
    "type": "chapter",
@@ -378,7 +1250,19 @@
    ],
    "n": 9,
    "title": "Morning",
-   "wojak": "book_nerd_stack"
+   "wojak": "book_nerd_stack",
+   "classic": {
+    "draw": [
+     {
+      "d": "knock",
+      "x": 1400,
+      "y": 1050,
+      "k": 1.04,
+      "at": 0.35,
+      "feet": 1
+     }
+    ]
+   }
   },
   {
    "type": "stage",
@@ -552,7 +1436,30 @@
      "at": 2
     }
    ],
-   "mood": "funny"
+   "mood": "funny",
+   "classic": {
+    "bar": "a message from work",
+    "draw": [
+     {
+      "d": "circle",
+      "x": 1120,
+      "y": 428,
+      "k": 1,
+      "at": 1.1,
+      "w": 330,
+      "h": 92
+     }
+    ],
+    "fx": [
+     {
+      "type": "punch",
+      "x": 430,
+      "y": 560,
+      "k": 1.25,
+      "at": 2.1
+     }
+    ]
+   }
   },
   {
    "type": "chapter",
@@ -562,7 +1469,23 @@
    "n": 1,
    "title": "Lunch",
    "wojak": "smart_glasses_notes",
-   "mood": "lofi"
+   "mood": "lofi",
+   "classic": {
+    "draw": [
+     {
+      "d": "menu",
+      "x": 1400,
+      "y": 1050,
+      "k": 1.1,
+      "at": 0.1,
+      "rows": [
+       "(read it)",
+       "(read it again)"
+      ],
+      "rot": 3
+     }
+    ]
+   }
   },
   {
    "type": "duo",
@@ -628,7 +1551,115 @@
      "at": 3.2
     }
    ],
-   "mood": "funny"
+   "mood": "funny",
+   "classic": {
+    "type": "stage",
+    "set": "cafe",
+    "bar": "how Kevin orders lunch",
+    "lines": [],
+    "put": [
+     {
+      "wojak": [
+       [
+        "cast:priya",
+        0
+       ],
+       [
+        "cast:priya:thinking",
+        2
+       ],
+       [
+        "cast:priya:happy",
+        3
+       ]
+      ],
+      "x": 360,
+      "y": 985,
+      "h": 690
+     },
+     {
+      "wojak": [
+       [
+        "listening_attentive",
+        0
+       ],
+       [
+        "fake_laugh_awkward",
+        1
+       ],
+       [
+        "happy_smiling",
+        3
+       ]
+      ],
+      "x": 1560,
+      "y": 985,
+      "h": 690,
+      "flip": 1
+     },
+     {
+      "draw": "counter",
+      "x": -40,
+      "y": 850,
+      "w": 2000
+     }
+    ],
+    "draw": [
+     {
+      "say": "what are you having?",
+      "x": 960,
+      "y": 440,
+      "at": 0,
+      "side": "right",
+      "size": 84,
+      "until": 1
+     },
+     {
+      "say": "you go first",
+      "x": 860,
+      "y": 300,
+      "at": 1,
+      "size": 72,
+      "until": 2
+     },
+     {
+      "say": "no, you",
+      "x": 1090,
+      "y": 480,
+      "at": 1.3,
+      "side": "right",
+      "size": 72,
+      "until": 2
+     },
+     {
+      "say": "no, honestly, you",
+      "x": 890,
+      "y": 660,
+      "at": 1.55,
+      "size": 72,
+      "w": 640,
+      "until": 2
+     },
+     {
+      "say": "the soup, I think",
+      "x": 900,
+      "y": 440,
+      "at": 2.2,
+      "size": 92,
+      "w": 460,
+      "until": 3
+     },
+     {
+      "say": "oh! I was going to get the soup",
+      "x": 1010,
+      "y": 440,
+      "at": 3,
+      "side": "right",
+      "size": 84,
+      "w": 560
+     }
+    ]
+   }
   },
   {
    "type": "stage",
@@ -816,7 +1847,23 @@
      ]
     }
    ],
-   "mood": "dream"
+   "mood": "dream",
+   "classic": {
+    "bar": [
+     [
+      "he wanted the pie",
+      0
+     ],
+     [
+      "a kitchen table, once",
+      1
+     ],
+     [
+      "the soup's all right",
+      3
+     ]
+    ]
+   }
   },
   {
    "type": "chapter",
@@ -826,7 +1873,20 @@
    "n": 3,
    "title": "Nine Bags",
    "wojak": "gym_bro_sweatband",
-   "mood": "phonk"
+   "mood": "phonk",
+   "classic": {
+    "draw": [
+     {
+      "d": "thing",
+      "x": 1400,
+      "y": 380,
+      "k": 1.35,
+      "at": 0.2,
+      "what": "bags",
+      "n": 9
+     }
+    ]
+   }
   },
   {
    "type": "stage",
@@ -1108,7 +2168,19 @@
      ]
     }
    ],
-   "mood": "funny"
+   "mood": "funny",
+   "classic": {
+    "bar": [
+     [
+      "nine bags, one trip",
+      0
+     ],
+     [
+      "goodbye, onion",
+      3.2
+     ]
+    ]
+   }
   },
   {
    "type": "quote",
@@ -1133,7 +2205,84 @@
      "size": 104
     }
    ],
-   "mood": "dream"
+   "mood": "dream",
+   "classic": {
+    "type": "say",
+    "lines": [],
+    "wojak": null,
+    "cite": null,
+    "source": null,
+    "bar": [
+     [
+      "somebody helped him once",
+      0
+     ],
+     [
+      "it's cheaper to carry things",
+      1
+     ]
+    ],
+    "draw": [
+     {
+      "wojak": "mirror_doubt+tuft",
+      "x": 520,
+      "h": 560,
+      "at": 0,
+      "until": 1
+     },
+     {
+      "d": "owed",
+      "x": 1330,
+      "y": 1195,
+      "k": 1.25,
+      "at": 0.05,
+      "t": "1 FAVOUR",
+      "rows": [
+       [
+        "mentioned: January",
+        0.3
+       ],
+       [
+        "mentioned: February",
+        0.45
+       ],
+       [
+        "mentioned: March",
+        0.6
+       ],
+       [
+        "still going: Easter",
+        0.78
+       ]
+      ],
+      "until": 1
+     },
+     {
+      "wojak": "disciplined_focused+tuft",
+      "x": 960,
+      "h": 560,
+      "at": 1
+     },
+     {
+      "d": "thing",
+      "x": 640,
+      "y": 640,
+      "k": 1.0,
+      "at": 1,
+      "what": "bags",
+      "n": 4
+     },
+     {
+      "d": "thing",
+      "x": 1280,
+      "y": 640,
+      "k": 1.0,
+      "at": 1,
+      "what": "bags",
+      "n": 4
+     }
+    ]
+   }
   },
   {
    "type": "meter",
@@ -1176,7 +2325,10 @@
      "t": "nobody's asleep"
     }
    ],
-   "mood": "tense"
+   "mood": "tense",
+   "classic": {
+    "bar": "putting it all away"
+   }
   },
   {
    "type": "chapter",
@@ -1186,7 +2338,33 @@
    "n": 4,
    "title": "Rosie",
    "wojak": "cast:rosie:happy",
-   "mood": "hopeful"
+   "mood": "hopeful",
+   "classic": {
+    "pos": [
+     480,
+     1080
+    ],
+    "bar": "4 o'clock. Rosie",
+    "draw": [
+     {
+      "d": "snail",
+      "x": 1380,
+      "y": 1030,
+      "k": 1.35,
+      "at": 0.35
+     },
+     {
+      "t": "SNAIL NEWS",
+      "x": 1400,
+      "y": 350,
+      "w": 900,
+      "h": 200,
+      "size": 120,
+      "at": 0.55,
+      "color": "#e8000d"
+     }
+    ]
+   }
   },
   {
    "type": "duo",
@@ -1251,7 +2429,122 @@
      "at": 2
     }
    ],
-   "mood": "funny"
+   "mood": "funny",
+   "classic": {
+    "type": "say",
+    "lines": [],
+    "wojak": null,
+    "cite": null,
+    "source": null,
+    "bar": [
+     [
+      "Rosie, 7",
+      0
+     ],
+     [
+      "a spoon hits the floor",
+      1
+     ],
+     [
+      "back to the snail",
+      2
+     ]
+    ],
+    "draw": [
+     {
+      "wojak": [
+       [
+        "happy_smiling",
+        0
+       ],
+       [
+        "mind_blown_realization",
+        1.3
+       ],
+       [
+        "mirror_doubt",
+        2
+       ]
+      ],
+      "x": 1530,
+      "h": 740,
+      "at": 0,
+      "flip": 1
+     },
+     {
+      "wojak": [
+       [
+        "cast:rosie:happy",
+        0
+       ],
+       [
+        "cast:rosie",
+        1
+       ],
+       [
+        "cast:rosie:happy",
+        2
+       ]
+      ],
+      "x": 360,
+      "h": 900,
+      "at": 0
+     },
+     {
+      "say": "what do you want for...",
+      "x": 1060,
+      "y": 340,
+      "at": 0.05,
+      "side": "right",
+      "size": 64,
+      "until": 1
+     },
+     {
+      "say": "PANCAKES",
+      "x": 880,
+      "y": 600,
+      "at": 0.42,
+      "size": 120,
+      "w": 800,
+      "until": 1
+     },
+     {
+      "d": "spoon",
+      "x": 900,
+      "y": 1040,
+      "k": 1.1,
+      "at": 1,
+      "rot": 16,
+      "clang": 1,
+      "until": 2
+     },
+     {
+      "d": "snail",
+      "x": 960,
+      "y": 1040,
+      "k": 0.75,
+      "at": 2
+     },
+     {
+      "say": "so anyway",
+      "x": 880,
+      "y": 480,
+      "at": 2,
+      "size": 100,
+      "w": 700
+     }
+    ],
+    "fx": [
+     {
+      "type": "punch",
+      "x": 1500,
+      "y": 640,
+      "k": 1.7,
+      "at": 1.45,
+      "until": 2
+     }
+    ]
+   }
   },
   {
    "type": "say",
@@ -1283,7 +2576,68 @@
      "style": "body"
     }
    ],
-   "mood": "dream"
+   "mood": "dream",
+   "classic": {
+    "type": "say",
+    "lines": [],
+    "wojak": null,
+    "cite": null,
+    "source": null,
+    "bar": [
+     [
+      "she didn't check his face",
+      0
+     ],
+     [
+      "she got another spoon",
+      1
+     ],
+     [
+      "Kevin thinks about that",
+      2
+     ]
+    ],
+    "draw": [
+     {
+      "wojak": "cast:rosie",
+      "x": 620,
+      "h": 1200,
+      "at": 0,
+      "until": 2
+     },
+     {
+      "d": "spoon",
+      "x": 1380,
+      "y": 1050,
+      "k": 0.95,
+      "at": 0,
+      "rot": 84,
+      "until": 2
+     },
+     {
+      "d": "spoon",
+      "x": 1180,
+      "y": 960,
+      "k": 1.25,
+      "at": 1,
+      "rot": 6,
+      "until": 2
+     },
+     {
+      "wojak": "thinking_chin",
+      "x": 560,
+      "h": 800,
+      "at": 2
+     },
+     {
+      "d": "spoon",
+      "x": 1330,
+      "y": 1030,
+      "k": 1.35,
+      "at": 2
+     }
+    ]
+   }
   },
   {
    "type": "stage",
@@ -1311,14 +2665,283 @@
     56
    ],
    "put": [
-    {"wojak": [["happy_smiling", 0], ["listening_attentive", 1], ["happy_smiling", 2], ["mirror_doubt", 3.3]], "x": 1540, "y": 985, "h": 760, "flip": 1},
-    {"wojak": [["cast:rosie:happy", 0], ["cast:rosie:sorry", 0.93], ["cast:rosie:puzzled", 3]], "x": 1150, "y": 970, "h": 740, "moves": [{"at": 0.18, "x": 1105, "rot": -7, "dur": 0.6}, {"at": 0.27, "x": 1060, "rot": 6, "dur": 0.6}, {"at": 0.36, "x": 1015, "rot": -7, "dur": 0.6}, {"at": 0.45, "x": 970, "rot": 6, "dur": 0.6}, {"at": 0.54, "x": 925, "rot": -7, "dur": 0.6}, {"at": 0.63, "x": 880, "rot": 5, "dur": 0.6}, {"at": 0.76, "x": 775, "rot": -3, "dur": 0.7}, {"at": 0.9, "rot": 0, "x": 815, "dur": 0.4}]},
-    {"draw": "chair", "x": 350, "y": 1190, "k": 2.0, "jolts": [{"at": 0.85, "dx": -40, "sfx": "thud"}]}
+    {
+     "wojak": [
+      [
+       "happy_smiling",
+       0
+      ],
+      [
+       "listening_attentive",
+       1
+      ],
+      [
+       "happy_smiling",
+       2
+      ],
+      [
+       "mirror_doubt",
+       3.3
+      ]
+     ],
+     "x": 1540,
+     "y": 985,
+     "h": 760,
+     "flip": 1
+    },
+    {
+     "wojak": [
+      [
+       "cast:rosie:happy",
+       0
+      ],
+      [
+       "cast:rosie:sorry",
+       0.93
+      ],
+      [
+       "cast:rosie:puzzled",
+       3
+      ]
+     ],
+     "x": 1150,
+     "y": 970,
+     "h": 740,
+     "moves": [
+      {
+       "at": 0.18,
+       "x": 1105,
+       "rot": -7,
+       "dur": 0.6
+      },
+      {
+       "at": 0.27,
+       "x": 1060,
+       "rot": 6,
+       "dur": 0.6
+      },
+      {
+       "at": 0.36,
+       "x": 1015,
+       "rot": -7,
+       "dur": 0.6
+      },
+      {
+       "at": 0.45,
+       "x": 970,
+       "rot": 6,
+       "dur": 0.6
+      },
+      {
+       "at": 0.54,
+       "x": 925,
+       "rot": -7,
+       "dur": 0.6
+      },
+      {
+       "at": 0.63,
+       "x": 880,
+       "rot": 5,
+       "dur": 0.6
+      },
+      {
+       "at": 0.76,
+       "x": 775,
+       "rot": -3,
+       "dur": 0.7
+      },
+      {
+       "at": 0.9,
+       "rot": 0,
+       "x": 815,
+       "dur": 0.4
+      }
+     ]
+    },
+    {
+     "draw": "chair",
+     "x": 350,
+     "y": 1190,
+     "k": 2.0,
+     "jolts": [
+      {
+       "at": 0.85,
+       "dx": -40,
+       "sfx": "thud"
+      }
+     ]
+    }
    ],
    "lines": [
-    {"t": "\"sorry\"", "at": 1.02, "until": 1.97, "x": 640, "y": 110, "w": 620, "size": 150}
+    {
+     "t": "\"sorry\"",
+     "at": 1.02,
+     "until": 1.97,
+     "x": 640,
+     "y": 110,
+     "w": 620,
+     "size": 150
+    }
    ],
-   "mood": "lofi"
+   "mood": "lofi",
+   "classic": {
+    "type": "stage",
+    "lines": [],
+    "put": [
+     {
+      "wojak": [
+       [
+        "happy_smiling",
+        0
+       ],
+       [
+        "listening_attentive",
+        1
+       ],
+       [
+        "happy_smiling",
+        2
+       ],
+       [
+        "mirror_doubt",
+        3.3
+       ]
+      ],
+      "x": 1580,
+      "y": 985,
+      "h": 740,
+      "flip": 1
+     },
+     {
+      "wojak": [
+       [
+        "cast:rosie:happy",
+        0
+       ],
+       [
+        "cast:rosie:sorry",
+        0.93
+       ],
+       [
+        "cast:rosie:puzzled",
+        3
+       ]
+      ],
+      "x": 1220,
+      "y": 970,
+      "h": 800,
+      "moves": [
+       {
+        "at": 0.18,
+        "x": 1165,
+        "rot": -7,
+        "dur": 0.6
+       },
+       {
+        "at": 0.27,
+        "x": 1120,
+        "rot": 6,
+        "dur": 0.6
+       },
+       {
+        "at": 0.36,
+        "x": 1075,
+        "rot": -7,
+        "dur": 0.6
+       },
+       {
+        "at": 0.45,
+        "x": 1030,
+        "rot": 6,
+        "dur": 0.6
+       },
+       {
+        "at": 0.54,
+        "x": 985,
+        "rot": -7,
+        "dur": 0.6
+       },
+       {
+        "at": 0.63,
+        "x": 940,
+        "rot": 5,
+        "dur": 0.6
+       },
+       {
+        "at": 0.76,
+        "x": 825,
+        "rot": -3,
+        "dur": 0.7
+       },
+       {
+        "at": 0.9,
+        "rot": 0,
+        "x": 865,
+        "dur": 0.4
+       }
+      ]
+     }
+    ],
+    "bar": [
+     [
+      "this is how the snail walks",
+      0
+     ],
+     [
+      "she says sorry to the chair",
+      1
+     ],
+     [
+      "Kevin laughs",
+      2
+     ],
+     [
+      "Rosie doesn't",
+      3
+     ]
+    ],
+    "draw": [
+     {
+      "d": "seat",
+      "x": 330,
+      "y": 1065,
+      "k": 1.5,
+      "at": 0,
+      "eyes": [
+       1,
+       -0.1
+      ],
+      "hit": 0.85
+     },
+     {
+      "say": "sorry",
+      "x": 1130,
+      "y": 390,
+      "at": 1.02,
+      "size": 96,
+      "until": 2
+     },
+     {
+      "say": "you don't have to say sorry to a chair",
+      "x": 1080,
+      "y": 400,
+      "at": 2.25,
+      "side": "right",
+      "size": 68,
+      "w": 600,
+      "until": 3
+     }
+    ],
+    "fx": [
+     {
+      "type": "punch",
+      "x": 560,
+      "y": 820,
+      "k": 1.45,
+      "at": 3.2
+     }
+    ]
+   }
   },
   {
    "type": "say",
@@ -1347,7 +2970,60 @@
     }
    ],
    "mood": "dream",
-   "hold": 0.9
+   "hold": 0.9,
+   "classic": {
+    "type": "say",
+    "lines": [],
+    "wojak": null,
+    "cite": null,
+    "source": null,
+    "bar": [
+     [
+      "\"you do\"",
+      0
+     ],
+     [
+      "she thought it was the rule",
+      1
+     ]
+    ],
+    "draw": [
+     {
+      "d": "seat",
+      "x": 330,
+      "y": 1070,
+      "k": 1.7,
+      "at": 0,
+      "eyes": [
+       1,
+       -0.3
+      ],
+      "blink": 1.4
+     },
+     {
+      "wojak": "cast:rosie:puzzled",
+      "x": 980,
+      "h": 1180,
+      "at": 0
+     },
+     {
+      "say": "you do",
+      "x": 1600,
+      "y": 600,
+      "at": 0.05,
+      "size": 110,
+      "until": 1
+     },
+     {
+      "say": "I thought it was the rule",
+      "x": 1600,
+      "y": 620,
+      "at": 1.5,
+      "size": 74,
+      "w": 440
+     }
+    ]
+   }
   },
   {
    "type": "say",
@@ -1381,7 +3057,59 @@
      "at": 1.2,
      "style": "big"
     }
-   ]
+   ],
+   "classic": {
+    "type": "say",
+    "lines": [],
+    "wojak": null,
+    "cite": null,
+    "source": null,
+    "bar": [
+     [
+      "something wise:",
+      0
+     ],
+     [
+      "nine more pancakes",
+      1
+     ]
+    ],
+    "draw": [
+     {
+      "wojak": [
+       [
+        "mind_blown_realization",
+        0
+       ],
+       [
+        "chef_healthy_meal",
+        1
+       ]
+      ],
+      "x": 470,
+      "h": 780,
+      "at": 0
+     },
+     {
+      "d": "nothing",
+      "x": 1330,
+      "y": 520,
+      "k": 1.15,
+      "at": 0.45,
+      "until": 1
+     },
+     {
+      "d": "pancakes",
+      "x": 1370,
+      "y": 1050,
+      "k": 1.3,
+      "at": 1,
+      "n": 10,
+      "from": 1.35,
+      "to": 1.9
+     }
+    ]
+   }
   },
   {
    "type": "chapter",
@@ -1391,7 +3119,20 @@
    "n": 8,
    "title": "Quiet",
    "wojak": "cast:sister",
-   "mood": "lofi"
+   "mood": "lofi",
+   "classic": {
+    "draw": [
+     {
+      "d": "dishes",
+      "x": 1380,
+      "y": 1050,
+      "k": 1.15,
+      "at": 0.2,
+      "n": 10,
+      "lean": 45
+     }
+    ]
+   }
   },
   {
    "type": "duo",
@@ -1458,7 +3199,109 @@
      "t": "text me when you're home",
      "at": 2
     }
-   ]
+   ],
+   "classic": {
+    "type": "stage",
+    "lines": [],
+    "put": [],
+    "bar": [
+     [
+      "two adults, putting plates away",
+      0
+     ],
+     [
+      "somebody nearly says something",
+      1
+     ],
+     [
+      "his sister goes home",
+      2
+     ]
+    ],
+    "draw": [
+     {
+      "wojak": [
+       [
+        "cast:sister:quiet+mask",
+        0
+       ],
+       [
+        "cast:sister:thinking",
+        1
+       ],
+       [
+        "cast:sister:smile",
+        2
+       ]
+      ],
+      "x": 400,
+      "h": 740,
+      "at": 0
+     },
+     {
+      "wojak": [
+       [
+        "disciplined_focused+mask",
+        0
+       ],
+       [
+        "thinking_chin",
+        1
+       ],
+       [
+        "relieved_sigh",
+        2
+       ]
+      ],
+      "x": 1520,
+      "h": 740,
+      "at": 0,
+      "flip": 1
+     },
+     {
+      "t": "(click)",
+      "x": 960,
+      "y": 820,
+      "w": 500,
+      "h": 200,
+      "size": 60,
+      "at": 0.45,
+      "until": 1
+     },
+     {
+      "say": "...",
+      "x": 830,
+      "y": 560,
+      "at": 1.2,
+      "size": 130,
+      "until": 2
+     },
+     {
+      "say": "...",
+      "x": 1090,
+      "y": 790,
+      "at": 1.45,
+      "side": "right",
+      "size": 130,
+      "until": 2
+     },
+     {
+      "say": "text me when you're home",
+      "x": 1010,
+      "y": 640,
+      "at": 2,
+      "side": "right",
+      "size": 84,
+      "w": 480
+     }
+    ],
+    "set": "kitchen",
+    "opt": {
+     "cup": 715,
+     "n": 2,
+     "top": 1200
+    }
+   }
   },
   {
    "type": "stage",
@@ -1483,14 +3326,71 @@
     520
    ],
    "put": [
-    {"draw": "lamp", "x": 1000, "y": 150, "k": 0.86},
-    {"draw": "door", "x": 1470, "y": 800, "w": 270, "h": 550, "open": 0.9, "swing": [{"at": 0.02, "open": 0, "dur": 1.0}]},
-    {"wojak": [["zen_peaceful", 0], ["paranoid_looking_back", 1]], "x": 1000, "y": 700, "h": 370},
-    {"draw": "table", "x": 1000, "y": 670, "w": 660, "h": 170, "cloth": 1},
-    {"draw": "mug", "x": 1190, "y": 670, "k": 0.62}
+    {
+     "draw": "lamp",
+     "x": 1000,
+     "y": 150,
+     "k": 0.86
+    },
+    {
+     "draw": "door",
+     "x": 1470,
+     "y": 800,
+     "w": 270,
+     "h": 550,
+     "open": 0.9,
+     "swing": [
+      {
+       "at": 0.02,
+       "open": 0,
+       "dur": 1.0
+      }
+     ]
+    },
+    {
+     "wojak": [
+      [
+       "zen_peaceful",
+       0
+      ],
+      [
+       "paranoid_looking_back",
+       1
+      ]
+     ],
+     "x": 1000,
+     "y": 700,
+     "h": 370
+    },
+    {
+     "draw": "table",
+     "x": 1000,
+     "y": 670,
+     "w": 660,
+     "h": 170,
+     "cloth": 1
+    },
+    {
+     "draw": "mug",
+     "x": 1190,
+     "y": 670,
+     "k": 0.62
+    }
    ],
    "lines": [],
-   "mood": "tense"
+   "mood": "tense",
+   "classic": {
+    "bar": [
+     [
+      "a nice evening",
+      0
+     ],
+     [
+      "waiting for something",
+      1
+     ]
+    ]
+   }
   },
   {
    "type": "stage",
@@ -1513,20 +3413,67 @@
     40
    ],
    "put": [
-    {"draw": "walker", "x": 500, "y": 800, "k": 1.25, "tall": 520},
-    {"draw": "spoon", "x": 900, "y": 870, "k": 1.15, "drop": 0.78}
+    {
+     "draw": "walker",
+     "x": 500,
+     "y": 800,
+     "k": 1.25,
+     "tall": 520
+    },
+    {
+     "draw": "spoon",
+     "x": 900,
+     "y": 870,
+     "k": 1.15,
+     "drop": 0.78
+    }
    ],
    "cues": [
-    {"at": 0.87, "sfx": "ding"}
+    {
+     "at": 0.87,
+     "sfx": "ding"
+    }
    ],
    "shade": [
-    {"at": 1, "x": 1420, "y": 330, "r": 1250, "a": 0.72, "dur": 2.5}
+    {
+     "at": 1,
+     "x": 1420,
+     "y": 330,
+     "r": 1250,
+     "a": 0.72,
+     "dur": 2.5
+    }
    ],
    "lines": [
-    {"t": "nobody's coming", "at": 2.0, "x": 670, "y": 120, "w": 500, "size": 100, "dur": 1.2}
+    {
+     "t": "nobody's coming",
+     "at": 2.0,
+     "x": 670,
+     "y": 120,
+     "w": 500,
+     "size": 100,
+     "dur": 1.2
+    }
    ],
    "mood": "dream",
-   "hold": 0.9
+   "hold": 0.9,
+   "classic": {
+    "bar": [
+     [
+      "he drops a spoon",
+      0
+     ],
+     [
+      "he listens for the stairs",
+      1
+     ],
+     [
+      "nobody's coming",
+      2
+     ]
+    ],
+    "lines": []
+   }
   },
   {
    "type": "vs",
@@ -1564,7 +3511,35 @@
     ]
    },
    "mood": "sad",
-   "hold": 0.7
+   "hold": 0.7,
+   "classic": {
+    "bar": [
+     [
+      "things Kevin didn't cry about",
+      0
+     ],
+     [
+      "and then a spoon",
+      1
+     ]
+    ],
+    "right": {
+     "wojak": "heartbroken_rain",
+     "title": "a spoon",
+     "at": 1,
+     "items": []
+    },
+    "draw": [
+     {
+      "d": "spoon",
+      "x": 1660,
+      "y": 1010,
+      "k": 1.05,
+      "at": 1,
+      "rot": 8
+     }
+    ]
+   }
   },
   {
    "type": "list",
@@ -1603,7 +3578,107 @@
      "at": 3
     }
    ],
-   "mood": "dream"
+   "mood": "dream",
+   "classic": {
+    "type": "say",
+    "lines": [],
+    "wojak": null,
+    "cite": null,
+    "source": null,
+    "bar": [
+     [
+      "it wasn't random",
+      0
+     ],
+     [
+      "the car",
+      1
+     ],
+     [
+      "the stairs",
+      2
+     ],
+     [
+      "\"sorry\"",
+      3
+     ]
+    ],
+    "draw": [
+     {
+      "d": "car",
+      "x": 330,
+      "y": 640,
+      "k": 0.56,
+      "at": 0.1,
+      "flip": 1
+     },
+     {
+      "d": "steps",
+      "x": 960,
+      "y": 640,
+      "k": 0.82,
+      "at": 0.3,
+      "on": 2
+     },
+     {
+      "d": "seat",
+      "x": 1590,
+      "y": 640,
+      "k": 0.86,
+      "at": 0.5,
+      "eyes": [
+       -1,
+       0
+      ]
+     },
+     {
+      "t": "40 seconds to get ready",
+      "x": 330,
+      "y": 740,
+      "w": 600,
+      "h": 200,
+      "size": 52,
+      "at": 1
+     },
+     {
+      "t": "what kind of night it'll be",
+      "x": 960,
+      "y": 740,
+      "w": 600,
+      "h": 200,
+      "size": 52,
+      "at": 2
+     },
+     {
+      "t": "worked on nearly everybody",
+      "x": 1590,
+      "y": 740,
+      "w": 560,
+      "h": 200,
+      "size": 52,
+      "at": 3
+     },
+     {
+      "wojak": [
+       [
+        "heartbroken_rain",
+        0
+       ],
+       [
+        "thinking_chin",
+        1
+       ],
+       [
+        "mirror_doubt",
+        3
+       ]
+      ],
+      "x": 960,
+      "h": 280,
+      "at": 0
+     }
+    ]
+   }
   },
   {
    "type": "quote",
@@ -1633,7 +3708,89 @@
     }
    ],
    "mood": "hopeful",
-   "hold": 0.8
+   "hold": 0.8,
+   "classic": {
+    "type": "say",
+    "lines": [],
+    "wojak": null,
+    "cite": null,
+    "source": null,
+    "bar": [
+     [
+      "somebody made a plan",
+      0
+     ],
+     [
+      "he was four feet tall",
+      1
+     ],
+     [
+      "he got Kevin all the way here",
+      2
+     ]
+    ],
+    "draw": [
+     {
+      "d": "tick_list",
+      "x": 560,
+      "y": 1050,
+      "k": 1.1,
+      "at": 0.05,
+      "rows": [
+       [
+        "1. listen for the car",
+        0.2
+       ],
+       [
+        "2. be very quiet",
+        0.45
+       ],
+       [
+        "3. say sorry FAST",
+        0.7
+       ]
+      ],
+      "until": 2
+     },
+     {
+      "d": "ruler",
+      "x": 1640,
+      "y": 1080,
+      "k": 0.88,
+      "at": 1,
+      "mark": -600,
+      "until": 2
+     },
+     {
+      "wojak": "neutral_npc+tuft",
+      "x": 1300,
+      "h": 500,
+      "at": 1,
+      "until": 2
+     },
+     {
+      "wojak": "neutral_npc+tuft",
+      "x": 470,
+      "h": 500,
+      "at": 2
+     },
+     {
+      "wojak": [
+       [
+        "listening_attentive",
+        2
+       ],
+       [
+        "relieved_sigh",
+        2.6
+       ]
+      ],
+      "x": 1250,
+      "h": 800,
+      "at": 2
+     }
+    ]
+   }
   },
   {
    "type": "meter",
@@ -1694,7 +3851,55 @@
      "t": "*clang*"
     }
    ],
-   "mood": "hopeful"
+   "mood": "hopeful",
+   "classic": {
+    "bar": [
+     [
+      "still on duty",
+      0
+     ],
+     [
+      "on purpose",
+      1
+     ],
+     [
+      "he waits",
+      3
+     ],
+     [
+      "again",
+      4
+     ]
+    ],
+    "draw": [
+     {
+      "d": "spoon",
+      "x": 800,
+      "y": 1000,
+      "k": 0.8,
+      "at": 1,
+      "rot": 14,
+      "until": 1.75
+     },
+     {
+      "d": "spoon",
+      "x": 780,
+      "y": 1070,
+      "k": 0.8,
+      "at": 1.75,
+      "clang": 1,
+      "until": 3
+     },
+     {
+      "d": "spoon",
+      "x": 780,
+      "y": 1070,
+      "k": 0.8,
+      "at": 4.3,
+      "clang": 1
+     }
+    ]
+   }
   },
   {
    "type": "chat",
@@ -1754,7 +3959,10 @@
      "at": 4
     }
    ],
-   "hold": 0.5
+   "hold": 0.5,
+   "classic": {
+    "bar": "Dan heard that"
+   }
   },
   {
    "type": "stage",
@@ -1772,12 +3980,51 @@
     30
    ],
    "put": [
-    {"wojak": "cast:dan", "x": 960, "y": 985, "h": 800, "clip": [622, 0, 676, 1080]},
-    {"draw": "palm", "hold": "onion", "x": 880, "y": 800, "k": 1.05, "clip": [622, 0, 676, 1080]},
-    {"draw": "door", "x": 620, "y": 1010, "w": 680, "h": 950, "swing": [{"at": 0, "open": 1, "dur": 0.8}]}
+    {
+     "wojak": "cast:dan",
+     "x": 960,
+     "y": 985,
+     "h": 800,
+     "clip": [
+      622,
+      0,
+      676,
+      1080
+     ]
+    },
+    {
+     "draw": "palm",
+     "hold": "onion",
+     "x": 880,
+     "y": 800,
+     "k": 1.05,
+     "clip": [
+      622,
+      0,
+      676,
+      1080
+     ]
+    },
+    {
+     "draw": "door",
+     "x": 620,
+     "y": 1010,
+     "w": 680,
+     "h": 950,
+     "swing": [
+      {
+       "at": 0,
+       "open": 1,
+       "dur": 0.8
+      }
+     ]
+    }
    ],
    "mood": "funny",
-   "hold": 0.6
+   "hold": 0.6,
+   "classic": {
+    "bar": "one minute later"
+   }
   },
   {
    "type": "chapter",
@@ -1787,7 +4034,20 @@
    "n": 8,
    "title": "Sunday",
    "wojak": "walking_outdoors_sun",
-   "mood": "lofi"
+   "mood": "lofi",
+   "classic": {
+    "draw": [
+     {
+      "d": "thing",
+      "x": 1400,
+      "y": 1000,
+      "k": 2.7,
+      "at": 0.3,
+      "what": "toaster",
+      "pop": 0.55
+     }
+    ]
+   }
   },
   {
    "type": "say",
@@ -1830,7 +4090,82 @@
      "style": "big"
     }
    ],
-   "mood": "hopeful"
+   "mood": "hopeful",
+   "classic": {
+    "type": "stage",
+    "lines": [],
+    "put": [
+     {
+      "wojak": [
+       [
+        "awkward_blushing",
+        0
+       ],
+       [
+        "listening_attentive",
+        1
+       ],
+       [
+        "relieved_sigh",
+        2.6
+       ]
+      ],
+      "x": 520,
+      "y": 985,
+      "h": 770
+     }
+    ],
+    "bar": [
+     [
+      "man walks into chair",
+      0
+     ],
+     [
+      "he hears it",
+      1
+     ],
+     [
+      "oh. that's old",
+      2.6
+     ]
+    ],
+    "draw": [
+     {
+      "d": "seat",
+      "x": 1300,
+      "y": 1060,
+      "k": 1.4,
+      "at": 0,
+      "eyes": [
+       -1,
+       0
+      ],
+      "hit": 0.12,
+      "blink": 1.5
+     },
+     {
+      "say": "sorry",
+      "x": 960,
+      "y": 325,
+      "at": 0.55,
+      "size": 120,
+      "until": 1
+     },
+     {
+      "say": "oh. that's old",
+      "x": 1010,
+      "y": 320,
+      "at": 2.65,
+      "size": 84,
+      "w": 760
+     }
+    ],
+    "set": "kitchen",
+    "opt": {
+     "win": 1400,
+     "day": 1
+    }
+   }
   },
   {
    "type": "list",
@@ -1867,7 +4202,158 @@
      "t": "one at a time",
      "at": 2.7
     }
-   ]
+   ],
+   "classic": {
+    "type": "stage",
+    "lines": [],
+    "put": [],
+    "bar": [
+     [
+      "the car: caught it halfway",
+      0
+     ],
+     [
+      "the soup: probably Tuesday",
+      1
+     ],
+     [
+      "they've had the job since he was six",
+      2
+     ]
+    ],
+    "draw": [
+     {
+      "wojak": "anxious_sweating",
+      "x": 560,
+      "h": 700,
+      "at": 0,
+      "y": 960,
+      "until": 1
+     },
+     {
+      "d": "desk",
+      "x": 960,
+      "y": 880,
+      "k": 1,
+      "at": 0,
+      "until": 1
+     },
+     {
+      "d": "cloth",
+      "x": 860,
+      "y": 880,
+      "k": 1.25,
+      "at": 0.1,
+      "until": 1
+     },
+     {
+      "t": "vroom",
+      "x": 1560,
+      "y": 620,
+      "w": 500,
+      "h": 200,
+      "size": 110,
+      "at": 0.05,
+      "color": "#e8000d",
+      "until": 1
+     },
+     {
+      "d": "page",
+      "x": 0,
+      "y": 0,
+      "k": 1,
+      "at": 1,
+      "until": 2
+     },
+     {
+      "wojak": "happy_smiling",
+      "x": 360,
+      "h": 700,
+      "at": 1,
+      "y": 960,
+      "until": 2
+     },
+     {
+      "wojak": "cast:priya:happy",
+      "x": 1560,
+      "h": 700,
+      "at": 1,
+      "y": 960,
+      "flip": 1,
+      "until": 2
+     },
+     {
+      "d": "desk",
+      "x": 960,
+      "y": 880,
+      "k": 1,
+      "at": 1,
+      "until": 2
+     },
+     {
+      "d": "thing",
+      "x": 800,
+      "y": 862,
+      "k": 1.5,
+      "at": 1,
+      "what": "soup",
+      "until": 2
+     },
+     {
+      "d": "thing",
+      "x": 1160,
+      "y": 862,
+      "k": 1.5,
+      "at": 1,
+      "what": "soup",
+      "until": 2
+     },
+     {
+      "d": "page",
+      "x": 0,
+      "y": 0,
+      "k": 1,
+      "at": 2
+     },
+     {
+      "wojak": "zen_peaceful",
+      "x": 470,
+      "h": 780,
+      "at": 2
+     },
+     {
+      "d": "owed",
+      "x": 1360,
+      "y": 1195,
+      "k": 1.25,
+      "at": 2,
+      "t": "PAYROLL",
+      "rows": [
+       [
+        "the car",
+        2.05
+       ],
+       [
+        "the stairs",
+        2.15
+       ],
+       [
+        "the soup",
+        2.25
+       ],
+       [
+        "sorry (part time)",
+        2.55
+       ]
+      ]
+     }
+    ],
+    "set": "kitchen",
+    "opt": {
+     "win": 1330,
+     "day": 1
+    }
+   }
   },
   {
    "type": "stage",
@@ -1883,17 +4369,202 @@
     48
    ],
    "put": [
-    {"draw": "marks", "x": 760, "y": 850, "k": 1.9, "a": 0, "moves": [{"at": 0.5, "a": 1, "dur": 0.5}]},
-    {"draw": "walker", "at": 1.3, "x": 0, "y": 745, "k": 1.05, "tall": 720, "x0": -300, "go": [{"at": 1.4, "x": 2400, "dur": 3.5}]},
-    {"draw": "chair", "x": 760, "y": 850, "k": 1.9, "moves": [{"at": 0.5, "x": 876, "dur": 1.0, "ease": "walk"}]},
-    {"draw": "inches", "at": 0.85, "x": 760, "y": 905, "w": 116}
+    {
+     "draw": "marks",
+     "x": 760,
+     "y": 850,
+     "k": 1.9,
+     "a": 0,
+     "moves": [
+      {
+       "at": 0.5,
+       "a": 1,
+       "dur": 0.5
+      }
+     ]
+    },
+    {
+     "draw": "walker",
+     "at": 1.3,
+     "x": 0,
+     "y": 745,
+     "k": 1.05,
+     "tall": 720,
+     "x0": -300,
+     "go": [
+      {
+       "at": 1.4,
+       "x": 2400,
+       "dur": 3.5
+      }
+     ]
+    },
+    {
+     "draw": "chair",
+     "x": 760,
+     "y": 850,
+     "k": 1.9,
+     "moves": [
+      {
+       "at": 0.5,
+       "x": 876,
+       "dur": 1.0,
+       "ease": "walk"
+      }
+     ]
+    },
+    {
+     "draw": "inches",
+     "at": 0.85,
+     "x": 760,
+     "y": 905,
+     "w": 116
+    }
    ],
    "lines": [
-    {"t": "4 inches", "at": 0.8, "until": 1.5, "x": 1180, "y": 130, "w": 700, "size": 130},
-    {"t": "turns out it *moves*", "at": 1.62, "x": 1180, "y": 130, "w": 640, "size": 108}
+    {
+     "t": "4 inches",
+     "at": 0.8,
+     "until": 1.5,
+     "x": 1180,
+     "y": 130,
+     "w": 700,
+     "size": 130
+    },
+    {
+     "t": "turns out it *moves*",
+     "at": 1.62,
+     "x": 1180,
+     "y": 130,
+     "w": 640,
+     "size": 108
+    }
    ],
    "mood": "hopeful",
-   "hold": 1.0
+   "hold": 1.0,
+   "classic": {
+    "bar": [
+     [
+      "he did move the chair",
+      0
+     ],
+     [
+      "turns out it moves",
+      1.62
+     ]
+    ],
+    "lines": [],
+    "put": [
+     {
+      "draw": "marks",
+      "x": 760,
+      "y": 850,
+      "k": 1.55,
+      "a": 0,
+      "moves": [
+       {
+        "at": 0.5,
+        "a": 1,
+        "dur": 0.5
+       }
+      ]
+     },
+     {
+      "draw": "walker",
+      "at": 1.3,
+      "x": 0,
+      "y": 745,
+      "k": 1.05,
+      "tall": 720,
+      "x0": -300,
+      "go": [
+       {
+        "at": 1.4,
+        "x": 2400,
+        "dur": 3.5
+       }
+      ]
+     },
+     {
+      "draw": "inches",
+      "at": 0.85,
+      "x": 593,
+      "y": 905,
+      "w": 116
+     }
+    ],
+    "draw": [
+     {
+      "d": "seat",
+      "x": 760,
+      "y": 945,
+      "k": 1.55,
+      "at": 0,
+      "eyes": [
+       0,
+       0
+      ],
+      "until": 0.5
+     },
+     {
+      "d": "seat",
+      "x": 876,
+      "y": 945,
+      "k": 1.55,
+      "at": 0.5,
+      "eyes": [
+       -1,
+       0.6
+      ],
+      "until": 1.45
+     },
+     {
+      "d": "seat",
+      "x": 876,
+      "y": 945,
+      "k": 1.55,
+      "at": 1.45,
+      "eyes": [
+       -1,
+       0
+      ],
+      "until": 1.62
+     },
+     {
+      "d": "seat",
+      "x": 876,
+      "y": 945,
+      "k": 1.55,
+      "at": 1.62,
+      "eyes": [
+       1,
+       0
+      ],
+      "until": 1.8
+     },
+     {
+      "d": "seat",
+      "x": 876,
+      "y": 945,
+      "k": 1.55,
+      "at": 1.8,
+      "eyes": [
+       0,
+       0
+      ],
+      "blink": 1.9
+     },
+     {
+      "t": "4 inches",
+      "x": 1450,
+      "y": 420,
+      "w": 700,
+      "h": 200,
+      "size": 130,
+      "at": 0.8
+     }
+    ]
+   }
   },
   {
    "type": "cta",
@@ -1918,7 +4589,24 @@
     ]
    ],
    "at": 2.5,
-   "hold": 2.2
+   "hold": 2.2,
+   "classic": {
+    "bar": "you don't have to fix it",
+    "draw": [
+     {
+      "d": "seat",
+      "x": 1735,
+      "y": 1062,
+      "k": 0.75,
+      "at": 0,
+      "eyes": [
+       -1,
+       0
+      ],
+      "blink": 1.3
+     }
+    ]
+   }
   }
  ]
 }

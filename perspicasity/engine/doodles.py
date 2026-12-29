@@ -466,3 +466,401 @@ def surrender(c, i, p):
 def pot(c, i, p):
     for x in (-1, 1): shape(c, oval(x * 310, -290, 50, 34), "#444444", 11)
     shape(c, box(-290, -400, 580, 400), "#e23b32", 13); shape(c, box(-320, -440, 640, 60), "#cfcfcf", 13); text(c, i.get("t", "SOUP"), 0, -190, 520, 200, 150, "#ffffff")
+
+
+# ---------- 004: the chair, and what it has seen ----------
+@bit
+def page(c, i, p): c.drawRect(rect(-3000, -3000, 6000, 6000), fill(i.get("color", "#ffffff")))   # start again on a clean sheet
+
+
+@bit
+def thing(c, i, p):
+    """Anything stage.py can put in a room ("what"), or with "art" a grid drawing, wherever a doodle can go."""
+    from . import classic as C, flat as F
+    g = F.Canvas(c); o = C.old()
+    if "art" in i: fn, w, h = o.grid.ART[i["art"]]; g.tint = i.get("tint", C.ART.get(i["art"])); c.translate(-w / 2, -h); fn(g, "classic", None)
+    else: g.tint = i.get("tint", C.TINT.get(i["what"])); o.stage.THINGS[i["what"]](g, i, p.now, p.at, "classic")
+
+
+@bit
+def seat(c, i, p):
+    """The chair. "eyes": where it is looking, [x, y] from -1 to 1. "blink": a beat. "hit": the beat somebody walks into it."""
+    q = p.t(i["hit"]) if "hit" in i and p(i["hit"]) else 9
+    if q < .22: c.rotate(5 * (1 - q / .22))
+    w = 9; col = "#d9a066"; [shape(c, box(*b), col, w, k + 1) for k, b in enumerate(((-120, -180, 26, 180), (94, -180, 26, 180), (-132, -440, 28, 264), (104, -440, 28, 264), (-106, -432, 212, 96), (-106, -300, 212, 36), (-146, -200, 292, 42)))]
+    if "eyes" in i:
+        x, y = i["eyes"]; shut = "blink" in i and p(i["blink"]) and p.t(i["blink"]) < .16
+        for s in (-46, 46):
+            if shut: line(c, (s - 24, -384), (s + 24, -384), w=8); continue
+            shape(c, oval(s, -384, 31, 27), "#ffffff", 7); c.drawCircle(s + 15 * x, -384 + 11 * y, 12, fill(INK))
+            c.save(); c.clipPath(oval(s, -384, 31, 27)); c.drawRect(rect(s - 40, -420, 80, 27 + i.get("lid", 0)), fill(col)); c.restore(); c.drawLine(s - 29, -393 + i.get("lid", 0), s + 29, -393 + i.get("lid", 0), pen(8, wob=0))
+    if q < .5: [c.drawLine(-170 - a, -300 + b, -210 - 2 * a, -320 + 1.7 * b, pen(12, RED, 1)) for a, b in ((0, -80), (24, 0), (0, 80))]
+
+
+@bit
+def note(c, i, p):
+    """A sticky note."""
+    c.rotate(i.get("rot2", 4)); shape(c, box(-80, -70, 160, 140), i.get("color", "#fff27a"), 8); text(c, i["t"], 0, 0, 144, 124, i.get("size", 44), lead=1.05)
+
+
+@bit
+def knock(c, i, p):
+    """A front door, shut, with somebody's feet under it. "num"."""
+    shape(c, box(-190, -760, 380, 760), "#b87d45", 11); [shape(c, box(-120, y, 240, h), None, 7, k) for k, (y, h) in enumerate(((-640, 200), (-330, 220)))]; c.drawCircle(150, -390, 17, fill("#f2c21b")); c.drawCircle(150, -390, 17, pen(7, wob=0)); i.get("num") and text(c, i["num"], 0, -690, 120, 80, 72)
+    if i.get("feet"): c.drawRect(rect(-186, -30, 372, 30), fill("#ffe99a")); [c.drawRoundRect(rect(x, -30, 74, 30), 12, 12, fill(INK)) for x in (-96, 14)]; c.drawLine(-186, -31, 186, -31, pen(7, wob=0))
+    c.drawLine(-300, 0, 300, 0, pen(9))
+
+
+@bit
+def menu(c, i, p):
+    shape(c, box(-250, -700, 500, 700), "#7d2b2b", 12); shape(c, box(-210, -660, 420, 620), "#fff6df", 8); text(c, "MENU", 0, -590, 380, 110, 92)
+    for k, q in enumerate(i.get("rows", ())): text(c, q, 0, -455 + k * 110, 390, 100, 58)
+
+
+@bit
+def snail(c, i, p):
+    """Slow news. Facing left."""
+    shape(c, cast.curve([(-300, 0), (-330, -60), (-330, -190), (-270, -230), (-210, -190), (-190, -90), (-60, -70), (160, -70), (330, 0), (330, 0)], True), "#f3cf9b", 12); shape(c, oval(60, -190, 176, 168), "#c86f3c", 12)
+    c.drawPath(cast.curve([(60 + r * math.cos(a), -190 + r * math.sin(a)) for a, r in ((k * .55, 142 - k * 6.4) for k in range(22))]), pen(11, wob=0))
+    for x, d in ((-300, -26), (-236, 20)): line(c, (x, -214), (x + d, -320), w=11); shape(c, oval(x + d, -338, 25, 25), "#ffffff", 8); c.drawCircle(x + d - 8, -338, 9, fill(INK))
+    c.drawPath(cast.curve([(-316, -120), (-290, -98), (-254, -104)]), pen(9, wob=0))
+
+
+@bit
+def spoon(c, i, p):
+    """Upright, 500 high. "clang": it is making a noise."""
+    shape(c, cast.curve([(-15, -14), (-11, -300), (11, -300), (15, -14), (0, 4)], True), i.get("color", "#cfd6da"), 11); shape(c, cast.curve([(-18, -290), (-68, -370), (-64, -470), (0, -515), (64, -470), (68, -370), (18, -290)], True), i.get("color", "#cfd6da"), 11); c.drawPath(cast.curve([(-36, -380), (-34, -440), (-6, -476)]), pen(8, "#ffffff", 0))
+    if i.get("clang"): [c.drawLine(120 * math.cos(a), -390 + 120 * math.sin(a), 190 * math.cos(a), -390 + 190 * math.sin(a), pen(14, RED, 1)) for a in (k * math.pi / 4 for k in range(8)) if abs(math.sin(a) - 1) > .1]
+
+
+@bit
+def pancakes(c, i, p):
+    """ "n" of them. "from"/"to": the beats it grows between, from one."""
+    n = i.get("n", 10)
+    if "from" in i: n = 1 + int((n - 1) * p.u(i["from"], i["to"]) + .01)
+    shape(c, oval(0, -14, 330, 34), "#ffffff", 11)
+    for k in range(n): x = 13 * math.sin(k * 2.3); y = -50 - k * 50; q = cast.curve([(x - 230, y), (x - 210, y - 34), (x, y - 46), (x + 210, y - 34), (x + 230, y), (x + 200, y + 26), (x, y + 38), (x - 200, y + 26)], True); shape(c, q, "#eeb356", 11, k); c.drawPath(cast.curve([(x - 226, y - 4), (x, y + 14), (x + 226, y - 4)]), pen(6, "#a8641c", 0))
+    y = -50 - (n - 1) * 50; shape(c, box(-34, y - 78, 68, 44), "#ffe36a", 9)
+
+
+@bit
+def tick_list(c, i, p):
+    """A child's plan, in crayon, on squared paper. "rows": [[text, at], ...]"""
+    c.rotate(-3); shape(c, box(-330, -700, 660, 700), "#fffdf0", 11); [c.drawLine(-324, y, 324, y, pen(3, "#b9d8ee", 0)) for y in range(-590, -20, 62)]; c.drawLine(-250, -694, -250, -6, pen(3, "#f0a0a0", 0)); D.draw_text(c, i.get("t", "MY PLAN"), -220, -690, 520, 110, FONT, 76, "#e8472f")
+    for k, (q, a) in enumerate(i["rows"]):
+        if p(a): c.save(); c.translate(-220, -540 + k * 156); c.rotate((-2, 1.5, -1)[k % 3]); D.draw_text(c, q, 0, -40, 530, 130, FONT, 54, ("#2a62c9", "#17a02a", "#a23bc9")[k % 3], lead=1.1); c.restore()
+
+
+@bit
+def ruler(c, i, p):
+    """Pencil marks up a door frame. "at4": the one that matters."""
+    shape(c, box(-70, -860, 140, 900), "#e9d2b0", 11)
+    for k in range(1, 9): w = 66 if k % 2 == 0 else 34; c.drawLine(-66, -k * 100, -66 + w, -k * 100, pen(8, wob=0)); k % 2 == 0 and text(c, str(k // 2 + 1), 36, -k * 100, 60, 60, 44)
+    if i.get("mark"): c.drawLine(-190, i["mark"], 70, i["mark"], pen(12, RED, 1))
+
+
+@bit
+def car(c, i, p):
+    """Side on, 900 long, going left. "in": who is at a window, as on the bus (win 0 or 1)."""
+    from . import classic as C
+    col = i.get("color", "#6fb7e9"); shape(c, poly((-450, -60), (-456, -190), (-420, -230), (-270, -250), (-190, -430), (250, -430), (340, -250), (440, -230), (456, -60)), col, 13)
+    for k, (x0, x1, q) in enumerate(((-236, 10, ((-236, -250), (-170, -404), (10, -404), (10, -250))), (44, 300, ((44, -250), (44, -404), (234, -404), (306, -250))))):
+        b = poly(*q); c.drawPath(b, fill("#e6f4fb")); c.save(); c.clipPath(b)
+        for w in i.get("in", []):
+            if w["win"] == k and p(w.get("at", 0)): C.wojak(c, C.who(w["wojak"], p), (x0 + x1) / 2 + w.get("dx", 0), -210, w.get("h", 190), bool(w.get("flip", True)))
+        c.restore(); c.drawPath(b, pen(11, wob=.4))
+    c.drawLine(28, -246, 28, -70, pen(8, wob=0)); c.drawLine(60, -200, 110, -200, pen(11, wob=0)); shape(c, oval(-446, -170, 16, 26), "#ffe36a", 8)
+    for x in (-270, 280): c.drawCircle(x, -60, 78, fill(INK)); c.drawCircle(x, -60, 34, fill("#cfcfcf"))
+    if i.get("puff"): [shape(c, oval(520 + k * 66, -80 - k * 22, 26 + k * 10, 22 + k * 8), "#ffffff", 7) for k in range(3)]
+
+
+@bit
+def steps(c, i, p):
+    """Five stairs going up to the right, and a shoe on them ("on": which)."""
+    q = [(-300, 0)]
+    for k in range(5): q += [(-300 + 120 * k, -84 * (k + 1)), (-300 + 120 * (k + 1), -84 * (k + 1))]
+    shape(c, poly(*q, (300, 0)), "#e4e4e4", 12)
+    if "on" in i: k = i["on"]; c.save(); c.translate(-238 + 120 * k, -84 * (k + 1) - 4); c.scale(.32, .32); BITS["shoe"](c, {"color": "#444444"}, p); c.restore()
+
+
+@bit
+def owed(c, i, p):
+    """A receipt for being helped once. "rows": [[text, at], ...]; it gets longer."""
+    on = [q for q, a in i["rows"] if p(a)]; h = 190 + 96 * len(on); y0 = -i.get("top", 780); q = [(-250, y0), (250, y0), (250, y0 + h)] + [(250 - 50 * (k + 1), y0 + h - (0 if k % 2 else 26)) for k in range(10)]; shape(c, poly(*q), "#ffffff", 11); text(c, i.get("t", "1 FAVOUR"), 0, y0 + 70, 450, 100, 70); c.drawLine(-210, y0 + 132, 210, y0 + 132, pen(5))
+    for k, r in enumerate(on): text(c, r, 0, y0 + 190 + 96 * k, 460, 88, 50, RED if k == len(on) - 1 and len(on) == len(i["rows"]) else INK)
+
+
+@bit
+def cloth(c, i, p):
+    """A checked one."""
+    q = poly((-130, 0), (-150, -96), (-60, -120), (40, -100), (150, -124), (130, -10), (30, 14), (-40, -6)); shape(c, q, "#ffffff", 10); c.save(); c.clipPath(q)
+    for k in range(-4, 5): c.drawLine(k * 44, -140, k * 44 + 8, 30, pen(13, "#e2564c", 0)); c.drawLine(-160, -60 + k * 36, 160, -66 + k * 36, pen(9, "#e2564c", 0))
+    c.restore(); c.drawPath(q, pen(10))
+
+
+# ---------- 005: lost property ----------
+def _tag(c, t, x, y, w=250, h=130, rot=8, size=48):
+    c.save(); c.translate(x, y); c.rotate(rot); shape(c, poly((-w / 2 + 34, -h / 2), (w / 2, -h / 2), (w / 2, h / 2), (-w / 2 + 34, h / 2), (-w / 2, 0)), "#fff6df", 9); c.drawCircle(-w / 2 + 32, 0, 9, fill(INK)); text(c, t, 18, 0, w - 70, h - 16, size, lead=1.05); c.restore()
+
+
+@bit
+def tag(c, i, p): _tag(c, i["t"], 0, 0, i.get("w", 420), i.get("h", 200), i.get("tilt", -4), i.get("size", 64))
+
+
+@bit
+def banana(c, i, p):
+    """900 long, lying on its back. "tag": what the label says. "eyes": it looks back."""
+    q = skia.Path(); q.moveTo(-420, -420); q.cubicTo(-400, -90, -60, 60, 330, -90); q.lineTo(410, -170); q.lineTo(376, -226); q.cubicTo(120, -160, -170, -190, -300, -440); q.lineTo(-312, -530); q.lineTo(-400, -524); q.close(); shape(c, q, "#ffd93b", 15)
+    c.drawPath(cast.curve([(-372, -420), (-270, -220), (-60, -100), (160, -90), (350, -132)]), pen(9, "#b98a12", 0)); c.drawPath(poly((330, -90), (410, -170), (376, -226), (322, -206)), fill(INK)); c.drawPath(poly((-312, -530), (-400, -524), (-404, -478), (-308, -484)), fill("#5b4a12"))
+    for x, y in ((-230, -300), (-60, -170), (120, -150)): c.drawOval(rect(x, y, 34, 14), fill("#8a6a12"))
+    if i.get("tag"): c.drawPath(cast.curve([(-356, -470), (-250, -560), (-120, -500)]), pen(7, wob=0)); _tag(c, i["tag"], 50, -470, i.get("tw", 370), 170, 6, i.get("size", 76))
+
+
+@bit
+def racks(c, i, p):
+    """The wall of the lost property office, 1920 wide, its floor at 0: boxes, each with a tag. "skip": empty places. "hot": {n: colour}"""
+    for r in range(3):
+        y = -170 - r * 250
+        for k in range(8):
+            n = r * 8 + k; x = -840 + k * 240 + 14 * math.sin(n * 3)
+            if n in i.get("skip", ()): continue
+            w, h = 150 + 30 * math.sin(n * 1.9), 118 + 34 * math.cos(n * 2.7); shape(c, box(x - w / 2, y - h, w, h), ("#c89a63", "#d9b98c", "#b98a56")[n % 3], 6, n); c.drawLine(x, y - h, x, y, pen(5, "#8a5a2c", 0)); shape(c, box(x - 34, y - h * .58, 68, 42), "#fff6df", 4, n)
+        c.drawRect(rect(-970, y, 1940, 26), fill("#9c6a38")); [c.drawLine(-970, q, 970, q, pen(6)) for q in (y, y + 26)]
+
+
+@bit
+def sign(c, i, p):
+    """Hangs from the bar on two strings."""
+    w = i.get("w", 760); [c.drawLine(x, -260, x, -60, pen(7)) for x in (-w * .36, w * .36)]; shape(c, box(-w / 2, -80, w, 150), i.get("color", "#fff6df"), 12); text(c, i.get("t", "LOST PROPERTY"), 0, -6, w - 40, 130, i.get("size", 84))
+
+
+@bit
+def desk(c, i, p):
+    """The counter, 1920 wide unless "w", its top at 0. "open": you can see underneath."""
+    w = i.get("w", 1960); shape(c, box(-w / 2, 0, w, i.get("h", 600)), "#c98f55", 11); shape(c, box(-w / 2 - 20, -20, w + 40, 48), "#d9a066", 11)
+    if i.get("open"): x, ww = i["open"]; shape(c, box(x - ww / 2, 70, ww, 520), "#5b3a1c", 11)
+
+
+@bit
+def service(c, i, p):
+    """The brass bell on the counter. "dings": how many times. "broken": it was a long week."""
+    if i.get("broken"):
+        c.save(); c.translate(150, -60); c.rotate(38); c.drawPath(_dome(), fill("#f2c21b")); c.drawPath(_dome(), pen(12)); c.restore(); shape(c, box(-250, -44, 300, 44), "#5a5a5a", 11); c.drawPath(cast.curve([(-100 + 34 * (-1) ** k, -44 - k * 26) for k in range(10)]), pen(11, "#555555", 0)); shape(c, oval(-66, -300, 30, 24), "#f2c21b", 9); return
+    shape(c, box(-210, -44, 420, 44), "#5a5a5a", 11); c.save(); c.translate(0, -44); c.drawPath(_dome(), fill("#f2c21b")); c.drawPath(_dome(), pen(12)); c.drawPath(cast.curve([(-120, -50), (-96, -110), (-50, -146)]), pen(9, "#ffffff", 0)); c.restore(); shape(c, oval(0, -232, 30, 24), "#f2c21b", 9)
+    for k, (x, y, r) in enumerate(((-250, -330, -14), (30, -450, 4), (290, -330, 13), (-330, -500, -8), (330, -520, 9), (-60, -620, -5))[:i.get("dings", 0)]): c.save(); c.translate(x, y); c.rotate(r); text(c, "DING", 0, 0, 320, 120, 90, RED); c.restore()
+
+
+def _dome(): q = skia.Path(); q.moveTo(-170, 0); q.cubicTo(-170, -230, 170, -230, 170, 0); q.close(); return q
+
+
+@bit
+def umbrella(c, i, p):
+    c.drawPath(cast.curve([(0, -420), (0, -60), (0, -60), (30, -10), (76, -14), (90, -60)]), pen(18, wob=0)); q = skia.Path(); q.moveTo(-260, -330); q.cubicTo(-220, -620, 220, -620, 260, -330); q.quadTo(195, -390, 130, -330); q.quadTo(65, -390, 0, -330); q.quadTo(-65, -390, -130, -330); q.quadTo(-195, -390, -260, -330); q.close(); shape(c, q, i.get("color", "#a77bd1"), 12); [c.drawPath(cast.curve([(x, -332), (x * .7, -480), (0, -548)]), pen(8, wob=0)) for x in (-130, 130)]
+
+
+@bit
+def carton(c, i, p):
+    """A cardboard box, open at the top: put somebody behind it. "t": what is written on the front."""
+    w, h = i.get("w", 640), i.get("h", 330); shape(c, box(-w / 2, -h, w, h), "#c89a63", 12); shape(c, poly((-w / 2, -h), (-w / 2 - 100, -h + 90), (-w / 2 - 70, -h + 110), (-w / 2, -h + 34)), "#b98a56", 10); shape(c, poly((w / 2, -h), (w / 2 + 100, -h + 90), (w / 2 + 70, -h + 110), (w / 2, -h + 34)), "#b98a56", 10); i.get("t") and text(c, i["t"], 0, -h * .48, w - 50, h - 60, i.get("size", 84), lead=1.08)
+
+
+@bit
+def confetti(c, i, p):
+    cols = ("#e23b32", "#ffd93b", "#4aa3e8", "#3da64a", "#f08ab4")
+    for k in range(i.get("n", 46)): c.save(); c.translate((k * 367) % 1800 - 900, (k * 211 + int(p.now * 8) * 34 * (1 + k % 3)) % 860 - 430); c.rotate(k * 47 + int(p.now * 8) * 24); c.drawRect(rect(-17, -9, 34, 18), fill(cols[k % 5])); c.restore()
+
+
+@bit
+def plank(c, i, p):
+    """A whole door, being taken somewhere. Nobody is asking."""
+    c.rotate(i.get("lean", 3)); shape(c, box(-190, -760, 380, 800), "#5fa36a", 13); [shape(c, box(x, y, 130, h), None, 8, k) for k, (x, y, h) in enumerate(((-155, -700, 270), (25, -700, 270), (-155, -370, 330), (25, -370, 330)))]; shape(c, oval(146, -392, 22, 22), "#f2c21b", 9)
+
+
+@bit
+def grip(c, i, p):
+    """Four fingers round the edge of something."""
+    for k in range(4): shape(c, box(-52, -k * 40, 104, 40), "#ffffff", 8, k); c.drawPath(oval(48, -k * 40 + 20, 16, 19), fill("#ffffff")); c.drawPath(cast.curve([(44, -k * 40 + 2), (66, -k * 40 + 20), (44, -k * 40 + 38)]), pen(8, wob=0))
+
+
+@bit
+def standinglamp(c, i, p):
+    """Bought in a panic. 760 high."""
+    shape(c, oval(0, -8, 110, 26), "#444444", 10); shape(c, box(-11, -560, 22, 552), "#444444", 8); shape(c, poly((-96, -760), (96, -760), (170, -520), (-170, -520)), "#ffd93b", 12); c.drawLine(80, -520, 80, -430, pen(6, wob=0)); c.drawCircle(80, -424, 10, fill(INK))
+    if i.get("tag"): _tag(c, i["tag"], 180, -400, 200, 110, 10, 48)
+
+
+@bit
+def shop(c, i, p):
+    shape(c, box(-420, -700, 840, 700), "#ffffff", 13); shape(c, box(-440, -760, 880, 150), i.get("color", "#2a62c9"), 13); text(c, i.get("t", "LAMPS"), 0, -686, 800, 130, 104, "#ffffff"); shape(c, box(-370, -540, 430, 420), "#e6f4fb", 11); shape(c, box(130, -540, 230, 540), "#b87d45", 11); c.drawCircle(160, -260, 13, fill(INK))
+    for x, k in ((-280, .42), (-155, .5), (-30, .42)): c.save(); c.translate(x, -126); c.scale(k, k); BITS["standinglamp"](c, {}, p); c.restore()
+
+
+@bit
+def brain(c, i, p):
+    """Yours, at midnight. It has had an idea."""
+    q = cast.curve([(-230, -160), (-260, -250), (-210, -330), (-130, -350), (-60, -410), (40, -400), (110, -370), (200, -340), (250, -250), (230, -160), (160, -110), (60, -90), (-60, -96), (-160, -100)], True); shape(c, q, "#f7a8bd", 13)
+    for a in ([(-150, -340), (-130, -290), (-170, -260), (-140, -230)], [(20, -396), (0, -340), (50, -320), (30, -290)], [(150, -350), (130, -310), (180, -290)], [(-210, -190), (-160, -180), (-140, -150)], [(210, -200), (160, -190), (150, -150)]): c.drawPath(cast.curve(a), pen(9, "#c25a78", 0))
+    for x in (-62, 62): shape(c, oval(x, -222, 44, 44), "#ffffff", 10); c.drawCircle(x + 14, -218, 17, fill(INK))
+    c.drawPath(cast.curve([(-60, -146), (0, -122), (70, -150)]), pen(10, wob=0)); [line(c, (x, -100), (x + d, -40), (x + d, 0), (x + d + 34, 0), w=11) for x, d in ((-70, -10), (60, 10))]
+
+
+@bit
+def bed(c, i, p):
+    """Somebody goes behind it. 1100 wide."""
+    shape(c, box(-560, -560, 50, 560), "#9c6a38", 11); shape(c, box(510, -380, 50, 380), "#9c6a38", 11); shape(c, cast.curve([(-510, -60), (-510, -260), (-380, -290), (0, -300), (380, -270), (510, -240), (510, -60)], True), "#4f86c6", 12); [c.drawPath(cast.curve([(x, -270), (x + 30, -180), (x + 6, -90)]), pen(8, wob=0)) for x in (-240, 40, 280)]
+
+
+@bit
+def closet(c, i, p):
+    """A cupboard, door ajar, two eyes in the dark. "look": -1 to 1. "say_t": how long it has been."""
+    shape(c, box(-260, -760, 520, 760), "#c98f55", 14); c.drawRect(rect(-210, -710, 420, 670), fill(INK)); x = i.get("look", 0) * 14
+    for q in (28, 132): c.drawOval(rect(q - 40, -500, 80, 92), fill("#ffffff")); c.drawCircle(q + x, -450, 19, fill(INK))
+    shape(c, poly((-210, -710), (-60, -760), (-60, 26), (-210, -40)), "#d9a066", 12); c.drawCircle(-88, -370, 15, fill(INK))
+
+
+@bit
+def weight(c, i, p):
+    """The heaviest box in the building. The floor has noticed."""
+    shape(c, box(-300, -330, 600, 350), "#c89a63", 13); c.drawRect(rect(-40, -324, 80, 338), fill("#e3c08c")); shape(c, box(-230, -240, 460, 170), "#fff6df", 9); text(c, i.get("t", "haha yeah"), 0, -155, 430, 150, i.get("size", 76))
+    for q in ([(-320, 24), (-420, 60), (-470, 40), (-590, 90)], [(320, 24), (400, 70), (480, 44), (600, 80)], [(-120, 28), (-150, 80), (-110, 110)], [(150, 28), (170, 90), (240, 104)]): line(c, *q, w=12)
+
+
+@bit
+def weekend(c, i, p):
+    """Sunday, sitting down, about to leave. "slap": both knees."""
+    on = "slap" in i and p(i["slap"]); y = -70 if on else 0
+    for s in (-1, 1): line(c, (s * 110, -210), (s * 190, -200), (s * 200, 0), (s * 270, 0), w=20); line(c, (s * 230, -480 + y / 2), (s * 330, -360), (s * 200, -220) if on else (s * 300, -250), w=20)
+    shape(c, box(-250, -700 + y, 500, 480), "#ffffff", 14); c.drawRect(rect(-243, -693 + y, 486, 120), fill("#f08a2c")); text(c, "SUNDAY", 0, -632 + y, 460, 110, 88, "#ffffff"); [c.drawCircle(x, -704 + y, 16, fill(INK)) for x in (-130, 130)]
+    for x in (-80, 80): c.drawOval(rect(x - 17, -490 + y, 34, 48), fill(INK)); c.drawLine(x - 40, -520 + y, x + 40, -520 + y, pen(11, wob=0))
+    c.drawPath(cast.curve([(-80, -350 + y), (0, -326 + y), (80, -350 + y)]), pen(13, wob=0))
+    if on: [c.drawLine(s * 210 + 50 * math.cos(a), -240 + 50 * math.sin(a), s * 210 + 110 * math.cos(a), -240 + 110 * math.sin(a), pen(13, RED, 1)) for s in (-1, 1) for a in ((-1.6, -.9, -.2, .5) if s > 0 else (-1.6, -2.2, -2.9, 2.6))]
+
+
+@bit
+def iron(c, i, p):
+    shape(c, box(-300, -20, 600, 34), "#8ec5ea", 11); line(c, (-160, 14), (160, 240), w=14); line(c, (160, 14), (-160, 240), w=14); shape(c, cast.curve([(-130, -24), (-130, -24), (-60, -110), (110, -120), (110, -120), (130, -24), (130, -24)], True), "#cfd6da", 11); c.drawPath(cast.curve([(-30, -112), (-20, -176), (90, -176), (100, -118)]), pen(18, wob=0))
+
+
+@bit
+def onionbag(c, i, p):
+    """A net of onions."""
+    for x, y in ((-70, -60), (10, -56), (84, -64), (-34, -140), (50, -144), (6, -214)): shape(c, cast.curve([(x, y + 48), (x - 52, y + 10), (x - 34, y - 40), (x, y - 62), (x + 34, y - 40), (x + 52, y + 10)], True), "#f0a63c", 8)
+    q = cast.curve([(-24, -330), (-120, -180), (-150, -60), (-90, 0), (90, 0), (150, -60), (120, -180), (24, -330)], True); c.save(); c.clipPath(q); [(c.drawLine(k * 44, 0, k * 44 + 330, -330, pen(4, RED, 0)), c.drawLine(k * 44, 0, k * 44 - 330, -330, pen(4, RED, 0))) for k in range(-11, 12)]; c.restore(); c.drawPath(q, pen(8, RED, .5)); shape(c, box(-44, -390, 88, 64), RED, 8)
+
+
+@bit
+def checkout(c, i, p):
+    """The machine that is never wrong."""
+    shape(c, box(-330, -260, 660, 260), "#cfd6da", 13); shape(c, box(-60, -330, 120, 74), "#8a8a8a", 11); shape(c, box(-340, -800, 680, 480), "#444444", 13); shape(c, box(-300, -760, 600, 400), RED, 9); text(c, i.get("t", "UNEXPECTED ITEM"), 0, -560, 560, 340, i.get("size", 92), "#ffffff", 1.1); c.drawLine(0, -800, 0, -900, pen(15)); shape(c, oval(0, -930, 44, 44), "#ff5a4e", 11)
+    [c.drawLine(80 * math.cos(a), -930 + 80 * math.sin(a), 130 * math.cos(a), -930 + 130 * math.sin(a), pen(13, RED, 1)) for a in (-2.9, -2.3, -.85, -.25)]
+
+
+@bit
+def notes(c, i, p):
+    """Music, bobbing twice a second."""
+    for k, (x, y, z) in enumerate(((-170, 0, 1), (0, -90, 1.25), (180, -20, 1))[:i.get("n", 3)]):
+        y += 16 * (int(p.now * 2 + k) % 2); c.save(); c.translate(x, y); c.scale(z, z); c.drawOval(rect(-34, -22, 46, 34), fill(i.get("color", INK))); c.drawLine(8, -8, 8, -110, pen(9, i.get("color", INK), 0)); c.drawPath(cast.curve([(8, -110), (46, -90), (48, -52)]), pen(10, i.get("color", INK), 0)); c.restore()
+
+
+@bit
+def machine(c, i, p):
+    """An answering machine. 1 new message."""
+    shape(c, box(-300, -230, 600, 230), "#444444", 13); shape(c, box(-250, -190, 190, 150), "#222222", 9); text(c, i.get("t", "1"), -155, -116, 170, 140, 120, "#ff4b3e"); [c.drawLine(10 + k * 34, -180, 10 + k * 34, -120, pen(9, "#111111", 0)) for k in range(8)]; [c.drawCircle(40 + k * 80, -70, 24, fill(q)) for k, q in enumerate((RED, "#cfd6da", "#cfd6da"))]
+
+
+@bit
+def show(c, i, p):
+    """A television. "in": who lives there: {wojak, x, h, at}. "t"/"button": or a question."""
+    shape(c, box(-60, -110, 120, 80), "#444444", 10); shape(c, box(-170, -40, 340, 40), "#444444", 10); shape(c, box(-460, -700, 920, 600), "#222222", 12); b = box(-424, -666, 848, 532); c.drawPath(b, fill(i.get("color", "#d9effa"))); c.save(); c.clipPath(b)
+    from . import classic as C
+    if i.get("in"): c.drawRect(rect(-430, -230, 860, 110), fill("#8fd07a")); c.drawLine(-430, -230, 430, -230, pen(7))
+    for w in i.get("in", []): p(w.get("at", 0)) and (C.wojak(c, w["wojak"], w["x"], -120, w.get("h", 330), bool(w.get("flip"))) if "wojak" in w else (c.save(), c.translate(w["x"], -120), c.scale(w["k"], w["k"]), BITS[w["d"]](c, w, p), c.restore()))
+    if i.get("t"): text(c, i["t"], 0, -440, 780, 340, i.get("size", 100))
+    if i.get("button"): shape(c, box(-190, -260, 380, 96), RED, 8); text(c, i["button"], 0, -212, 360, 90, 58, "#ffffff")
+    c.restore(); c.drawPath(b, pen(8))
+
+
+@bit
+def photo(c, i, p):
+    """An old print, 700 by 760, whoever is in it, and what is written underneath."""
+    from . import classic as C
+    c.rotate(i.get("tilt", -4)); shape(c, box(-350, -800, 700, 800), "#ffffff", 13); b = box(-305, -755, 610, 580); c.drawPath(b, fill("#ffe9b8")); c.save(); c.clipPath(b); [C.wojak(c, w["wojak"], w["x"], -176 + w.get("dy", 0), w["h"], bool(w.get("flip"))) for w in i["in"]]
+    if i.get("baby"): x, y = i["baby"]; c.save(); c.translate(x, y); shape(c, cast.curve([(-120, 60), (-140, -30), (-80, -96), (0, -110), (80, -90), (150, 0), (130, 80), (0, 120)], True), "#8ec5ea", 11); c.restore(); C.wojak(c, "zen_peaceful+tuft", x - 6, y + 66, 190)
+    if i.get("baby"): c.save(); c.translate(x, y); shape(c, cast.curve([(-150, 30), (-60, 16), (60, 20), (160, 6), (150, 90), (0, 140), (-130, 100)], True), "#8ec5ea", 11); c.restore()
+    c.restore(); c.drawPath(b, pen(9)); i.get("t") and text(c, i["t"], 0, -88, 620, 130, i.get("size", 80))
+
+
+@bit
+def chicken(c, i, p):
+    """Is this all right?"""
+    shape(c, oval(0, -14, 330, 40), "#ffffff", 11); shape(c, cast.curve([(-240, -40), (-250, -170), (-130, -270), (60, -270), (200, -190), (220, -60), (120, -20), (-120, -16)], True), "#f3c9a8", 13); shape(c, cast.curve([(60, -60), (40, -160), (130, -210), (230, -170), (260, -90), (180, -40)], True), "#f3c9a8", 12); shape(c, box(236, -160, 90, 26), "#ffffff", 9); [shape(c, oval(334, y, 20, 18), "#ffffff", 8) for y in (-164, -132)]; c.drawPath(cast.curve([(-190, -130), (-120, -190), (-40, -200)]), pen(9, wob=0))
+    if i.get("smell"): [c.drawPath(cast.curve([(x, -310), (x + 26, -350), (x - 20, -390), (x + 14, -440)]), pen(12, "#6fae3a", 0)) for x in (-130, -20, 90)]
+
+
+@bit
+def prints(c, i, p):
+    """Footprints along the ground: "xs" where they are, "k" how big."""
+    for n, x in enumerate(i["xs"]): y = 22 * (n % 2); z = i.get("z", 1); c.drawOval(rect(x - 34 * z, y - 11 * z, 48 * z, 22 * z), fill(i.get("color", INK))); c.drawOval(rect(x + 20 * z, y - 9 * z, 20 * z, 18 * z), fill(i.get("color", INK)))
+
+
+@bit
+def yoghurt(c, i, p):
+    """Banana. "n" of them (up to six, in twos). "open": the lid is off. "eaten": how many places are empty."""
+    n = i.get("n", 1)
+    for k in range(n):
+        if k >= n - i.get("eaten", 0): continue
+        x, y = ((k % 3 - 1) * 250, -(k // 3) * 262) if n > 1 else (0, 0); c.save(); c.translate(x, y); shape(c, poly((-104, -220), (104, -220), (82, 0), (-82, 0)), "#fff3b0", 12, k); q = skia.Path(); q.moveTo(-58, -128); q.cubicTo(-50, -70, 10, -46, 64, -76); q.cubicTo(20, -84, -16, -100, -34, -136); q.close(); shape(c, q, "#ffd93b", 7)
+        if n == 1 or i.get("word"): text(c, "banana", 0, -172, 190, 60, 44)
+        if i.get("open"): shape(c, oval(0, -222, 106, 24), "#fff9dc", 11); i.get("lid", 1) and shape(c, poly((70, -238), (130, -350), (300, -330), (250, -236), (108, -220)), "#cfd6da", 9)
+        else: shape(c, box(-116, -246, 232, 30), "#cfd6da", 10)
+        c.restore()
+
+
+@bit
+def package(c, i, p):
+    """The parcel. Brown paper, string, a label in somebody's handwriting."""
+    shape(c, box(-300, -430, 600, 430), "#c89a63", 13); [c.drawLine(*q, pen(13, "#ffffff", 0)) for q in ((0, -424, 0, -6), (-294, -330, 294, -330))]; [c.drawPath(cast.curve(q), pen(12)) for q in ([(0, -430), (-90, -530), (-150, -480), (0, -430)], [(0, -430), (90, -530), (150, -480), (0, -430)])]
+    c.save(); c.translate(0, -165); c.rotate(-3); shape(c, box(-230, -110, 460, 220), "#fff6df", 10); i.get("t") and text(c, i["t"], 0, 0, 430, 200, i.get("size", 84), "#1f3fa8", 1.12); c.restore()
+
+
+@bit
+def horse(c, i, p):
+    """From an aunt. 700 long, facing left."""
+    b = i.get("color", "#a5692f"); [shape(c, box(x, -210, 46, 210), b, 11) for x in (-120, -40, 150, 220)]; shape(c, cast.curve([(290, -330), (380, -300), (370, -170), (330, -130), (330, -230)], True), "#4a2d12", 11); shape(c, cast.curve([(-160, -340), (0, -370), (200, -370), (300, -300), (280, -190), (100, -160), (-120, -170)], True), b, 13)
+    shape(c, cast.curve([(-150, -210), (-190, -400), (-290, -440), (-380, -430), (-400, -500), (-300, -560), (-220, -610), (-130, -570), (-60, -440), (-20, -340)], True), b, 13); shape(c, cast.curve([(-190, -620), (-130, -600), (-50, -500), (10, -370), (-60, -380), (-120, -480)], True), "#4a2d12", 11); shape(c, poly((-226, -604), (-214, -680), (-170, -606)), b, 10); c.drawCircle(-272, -528, 15, fill(INK)); c.drawPath(cast.curve([(-390, -460), (-350, -446), (-310, -452)]), pen(9, wob=0))
+    if i.get("bow"): [shape(c, poly((-110, -330), (-110 + s * 90, -390), (-110 + s * 90, -270)), RED, 10) for s in (-1, 1)]; shape(c, oval(-110, -330, 24, 24), RED, 9)
+
+
+@bit
+def heart(c, i, p): shape(c, cast.curve([(0, 0), (0, 0), (-110, -90), (-96, -186), (-28, -186), (0, -140), (0, -140), (28, -186), (96, -186), (110, -90)], True), i.get("color", RED), 11)
+
+
+@bit
+def house(c, i, p):
+    shape(c, box(-260, -400, 520, 400), "#ffffff", 13); shape(c, poly((-320, -390), (0, -640), (320, -390)), "#d9594c", 13); shape(c, box(-60, -230, 140, 230), "#5fa36a", 11); c.drawCircle(56, -116, 11, fill(INK)); [shape(c, box(x, -330, 100, 90), "#d9effa", 9) for x in (-210, 120)]; i.get("t") and text(c, i["t"], 10, -270, 130, 60, 56)
+
+
+@bit
+def fisheye(c, i, p):
+    """Through the peephole: number six's door, and number six's parcel. Radius 420."""
+    c.drawRect(rect(-3000, -3000, 6000, 6000), fill(INK)); q = oval(0, 0, 420, 420); c.drawPath(q, fill("#ffffff")); c.save(); c.clipPath(q); c.drawRect(rect(-450, 250, 900, 300), fill("#e4e4e4")); c.translate(0, 250); c.save(); c.scale(.82, .74); BITS["knock"](c, {"num": "6"}, p); c.restore(); c.translate(60, 90); c.scale(.55, .55); BITS["package"](c, {"t": "to: No. 6"}, p); c.restore()
+
+
+@bit
+def nothing(c, i, p):
+    """A speech bubble with nothing in it."""
+    from . import classic as C
+    C.bubble(c, -330, -170, 660, 340, i.get("side", "left"))
+
+
+@bit
+def jumper(c, i, p):
+    """Over the back of something."""
+    shape(c, poly((-120, -270), (-50, -290), (50, -290), (120, -270), (270, -110), (200, -50), (120, -130), (126, 0), (-126, 0), (-120, -130), (-200, -50), (-270, -110)), i.get("color", "#3da64a"), 11); c.drawPath(cast.curve([(-50, -290), (0, -250), (50, -290)]), pen(10, wob=0)); [c.drawLine(-118, y, 118, y, pen(14, "#ffffff", 0)) for y in (-170, -120)]
+
+
+@bit
+def crisps(c, i, p):
+    """Last night's."""
+    shape(c, poly((-110, -280), (-74, -262), (-36, -280), (0, -262), (36, -280), (74, -262), (110, -280), (96, -140), (112, 0), (-112, 0), (-96, -140)), RED, 11); shape(c, oval(0, -140, 78, 52), "#ffd93b", 8); text(c, "CRISPS", 0, -140, 146, 70, 36)
+    for x, y in ((-170, -14), (150, -10), (196, -30)): shape(c, oval(x, y, 26, 16), "#ffe08a", 6)

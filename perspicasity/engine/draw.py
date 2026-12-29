@@ -45,7 +45,7 @@ REGIONS = {
     "walking_outdoors_sun": "sswss",
 }
 NAMES = sorted(p.stem for p in SPRITES.glob("*.png")) + cast.NAMES
-WEAR = ("hat", "shades")   # "happy_smiling+hat": put on over any face, so nobody has to change clothes for it
+WEAR = ("hat", "shades", "tuft", "mask")   # "happy_smiling+hat": put on over any face, so nobody has to change clothes for it (tuft and mask: classic only)
 NAMES += [f"{n}+{q}" for n in NAMES for q in WEAR]
 
 

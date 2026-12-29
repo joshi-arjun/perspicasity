@@ -9,7 +9,7 @@ The bar carries the setup or the code's name, so the video can be followed with 
 Any scene (and any line of a Short) may have a "classic" object. Its fields replace the scene's own in this look only:
 bar     a string, or [[text, at], ...]            pos    [x, h] of the wojak: centre, height (820 is life size). flip turns him round
 box     [x, y, w, h] for the words                draw   what else is on the page, in front ("back": true: behind):
-        {"d": a drawing from doodles.py, x, y, k, rot, flip}, {"wojak", x, y, h, flip} (y: where the bust ends) or {"t", x, y, w, h, size, color}
+        {"d": a drawing from doodles.py, x, y, k, rot, flip}, {"wojak", x, y, h, flip} (y: where the bust ends; "ghost": he is not really there) or {"t", x, y, w, h, size, color}
         or {"say", x, y, w, size, side}: a speech bubble, its tail on that side. A chapter with a "draw" moves its face to the left to make room
         (x, y: the middle). All take at and until
 fx      {"type": "punch", at, until, k, x, y}: the picture jumps closer. {"type": "fry", at, until}: deep-fried. Twice a video at most
@@ -75,9 +75,11 @@ def sprite(name):
 
 
 def wear(c, what, crown):
-    """Shades, or a paper hat that has seen better parties."""
+    """Shades, a paper hat that has seen better parties, a burglar's mask, or the three hairs he had when he was nine ("tuft")."""
+    if what == "tuft": [c.drawPath(cast.curve([(crown[0] + a, crown[1] + 14), (crown[0] + b, crown[1] - 40), (crown[0] + d, crown[1] - e)]), pen(11, wob=0)) for a, b, d, e in ((-26, -50, -96, 66), (0, 6, -14, 104), (24, 46, 78, 74))]; return
     if what == "shades":
         c.drawPath(cast.curve([(446, 266), (380, 256), (330, 246), (316, 254), (318, 272)]), pen(9, wob=0)); c.drawPath(cast.curve([(560, 262), (592, 250), (626, 262)]), pen(8, wob=0)); [c.drawCircle(x, 277, 62, fill(INK)) for x in (505, 678)]; return
+    if what == "mask": x, y = crown[0] + 104, crown[1] + 236; c.drawPath(cast.curve([(x - 180, y - 34), (x, y - 48), (x + 170, y - 40), (x + 176, y + 50), (x + 60, y + 58), (x, y + 34), (x - 60, y + 64), (x - 184, y + 52)], True), fill(INK)); [(c.drawOval(rect(x + d - 36, y - 18, 72, 42), fill("#ffffff")), c.drawCircle(x + d + 8, y + 4, 15, fill(INK))) for d in (-88, 88)]; return
     c = getattr(c, "raw", c); c.save(); c.translate(*crown); c.rotate(-9); c.scale(.84, .84); cone = skia.Path(); cone.moveTo(-104, 14); cone.quadTo(0, 52, 104, 14); cone.lineTo(6, -206); cone.lineTo(-6, -206); cone.close(); c.drawPath(cone, fill("#ffd93b")); c.save(); c.clipPath(cone, skia.ClipOp.kIntersect, True)
     for y in (-10, -84, -158): c.drawPath(cast.curve([(-130, y + 26), (0, y + 34), (130, y - 26)]), pen(24, "#e23b32", 0))
     c.restore(); c.drawPath(cone, pen(7, wob=0)); c.drawCircle(0, -214, 27, fill("#4aa3e8")); c.drawCircle(0, -214, 27, pen(7, wob=0)); c.restore()
@@ -424,7 +426,7 @@ SCENES.update(card=card, opener=opener)
 def extras(c, s, p, back):
     for i in s.get("draw", []):
         if bool(i.get("back")) != back or not p(i.get("at", 0)) or "until" in i and p(i["until"]): continue
-        if "wojak" in i: wojak(c, who(i["wojak"], p), i["x"], i.get("y", H + 2), i.get("h", 600), bool(i.get("flip"))); i.get("name") and name_strip(c, i["name"], i["x"]); continue
+        if "wojak" in i: "ghost" in i and c.saveLayerAlpha(None, 90); wojak(c, who(i["wojak"], p), i["x"], i.get("y", H + 2), i.get("h", 600), bool(i.get("flip"))); "ghost" in i and c.restore(); i.get("name") and name_strip(c, i["name"], i["x"]); continue
         with pop(c, i["x"], i["y"], p.t(i.get("at", 0)) if i.get("at", 0) > 0 else 9):
             if "say" in i: w = i.get("w", 520); z, rs = D.fit(i["say"], FONT, w, 400, i.get("size", 84), lead=1.16); bw, bh = max(m for _, m in rs) + 80, len(rs) * z * 1.16 + 56; bubble(c, i["x"] - bw / 2, i["y"] - bh / 2, bw, bh, i.get("side", "left")); put(c, i["say"], i["x"] - bw / 2 + 40, i["y"] - bh / 2 + 24, bw - 78, bh - 46, z, under=True, lead=1.16); continue
             if "t" in i and "d" not in i: w, h = i.get("w", 600), i.get("h", 200); put(c, i["t"], i["x"] - w / 2, i["y"] - h / 2, w, h, i.get("size", 60), i.get("color", INK), i.get("align", "center"), under=True, cut="cut" in i and p(i["cut"])); continue
