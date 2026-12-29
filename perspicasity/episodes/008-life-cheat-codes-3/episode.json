@@ -2,7 +2,7 @@
  "slug": "008-life-cheat-codes-3",
  "format": "deep",
  "kind": "story",
- "theme": "obsidian",
+ "theme": "classic",
  "voice": "am_michael",
  "speed": 1.0,
  "mood": "lofi",
@@ -10,7 +10,37 @@
  "thumb": {
   "title": "lock the door. say *\"pelican\"*",
   "wojak": "minimalist_frugal_happy+shades",
-  "lead": 1.05
+  "lead": 1.05,
+  "classic": {
+   "title": "remind me about the goat",
+   "wojak": "mind_blown_realization",
+   "bar_h": 200,
+   "bar_size": 116,
+   "pos": [
+    225,
+    480
+   ],
+   "draw": [
+    {
+     "d": "bus",
+     "x": 1190,
+     "y": 742,
+     "k": 0.92,
+     "at": 0,
+     "in": [
+      {
+       "d": "goat",
+       "bust": 1,
+       "win": 0,
+       "k": 0.6,
+       "dx": 70,
+       "dy": 155,
+       "flip": 1
+      }
+     ]
+    }
+   ]
+  }
  },
  "thumb_b": {
   "title": "15 cheat codes",
@@ -43,7 +73,31 @@
     "wojak": "thinking_chin",
     "fill": 1.15
    }
-  ]
+  ],
+  "classic": {
+   "size": 82,
+   "tiles": [
+    {
+     "t": "the goat",
+     "d": "goat",
+     "bust": 1,
+     "k": 0.3,
+     "dy": 100
+    },
+    {
+     "t": "say \"pelican\"",
+     "art": "pelican"
+    },
+    {
+     "t": "two forks",
+     "art": "pie"
+    },
+    {
+     "t": "one mop",
+     "art": "mop"
+    }
+   ]
+  }
  },
  "short": {
   "title": "lose it *all at once*",
@@ -59,6 +113,26 @@
     },
     "right": {
      "wojak": "cast:sister:thinking"
+    },
+    "classic": {
+     "draw": [
+      {
+       "say": "you said you'd book it",
+       "x": 560,
+       "y": 640,
+       "at": 0.1,
+       "side": "right",
+       "w": 620,
+       "size": 80
+      },
+      {
+       "say": "oh no",
+       "x": 430,
+       "y": 860,
+       "at": 0.7,
+       "size": 80
+      }
+     ]
     }
    },
    {
@@ -66,7 +140,45 @@
     "w": "stubborn_arms_crossed",
     "look": "object",
     "object": "flag",
-    "inch": true
+    "inch": true,
+    "classic": {
+     "blank": 1,
+     "draw": [
+      {
+       "d": "surrender",
+       "x": 620,
+       "y": 1700,
+       "k": 1.0,
+       "at": 0,
+       "up": 0.12,
+       "until": 0.35
+      },
+      {
+       "d": "surrender",
+       "x": 620,
+       "y": 1700,
+       "k": 1.0,
+       "at": 0.35,
+       "up": 0.24,
+       "until": 0.7
+      },
+      {
+       "d": "surrender",
+       "x": 620,
+       "y": 1700,
+       "k": 1.0,
+       "at": 0.7,
+       "up": 0.36
+      },
+      {
+       "wojak": "stubborn_arms_crossed",
+       "x": 350,
+       "h": 680,
+       "at": 0,
+       "y": 1922
+      }
+     ]
+    }
    },
    {
     "s": "Well, you never said. Well, it wasn't clear. Well, *who even owns a diary?*",
@@ -97,14 +209,63 @@
       "t": "well, who even owns a diary?",
       "at": 0.6
      }
-    ]
+    ],
+    "classic": {
+     "draw": [
+      {
+       "wojak": "angry_crying_rage",
+       "x": 540,
+       "h": 480,
+       "at": 0,
+       "y": 1922
+      }
+     ]
+    }
    },
    {
     "s": "It takes all night. So here's the cheat code. *Lose it all at once*.",
     "w": "thinking_chin",
     "look": "object",
     "object": "flag",
-    "up": 0.7
+    "up": 0.7,
+    "classic": {
+     "blank": 1,
+     "draw": [
+      {
+       "d": "surrender",
+       "x": 620,
+       "y": 1700,
+       "k": 1.0,
+       "at": 0,
+       "up": 0.36,
+       "until": 0.7
+      },
+      {
+       "d": "surrender",
+       "x": 620,
+       "y": 1700,
+       "k": 1.0,
+       "at": 0.7,
+       "up": 1
+      },
+      {
+       "wojak": [
+        [
+         "stubborn_arms_crossed",
+         0
+        ],
+        [
+         "relieved_sigh",
+         0.7
+        ]
+       ],
+       "x": 350,
+       "h": 680,
+       "at": 0,
+       "y": 1922
+      }
+     ]
+    }
    },
    {
     "s": "You're right. I said I'd book the lunch, *and I didn't*. I'll do it now.",
@@ -116,7 +277,10 @@
    {
     "s": "And that's it. There's *nothing left* to argue with.",
     "w": "minimalist_frugal_happy+shades",
-    "look": "type"
+    "look": "type",
+    "classic": {
+     "look": "face"
+    }
    },
    {
     "s": "His sister goes very quiet. Then she says, *are you ill?*",
@@ -130,7 +294,30 @@
     "right": {
      "wojak": "cast:sister:shocked"
     },
-    "speaker": "right"
+    "speaker": "right",
+    "classic": {
+     "speaker": null,
+     "draw": [
+      {
+       "say": "...",
+       "x": 620,
+       "y": 740,
+       "at": 0.1,
+       "side": "right",
+       "size": 130,
+       "until": 0.62
+      },
+      {
+       "say": "are you ill?",
+       "x": 560,
+       "y": 740,
+       "at": 0.62,
+       "side": "right",
+       "size": 100,
+       "w": 700
+      }
+     ]
+    }
    },
    {
     "s": "Four minutes later, *his mum rings*.",
@@ -151,14 +338,55 @@
     "right": {
      "wojak": "cast:mum:shifty"
     },
-    "speaker": "right"
+    "speaker": "right",
+    "classic": {
+     "speaker": null,
+     "draw": [
+      {
+       "say": "you AGREED with her?",
+       "x": 520,
+       "y": 720,
+       "at": 0.35,
+       "side": "right",
+       "size": 92,
+       "w": 640
+      }
+     ]
+    }
    },
    {
     "s": "She says, stay there. *I'm bringing soup*.",
     "w": "cast:mum:awkward",
     "who": "Mum",
     "look": "object",
-    "object": "soup"
+    "object": "soup",
+    "classic": {
+     "blank": 1,
+     "draw": [
+      {
+       "wojak": "cast:mum:awkward",
+       "x": 540,
+       "h": 1050,
+       "at": 0,
+       "y": 1922,
+       "until": 0.45
+      },
+      {
+       "wojak": "cast:mum:awkward",
+       "x": 540,
+       "h": 900,
+       "at": 0.45,
+       "y": 1500
+      },
+      {
+       "d": "pot",
+       "x": 540,
+       "y": 1880,
+       "k": 1.25,
+       "at": 0.45
+      }
+     ]
+    }
    }
   ]
  },
@@ -274,7 +502,10 @@
        "size": 120,
        "dur": 0.2
       }
-     ]
+     ],
+     "classic": {
+      "lines": []
+     }
     },
     {
      "at": 1.2,
@@ -363,9 +594,145 @@
        "w": 430,
        "size": 72
       }
-     ]
+     ],
+     "classic": {
+      "put": [
+       {
+        "draw": "leafdoor",
+        "x": 1400,
+        "y": 960,
+        "num": "5",
+        "w": 330,
+        "h": 680,
+        "a": 0.55,
+        "knob": -1,
+        "until": 2
+       },
+       {
+        "wojak": [
+         [
+          "paranoid_looking_back",
+          0
+         ],
+         [
+          "zen_peaceful",
+          2.06
+         ],
+         [
+          "minimalist_frugal_happy+shades",
+          2.5
+         ]
+        ],
+        "x": 470,
+        "y": 985,
+        "h": 690
+       },
+       {
+        "draw": "bigkey",
+        "x": 1400,
+        "y": 610,
+        "k": 1.25,
+        "rot": -14,
+        "moves": [
+         {
+          "at": 1.72,
+          "dur": 2.0,
+          "a": 0,
+          "ease": "line"
+         }
+        ]
+       },
+       {
+        "draw": "pelican",
+        "x": 1500,
+        "y": 1000,
+        "k": 1.25,
+        "at": 2,
+        "moves": []
+       }
+      ],
+      "lines": [
+       {
+        "t": "did I lock it?",
+        "at": 1.42,
+        "x": 745,
+        "y": 330,
+        "w": 420,
+        "size": 84,
+        "until": 1.97
+       },
+       {
+        "t": "new word every morning",
+        "at": 2.45,
+        "x": 780,
+        "y": 240,
+        "w": 470,
+        "size": 100
+       }
+      ]
+     }
     }
-   ]
+   ],
+   "classic": {
+    "bar": [
+     [
+      "did you lock your door?",
+      0
+     ],
+     [
+      "1/15 The Lock Word",
+      0.72
+     ]
+    ],
+    "draw": [
+     {
+      "say": "PELICAN",
+      "x": 970,
+      "y": 400,
+      "at": 0.72,
+      "size": 120,
+      "w": 640,
+      "until": 1.2
+     },
+     {
+      "say": "...ok",
+      "x": 1090,
+      "y": 960,
+      "at": 1,
+      "size": 84,
+      "side": "right",
+      "until": 1.2
+     },
+     {
+      "d": "circle",
+      "x": 1290,
+      "y": 700,
+      "k": 1,
+      "at": 0.2,
+      "w": 330,
+      "h": 330,
+      "until": 0.72
+     }
+    ],
+    "fx": [
+     {
+      "type": "punch",
+      "x": 330,
+      "y": 760,
+      "k": 1.8,
+      "at": 0,
+      "until": 0.2
+     },
+     {
+      "type": "punch",
+      "x": 760,
+      "y": 420,
+      "k": 1.35,
+      "at": 0.72,
+      "until": 1
+     }
+    ]
+   }
   },
   {
    "type": "stop",
@@ -465,6 +832,78 @@
     "n": 2,
     "t": "The Last Line Is The Email",
     "at": 2.62
+   },
+   "classic": {
+    "bar": [
+     [
+      "Monday, on the bus",
+      0
+     ],
+     [
+      "2/15 The Last Line Is The Email",
+      2.62
+     ]
+    ],
+    "box": [
+     900,
+     230,
+     940,
+     790
+    ],
+    "items": [
+     {
+      "t": "hope you're well!",
+      "at": 0.15,
+      "mark": "x"
+     },
+     {
+      "t": "just a quick one",
+      "at": 0.35,
+      "mark": "x"
+     },
+     {
+      "t": "I know it's a busy time",
+      "at": 0.55,
+      "mark": "x"
+     },
+     {
+      "t": "can I have Friday off?",
+      "at": 1.4,
+      "mark": "check"
+     }
+    ],
+    "wojak": [
+     [
+      "phone_2am_stare",
+      0
+     ],
+     [
+      "awkward_blushing",
+      1
+     ],
+     [
+      "thinking_chin",
+      2
+     ]
+    ],
+    "draw": [
+     {
+      "d": "arrow",
+      "x": 0,
+      "y": 0,
+      "k": 1,
+      "at": 2.3,
+      "a": [
+       1800,
+       850
+      ],
+      "b": [
+       1800,
+       300
+      ],
+      "bend": 60
+     }
+    ]
    }
   },
   {
@@ -651,7 +1090,20 @@
      "size": 96,
      "align": "right"
     }
-   ]
+   ],
+   "classic": {
+    "bar": "meanwhile, on the bus",
+    "draw": [
+     {
+      "d": "goat",
+      "x": 960,
+      "y": 1720,
+      "k": 1.0,
+      "at": 0.62,
+      "bust": 1
+     }
+    ]
+   }
   },
   {
    "type": "chapter",
@@ -661,7 +1113,19 @@
    "n": 9,
    "title": "The Meeting",
    "wojak": "mirror_doubt",
-   "mood": "lofi"
+   "mood": "lofi",
+   "classic": {
+    "draw": [
+     {
+      "d": "flipchart",
+      "x": 1390,
+      "y": 1010,
+      "k": 1.15,
+      "at": 0.1,
+      "t": "SLIDE 1 of 94"
+     }
+    ]
+   }
   },
   {
    "type": "stop",
@@ -774,6 +1238,27 @@
     "n": 4,
     "t": "What Am I Missing?",
     "at": 1.05
+   },
+   "classic": {
+    "lines": [
+     {
+      "t": "\"that's wrong\"",
+      "at": 0.35,
+      "style": "body",
+      "cut": 1.05,
+      "size": 84
+     },
+     {
+      "t": "you're wrong? you find out quietly",
+      "at": 1.5,
+      "style": "body"
+     },
+     {
+      "t": "they're wrong? *so do they*",
+      "at": 2,
+      "style": "big"
+     }
+    ]
    }
   },
   {
@@ -830,6 +1315,20 @@
     "n": 5,
     "t": "Put A Name On It",
     "at": 1.72
+   },
+   "classic": {
+    "draw": [
+     {
+      "d": "circle",
+      "x": 1360,
+      "y": 560,
+      "k": 1,
+      "at": 1.2,
+      "w": 690,
+      "h": 120,
+      "until": 2
+     }
+    ]
    }
   },
   {
@@ -965,7 +1464,10 @@
      "size": 120,
      "align": "center"
     }
-   ]
+   ],
+   "classic": {
+    "bar": "11 o'clock"
+   }
   },
   {
    "type": "chat",
@@ -1016,7 +1518,10 @@
      "at": 2.6
     }
    ],
-   "mood": "lofi"
+   "mood": "lofi",
+   "classic": {
+    "bar": "a photo from Dan"
+   }
   },
   {
    "type": "chapter",
@@ -1026,7 +1531,19 @@
    "n": 12,
    "title": "The Phone Call",
    "wojak": "time_clock_panic",
-   "mood": "tense"
+   "mood": "tense",
+   "classic": {
+    "draw": [
+     {
+      "d": "tap",
+      "x": 1390,
+      "y": 1010,
+      "k": 0.93,
+      "at": 0.2,
+      "t": "DAY 19"
+     }
+    ]
+   }
   },
   {
    "type": "say",
@@ -1089,7 +1606,18 @@
    "n": 1,
    "title": "Lunch",
    "wojak": "cast:priya:happy",
-   "mood": "lofi"
+   "mood": "lofi",
+   "classic": {
+    "draw": [
+     {
+      "d": "plate",
+      "x": 1430,
+      "y": 900,
+      "k": 1.25,
+      "at": 0.1
+     }
+    ]
+   }
   },
   {
    "type": "stage",
@@ -1498,9 +2026,71 @@
        "w": 520,
        "size": 104
       }
-     ]
+     ],
+     "classic": {
+      "put": [
+       {
+        "wojak": "listening_attentive",
+        "x": 330,
+        "y": 985,
+        "h": 640
+       },
+       {
+        "wojak": "cast:priya:happy",
+        "x": 1590,
+        "y": 985,
+        "h": 640,
+        "flip": 1
+       },
+       {
+        "draw": "counter",
+        "x": -40,
+        "y": 850,
+        "w": 2000
+       },
+       {
+        "draw": "bigpie",
+        "x": 960,
+        "y": 856,
+        "k": 1.55
+       }
+      ],
+      "lines": [
+       {
+        "t": "*two* forks",
+        "at": 1.62,
+        "x": 560,
+        "y": 130,
+        "w": 800,
+        "size": 110,
+        "align": "center"
+       }
+      ]
+     }
     }
-   ]
+   ],
+   "classic": {
+    "draw": [
+     {
+      "d": "fork",
+      "x": 900,
+      "y": 840,
+      "k": 1.35,
+      "at": 1.3,
+      "rot": -14,
+      "back": true
+     },
+     {
+      "d": "fork",
+      "x": 1020,
+      "y": 840,
+      "k": 1.35,
+      "at": 1.62,
+      "rot": 14,
+      "back": true
+     }
+    ]
+   }
   },
   {
    "type": "chat",
@@ -1570,7 +2160,17 @@
      "dim": true
     }
    ],
-   "mood": "funny"
+   "mood": "funny",
+   "classic": {
+    "bar": "3/15 Remind Me About The Goat",
+    "fx": [
+     {
+      "type": "fry",
+      "at": 0.45,
+      "until": 0.75
+     }
+    ]
+   }
   },
   {
    "type": "chapter",
@@ -1580,7 +2180,18 @@
    "n": 5,
    "title": "The Post Office",
    "wojak": "drained_withered",
-   "mood": "lofi"
+   "mood": "lofi",
+   "classic": {
+    "draw": [
+     {
+      "d": "queue",
+      "x": 1390,
+      "y": 1040,
+      "k": 1.12,
+      "at": 0.1
+     }
+    ]
+   }
   },
   {
    "type": "duo",
@@ -2091,7 +2702,19 @@
       }
      ]
     }
-   ]
+   ],
+   "classic": {
+    "bar": [
+     [
+      "The Post Office",
+      0
+     ],
+     [
+      "on the bus, again",
+      1
+     ]
+    ]
+   }
   },
   {
    "type": "chapter",
@@ -2101,7 +2724,19 @@
    "n": 6,
    "title": "The Argument",
    "wojak": "cast:sister:quiet",
-   "mood": "tense"
+   "mood": "tense",
+   "classic": {
+    "draw": [
+     {
+      "d": "table",
+      "x": 1390,
+      "y": 1010,
+      "k": 1.35,
+      "at": 0.2,
+      "t": "NOT RESERVED"
+     }
+    ]
+   }
   },
   {
    "type": "chat",
@@ -2248,7 +2883,20 @@
    "n": 7,
    "title": "The Sofa",
    "wojak": "sleepy_bed_blanket",
-   "mood": "lofi"
+   "mood": "lofi",
+   "classic": {
+    "draw": [
+     {
+      "d": "tv",
+      "x": 1400,
+      "y": 1020,
+      "k": 1.12,
+      "at": 0.15,
+      "t": "are you still watching?",
+      "button": "yes"
+     }
+    ]
+   }
   },
   {
    "type": "stage",
@@ -2499,7 +3147,23 @@
    "n": 8,
    "title": "Number Six",
    "wojak": "cast:onions",
-   "mood": "lofi"
+   "mood": "lofi",
+   "classic": {
+    "draw": [
+     {
+      "d": "paper",
+      "x": 1400,
+      "y": 1000,
+      "k": 1.0,
+      "at": 0.1,
+      "w": 720,
+      "h": 660,
+      "rot": 4,
+      "size": 132,
+      "t": "PARTY!! everyone welcome"
+     }
+    ]
+   }
   },
   {
    "type": "say",
@@ -2605,6 +3269,18 @@
     "n": 14,
     "t": "Ask Late, Ask Once",
     "at": 0.25
+   },
+   "classic": {
+    "fx": [
+     {
+      "type": "punch",
+      "x": 1628,
+      "y": 1030,
+      "k": 1.6,
+      "at": 2.35,
+      "until": 2.95
+     }
+    ]
    }
   },
   {
@@ -2853,7 +3529,19 @@
       }
      ]
     }
-   ]
+   ],
+   "classic": {
+    "bar": [
+     [
+      "the landing",
+      0
+     ],
+     [
+      "5/15 Put A Name On It",
+      2.75
+     ]
+    ]
+   }
   },
   {
    "type": "stage",
@@ -3109,7 +3797,19 @@
       }
      ]
     }
-   ]
+   ],
+   "classic": {
+    "bar": [
+     [
+      "half past eight",
+      0
+     ],
+     [
+      "number six",
+      1
+     ]
+    ]
+   }
   },
   {
    "type": "quote",
@@ -3161,6 +3861,16 @@
       "at": 2.1,
       "size": 130
      }
+    ],
+    "bar": [
+     [
+      "number six",
+      0
+     ],
+     [
+      "15/15 Hand It Back",
+      1.3
+     ]
     ]
    }
   },
@@ -3231,7 +3941,18 @@
    ],
    "steps": [],
    "mood": "hopeful",
-   "hold": 0.5
+   "hold": 0.5,
+   "classic": {
+    "fx": [
+     {
+      "type": "punch",
+      "x": 292,
+      "y": 640,
+      "k": 1.5,
+      "at": 2.35
+     }
+    ]
+   }
   },
   {
    "type": "ride",
@@ -3332,7 +4053,210 @@
     }
    ],
    "mood": "funny",
-   "hold": 0.4
+   "hold": 0.4,
+   "classic": {
+    "type": "say",
+    "lines": [],
+    "bar": "the number 9",
+    "draw": [
+     {
+      "d": "post",
+      "x": 270,
+      "y": 860,
+      "k": 1.0,
+      "at": 0,
+      "t": "SCHOOL",
+      "until": 1
+     },
+     {
+      "d": "bus",
+      "x": 1200,
+      "y": 890,
+      "k": 0.86,
+      "at": 0,
+      "in": [
+       {
+        "wojak": "heartbroken_rain",
+        "win": 1,
+        "until": 0.6
+       },
+       {
+        "d": "goat",
+        "bust": 1,
+        "win": 0,
+        "at": 0.24,
+        "k": 0.56,
+        "dx": -70,
+        "dy": 140
+       }
+      ],
+      "until": 1
+     },
+     {
+      "d": "goat",
+      "x": 330,
+      "y": 1050,
+      "k": 0.6,
+      "at": 0,
+      "until": 0.24
+     },
+     {
+      "t": "by itself",
+      "x": 1130,
+      "y": 1000,
+      "w": 560,
+      "h": 130,
+      "size": 92,
+      "at": 0.3,
+      "until": 0.6
+     },
+     {
+      "d": "arrow",
+      "x": 0,
+      "y": 0,
+      "k": 1,
+      "at": 0.3,
+      "a": [
+       880,
+       1000
+      ],
+      "b": [
+       770,
+       690
+      ],
+      "bend": -50,
+      "until": 0.6
+     },
+     {
+      "wojak": "heartbroken_rain",
+      "x": 290,
+      "h": 520,
+      "at": 0.6,
+      "until": 1
+     },
+     {
+      "d": "bell",
+      "x": 1550,
+      "y": 1120,
+      "k": 1.0,
+      "at": 1,
+      "press": 1.72,
+      "until": 2
+     },
+     {
+      "d": "goat",
+      "x": 870,
+      "y": 1120,
+      "k": 1.0,
+      "at": 1,
+      "bust": 1,
+      "until": 1.72
+     },
+     {
+      "d": "goat",
+      "x": 1064,
+      "y": 1120,
+      "k": 1.0,
+      "at": 1.72,
+      "bust": 1,
+      "until": 2
+     },
+     {
+      "t": "two stops later...",
+      "x": 400,
+      "y": 360,
+      "w": 640,
+      "h": 300,
+      "size": 100,
+      "at": 1.05,
+      "until": 1.72
+     },
+     {
+      "t": "DING",
+      "x": 500,
+      "y": 560,
+      "w": 700,
+      "h": 200,
+      "size": 210,
+      "at": 1.72,
+      "color": "#e8000d",
+      "until": 2
+     },
+     {
+      "d": "post",
+      "x": 270,
+      "y": 890,
+      "k": 1.0,
+      "at": 2,
+      "t": "GARDEN CENTRE",
+      "flowers": 1,
+      "until": 3
+     },
+     {
+      "d": "bus",
+      "x": 1200,
+      "y": 890,
+      "k": 0.86,
+      "at": 2,
+      "open": 2.3,
+      "in": [
+       {
+        "d": "goat",
+        "bust": 1,
+        "win": 0,
+        "k": 0.56,
+        "dx": -70,
+        "dy": 140,
+        "until": 2.62
+       },
+       {
+        "wojak": "stoic_bearded_hat",
+        "win": 2
+       }
+      ],
+      "until": 3
+     },
+     {
+      "d": "goat",
+      "x": 1220,
+      "y": 1060,
+      "k": 0.8,
+      "at": 2.62,
+      "until": 3
+     },
+     {
+      "d": "bus",
+      "x": 400,
+      "y": 1420,
+      "k": 2.0,
+      "at": 3,
+      "open": 3,
+      "in": [
+       {
+        "wojak": "stoic_bearded_hat",
+        "win": 2
+       }
+      ]
+     },
+     {
+      "d": "goat",
+      "x": 420,
+      "y": 1070,
+      "k": 0.62,
+      "at": 3,
+      "flip": 1
+     },
+     {
+      "say": "see you Monday",
+      "x": 800,
+      "y": 385,
+      "at": 3.35,
+      "size": 110,
+      "side": "right",
+      "w": 760
+     }
+    ]
+   }
   },
   {
    "type": "stage",
@@ -3456,7 +4380,105 @@
        ]
       }
      ],
-     "lines": []
+     "lines": [],
+     "classic": {
+      "put": [
+       {
+        "wojak": "cast:stranger:happy+hat",
+        "x": 1080,
+        "y": 930,
+        "h": 520,
+        "laugh": [
+         0,
+         1
+        ]
+       },
+       {
+        "wojak": "cast:pyjamas:happy+hat",
+        "x": 890,
+        "y": 930,
+        "h": 500,
+        "laugh": [
+         0.02,
+         1
+        ]
+       },
+       {
+        "wojak": "cast:mrsbell:happy+hat",
+        "x": 270,
+        "y": 985,
+        "h": 640,
+        "laugh": [
+         0.1,
+         1
+        ],
+        "moves": [
+         {
+          "at": 0.42,
+          "x": 245,
+          "dur": 0.5,
+          "rot": -4
+         }
+        ]
+       },
+       {
+        "draw": "chair",
+        "x": 700,
+        "y": 1130,
+        "k": 1.4,
+        "moves": [
+         {
+          "at": 0.45,
+          "dur": 0.4,
+          "rot": 4
+         }
+        ]
+       },
+       {
+        "draw": "reach",
+        "x": 600,
+        "y": 642,
+        "k": 0.72,
+        "sleeve": "#8e4fa8",
+        "at": 0.45,
+        "from": [
+         [
+          -360,
+          470
+         ],
+         [
+          -330,
+          390
+         ],
+         [
+          -240,
+          200
+         ]
+        ]
+       },
+       {
+        "wojak": "cast:onions:happy+hat",
+        "x": 1690,
+        "y": 985,
+        "h": 640,
+        "flip": 1,
+        "laugh": [
+         0,
+         1
+        ]
+       },
+       {
+        "wojak": "happy_smiling+hat",
+        "x": 1330,
+        "y": 1000,
+        "h": 640,
+        "laugh": [
+         0.05,
+         1
+        ]
+       }
+      ]
+     }
     },
     {
      "at": 1,
@@ -3617,9 +4639,85 @@
        "size": 84,
        "until": 4.0
       }
-     ]
+     ],
+     "classic": {
+      "set": "plain",
+      "put": [
+       {
+        "wojak": [
+         [
+          "walking_outdoors_sun",
+          0
+         ],
+         [
+          "minimalist_frugal_happy",
+          4.22
+         ]
+        ],
+        "x": 440,
+        "y": 912,
+        "h": 640
+       },
+       {
+        "wojak": [
+         [
+          "cast:onions:awkward+hat",
+          0
+         ],
+         [
+          "cast:onions:smile+hat",
+          4.5
+         ]
+        ],
+        "x": 1530,
+        "y": 912,
+        "h": 630,
+        "flip": 1
+       },
+       {
+        "draw": "counter",
+        "x": -40,
+        "y": 905,
+        "w": 2000
+       }
+      ],
+      "lines": [
+       {
+        "t": "good luck with the washing-up",
+        "at": 3.55,
+        "x": 240,
+        "y": 100,
+        "w": 1440,
+        "size": 84,
+        "until": 4.0,
+        "align": "center"
+       }
+      ]
+     }
     }
-   ]
+   ],
+   "classic": {
+    "bar": [
+     [
+      "the number 9",
+      0
+     ],
+     [
+      "twenty to eleven",
+      1
+     ]
+    ],
+    "draw": [
+     {
+      "d": "dishes",
+      "x": 985,
+      "y": 1004,
+      "k": 0.92,
+      "at": 3,
+      "n": 12
+     }
+    ]
+   }
   },
   {
    "type": "chapter",
@@ -3629,7 +4727,19 @@
    "n": 8,
    "title": "Tuesday",
    "wojak": "hopeful_sunrise",
-   "mood": "lofi"
+   "mood": "lofi",
+   "classic": {
+    "draw": [
+     {
+      "d": "dayoff",
+      "x": 1370,
+      "y": 1030,
+      "k": 1.15,
+      "at": 0.1,
+      "t": "TUES DAY"
+     }
+    ]
+   }
   },
   {
    "type": "stage",
@@ -3698,7 +4808,20 @@
        "size": 104,
        "dur": 0.2
       }
-     ]
+     ],
+     "classic": {
+      "lines": [
+       {
+        "t": "\"trombone\"",
+        "at": 0.68,
+        "x": 690,
+        "y": 330,
+        "w": 570,
+        "size": 104,
+        "dur": 0.2
+       }
+      ]
+     }
     },
     {
      "at": 1,
@@ -3825,7 +4948,21 @@
        "align": "center",
        "dur": 0.15
       }
-     ]
+     ],
+     "classic": {
+      "lines": [
+       {
+        "t": "click",
+        "at": 2.6,
+        "x": 660,
+        "y": 90,
+        "w": 600,
+        "size": 130,
+        "align": "center",
+        "dur": 0.15
+       }
+      ]
+     }
     },
     {
      "at": 3,

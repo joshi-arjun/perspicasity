@@ -10,6 +10,7 @@ Any scene (and any line of a Short) may have a "classic" object. Its fields repl
 bar     a string, or [[text, at], ...]            pos    [x, h] of the wojak: centre, height (820 is life size). flip turns him round
 box     [x, y, w, h] for the words                draw   what else is on the page, in front ("back": true: behind):
         {"d": a drawing from doodles.py, x, y, k, rot, flip}, {"wojak", x, y, h, flip} (y: where the bust ends) or {"t", x, y, w, h, size, color}
+        or {"say", x, y, w, size, side}: a speech bubble, its tail on that side. A chapter with a "draw" moves its face to the left to make room
         (x, y: the middle). All take at and until
 fx      {"type": "punch", at, until, k, x, y}: the picture jumps closer. {"type": "fry", at, until}: deep-fried. Twice a video at most
 Staged rooms and objects are not redrawn: flat.py turns the black-glass drawings into line drawings.
@@ -155,7 +156,7 @@ def kevin(c, s, p, cx=430, h=770, base=H + 2, flip=False):
     cx, h = s.get("pos", (cx, h)); wojak(c, who(s["wojak"], p), cx, base, h, s.get("flip", flip))
 
 
-def small(c, s, x=880, w=1010, y=1012, align="center"): s and put(c, s, x, y - 40, w, 90, 32, GREY, align, "bottom")
+def small(c, s, x=880, w=1010, y=1012, align="center"): s and put(c, s, x, y - 64, w, 116, 46, GREY, align, "bottom", lead=1.12)
 
 
 def name_strip(c, s, cx, y=1022, w=560):
@@ -204,7 +205,7 @@ def duo(c, s, p, T):
         x, h = d.get("pos", (cx, 600)); wojak(c, who(d["wojak"], p), x, H + 2, h, side == "right"); name_strip(c, d.get("name"), x)
     talk(c, s, p, *s.get("talk", (600, 1320, 214, 900 if s.get("steps") else 960 if s.get("source") else 1050)))
     for q in [q for q in s.get("steps", []) if p(q.get("at", 0)) and q.get("t")][-1:]: put(c, q["t"], 600, 908, 720, 60, 40)
-    small(c, s.get("source"), 660, 600)
+    small(c, s.get("source"), 650, 620, 1024)
 
 
 def odds(c, s, p, T):
@@ -264,7 +265,7 @@ def bars(c, s, p, T):
         h = max(8, (base - top) * i["value"] / mx); shape(c, box(cx - bw / 2, base - h, bw, h), i.get("color", GREEN if i.get("hl") else "#b9b9b9"), 7, k + 3)
         with pop(c, cx, base - h - 60, p.t(i.get("at", 0))): put(c, i.get("text", str(i["value"])), cx - sl / 2, base - h - 122, sl, 118, 96)
     if note and p(note["at"]): put(c, note["t"], x0 + 30, 208, x1 - x0 - 30, 90, 54, RED)
-    small(c, s.get("source"), 860 if has else 200, 1040 if has else 1520, 996)
+    small(c, s.get("source"), 860 if has else 200, 1040 if has else 1520, 1022)
 
 
 def rows(c, items, p, x, y, w, h, size=66, num=True):
@@ -313,8 +314,8 @@ def loop(c, s, p, T):
 
 
 def chapter(c, s, p, T):
-    """A face. Halfway through, on some of them, the picture jumps closer, or back."""
-    x, h = s.get("pos", (960, 830)); n = s.get("_i", 0); near = "rosie" not in str(s["wojak"]) and (n % 3 == 1 and p(.5) or n % 3 == 2 and not p(.5)); wojak(c, who(s["wojak"], p), x - 30 * near, H + 2 + 400 * near, h * (1.55 if near else 1), s.get("flip", False))
+    """A face, and with "draw" one stupid thing beside it (it stands around x 1400, y 1000). On its own, the face jumps closer halfway, or back."""
+    gag = s.get("draw"); x, h = s.get("pos", (500, 800) if gag else (960, 830)); n = s.get("_i", 0); near = not gag and "rosie" not in str(s["wojak"]) and (n % 3 == 1 and p(.5) or n % 3 == 2 and not p(.5)); wojak(c, who(s["wojak"], p), x - 30 * near, H + 2 + 400 * near, h * (1.55 if near else 1), s.get("flip", False))
 
 
 def crowd(c, s, p, T):
@@ -397,7 +398,7 @@ TINT = {"sofa": "#d9594c", "seat": "#d9594c", "table": "#d9a066", "counter": "#d
 def stage(c, s, p, T):
     """Rooms: bare line drawings on white, with the furniture coloured in."""
     o = old().stage; at, t = p.at, p.now; shots = s.get("shots") or [s]; n = max([k for k, q in enumerate(shots) if p(q.get("at", 0))] or [0]); q = {**shots[n], **(shots[n].get("classic") or {})}
-    c.save(); dy = q.get("dy", 70); c.translate(0, dy); g = F.Canvas(c); g.tint = None; o.SETS[q.get("set", "plain")](g, q.get("opt", {}), "classic")
+    c.save(); dy = q.get("dy", 95); c.translate(0, dy); g = F.Canvas(c); g.tint = None; o.SETS[q.get("set", "plain")](g, q.get("opt", {}), "classic")
     for i in q["put"]:
         g.tint = i.get("tint", TINT.get(i.get("draw"))); i = {**i, "a": 1, "moves": [m for m in i.get("moves", [])]} if i.get("a", 1) >= .3 else i
         if "clip" in i: i = {**i, "clip": [i["clip"][0], i["clip"][1] - (200 if i["clip"][1] < 5 else 0), i["clip"][2], i["clip"][3] + 300]}
@@ -425,6 +426,7 @@ def extras(c, s, p, back):
         if bool(i.get("back")) != back or not p(i.get("at", 0)) or "until" in i and p(i["until"]): continue
         if "wojak" in i: wojak(c, who(i["wojak"], p), i["x"], i.get("y", H + 2), i.get("h", 600), bool(i.get("flip"))); i.get("name") and name_strip(c, i["name"], i["x"]); continue
         with pop(c, i["x"], i["y"], p.t(i.get("at", 0)) if i.get("at", 0) > 0 else 9):
+            if "say" in i: w = i.get("w", 520); z, rs = D.fit(i["say"], FONT, w, 400, i.get("size", 84), lead=1.16); bw, bh = max(m for _, m in rs) + 80, len(rs) * z * 1.16 + 56; bubble(c, i["x"] - bw / 2, i["y"] - bh / 2, bw, bh, i.get("side", "left")); put(c, i["say"], i["x"] - bw / 2 + 40, i["y"] - bh / 2 + 24, bw - 78, bh - 46, z, under=True, lead=1.16); continue
             if "t" in i and "d" not in i: w, h = i.get("w", 600), i.get("h", 200); put(c, i["t"], i["x"] - w / 2, i["y"] - h / 2, w, h, i.get("size", 60), i.get("color", INK), i.get("align", "center"), under=True, cut="cut" in i and p(i["cut"])); continue
             c.save(); c.translate(i["x"], i["y"]); c.rotate(i.get("rot", 0)); k = i.get("k", 1); c.scale(-k if i.get("flip") else k, k); BITS[i["d"]](c, i, p); c.restore()
 
@@ -572,9 +574,9 @@ def thumbnail_b(e, path):
     t = e["thumb_b"]; s = skia.Surface(1280, 720); c = s.getCanvas(); c.drawColor(skia.ColorWHITE); top = 150; ch = (720 - top) / 2; ts = t["tiles"]; units = sum(q.get("wide", 1) for q in ts); cols = math.ceil(units / 2); o = old().grid; n = 0; p = Beat(lambda b: 0, 9)
     for k, q in enumerate(ts):
         if q.get("art") == "goat": q = {**q, "wojak": "cast:goat"}
-        w1 = 1280 / cols; wide = q.get("wide", 1); wide += (cols - n % cols - wide) if k == len(ts) - 1 else 0; x, y, w = n % cols * w1, top + n // cols * ch, wide * w1; n += wide; c.save(); c.clipRect(rect(x, y, w, ch)); lab = 96 if wide < 2 else 60
+        w1 = 1280 / cols; wide = q.get("wide", 1); wide += (cols - n % cols - wide) if k == len(ts) - 1 else 0; x, y, w = n % cols * w1, top + n // cols * ch, wide * w1; n += wide; c.save(); c.clipRect(rect(x, y, w, ch)); big = t.get("size", 42) if t.get("size", 42) < 90 else 42; lab = 96 if wide < 2 or big > 42 else 60
         if "wojak" in q: wojak(c, q["wojak"], x + w / 2, y + ch + 2, ch - lab)
-        elif "d" in q: c.save(); c.translate(x + w / 2, y + ch - 14); c.scale(q.get("k", .5), q.get("k", .5)); BITS[q["d"]](c, q, p); c.restore()
+        elif "d" in q: c.save(); c.translate(x + w / 2, y + ch - 14 + q.get("dy", 0)); c.scale(q.get("k", .5), q.get("k", .5)); BITS[q["d"]](c, q, p); c.restore()
         else: fn, aw, ah = o.ART[q["art"]]; z = min((w - 30) / aw, (ch - lab - 14) / ah); c.save(); c.translate(x + (w - aw * z) / 2, y + lab + (ch - lab - ah * z) * (1 if q["art"] in o.BLEED else .4)); c.scale(z, z); g = F.Canvas(c); g.tint = ART.get(q["art"]); fn(g, "classic", RED if q.get("hot") else None); c.restore()
-        put(c, q["t"], x + 10, y + 6, w - 20, lab, 42, lead=1.04); c.restore(); shape(c, box(x, y, w, ch), None, 6, k + 1)
+        put(c, q["t"], x + 10, y + 6, w - 20, lab, big, lead=1.04); c.restore(); shape(c, box(x, y, w, ch), None, 6, k + 1)
     bar(c, t["title"], 1280, top, 104); _save(s, path)
