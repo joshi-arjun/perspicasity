@@ -401,14 +401,18 @@ def prop(c, name, cx, y, k, t, a, theme):
         surface(c, "raised", 168, -150, 34, 62, 10, theme, 1, .4)
         for i, (x, k2) in enumerate(((-70, .82), (4, 1.12), (74, .74))):
             h = 150 * k2 * (1 + .07 * math.sin(t * 7 + i * 2)); s_ = 7 * math.sin(t * 4 + i); f = skia.Path(); f.moveTo(x - 42 * k2, -214); f.cubicTo(x - 62 * k2, -214 - h * .5, x - 6 + s_, -214 - h * .55, x + s_, -214 - h); f.cubicTo(x + 16 + s_, -214 - h * .6, x + 66 * k2, -214 - h * .45, x + 42 * k2, -214); f.close(); q = paint(th["accent"]); q.setShader(skia.GradientShader.MakeLinear([(0, -214 - h), (0, -200)], [rgb(th["accent"]), rgb(mix(th["accent"], "#000000", .38))])); c.drawPath(f, q)
-        surface(c, "silver", -172, -226, 344, 206, 54, theme); c.drawRoundRect(skia.Rect.MakeXYWH(-122, -222, 244, 14), 7, 7, paint(th["deep"], .85)); c.drawLine(-120, -64, 120, -64, D.stroke(th["deep"], 4, .25))
-        for x in (-130, 82): surface(c, "raised", x, -22, 48, 22, 8, theme, 1, .4)
+        toaster(c, theme)
     elif name == "hats":   # somebody else's parcel
         for i, (x, yy, r) in enumerate(((-150, -196, -16), (-92, -214, -9), (-32, -224, -3), (32, -224, 4), (92, -214, 10), (150, -196, 17), (-172, -150, -24), (-112, -164, -13), (-40, -172, -5), (38, -172, 5), (110, -164, 14), (170, -150, 24))):
             p = clamp(a(0) * 12 - i) if a(0) < 1 else 1
             if p > 0: c.save(); c.translate(x, yy + 60 + 50 * (1 - out_cubic(p))); c.rotate(r + 9); c.scale(.56, .56); D.wear(c, "hat", (0, 0)); c.restore()
         surface(c, "raised", -236, -158, 472, 158, 16, theme, 1, .7); surface(c, "silver", -150, -122, 300, 84, 12, theme, 1, .4); draw_text(c, "Kevin, no. 6", -144, -122, 288, 84, th["head"], 42, th["deep"], align="center")
     c.restore()
+
+
+def toaster(c, theme):
+    th = THEMES[theme]; surface(c, "silver", -172, -226, 344, 206, 54, theme); c.drawRoundRect(skia.Rect.MakeXYWH(-122, -222, 244, 14), 7, 7, paint(th["deep"], .85)); c.drawLine(-120, -64, 120, -64, D.stroke(th["deep"], 4, .25))
+    for x in (-130, 82): surface(c, "raised", x, -22, 48, 22, 8, theme, 1, .4)
 
 
 def chair(c, x, y, k, theme, a=1.0):
@@ -423,7 +427,11 @@ def bowl(c, x, y, k, theme, a=1.0):
     if a <= 0: return
     c.save(); c.translate(x, y - 24 * (1 - out_cubic(a))); c.scale(k, k)
     for i, (px, py, r) in enumerate(((-58, -84, -20), (-22, -98, 14), (20, -100, -10), (58, -86, 22), (0, -84, 4))): c.save(); c.translate(px, py); c.rotate(r); c.drawOval(skia.Rect.MakeXYWH(-34, -17, 68, 34), paint(("#d8d8d8", "#a8a8a8")[i % 2], a)); c.restore()
-    p = skia.Path(); p.moveTo(-98, -80); p.lineTo(98, -80); p.cubicTo(90, -20, 56, 0, 34, 0); p.lineTo(-34, 0); p.cubicTo(-56, 0, -90, -20, -98, -80); p.close(); q = silver_paint(theme, -90, 40); q.setAlphaf(a); c.drawPath(p, q); c.restore()
+    dish(c, theme, a); c.restore()
+
+
+def dish(c, theme, a=1.0):
+    p = skia.Path(); p.moveTo(-98, -80); p.lineTo(98, -80); p.cubicTo(90, -20, 56, 0, 34, 0); p.lineTo(-34, 0); p.cubicTo(-56, 0, -90, -20, -98, -80); p.close(); q = silver_paint(theme, -90, 40); q.setAlphaf(a); c.drawPath(p, q)
 
 
 def props(c, s, t, at, theme, W, H, T):
@@ -546,9 +554,10 @@ def opener(c, s, t, at, theme, W, H, T):
 
 
 from .shorts import clip   # noqa: E402  (how narrated Shorts are staged; it uses the pieces above)
+from .stage import scene as stage   # noqa: E402  (full-frame staged pictures for long videos)
 
 
-SCENES = dict(clip=clip, say=say, duo=duo, chat=chat, stat=stat, bars=bars, study=study, list=list_, vs=vs, loop=loop, chapter=chapter, crowd=crowd, quote=quote, curve=curve, meter=meter, cta=cta, card=card, opener=opener, stop=stop, props=props, ride=ride)
+SCENES = dict(clip=clip, say=say, duo=duo, chat=chat, stat=stat, bars=bars, study=study, list=list_, vs=vs, loop=loop, chapter=chapter, crowd=crowd, quote=quote, curve=curve, meter=meter, cta=cta, card=card, opener=opener, stop=stop, props=props, ride=ride, stage=stage)
 
 
 def footer(c, theme, W, H, T, total, label):
@@ -563,10 +572,10 @@ def events(s, at):
     ev = []; ty = s["type"]; ev.append((0.0, {"chapter": "whoosh", "stat": "riser", "study": "paper", "opener": "thud"}.get(ty, "swish")))
     def add(o, key=None):
         if isinstance(o, dict):
-            if "at" in o and isinstance(o["at"], (int, float)) and o["at"] > 0: ev.append((at(o["at"]), {"check": "ding", "x": "buzz"}.get(o.get("mark"), "msg" if ty == "chat" or s.get("look") == "phone" else "pop")))
+            if "at" in o and isinstance(o["at"], (int, float)) and o["at"] > 0: ev.append((at(o["at"]), {"check": "ding", "x": "buzz"}.get(o.get("mark"), "msg" if ty == "chat" or s.get("look") == "phone" else o.get("sfx", "") if ty == "stage" else "pop")))
             for k, v in o.items(): add(v, k)
         elif isinstance(o, list):
-            if key == "wojak" and o and isinstance(o[0], list): ev.extend((at(a), "swap") for _, a in o if a > 0)
+            if key == "wojak" and o and isinstance(o[0], list): ev.extend((at(a), "swap" if ty != "stage" else "") for _, a in o if a > 0)
             else:
                 for v in o: add(v, key)
     add({k: v for k, v in s.items() if k != "at"})

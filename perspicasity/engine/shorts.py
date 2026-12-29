@@ -50,8 +50,8 @@ def sink(c, y0, y1): c.drawRect(skia.Rect.MakeLTRB(0, y0, 1080, 1920), skia.Pain
 
 
 @lru_cache(8)
-def _room(cx, cy, r, v):
-    s = skia.Surface(1080, 1920); c = s.getCanvas(); g = lambda k: skia.ColorSetRGB(*[round(5 + v * k)] * 3)
+def _room(cx, cy, r, v, W=1080, H=1920):
+    s = skia.Surface(W, H); c = s.getCanvas(); g = lambda k: skia.ColorSetRGB(*[round(5 + v * k)] * 3)
     c.drawPaint(skia.Paint(Dither=True, Shader=skia.GradientShader.MakeRadial((cx, cy), r, [g(1), g(.42), g(0)], [0, .5, 1]))); D.grain(c); return s.makeImageSnapshot()
 
 
@@ -235,11 +235,11 @@ def type_(c, s, t, at, theme, T):
 
 
 # ---------- objects ----------
-def car(c, s, t, at, theme, box):
-    """Night, a window, two headlights. They go out when the engine does ("off"); with "wojak" somebody is watching."""
-    room(c, 760, 620, 900, 30); x, y, w, h = 330, 150, 830, 800; surface(c, "raised", x - 34, y - 34, w + 68, h + 68, 26, theme); c.save(); c.clipRect(rect(x, y, w, h)); c.drawRect(rect(x, y, w, h), paint("#080808"))
+def street(c, theme, come, on):
+    """A window, and a car outside it. come: how far it has pulled in, on: its headlights. The window is 830 x 800 at (330, 150)."""
+    x, y, w, h = 330, 150, 830, 800; surface(c, "raised", x - 34, y - 34, w + 68, h + 68, 26, theme); c.save(); c.clipRect(rect(x, y, w, h)); c.drawRect(rect(x, y, w, h), paint("#080808"))
     for i, (hx, hh) in enumerate(((330, 330), (540, 400), (760, 350), (960, 420))): c.drawPath(poly((hx, y + h), (hx, y + h - hh), (hx + 100, y + h - hh - 70), (hx + 200, y + h - hh), (hx + 200, y + h)), paint("#161616")); c.drawRect(rect(hx + 70, y + h - hh + 36, 46, 58), paint("#4c4c4c" if i == 1 else "#222222"))
-    c.drawRect(rect(x, 810, w, 200), paint("#101010")); come = out_cubic(prog(t, -.5 if s.get("_first") else -.1, 1.0)); k = .72 + .28 * come; on = 1 - prog(t, at(s["off"]), .12) if "off" in s else 1
+    c.drawRect(rect(x, 810, w, 200), paint("#101010")); k = .72 + .28 * come
     c.save(); c.translate(800, 868); c.scale(k, k); body = skia.Path(); body.moveTo(-248, 0); body.lineTo(-256, -110); body.quadTo(-250, -160, -196, -172); body.lineTo(-146, -272); body.quadTo(-136, -290, -110, -290); body.lineTo(110, -290); body.quadTo(136, -290, 146, -272); body.lineTo(196, -172); body.quadTo(250, -160, 256, -110); body.lineTo(248, 0); body.close()
     for q in (-214, 154): c.drawRoundRect(rect(q, -20, 60, 62), 12, 12, paint("#000000"))
     c.drawPath(body, skia.Paint(AntiAlias=True, Shader=skia.GradientShader.MakeLinear([(0, -290), (0, 0)], [rgb("#5a5a5a"), rgb("#242424")]))); c.drawPath(body, stroke("#8c8c8c", 3, .7)); c.drawPath(poly((-124, -262), (124, -262), (164, -174), (-164, -174)), paint("#0c0c0c")); c.drawRoundRect(rect(-96, -96, 192, 44), 10, 10, paint("#0c0c0c")); surface(c, "plate", -62, -44, 124, 34, 6, theme, 1, .3)
@@ -247,6 +247,11 @@ def car(c, s, t, at, theme, box):
     c.restore()
     for q in (x + w * .5 - 40,): surface(c, "raised", q, y - 10, 24, h + 20, 6, theme, 1, .5)
     surface(c, "raised", x - 10, y + 250, w + 20, 24, 6, theme, 1, .5); c.restore(); surface(c, "raised", x - 70, y + h, w + 200, 56, 18, theme)
+
+
+def car(c, s, t, at, theme, box):
+    """Night, a window, two headlights. They go out when the engine does ("off"); with "wojak" somebody is watching."""
+    room(c, 760, 620, 900, 30); street(c, theme, out_cubic(prog(t, -.5 if s.get("_first") else -.1, 1.0)), 1 - prog(t, at(s["off"]), .12) if "off" in s else 1)
     if s.get("wojak") and s.get("watch", True): D.figure(c, s["wojak"], theme, -90, 400, 760, 760, t, -1, fill=.98)
 
 
@@ -254,11 +259,10 @@ def table(c, theme, y=1010, x=60, w=960):
     surface(c, "raised", x, y, w, 40, 16, theme); c.drawLine(x + 18, y + 1, x + w - 18, y + 1, stroke("#b0b0b0", 3, .8)); [surface(c, "raised", q, y + 40, 34, 700, 10, theme, 1, .5) for q in (x + 60, x + w - 94)]
 
 
-def tidy(c, s, t, at, theme, box):
-    """Everything on the table goes the moment it is named. One crisp is missed."""
-    room(c, 540, 620, 900, 40); table(c, theme); go = s.get("gone", [.08, .3, .5, .74])
+def mess(c, theme, gone, seat=True):
+    """The table before anybody tidies it: mugs, plates, a jumper on the chair, crisps. gone: four numbers, 0 there to 1 whisked away."""
     def lift(i, f):
-        p = prog(t, at(go[i]), .32)
+        p = gone[i]
         if p < 1: c.save(); c.translate(-900 * p * p * (1 if i % 2 else -1), -90 * p); c.rotate(0); f(1); c.restore()
     def plates():
         for i in range(5): surface(c, "silver", 392 + (i % 2) * 12, 984 - i * 26, 260, 26, 13, theme, 1, .3)
@@ -267,13 +271,24 @@ def tidy(c, s, t, at, theme, box):
         p = cast.curve([(250, 600), (330, 560), (400, 600), (500, 600), (570, 560), (650, 600), (720, 760), (640, 790), (610, 740), (610, 860), (290, 860), (290, 740), (260, 790), (180, 760)], True); c.save(); c.translate(146, 128); c.scale(.9, .9); c.rotate(-5); metal(c, p, 560, 860, .55); c.drawPath(cast.curve([(400, 602), (450, 640), (500, 602)]), stroke("#0a0a0a", 6))
         for q in range(320, 600, 28): c.drawLine(q, 826, q, 856, stroke("#0a0a0a", 4, .6))
         c.restore()
-    S.chair(c, 520, 1240, 1.6, theme, .55); lift(2, lambda _: jumper()); lift(1, lambda _: plates()); lift(0, lambda _: [S.mug(c, x, y, theme, 1, k, f) for x, y, k, f in ((90, 1010, 1.25, 0), (236, 1010, 1.0, 0), (130, 862, .95, 0))]); lift(3, lambda _: S.bowl(c, 850, 1010, 1.35, theme))
+    if seat: S.chair(c, 520, 1240, 1.6, theme, .55)
+    lift(2, lambda _: jumper()); lift(1, lambda _: plates()); lift(0, lambda _: [S.mug(c, x, y, theme, 1, k, f) for x, y, k, f in ((90, 1010, 1.25, 0), (236, 1010, 1.0, 0), (130, 862, .95, 0))]); lift(3, lambda _: S.bowl(c, 850, 1010, 1.35, theme))
     c.save(); c.translate(720, 996); c.rotate(-12); c.drawOval(rect(-34, -14, 68, 26), paint("#d8d8d8")); c.restore()
+
+
+def tidy(c, s, t, at, theme, box):
+    """Everything on the table goes the moment it is named. One crisp is missed."""
+    room(c, 540, 620, 900, 40); table(c, theme); mess(c, theme, [prog(t, at(g), .32) for g in s.get("gone", [.08, .3, .5, .74])])
+
+
+def pendant(c):
+    """A lamp on its cord and the light under it, down to y 1090. The shade hangs at (540, 370)."""
+    c.drawRect(skia.Rect.MakeLTRB(538, 0, 542, 330), paint("#6a6a6a")); c.drawPath(poly((470, 410), (505, 328), (575, 328), (610, 410), (1010, 1090), (70, 1090)), skia.Paint(AntiAlias=True, Dither=True, Shader=skia.GradientShader.MakeLinear([(0, 400), (0, 1090)], [S.D.W_(.22), S.D.W_(.02)]))); metal(c, poly((462, 412), (505, 322), (575, 322), (618, 412)), 320, 430)
 
 
 def alone(c, s, t, at, theme, box):
     """One chair, one mug, one lamp."""
-    room(c, 540, 500, 760, 26); c.save(); c.translate(0, -110); c.drawRect(skia.Rect.MakeLTRB(538, 0, 542, 330), paint("#6a6a6a")); c.drawPath(poly((470, 410), (505, 328), (575, 328), (610, 410), (1010, 1090), (70, 1090)), skia.Paint(AntiAlias=True, Dither=True, Shader=skia.GradientShader.MakeLinear([(0, 400), (0, 1090)], [S.D.W_(.22), S.D.W_(.02)]))); metal(c, poly((462, 412), (505, 322), (575, 322), (618, 412)), 320, 430)
+    room(c, 540, 500, 760, 26); c.save(); c.translate(0, -110); pendant(c)
     S.chair(c, 330, 1090, 1.05, theme); surface(c, "raised", 480, 800, 330, 34, 14, theme); c.drawLine(494, 801, 796, 801, stroke("#b0b0b0", 3, .8)); surface(c, "raised", 632, 834, 26, 256, 10, theme, 1, .5); surface(c, "raised", 550, 1074, 190, 20, 10, theme, 1, .5); S.mug(c, 610, 802, theme, 1, .85); c.restore()
 
 
@@ -335,13 +350,16 @@ def kebab(c, s, t, at, theme, box):
 def desk(c, s, t, at, theme, box): room(c, 540, 620, 900, 50); S.prop(c, "messy", 540, 1000, 1.42, t, lambda i: prog(t, -.2 + .28 * i, .3), theme)
 
 
+def shoe(c, k):
+    """A running shoe facing right, standing on y 0, 690 wide. k darkens it."""
+    up = skia.Path(); up.moveTo(-330, -60); up.cubicTo(-350, -170, -330, -250, -300, -292); up.quadTo(-250, -262, -170, -290); up.lineTo(-130, -300); up.cubicTo(-70, -200, 60, -160, 190, -140); up.cubicTo(300, -124, 340, -100, 338, -56); up.close(); metal(c, up, -300, 20, .10 + k); so = skia.Path(); so.moveTo(-346, -66); so.lineTo(344, -62); so.quadTo(372, -20, 320, 0); so.lineTo(-320, 0); so.quadTo(-366, -8, -346, -66); so.close(); metal(c, so, -120, 60, k)
+    c.drawPath(cast.curve([(-300, -100), (-210, -170), (-120, -120), (40, -96), (60, -66)]), stroke("#0a0a0a", 6, .8)); [c.drawLine(-122 + i * 48, -262 + i * 27, -66 + i * 48, -286 + i * 27, stroke("#0a0a0a", 9)) for i in range(5)]; [c.drawLine(-300 + i * 50, -4, -288 + i * 50, -20, stroke("#0a0a0a", 5, .6)) for i in range(13)]
+
+
 def shoes(c, s, t, at, theme, box):
     """Never worn. The tag is still on."""
     room(c, 540, 640, 900, 56); table(c, theme, 960, -40, 1160)
-    def shoe(k):
-        up = skia.Path(); up.moveTo(-330, -60); up.cubicTo(-350, -170, -330, -250, -300, -292); up.quadTo(-250, -262, -170, -290); up.lineTo(-130, -300); up.cubicTo(-70, -200, 60, -160, 190, -140); up.cubicTo(300, -124, 340, -100, 338, -56); up.close(); metal(c, up, -300, 20, .10 + k); so = skia.Path(); so.moveTo(-346, -66); so.lineTo(344, -62); so.quadTo(372, -20, 320, 0); so.lineTo(-320, 0); so.quadTo(-366, -8, -346, -66); so.close(); metal(c, so, -120, 60, k)
-        c.drawPath(cast.curve([(-300, -100), (-210, -170), (-120, -120), (40, -96), (60, -66)]), stroke("#0a0a0a", 6, .8)); [c.drawLine(-122 + i * 48, -262 + i * 27, -66 + i * 48, -286 + i * 27, stroke("#0a0a0a", 9)) for i in range(5)]; [c.drawLine(-300 + i * 50, -4, -288 + i * 50, -20, stroke("#0a0a0a", 5, .6)) for i in range(13)]
-    c.save(); c.translate(620, 926); c.scale(1.05, 1.05); shoe(.5); c.restore(); c.save(); c.translate(490, 962); c.scale(1.28, 1.28); shoe(0); c.restore()
+    c.save(); c.translate(620, 926); c.scale(1.05, 1.05); shoe(c, .5); c.restore(); c.save(); c.translate(490, 962); c.scale(1.28, 1.28); shoe(c, 0); c.restore()
     c.drawPath(cast.curve([(270, 600), (220, 500), (300, 420)]), stroke("#b0b0b0", 5)); c.save(); c.translate(300, 410); c.rotate(-6 + 3 * math.sin(t * 1.6)); surface(c, "plate", -30, -90, 400, 150, 24, theme); c.drawCircle(4, -16, 12, paint("#141414")); draw_text(c, "brand new", 24, -90, 330, 150, THEMES[theme]["head"], 62, "#0a0a0a", align="center"); c.restore()
 
 
@@ -379,10 +397,14 @@ def flag(c, s, t, at, theme, box):
     c.drawPath(p, skia.Paint(AntiAlias=True, Shader=skia.GradientShader.MakeLinear([(262 - t * 70 % 300, 0), (562 - t * 70 % 300, 40)], [rgb("#ffffff"), rgb("#c6c6c6"), rgb("#ffffff")], None, skia.TileMode.kRepeat))); c.drawPath(p, stroke("#0a0a0a", 6))
 
 
+def steam(c, x0, y, t):
+    for i in range(3):
+        q = (t * .28 + i / 3) % 1; x = x0 + i * 140; c.drawPath(cast.curve([(x + 18 * math.sin(k * 1.5 + t * 2 + i), y - 190 * q - k * 28) for k in range(5)]), stroke("#ffffff", 9, .34 * math.sin(math.pi * q)))
+
+
 def soup(c, s, t, at, theme, box):
     room(c, 540, 460, 900, 56); D.figure(c, s["wojak"], theme, 90, 130, 900, 760, t, -1, fill=.98); up = 60 * (1 - out_cubic(prog(t, at(.35), .6))); c.save(); c.translate(0, up)
-    for i in range(3):
-        q = (t * .28 + i / 3) % 1; x = 400 + i * 140; c.drawPath(cast.curve([(x + 18 * math.sin(k * 1.5 + t * 2 + i), 740 - 190 * q - k * 28) for k in range(5)]), stroke("#ffffff", 9, .34 * math.sin(math.pi * q)))
+    steam(c, 400, 740, t)
     [c.drawRoundRect(rect(x, 850, 90, 60), 26, 26, stroke("#8c8c8c", 20)) for x in (180, 810)]; p = skia.Path(); p.addRoundRect(rect(224, 790, 632, 330), 60, 60); metal(c, p, 780, 1160, .12); surface(c, "silver", 200, 766, 680, 46, 23, theme, 1, .5); c.restore()
 
 
