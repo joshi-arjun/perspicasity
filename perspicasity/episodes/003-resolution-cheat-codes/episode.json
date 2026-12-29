@@ -1,7 +1,7 @@
 {
  "slug": "003-resolution-cheat-codes",
  "format": "deep",
- "theme": "graphite",
+ "theme": "classic",
  "voice": "am_michael",
  "speed": 1.0,
  "mood": "lofi",
@@ -50,7 +50,58 @@
      "at": 1.05
     }
    ],
-   "mood": "funny"
+   "mood": "funny",
+   "classic": {
+    "bar": "New Year's Eve, 11:58 PM",
+    "msgs": [
+     {
+      "who": "them",
+      "t": "any resolutions?",
+      "at": 0
+     }
+    ],
+    "draft": {
+     "t": "I'm running a MARATHON",
+     "at": 0.5,
+     "dur": 1.1
+    },
+    "draw": [
+     {
+      "d": "circle",
+      "x": 1722,
+      "y": 1012,
+      "k": 1,
+      "at": 1,
+      "w": 190,
+      "h": 170
+     },
+     {
+      "d": "arrow",
+      "x": 1722,
+      "y": 1012,
+      "k": 1,
+      "at": 1,
+      "a": [
+       -330,
+       -300
+      ],
+      "b": [
+       -70,
+       -86
+      ]
+     },
+     {
+      "t": "don't",
+      "x": 1330,
+      "y": 640,
+      "w": 600,
+      "h": 200,
+      "size": 150,
+      "at": 1,
+      "color": "#e8000d"
+     }
+    ]
+   }
   },
   {
    "type": "chapter",
@@ -115,7 +166,19 @@
      "t": "distance run so far: 0 km",
      "at": 2.7
     }
-   ]
+   ],
+   "classic": {
+    "fx": [
+     {
+      "type": "punch",
+      "x": 450,
+      "y": 560,
+      "k": 1.7,
+      "at": 2.3,
+      "until": 2.68
+     }
+    ]
+   }
   },
   {
    "type": "study",
@@ -138,7 +201,62 @@
      "at": 1.6
     }
    ],
-   "cite": "Gollwitzer, Sheeran, Michalski & Seifert, 2009"
+   "cite": "Gollwitzer, Sheeran, Michalski & Seifert, 2009",
+   "classic": {
+    "type": "say",
+    "wojak": "smart_glasses_notes",
+    "swap": true,
+    "box": [
+     880,
+     215,
+     1000,
+     250
+    ],
+    "lines": [
+     {
+      "t": "goal gets noticed → people act on it *less*",
+      "at": 0.3,
+      "size": 72
+     },
+     {
+      "t": "you feel like you're *already there*",
+      "at": 1,
+      "size": 72
+     },
+     {
+      "t": "like being paid *before the job*",
+      "at": 1.6,
+      "size": 72
+     }
+    ],
+    "draw": [
+     {
+      "d": "calendar",
+      "x": 1380,
+      "y": 960,
+      "k": 1.05,
+      "at": 0.3,
+      "n": 0,
+      "until": 1
+     },
+     {
+      "d": "medal",
+      "x": 1380,
+      "y": 955,
+      "k": 1.1,
+      "at": 1,
+      "until": 1.6
+     },
+     {
+      "d": "cash",
+      "x": 1380,
+      "y": 850,
+      "k": 1.6,
+      "at": 1.6,
+      "t": "$$$"
+     }
+    ]
+   }
   },
   {
    "type": "duo",
@@ -177,7 +295,40 @@
     "t": "Share The Receipt",
     "at": 0.84
    },
-   "mood": "lofi"
+   "mood": "lofi",
+   "classic": {
+    "draw": [
+     {
+      "t": "other studies: public goals *can* help",
+      "x": 960,
+      "y": 470,
+      "w": 680,
+      "h": 300,
+      "size": 64,
+      "at": 0.1,
+      "until": 0.6
+     },
+     {
+      "t": "the intention",
+      "x": 960,
+      "y": 330,
+      "w": 680,
+      "h": 200,
+      "size": 64,
+      "at": 0.62,
+      "cut": 0.72,
+      "until": 1
+     },
+     {
+      "d": "receipt",
+      "x": 960,
+      "y": 960,
+      "k": 0.95,
+      "at": 0.8,
+      "until": 1
+     }
+    ]
+   }
   },
   {
    "type": "list",
@@ -252,7 +403,41 @@
      "at": 0.35,
      "style": "body"
     }
-   ]
+   ],
+   "classic": {
+    "bar": "January 9th",
+    "box": [
+     880,
+     215,
+     1000,
+     180
+    ],
+    "lines": [
+     {
+      "t": "cereal. for dinner. again.",
+      "at": 0.35,
+      "size": 84
+     }
+    ],
+    "draw": [
+     {
+      "d": "bowl",
+      "x": 1090,
+      "y": 940,
+      "k": 1.15,
+      "at": 0.3
+     },
+     {
+      "d": "laptop",
+      "x": 1610,
+      "y": 940,
+      "k": 1.0,
+      "at": 0.62,
+      "t": "DISCIPLINE",
+      "play": 1
+     }
+    ]
+   }
   },
   {
    "type": "stat",
@@ -273,7 +458,19 @@
      "mind_blown_realization",
      1.5
     ]
-   ]
+   ],
+   "classic": {
+    "bar": [
+     [
+      "\"nobody keeps these\"",
+      0
+     ],
+     [
+      "a full year later",
+      1.3
+     ]
+    ]
+   }
   },
   {
    "type": "quote",
@@ -298,7 +495,55 @@
      "at": 2,
      "size": 80
     }
-   ]
+   ],
+   "classic": {
+    "bar": "so what's broken?",
+    "wojak": [
+     [
+      "listening_attentive",
+      0
+     ],
+     [
+      "drained_withered",
+      1
+     ]
+    ],
+    "lines": [
+     {
+      "t": "resolutions aren't broken",
+      "at": 0,
+      "size": 100
+     },
+     {
+      "t": "*Kevin's* is",
+      "at": 1,
+      "size": 150
+     },
+     {
+      "t": "8 more fixes, based on actual studies",
+      "at": 2,
+      "size": 72
+     }
+    ],
+    "draw": [
+     {
+      "d": "arrow",
+      "x": 900,
+      "y": 640,
+      "k": 1,
+      "at": 1,
+      "a": [
+       40,
+       20
+      ],
+      "b": [
+       -160,
+       -60
+      ],
+      "bend": 26
+     }
+    ]
+   }
   },
   {
    "type": "chapter",
@@ -369,7 +614,19 @@
      "at": 1.2
     }
    ],
-   "source": "Oscarsson et al., 2020. A comparison, not a randomised test."
+   "source": "Oscarsson et al., 2020. A comparison, not a randomised test.",
+   "classic": {
+    "wojak": [
+     [
+      "thinking_chin",
+      0
+     ],
+     [
+      "mind_blown_realization",
+      1.2
+     ]
+    ]
+   }
   },
   {
    "type": "say",
@@ -409,6 +666,47 @@
     "n": 2,
     "t": "Swap A Stop For A Start",
     "at": 1.4
+   },
+   "classic": {
+    "swap": false,
+    "box": [
+     880,
+     215,
+     1000,
+     430
+    ],
+    "lines": [
+     {
+      "t": "“stop snacking at night”",
+      "at": 1,
+      "cut": 1.2,
+      "size": 84
+     },
+     {
+      "t": "make tea at nine",
+      "at": 1.35,
+      "size": 108
+     }
+    ],
+    "draw": [
+     {
+      "t": "you can't practise an *absence*",
+      "x": 1380,
+      "y": 600,
+      "w": 960,
+      "h": 500,
+      "size": 108,
+      "at": 0.2,
+      "until": 1
+     },
+     {
+      "d": "mug",
+      "x": 1380,
+      "y": 1000,
+      "k": 1.35,
+      "at": 1.4
+     }
+    ]
    }
   },
   {
@@ -532,6 +830,100 @@
     "n": 3,
     "t": "When This Happens, I Do That",
     "at": 0.35
+   },
+   "classic": {
+    "swap": false,
+    "box": [
+     880,
+     215,
+     1000,
+     170
+    ],
+    "lines": [
+     {
+      "t": "“exercise more”",
+      "at": 0,
+      "cut": 0.28,
+      "size": 100
+     }
+    ],
+    "draw": [
+     {
+      "d": "laptop",
+      "x": 1140,
+      "y": 720,
+      "k": 0.85,
+      "at": 0.33,
+      "until": 0.5
+     },
+     {
+      "d": "shut",
+      "x": 1140,
+      "y": 720,
+      "k": 0.85,
+      "at": 0.5
+     },
+     {
+      "d": "arrow",
+      "x": 1390,
+      "y": 690,
+      "k": 0.9,
+      "at": 0.55,
+      "a": [
+       -60,
+       0
+      ],
+      "b": [
+       70,
+       0
+      ],
+      "bend": -26,
+      "color": "#000000"
+     },
+     {
+      "d": "shoe",
+      "x": 1660,
+      "y": 720,
+      "k": 0.95,
+      "at": 0.6
+     },
+     {
+      "t": "laptop closes",
+      "x": 1140,
+      "y": 790,
+      "w": 460,
+      "h": 200,
+      "size": 52,
+      "at": 0.5
+     },
+     {
+      "t": "shoes on",
+      "x": 1660,
+      "y": 790,
+      "w": 420,
+      "h": 200,
+      "size": 52,
+      "at": 0.6
+     },
+     {
+      "d": "circle",
+      "x": 1140,
+      "y": 692,
+      "k": 1,
+      "at": 1,
+      "w": 490,
+      "h": 124
+     },
+     {
+      "t": "the reminder is a *laptop*",
+      "x": 1380,
+      "y": 950,
+      "w": 1000,
+      "h": 200,
+      "size": 72,
+      "at": 1
+     }
+    ]
    }
   },
   {
@@ -542,7 +934,23 @@
    "n": 4,
    "title": "Bribe Yourself",
    "wojak": "stonks_smug_suit",
-   "mood": "funny"
+   "mood": "funny",
+   "classic": {
+    "pos": [
+     760,
+     830
+    ],
+    "draw": [
+     {
+      "d": "cash",
+      "x": 1500,
+      "y": 930,
+      "k": 1.7,
+      "at": 0.5,
+      "t": "BRIBE"
+     }
+    ]
+   }
   },
   {
    "type": "say",
@@ -576,7 +984,54 @@
      "at": 1.6,
      "style": "body"
     }
-   ]
+   ],
+   "classic": {
+    "lines": [],
+    "draw": [
+     {
+      "d": "ipod",
+      "x": 1090,
+      "y": 960,
+      "k": 1.35,
+      "at": 0,
+      "t": "ch. 1"
+     },
+     {
+      "d": "lock",
+      "x": 1090,
+      "y": 960,
+      "k": 1.5,
+      "at": 1
+     },
+     {
+      "t": "one very good audiobook",
+      "x": 1560,
+      "y": 360,
+      "w": 620,
+      "h": 260,
+      "size": 72,
+      "at": 0.1
+     },
+     {
+      "t": "locked at the gym",
+      "x": 1560,
+      "y": 630,
+      "w": 620,
+      "h": 200,
+      "size": 72,
+      "at": 1
+     },
+     {
+      "t": "who dies?? *start running*",
+      "x": 1560,
+      "y": 880,
+      "w": 620,
+      "h": 260,
+      "size": 72,
+      "at": 1.6
+     }
+    ]
+   }
   },
   {
    "type": "bars",
@@ -647,6 +1102,44 @@
     "n": 4,
     "t": "Chain The Treat To The Task",
     "at": 0.5
+   },
+   "classic": {
+    "type": "say",
+    "lines": [],
+    "draw": [
+     {
+      "d": "taxbox",
+      "x": 1140,
+      "y": 700,
+      "k": 1.15,
+      "at": 1
+     },
+     {
+      "t": "good biscuits: only with the tax return",
+      "x": 1140,
+      "y": 840,
+      "w": 470,
+      "h": 230,
+      "size": 50,
+      "at": 1.3
+     },
+     {
+      "d": "voicenote",
+      "x": 1660,
+      "y": 640,
+      "k": 1,
+      "at": 2
+     },
+     {
+      "t": "Priya's wedding gossip: only on a walk",
+      "x": 1660,
+      "y": 840,
+      "w": 470,
+      "h": 230,
+      "size": 50,
+      "at": 2.6
+     }
+    ]
    }
   },
   {
@@ -657,7 +1150,23 @@
    "n": 5,
    "title": "Week-Old Popcorn",
    "wojak": "disgusted_cringe",
-   "mood": "lofi"
+   "mood": "lofi",
+   "classic": {
+    "pos": [
+     740,
+     830
+    ],
+    "draw": [
+     {
+      "d": "popcorn",
+      "x": 1460,
+      "y": 1040,
+      "k": 1.7,
+      "at": 0.4,
+      "stale": 1
+     }
+    ]
+   }
   },
   {
    "type": "stop",
@@ -730,7 +1239,30 @@
    ],
    "steps": [],
    "source": "Neal, Wood, Wu & Kurlander, 2011",
-   "mood": "funny"
+   "mood": "funny",
+   "classic": {
+    "draw": [
+     {
+      "d": "popcorn",
+      "x": 960,
+      "y": 840,
+      "k": 1.45,
+      "at": 0,
+      "stale": 1,
+      "until": 0.3
+     },
+     {
+      "t": "7 days old",
+      "x": 960,
+      "y": 930,
+      "w": 700,
+      "h": 200,
+      "size": 80,
+      "at": 0,
+      "until": 0.3
+     }
+    ]
+   }
   },
   {
    "type": "quote",
@@ -749,7 +1281,97 @@
      "at": 1.5,
      "size": 124
     }
-   ]
+   ],
+   "classic": {
+    "bar": "again, in a meeting room",
+    "type": "say",
+    "box": [
+     880,
+     230,
+     1000,
+     800
+    ],
+    "lines": [
+     {
+      "t": "same bad popcorn",
+      "at": 1,
+      "size": 84
+     },
+     {
+      "t": "different *room*",
+      "at": 1.5,
+      "size": 120
+     }
+    ],
+    "draw": [
+     {
+      "wojak": "neutral_npc",
+      "x": 430,
+      "h": 770,
+      "at": 1
+     },
+     {
+      "t": "how much the regulars ate:",
+      "x": 960,
+      "y": 275,
+      "w": 1500,
+      "h": 200,
+      "size": 64,
+      "at": 0,
+      "until": 1
+     },
+     {
+      "d": "popcorn",
+      "x": 640,
+      "y": 900,
+      "k": 1.35,
+      "at": 0.3,
+      "left": 1,
+      "until": 1
+     },
+     {
+      "d": "popcorn",
+      "x": 1280,
+      "y": 900,
+      "k": 1.35,
+      "at": 0.6,
+      "left": 0.5,
+      "stale": 1,
+      "until": 1
+     },
+     {
+      "t": "fresh",
+      "x": 640,
+      "y": 980,
+      "w": 500,
+      "h": 200,
+      "size": 72,
+      "at": 0.3,
+      "until": 1
+     },
+     {
+      "t": "stale: about half",
+      "x": 1280,
+      "y": 980,
+      "w": 760,
+      "h": 200,
+      "size": 72,
+      "at": 0.6,
+      "until": 1
+     },
+     {
+      "t": "Neal, Wood, Wu & Kurlander, 2011",
+      "x": 960,
+      "y": 1045,
+      "w": 1200,
+      "h": 50,
+      "size": 32,
+      "at": 0,
+      "color": "#6a6a6a",
+      "until": 1
+     }
+    ]
+   }
   },
   {
    "type": "say",
@@ -792,6 +1414,76 @@
     "n": 5,
     "t": "Fix The Room First",
     "at": 0.55
+   },
+   "classic": {
+    "wojak": null,
+    "lines": [],
+    "draw": [
+     {
+      "wojak": [
+       [
+        "zen_peaceful",
+        0
+       ],
+       [
+        "thinking_chin",
+        0.6
+       ]
+      ],
+      "x": 960,
+      "h": 830,
+      "until": 1
+     },
+     {
+      "d": "shoe",
+      "x": 360,
+      "y": 780,
+      "k": 1.25,
+      "at": 1,
+      "remote": 1
+     },
+     {
+      "t": "TV remote: in a running shoe",
+      "x": 360,
+      "y": 920,
+      "w": 520,
+      "h": 230,
+      "size": 54,
+      "at": 1
+     },
+     {
+      "d": "wardrobe",
+      "x": 960,
+      "y": 800,
+      "k": 1.2,
+      "at": 1.27
+     },
+     {
+      "t": "crisps: behind the Christmas tree",
+      "x": 960,
+      "y": 920,
+      "w": 560,
+      "h": 230,
+      "size": 54,
+      "at": 1.27
+     },
+     {
+      "d": "guitarbed",
+      "x": 1560,
+      "y": 780,
+      "k": 1.35,
+      "at": 1.55
+     },
+     {
+      "t": "guitar: on the bed",
+      "x": 1560,
+      "y": 920,
+      "w": 520,
+      "h": 230,
+      "size": 54,
+      "at": 1.55
+     }
+    ]
    }
   },
   {
@@ -835,7 +1527,39 @@
      "at": 0.78,
      "style": "body"
     }
-   ]
+   ],
+   "classic": {
+    "lines": [],
+    "draw": [
+     {
+      "d": "journal",
+      "x": 1120,
+      "y": 960,
+      "k": 1.75,
+      "at": 0.1,
+      "tag": "$40",
+      "web": 0.78
+     },
+     {
+      "t": "photographed: once",
+      "x": 1640,
+      "y": 560,
+      "w": 480,
+      "h": 260,
+      "size": 68,
+      "at": 0.5
+     },
+     {
+      "t": "opened: *never*",
+      "x": 1640,
+      "y": 830,
+      "w": 480,
+      "h": 260,
+      "size": 68,
+      "at": 0.78
+     }
+    ]
+   }
   },
   {
    "type": "stat",
@@ -856,7 +1580,10 @@
      "mind_blown_realization",
      1.3
     ]
-   ]
+   ],
+   "classic": {
+    "bar": "does tracking work?"
+   }
   },
   {
    "type": "list",
@@ -895,7 +1622,26 @@
      "smug_shades",
      2
     ]
-   ]
+   ],
+   "classic": {
+    "items": [
+     {
+      "t": "it's physically written down",
+      "at": 0.4,
+      "mark": "check"
+     },
+     {
+      "t": "you report it to someone",
+      "at": 1.3,
+      "mark": "check"
+     },
+     {
+      "t": "so: *what you did*, not what you'll do",
+      "at": 2.3,
+      "mark": "none"
+     }
+    ]
+   }
   },
   {
    "type": "say",
@@ -934,6 +1680,39 @@
     "n": 6,
     "t": "Count One Thing On Paper",
     "at": 0.1
+   },
+   "classic": {
+    "lines": [],
+    "draw": [
+     {
+      "t": "one X per walk",
+      "x": 1380,
+      "y": 285,
+      "w": 960,
+      "h": 200,
+      "size": 92,
+      "at": 0.1
+     },
+     {
+      "d": "calendar",
+      "x": 1380,
+      "y": 950,
+      "k": 1.3,
+      "at": 0.1,
+      "n": 17,
+      "from": 0.5,
+      "to": 1.8
+     },
+     {
+      "t": "(the journal can stay closed)",
+      "x": 1380,
+      "y": 1020,
+      "w": 960,
+      "h": 200,
+      "size": 46,
+      "at": 1.35
+     }
+    ]
    }
   },
   {
@@ -944,7 +1723,13 @@
    "n": 7,
    "title": "The What-The-Hell Effect",
    "wojak": "clown_self_sabotage",
-   "mood": "funny"
+   "mood": "funny",
+   "classic": {
+    "pos": [
+     960,
+     730
+    ]
+   }
   },
   {
    "type": "say",
@@ -982,7 +1767,72 @@
      "at": 1.7,
      "style": "hl"
     }
-   ]
+   ],
+   "classic": {
+    "lines": [],
+    "draw": [
+     {
+      "t": "(that is its real name)",
+      "x": 1380,
+      "y": 560,
+      "w": 960,
+      "h": 200,
+      "size": 84,
+      "at": 0.1,
+      "until": 1
+     },
+     {
+      "d": "biscuit",
+      "x": 1380,
+      "y": 560,
+      "k": 1.4,
+      "at": 1,
+      "until": 1.7
+     },
+     {
+      "t": "one biscuit",
+      "x": 1380,
+      "y": 640,
+      "w": 900,
+      "h": 200,
+      "size": 84,
+      "at": 1,
+      "until": 1.7
+     },
+     {
+      "t": "“well, today's ruined”",
+      "x": 1380,
+      "y": 850,
+      "w": 960,
+      "h": 280,
+      "size": 100,
+      "at": 1.35,
+      "until": 1.7
+     },
+     {
+      "d": "biscuits",
+      "x": 1390,
+      "y": 960,
+      "k": 1.25,
+      "at": 1.7
+     },
+     {
+      "t": "the other nineteen",
+      "x": 1390,
+      "y": 1015,
+      "w": 900,
+      "h": 200,
+      "size": 72,
+      "at": 1.7
+     }
+    ],
+    "fx": [
+     {
+      "type": "fry",
+      "at": 1.76
+     }
+    ]
+   }
   },
   {
    "type": "stop",
@@ -1044,7 +1894,19 @@
     }
    ],
    "steps": [],
-   "source": "Herman & Mack, 1975. Daily life: Tomiyama et al., 2009"
+   "source": "Herman & Mack, 1975. Daily life: Tomiyama et al., 2009",
+   "classic": {
+    "draw": [
+     {
+      "d": "milkshake",
+      "x": 960,
+      "y": 980,
+      "k": 1.9,
+      "at": 0,
+      "until": 0.3
+     }
+    ]
+   }
   },
   {
    "type": "duo",
@@ -1114,7 +1976,29 @@
     "t": "You Had A Biscuit. That's All.",
     "at": 2
    },
-   "mood": "lofi"
+   "mood": "lofi",
+   "classic": {
+    "draw": [
+     {
+      "d": "biscuit",
+      "x": 960,
+      "y": 560,
+      "k": 1.4,
+      "at": 0.1,
+      "until": 0.75
+     },
+     {
+      "t": "one biscuit, take two",
+      "x": 960,
+      "y": 700,
+      "w": 680,
+      "h": 200,
+      "size": 72,
+      "at": 0.2,
+      "until": 0.75
+     }
+    ]
+   }
   },
   {
    "type": "chapter",
@@ -1157,7 +2041,27 @@
      "at": 0.85,
      "style": "hl"
     }
-   ]
+   ],
+   "classic": {
+    "lines": [
+     {
+      "t": "21 days",
+      "at": 0.05,
+      "cut": 0.85,
+      "size": 150
+     },
+     {
+      "t": "to get used to a new *self-image*",
+      "at": 0.45,
+      "style": "body"
+     },
+     {
+      "t": "not a *habit*",
+      "at": 0.85,
+      "style": "hl"
+     }
+    ]
+   }
   },
   {
    "type": "curve",
@@ -1213,7 +2117,33 @@
      "at": 1.5,
      "up": false
     }
-   ]
+   ],
+   "classic": {
+    "labels": [
+     {
+      "x": 0.083,
+      "y": 0.36,
+      "t": "21 days: still awkward",
+      "at": 0.35,
+      "up": false
+     },
+     {
+      "x": 0.26,
+      "y": 0.74,
+      "t": "66 days: typical",
+      "at": 0.75,
+      "up": false,
+      "dx": 170
+     },
+     {
+      "x": 0.99,
+      "y": 0.93,
+      "t": "254: the slowest estimate",
+      "at": 1.5,
+      "up": false
+     }
+    ]
+   }
   },
   {
    "type": "quote",
@@ -1238,6 +2168,41 @@
     "n": 8,
     "t": "Miss One Day, Then Carry On",
     "at": 1.1
+   },
+   "classic": {
+    "type": "say",
+    "box": [
+     960,
+     215,
+     900,
+     840
+    ],
+    "lines": [
+     {
+      "t": "missing *one day*",
+      "at": 1,
+      "size": 120
+     },
+     {
+      "t": "made no real difference",
+      "at": 1.45,
+      "size": 92
+     }
+    ],
+    "draw": [
+     {
+      "d": "calendar",
+      "x": 490,
+      "y": 1010,
+      "k": 1.68,
+      "at": 0,
+      "n": 31,
+      "gap": 17,
+      "ring": 1,
+      "from": 0,
+      "to": 0.9
+     }
+    ]
    }
   },
   {
@@ -1370,7 +2335,19 @@
      "at": 2.4
     }
    ],
-   "source": "Giné, Karlan & Zinman, 2010. Most people offered the deal said no."
+   "source": "Giné, Karlan & Zinman, 2010. Most people offered the deal said no.",
+   "classic": {
+    "draw": [
+     {
+      "d": "bank",
+      "x": 960,
+      "y": 760,
+      "k": 1.5,
+      "at": 0,
+      "until": 0.4
+     }
+    ]
+   }
   },
   {
    "type": "duo",
@@ -1435,7 +2412,32 @@
     "t": "Bet $40 On Yourself",
     "at": 0.7
    },
-   "mood": "funny"
+   "mood": "funny",
+   "classic": {
+    "talk": [
+     600,
+     1320,
+     204,
+     780
+    ],
+    "draw": [
+     {
+      "d": "cash",
+      "x": 960,
+      "y": 760,
+      "k": 1.8,
+      "at": 0.1,
+      "until": 1
+     },
+     {
+      "d": "waffle",
+      "x": 960,
+      "y": 1066,
+      "k": 0.72,
+      "at": 3.3
+     }
+    ]
+   }
   },
   {
    "type": "chapter",
@@ -1479,7 +2481,24 @@
      "at": 1.4,
      "style": "hl"
     }
-   ]
+   ],
+   "classic": {
+    "box": [
+     880,
+     215,
+     1000,
+     520
+    ],
+    "draw": [
+     {
+      "d": "mat",
+      "x": 1400,
+      "y": 1000,
+      "k": 1.4,
+      "at": 0.6
+     }
+    ]
+   }
   },
   {
    "type": "list",
@@ -1550,7 +2569,20 @@
     "at": 0.45
    },
    "source": "Norcross, Mrykalo & Blagys, 2002. Not a randomised experiment.",
-   "mood": "hopeful"
+   "mood": "hopeful",
+   "classic": {
+    "draw": [
+     {
+      "d": "circle",
+      "x": 1275,
+      "y": 735,
+      "k": 1,
+      "at": 2.4,
+      "w": 270,
+      "h": 180
+     }
+    ]
+   }
   },
   {
    "type": "quote",
@@ -1569,7 +2601,32 @@
      "at": 1,
      "size": 170
     }
-   ]
+   ],
+   "classic": {
+    "bar": "fresh starts per year",
+    "wojak": [
+     [
+      "listening_attentive",
+      0
+     ],
+     [
+      "winner_crown_smirk",
+      1
+     ]
+    ],
+    "lines": [
+     {
+      "t": "you don't get *one* fresh start",
+      "at": 0,
+      "size": 96
+     },
+     {
+      "t": "you get *52*",
+      "at": 1,
+      "size": 170
+     }
+    ]
+   }
   },
   {
    "type": "chapter",
@@ -1579,7 +2636,10 @@
    "n": "11:59",
    "title": "Back To Kevin",
    "wojak": "phone_2am_stare",
-   "mood": "hopeful"
+   "mood": "hopeful",
+   "classic": {
+    "bar": "11:59 PM"
+   }
   },
   {
    "type": "say",
@@ -1611,7 +2671,43 @@
      "at": 1.45,
      "style": "hl"
     }
-   ]
+   ],
+   "classic": {
+    "type": "chat",
+    "bar": "11:59 PM",
+    "name": "the boys",
+    "msgs": [
+     {
+      "who": "them",
+      "t": "any resolutions?",
+      "at": 0
+     },
+     {
+      "who": "sys",
+      "t": "message deleted",
+      "at": 1.04
+     }
+    ],
+    "draft": {
+     "t": "I'm running a MARATHON",
+     "at": 0,
+     "until": 1.04
+    },
+    "draw": [
+     {
+      "d": "paper",
+      "x": 1360,
+      "y": 1010,
+      "k": 1,
+      "at": 1.42,
+      "w": 600,
+      "h": 480,
+      "rot": -4,
+      "size": 92,
+      "t": "ONE goal"
+     }
+    ]
+   }
   },
   {
    "type": "list",
@@ -1680,7 +2776,62 @@
      "at": 1.4,
      "size": 150
     }
-   ]
+   ],
+   "classic": {
+    "type": "say",
+    "bar": [
+     [
+      "Kevin's new speech",
+      0
+     ],
+     [
+      "February",
+      1
+     ]
+    ],
+    "lines": [],
+    "draw": [
+     {
+      "wojak": "happy_smiling+hat",
+      "x": 430,
+      "h": 700,
+      "until": 1
+     },
+     {
+      "t": "much worse at parties",
+      "x": 1380,
+      "y": 600,
+      "w": 900,
+      "h": 400,
+      "size": 110,
+      "at": 0.2,
+      "until": 1
+     },
+     {
+      "d": "outside",
+      "x": 960,
+      "y": 820,
+      "k": 1,
+      "at": 1,
+      "back": 1
+     },
+     {
+      "wojak": "walking_outdoors_sun",
+      "x": 860,
+      "h": 690,
+      "at": 1
+     },
+     {
+      "t": "Kevin is *outside*",
+      "x": 620,
+      "y": 285,
+      "w": 1100,
+      "h": 200,
+      "size": 110,
+      "at": 1.4
+     }
+    ]
+   }
   },
   {
    "type": "chat",
@@ -1721,7 +2872,36 @@
      "t": "legend",
      "at": 1.75
     }
-   ]
+   ],
+   "classic": {
+    "bar": "February",
+    "msgs": [
+     {
+      "who": "sys",
+      "t": "February",
+      "at": 0.05,
+      "dim": true
+     },
+     {
+      "who": "me",
+      "d": "calendar",
+      "n": 10,
+      "t": "FEBRUARY",
+      "k": 0.72,
+      "at": 0.35
+     },
+     {
+      "who": "them",
+      "t": "since WHEN",
+      "at": 1.15
+     },
+     {
+      "who": "them",
+      "t": "legend",
+      "at": 1.75
+     }
+    ]
+   }
   },
   {
    "type": "cta",
@@ -1741,7 +2921,10 @@
     ]
    ],
    "at": 1.2,
-   "hold": 2.2
+   "hold": 2.2,
+   "classic": {
+    "bar": "pick one. don't tell me which"
+   }
   }
  ],
  "sources": [
@@ -1761,7 +2944,10 @@
  ],
  "thumb": {
   "title": "don't tell *anyone*",
-  "wojak": "paranoid_looking_back"
+  "wojak": "paranoid_looking_back",
+  "classic": {
+   "text": "your New Year's *resolution*"
+  }
  },
  "short": {
   "title": "why Kevin quits by *January 9*",
@@ -1829,41 +3015,149 @@
    {
     "s": "And Kevin feels amazing. Kevin feels like *a runner*.",
     "w": "winner_crown_smirk",
-    "look": "face"
+    "look": "face",
+    "classic": {
+     "pos": [
+      540,
+      1150
+     ]
+    }
    },
    {
     "s": "Kevin has *not run*.",
     "w": "neutral_npc",
     "look": "object",
-    "object": "shoes"
+    "object": "shoes",
+    "classic": {
+     "blank": 1,
+     "draw": [
+      {
+       "d": "shoe",
+       "x": 540,
+       "y": 1300,
+       "k": 2.2,
+       "at": 0
+      },
+      {
+       "t": "(brand new)",
+       "x": 540,
+       "y": 1400,
+       "w": 900,
+       "h": 200,
+       "size": 72,
+       "at": 0
+      }
+     ]
+    }
    },
    {
     "s": "Some researchers think being seen gives you *an early taste* of already being that person.",
     "w": "smart_glasses_notes",
-    "look": "frame"
+    "look": "frame",
+    "classic": {
+     "pos": [
+      540,
+      900
+     ],
+     "draw": [
+      {
+       "t": "Gollwitzer et al., 2009",
+       "x": 540,
+       "y": 540,
+       "w": 960,
+       "h": 70,
+       "size": 44,
+       "at": 0,
+       "color": "#6a6a6a"
+      }
+     ]
+    }
    },
    {
     "s": "It can feel like you got paid *before the job*.",
     "w": "mind_blown_realization",
     "look": "object",
-    "object": "medal"
+    "object": "medal",
+    "classic": {
+     "blank": 1,
+     "draw": [
+      {
+       "wojak": "mind_blown_realization",
+       "x": 520,
+       "y": 1922,
+       "h": 820
+      },
+      {
+       "d": "medal",
+       "x": 540,
+       "y": 1060,
+       "k": 1.35,
+       "at": 0.3
+      }
+     ]
+    }
    },
    {
     "s": "Other studies find that telling people helps. So here's what's *safe either way*.",
     "w": "thinking_chin",
     "look": "face",
-    "text": "top"
+    "text": "top",
+    "classic": {
+     "look": "face"
+    }
    },
    {
     "s": "Don't share the intention. *Share the receipt*.",
     "w": "disciplined_focused",
     "look": "object",
-    "object": "receipt"
+    "object": "receipt",
+    "classic": {
+     "blank": 1,
+     "draw": [
+      {
+       "d": "receipt",
+       "x": 540,
+       "y": 1480,
+       "k": 1.75,
+       "at": 0.3
+      }
+     ]
+    }
    },
    {
     "s": "Not, I'm going to run. Just, *I ran*.",
     "w": "gym_bro_sweatband",
-    "look": "type"
+    "look": "type",
+    "classic": {
+     "draw": [
+      {
+       "t": "“I'm going to run”",
+       "x": 540,
+       "y": 640,
+       "w": 980,
+       "h": 200,
+       "size": 96,
+       "at": 0,
+       "cut": 0.45
+      },
+      {
+       "t": "“I ran”",
+       "x": 540,
+       "y": 850,
+       "w": 980,
+       "h": 200,
+       "size": 170,
+       "at": 0.6
+      },
+      {
+       "wojak": "gym_bro_sweatband",
+       "x": 540,
+       "y": 1922,
+       "h": 860
+      }
+     ],
+     "blank": 1
+    }
    },
    {
     "s": "So Kevin types, *I ran*.",
@@ -1881,7 +3175,26 @@
     "s": "*To the fridge*.",
     "w": "gym_bro_sweatband",
     "look": "object",
-    "object": "fridge"
+    "object": "fridge",
+    "classic": {
+     "blank": 1,
+     "draw": [
+      {
+       "d": "fridge",
+       "x": 420,
+       "y": 1480,
+       "k": 1.3,
+       "at": 0
+      },
+      {
+       "wojak": "gym_bro_sweatband",
+       "x": 800,
+       "y": 1922,
+       "h": 900,
+       "flip": true
+      }
+     ]
+    }
    }
   ]
  },

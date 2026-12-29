@@ -3134,6 +3134,34 @@
     "n": 15,
     "t": "Hand It Back",
     "at": 1.3
+   },
+   "classic": {
+    "wojak": [
+     [
+      "thinking_chin",
+      0
+     ],
+     [
+      "listening_attentive",
+      1
+     ],
+     [
+      "minimalist_frugal_happy",
+      2
+     ]
+    ],
+    "lines": [
+     {
+      "t": "\"doesn't matter\"",
+      "at": 0.35,
+      "size": 110
+     },
+     {
+      "t": "\"you were *on the bus*\"",
+      "at": 2.1,
+      "size": 130
+     }
+    ]
    }
   },
   {

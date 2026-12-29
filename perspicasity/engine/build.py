@@ -8,6 +8,7 @@ import numpy as np
 import skia
 import soundfile as sf
 from . import audio as A
+from . import classic as C
 from . import draw as D
 from .grid import thumbnail_b
 from .scenes import SCENES, code_of, events, footer, player, sprite_names
@@ -17,8 +18,10 @@ FPS = 30
 BPM = {"cards": 100, "deep": 84, "short": 100}
 
 
-def load(ep):
-    e = json.loads((Path(ep) / "episode.json").read_text()); e["dir"] = Path(ep); return e
+def load(ep, theme=None):
+    e = json.loads((Path(ep) / "episode.json").read_text()); e["dir"] = Path(ep)
+    if theme: e["theme"] = theme
+    return C.adapt(e)   # "classic" objects count in that look only
 
 
 # ---------- timeline ----------
@@ -113,6 +116,7 @@ def frame(c, e, tl, total, chs, T, W, H):
     for i, x in enumerate(tl):
         if x["t0"] <= T + 1e-6: k = i
     x = tl[k]; s = x["s"]; theme = s.get("theme") or e["theme"]; t = T - x["t0"]
+    if e["theme"] == "classic": C.frame(c, e, tl, k, t, at_fn(x["starts"], x["dur"]), T, W, H); return   # the other look: engine/classic.py
     c.drawImage(D.background(theme, W, H), 0, 0); SCENES[s["type"]](c, s, t, at_fn(x["starts"], x["dur"]), theme, W, H, T)
     if e["format"] == "deep":
         cur = [c_ for c_ in chs if c_[0] <= T + 1e-6]; num = [y["t0"] for y in tl if y["s"]["type"] == "chapter" and counted(y["s"])]
@@ -157,9 +161,13 @@ def sheet(e, tl, total, chs, W, H, path, times=None, cols=5, tw=None):
 # ---------- thumbnail ----------
 def thumbnail(e, path):
     """Two things only: a huge lit face and a few huge words. Judge it at 246x138, not at full size."""
+    if e["theme"] == "classic": C.thumbnail(e, path); return
     W, H = 1280, 720; t = e["thumb"]; theme = t.get("theme", e["theme"]); th = D.THEMES[theme]; s = skia.Surface(W, H); c = s.getCanvas(); c.drawImage(D.background(theme, W, H), 0, 0)
     D.portrait(c, t["wojak"], theme, 24, 24, 620, 672, 9, 0, r=44, fill=t.get("fill", 1.24), pop=True)
     D.draw_text(c, t["title"], 676, 28, 572, 664, "Poppins-Bold", 190, "#ffffff", th["accent"], lead=t.get("lead", 1.05)); s.makeImageSnapshot().save(str(path), skia.kPNG)
+
+
+def grid(e, path): (C.thumbnail_b if e["theme"] == "classic" else thumbnail_b)(e, path)
 
 
 # ---------- text outputs ----------
@@ -214,9 +222,8 @@ def qa(e, tl, total, mixd, W, H, name):
 # ---------- main ----------
 def build(ep, short=False, preview=False, frames=None, theme=None, voice=None):
     """voice: try another narrator; its files go to out-<voice>/ so the originals stay put."""
-    e = load(ep)
+    e = load(ep, theme)
     if voice: e["voice"] = voice
-    if theme: e["theme"] = theme
     d = e["dir"]; out = d / (f"out-{voice}" if voice else "out"); out.mkdir(exist_ok=True); name = "short" if short else "video"
     W, H = (1080, 1920) if short else (1920, 1080); t0 = time.time(); subs = []
     if short and e["short"].get("lines"):
@@ -229,14 +236,16 @@ def build(ep, short=False, preview=False, frames=None, theme=None, voice=None):
     number(tl, total)
     chs = chapters(tl, e)
     if frames: sheet(e, tl, total, chs, W, H, out / f"{name}_frames{'_' + theme if theme else ''}.png", frames, 2, 960); return
-    for x in tl:          # warm the sprite cache once, before forking
-        for n in sprite_names(x["s"]): D.sprite(n, x["s"].get("theme") or e["theme"])
+    if e["theme"] == "classic": C.warm({n for x in tl for n in sprite_names(x["s"])})   # drawn once, before forking
+    else:
+        for x in tl:
+            for n in sprite_names(x["s"]): D.sprite(n, x["s"].get("theme") or e["theme"])
     fx = [(x["t0"] + t, n) for x in tl for t, n in events(x["s"], at_fn(x["starts"], x["dur"]))]
     mixd = A.mix(vox, mk(), fx, total); D.WAVE = spectrum(vox if vox is not None else mixd, total); sf.write(out / f"{name}.wav", mixd, A.SR)
     sheet(e, tl, total, chs, W, H, out / f"{name}_sheet.png", cols=5 if not short else 6)
     rep = qa(e, tl, total, mixd, W, H, name); (out / f"{name}_report.json").write_text(json.dumps(rep, indent=1)); print(json.dumps(rep))
     if not short: thumbnail(e, out / "thumbnail.png"); write_text(e, tl, total, subs, out)
-    if not short and e.get("thumb_b"): thumbnail_b(e, out / "thumbnail_b.png")
+    if not short and e.get("thumb_b"): grid(e, out / "thumbnail_b.png")
     if preview: return rep
     n = int(total * FPS); N = os.cpu_count(); parts = N * 3; cut = [n * i // parts for i in range(parts + 1)]; tmp = out / f"tmp_{name}"; tmp.mkdir(exist_ok=True)
     jobs = [(e, tl, total, chs, cut[i], cut[i + 1], W, H, str(tmp / f"{i:03d}.mp4"), "veryfast", 19) for i in range(parts)]
@@ -251,5 +260,5 @@ def build(ep, short=False, preview=False, frames=None, theme=None, voice=None):
 if __name__ == "__main__":
     p = argparse.ArgumentParser(); p.add_argument("episode"); p.add_argument("--short", action="store_true"); p.add_argument("--preview", action="store_true"); p.add_argument("--frames"); p.add_argument("--theme"); p.add_argument("--voice"); p.add_argument("--thumb-b", action="store_true")
     a = p.parse_args()
-    if a.thumb_b: e = load(a.episode); (e["dir"] / "out").mkdir(exist_ok=True); thumbnail_b(e, e["dir"] / "out/thumbnail_b.png"); sys.exit()
+    if a.thumb_b: e = load(a.episode, a.theme); (e["dir"] / "out").mkdir(exist_ok=True); grid(e, e["dir"] / "out/thumbnail_b.png"); sys.exit()
     build(a.episode, a.short, a.preview, [float(x) for x in a.frames.split(",")] if a.frames else None, a.theme, a.voice)
