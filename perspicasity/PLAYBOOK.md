@@ -37,7 +37,7 @@ Use the `studio` skill: it runs the subagents in `../.claude/agents/` in the rig
 - Do not copy another channel's lines. Study which topics win and write our own.
 
 ## Design rules
-See the top of `engine/scenes.py`. One dark material, one accent, the accent at most twice in a frame. New ideas must look like they came from the same product.
+**Owner's direction since 29 December 2026: the classic wojak meme look of video 1** (`"theme": "classic"`). White background, black title bar, plain bold text, original coloured wojaks, hard cuts. It should look like a bored, funny person made it. If a frame looks designed, make it plainer. The black "obsidian" look stays only for 002, which is already live.
 
 ## Limits
 - Never commit secrets or private analytics to a public repository.
