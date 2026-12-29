@@ -93,7 +93,7 @@ Written and animated for this channel, with original music. Characters adapted f
 
 **Title:** life cheat codes nobody tells you (part 3)
 
-**Thumbnail:** `episodes/008-life-cheat-codes-3/out/thumbnail_b.png` (to compare later: `thumbnail.png`)
+**Thumbnail:** `episodes/008-life-cheat-codes-3/out/thumbnail.png` (to compare later: `thumbnail_b.png`)
 
 **Other titles to test:** Say a Ridiculous Word When You Lock Your Door / 15 Life Cheat Codes, Tested on One Bad Monday
 
