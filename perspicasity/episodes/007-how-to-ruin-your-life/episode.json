@@ -1,7 +1,7 @@
 {
  "slug": "007-how-to-ruin-your-life",
  "format": "deep",
- "theme": "obsidian",
+ "theme": "classic",
  "voice": "am_michael",
  "speed": 1.0,
  "mood": "lofi",
@@ -13,7 +13,30 @@
  "thumb": {
   "title": "he'll ruin you *politely*",
   "wojak": "cast:clive",
-  "fill": 1.0
+  "fill": 1.0,
+  "classic": {
+   "title": "we'll do dinner soon!",
+   "wojak": "awkward_blushing",
+   "bar_h": 190,
+   "bar_size": 104,
+   "pos": [
+    235,
+    480
+   ],
+   "draw": [
+    {
+     "d": "dish",
+     "x": 850,
+     "y": 690,
+     "k": 0.98,
+     "at": 0,
+     "on": [
+      "web",
+      "plant"
+     ]
+    }
+   ]
+  }
  },
  "short": {
   "title": "he'll be *busy*",
@@ -22,7 +45,36 @@
    {
     "s": "There's a dog outside the bank, and it has *Owen's hair*.",
     "w": "cast:dog:happy",
-    "look": "face"
+    "look": "face",
+    "classic": {
+     "blank": 1,
+     "draw": [
+      {
+       "d": "bank",
+       "x": 540,
+       "y": 1130,
+       "k": 1.9,
+       "at": 0
+      },
+      {
+       "wojak": "cast:dog:happy",
+       "x": 560,
+       "h": 900,
+       "at": 0,
+       "y": 1922
+      },
+      {
+       "d": "circle",
+       "x": 560,
+       "y": 1200,
+       "k": 1,
+       "at": 0.6,
+       "w": 760,
+       "h": 560,
+       "pen": 18
+      }
+     ]
+    }
    },
    {
     "s": "Owen had the next desk at Kevin's old job. They kept a *secret biscuit tin*.",
@@ -35,7 +87,53 @@
     "right": {
      "wojak": "happy_smiling"
     },
-    "between": "tin"
+    "between": "tin",
+    "classic": {
+     "blank": 1,
+     "draw": [
+      {
+       "wojak": "cast:owen:happy",
+       "x": 250,
+       "h": 640,
+       "at": 0,
+       "y": 1520
+      },
+      {
+       "wojak": "happy_smiling",
+       "x": 850,
+       "h": 640,
+       "at": 0,
+       "y": 1520,
+       "flip": 1
+      },
+      {
+       "d": "desk",
+       "x": 540,
+       "y": 1500,
+       "k": 1,
+       "at": 0
+      },
+      {
+       "d": "bust",
+       "x": 540,
+       "y": 1880,
+       "k": 1,
+       "at": 0.4,
+       "w": "cast:tin",
+       "h": 620,
+       "cut": 0.172
+      },
+      {
+       "d": "note",
+       "x": 540,
+       "y": 690,
+       "k": 1.7,
+       "at": 0.7,
+       "t": "TOP SECRET",
+       "size": 40
+      }
+     ]
+    }
    },
    {
     "s": "They haven't spoken since. Nobody fell out. *It just stopped*.",
@@ -47,6 +145,69 @@
     },
     "right": {
      "wojak": "lonely_window"
+    },
+    "classic": {
+     "blank": 1,
+     "draw": [
+      {
+       "wojak": "cast:owen:quiet",
+       "x": 250,
+       "h": 640,
+       "at": 0,
+       "y": 1520,
+       "until": 0.5
+      },
+      {
+       "wojak": "cast:owen:quiet",
+       "x": 250,
+       "h": 640,
+       "at": 0.5,
+       "y": 1520,
+       "ghost": 1
+      },
+      {
+       "wojak": [
+        [
+         "happy_smiling",
+         0
+        ],
+        [
+         "lonely_window",
+         0.5
+        ]
+       ],
+       "x": 850,
+       "h": 640,
+       "at": 0,
+       "y": 1520,
+       "flip": 1
+      },
+      {
+       "d": "desk",
+       "x": 540,
+       "y": 1500,
+       "k": 1,
+       "at": 0
+      },
+      {
+       "d": "bust",
+       "x": 540,
+       "y": 1880,
+       "k": 1,
+       "at": 0,
+       "w": "cast:tin",
+       "h": 620,
+       "cut": 0.172
+      },
+      {
+       "d": "web",
+       "x": 752,
+       "y": 1885,
+       "k": 0.55,
+       "at": 0.65,
+       "rot": 180
+      }
+     ]
     }
    },
    {
@@ -75,14 +236,69 @@
       "t": "on it",
       "at": 0
      }
-    ]
+    ],
+    "classic": {
+     "blank": 1,
+     "draw": [
+      {
+       "d": "photo",
+       "x": 560,
+       "y": 1330,
+       "k": 1.0,
+       "at": 0.12,
+       "t": "saw this and thought of you",
+       "size": 46,
+       "in": [
+        {
+         "wojak": "cast:dog:happy",
+         "x": 0,
+         "h": 540
+        }
+       ]
+      },
+      {
+       "wojak": "camera_memory",
+       "x": 330,
+       "h": 560,
+       "at": 0,
+       "y": 1922
+      }
+     ]
+    }
    },
    {
     "s": "Then he thinks, he'll be busy. If he wanted to talk, *he'd have said*.",
     "w": "mirror_doubt",
     "who": "Kevin",
     "look": "face",
-    "text": "top"
+    "text": "top",
+    "classic": {
+     "blank": 1,
+     "draw": [
+      {
+       "d": "button",
+       "x": 500,
+       "y": 1200,
+       "k": 1.2,
+       "at": 0
+      },
+      {
+       "wojak": "mirror_doubt",
+       "x": 330,
+       "h": 640,
+       "at": 0,
+       "y": 1922
+      },
+      {
+       "say": "he'll be busy",
+       "x": 760,
+       "y": 1500,
+       "at": 0.35,
+       "size": 80,
+       "w": 460
+      }
+     ]
+    }
    },
    {
     "s": "The dog stays on his phone for *five months*.",
@@ -120,21 +336,150 @@
       "t": "January",
       "at": 0.78
      }
-    ]
+    ],
+    "classic": {
+     "blank": 1,
+     "draw": [
+      {
+       "d": "photo",
+       "x": 500,
+       "y": 1420,
+       "k": 1.12,
+       "at": 0,
+       "t": "not sent",
+       "in": [
+        {
+         "wojak": "cast:dog",
+         "x": 0,
+         "h": 540
+        }
+       ]
+      },
+      {
+       "d": "web",
+       "x": 140,
+       "y": 555,
+       "k": 1.1,
+       "at": 0.45
+      },
+      {
+       "d": "calendar",
+       "x": 760,
+       "y": 1890,
+       "k": 0.95,
+       "at": 0.1,
+       "t": "SEPTEMBER",
+       "n": 30,
+       "until": 0.27
+      },
+      {
+       "d": "calendar",
+       "x": 760,
+       "y": 1890,
+       "k": 0.95,
+       "at": 0.27,
+       "t": "OCTOBER",
+       "n": 30,
+       "until": 0.44000000000000006
+      },
+      {
+       "d": "calendar",
+       "x": 760,
+       "y": 1890,
+       "k": 0.95,
+       "at": 0.44000000000000006,
+       "t": "NOVEMBER",
+       "n": 30,
+       "until": 0.6100000000000001
+      },
+      {
+       "d": "calendar",
+       "x": 760,
+       "y": 1890,
+       "k": 0.95,
+       "at": 0.61,
+       "t": "DECEMBER",
+       "n": 30,
+       "until": 0.78
+      },
+      {
+       "d": "calendar",
+       "x": 760,
+       "y": 1890,
+       "k": 0.95,
+       "at": 0.78,
+       "t": "JANUARY",
+       "n": 30
+      }
+     ]
+    }
    },
    {
     "s": "One night in January, at eleven o'clock, *he sends it*.",
     "w": "phone_2am_stare",
     "who": "Kevin",
     "pause": 0.4,
-    "look": "frame"
+    "look": "frame",
+    "classic": {
+     "blank": 1,
+     "draw": [
+      {
+       "d": "clock",
+       "x": 205,
+       "y": 960,
+       "k": 0.62,
+       "at": 0,
+       "time": [
+        11,
+        0
+       ]
+      },
+      {
+       "wojak": "phone_2am_stare",
+       "x": 400,
+       "h": 820,
+       "at": 0,
+       "y": 1922
+      },
+      {
+       "d": "button",
+       "x": 700,
+       "y": 960,
+       "k": 0.8,
+       "at": 0.1,
+       "press": 0.6
+      }
+     ]
+    }
    },
    {
     "s": "Owen answers in *eight seconds*.",
     "w": "cast:owen:shocked",
     "who": "Owen",
     "look": "face",
-    "flip": true
+    "flip": true,
+    "classic": {
+     "blank": 1,
+     "draw": [
+      {
+       "wojak": "cast:owen:shocked",
+       "x": 540,
+       "h": 1050,
+       "at": 0,
+       "y": 1922
+      },
+      {
+       "t": "8 seconds",
+       "x": 540,
+       "y": 640,
+       "w": 900,
+       "h": 200,
+       "size": 130,
+       "at": 0.4,
+       "color": "#e8000d"
+      }
+     ]
+    }
    },
    {
     "s": "It's a photo of a *biscuit tin*.",
@@ -142,7 +487,19 @@
     "who": "Owen",
     "pause": 0.4,
     "look": "object",
-    "object": "tin_full"
+    "object": "tin_full",
+    "classic": {
+     "blank": 1,
+     "draw": [
+      {
+       "wojak": "cast:tin",
+       "x": 540,
+       "h": 1150,
+       "at": 0.1,
+       "y": 1922
+      }
+     ]
+    }
    },
    {
     "s": "He says, I've had this since March. *I thought you'd be busy*.",
@@ -178,7 +535,18 @@
       "t": "I thought you'd be busy",
       "at": 0.55
      }
-    ]
+    ],
+    "classic": {
+     "draw": [
+      {
+       "wojak": "cast:owen:smile",
+       "x": 760,
+       "h": 430,
+       "at": 0.12,
+       "y": 1922
+      }
+     ]
+    }
    }
   ]
  },
@@ -256,7 +624,140 @@
      "at": 1.75
     }
    ],
-   "mood": "funny"
+   "mood": "funny",
+   "classic": {
+    "type": "stage",
+    "lines": [],
+    "put": [],
+    "bar": [
+     [
+      "2:10 AM. Kevin's toaster",
+      0
+     ],
+     [
+      "nobody's hurt",
+      1
+     ],
+     [
+      "6 neighbours, 1 lasagne",
+      1.35
+     ]
+    ],
+    "draw": [
+     {
+      "wojak": "mind_blown_realization",
+      "x": 470,
+      "h": 800,
+      "at": 0,
+      "until": 1
+     },
+     {
+      "d": "toast",
+      "x": 1360,
+      "y": 1050,
+      "k": 1.4,
+      "at": 0,
+      "fire": 99,
+      "until": 1
+     },
+     {
+      "d": "desk",
+      "x": 960,
+      "y": 900,
+      "k": 1,
+      "at": 1
+     },
+     {
+      "wojak": "cast:mrsbell:awkward",
+      "x": 170,
+      "h": 470,
+      "at": 1.15,
+      "y": 880
+     },
+     {
+      "wojak": "cast:pyjamas:shocked",
+      "x": 480,
+      "h": 480,
+      "at": 1.22,
+      "y": 880
+     },
+     {
+      "wojak": "cast:onions:awkward",
+      "x": 770,
+      "h": 500,
+      "at": 1.29,
+      "y": 880
+     },
+     {
+      "wojak": "cast:lampman:shocked",
+      "x": 1130,
+      "h": 490,
+      "at": 1.3599999999999999,
+      "y": 880
+     },
+     {
+      "wojak": "cast:stranger:awkward",
+      "x": 1430,
+      "h": 500,
+      "at": 1.43,
+      "y": 880
+     },
+     {
+      "wojak": "cast:dan",
+      "x": 1740,
+      "h": 560,
+      "at": 1.5,
+      "y": 880,
+      "flip": 1
+     },
+     {
+      "d": "desk",
+      "x": 960,
+      "y": 900,
+      "k": 1,
+      "at": 1
+     },
+     {
+      "d": "toast",
+      "x": 330,
+      "y": 884,
+      "k": 0.72,
+      "at": 1,
+      "black": 1
+     },
+     {
+      "wojak": "awkward_blushing",
+      "x": 960,
+      "h": 620,
+      "at": 1
+     },
+     {
+      "d": "dish",
+      "x": 1500,
+      "y": 884,
+      "k": 0.8,
+      "at": 1.75,
+      "on": [
+       "hot"
+      ],
+      "food": 1
+     }
+    ],
+    "set": "kitchen",
+    "opt": {
+     "cup": 0
+    },
+    "fx": [
+     {
+      "type": "punch",
+      "x": 1360,
+      "y": 620,
+      "k": 1.35,
+      "at": 0,
+      "until": 0.22
+     }
+    ]
+   }
   },
   {
    "type": "stop",
@@ -302,7 +803,128 @@
     }
    ],
    "steps": [],
-   "mood": "funny"
+   "mood": "funny",
+   "classic": {
+    "type": "say",
+    "lines": [],
+    "wojak": null,
+    "cite": null,
+    "source": null,
+    "bar": [
+     [
+      "people notice. they bring food",
+      0
+     ],
+     [
+      "the man by the fridge",
+      1
+     ],
+     [
+      "Clive's way takes a year",
+      2
+     ]
+    ],
+    "draw": [
+     {
+      "d": "toast",
+      "x": 480,
+      "y": 1040,
+      "k": 1.25,
+      "at": 0,
+      "fire": 99,
+      "until": 1
+     },
+     {
+      "d": "cross",
+      "x": 480,
+      "y": 740,
+      "k": 1,
+      "at": 0.25,
+      "w": 640,
+      "h": 640,
+      "pen": 32,
+      "until": 1
+     },
+     {
+      "d": "dish",
+      "x": 1390,
+      "y": 1040,
+      "k": 1.2,
+      "at": 0.62,
+      "on": [
+       "hot"
+      ],
+      "food": 1,
+      "until": 1
+     },
+     {
+      "d": "hum",
+      "x": 560,
+      "y": 1070,
+      "k": 1.05,
+      "at": 1,
+      "t": "",
+      "on": 0,
+      "until": 2
+     },
+     {
+      "wojak": [
+       [
+        "cast:clive",
+        1
+       ]
+      ],
+      "x": 1230,
+      "h": 800,
+      "at": 1,
+      "until": 2
+     },
+     {
+      "d": "arrow",
+      "x": 0,
+      "y": 0,
+      "k": 1,
+      "at": 1.35,
+      "a": [
+       1800,
+       420
+      ],
+      "b": [
+       1480,
+       560
+      ],
+      "bend": -40,
+      "until": 2
+     },
+     {
+      "d": "thing",
+      "x": 470,
+      "y": 1210,
+      "k": 1.3,
+      "at": 2,
+      "what": "seat",
+      "back": true,
+      "w": 640
+     },
+     {
+      "wojak": "relieved_sigh",
+      "x": 470,
+      "h": 680,
+      "at": 2
+     },
+     {
+      "d": "calendar",
+      "x": 1360,
+      "y": 1040,
+      "k": 1.55,
+      "at": 2,
+      "t": "QUIET WEEK",
+      "n": 35,
+      "from": 2.05,
+      "to": 2.8
+     }
+    ]
+   }
   },
   {
    "type": "props",
@@ -348,7 +970,80 @@
      "at": 2.3
     }
    ],
-   "mood": "tense"
+   "mood": "tense",
+   "classic": {
+    "type": "say",
+    "lines": [],
+    "wojak": null,
+    "cite": null,
+    "source": null,
+    "bar": [
+     [
+      "4 instructions. all very polite",
+      0
+     ],
+     [
+      "somebody ordered this",
+      1
+     ],
+     [
+      "he won't say who",
+      2
+     ]
+    ],
+    "draw": [
+     {
+      "wojak": [
+       [
+        "cast:clive",
+        0
+       ],
+       [
+        "cast:clive:pleased",
+        2
+       ]
+      ],
+      "x": 430,
+      "h": 760,
+      "at": 0
+     },
+     {
+      "d": "flipchart",
+      "x": 1340,
+      "y": 1060,
+      "k": 1.35,
+      "at": 0,
+      "t": "ruining a life (politely) in 4 steps",
+      "size": 88,
+      "until": 1
+     },
+     {
+      "d": "pact",
+      "x": 1500,
+      "y": 1060,
+      "k": 1.02,
+      "at": 1
+     },
+     {
+      "say": "I never discuss clients",
+      "x": 930,
+      "y": 350,
+      "at": 2.35,
+      "size": 60,
+      "w": 330
+     }
+    ],
+    "fx": [
+     {
+      "type": "punch",
+      "x": 1700,
+      "y": 1000,
+      "k": 2.1,
+      "at": 1.5,
+      "until": 2
+     }
+    ]
+   }
   },
   {
    "type": "chapter",
@@ -358,7 +1053,31 @@
    "n": 1,
    "title": "Win the Evening Back",
    "wojak": "cast:clive",
-   "mood": "lofi"
+   "mood": "lofi",
+   "classic": {
+    "draw": [
+     {
+      "d": "sign",
+      "x": 1400,
+      "y": 370,
+      "k": 0.95,
+      "at": 0,
+      "t": "FEBRUARY",
+      "w": 700,
+      "size": 100
+     },
+     {
+      "d": "dish",
+      "x": 1400,
+      "y": 1010,
+      "k": 1.12,
+      "at": 0,
+      "on": [],
+      "food": 0.22
+     }
+    ],
+    "bar": "1/4 Win the Evening Back"
+   }
   },
   {
    "type": "stop",
@@ -412,7 +1131,171 @@
     }
    ],
    "steps": [],
-   "mood": "chill"
+   "mood": "chill",
+   "classic": {
+    "type": "say",
+    "lines": [],
+    "wojak": null,
+    "cite": null,
+    "source": null,
+    "bar": [
+     [
+      "in at seven. dinner over the sink",
+      0
+     ],
+     [
+      "11 PM",
+      1
+     ],
+     [
+      "\"you have\"",
+      2.5
+     ]
+    ],
+    "draw": [
+     {
+      "wojak": [
+       [
+        "coffee_corporate_zombie",
+        0
+       ]
+      ],
+      "x": 430,
+      "h": 760,
+      "at": 0,
+      "until": 1
+     },
+     {
+      "d": "plate",
+      "x": 1330,
+      "y": 1030,
+      "k": 1.45,
+      "at": 0.02,
+      "until": 0.5
+     },
+     {
+      "d": "letter",
+      "x": 1330,
+      "y": 760,
+      "k": 0.95,
+      "at": 0.5,
+      "t": "1 email",
+      "until": 1
+     },
+     {
+      "d": "letter",
+      "x": 980,
+      "y": 1010,
+      "k": 0.3,
+      "at": 0.72,
+      "t": "+1",
+      "until": 1
+     },
+     {
+      "d": "letter",
+      "x": 1170,
+      "y": 976,
+      "k": 0.3,
+      "at": 0.77,
+      "t": "+1",
+      "until": 1
+     },
+     {
+      "d": "letter",
+      "x": 1360,
+      "y": 1010,
+      "k": 0.3,
+      "at": 0.82,
+      "t": "+1",
+      "until": 1
+     },
+     {
+      "d": "letter",
+      "x": 1550,
+      "y": 976,
+      "k": 0.3,
+      "at": 0.87,
+      "t": "+1",
+      "until": 1
+     },
+     {
+      "d": "letter",
+      "x": 1740,
+      "y": 1010,
+      "k": 0.3,
+      "at": 0.9199999999999999,
+      "t": "+1",
+      "until": 1
+     },
+     {
+      "d": "thing",
+      "x": 560,
+      "y": 1220,
+      "k": 1.35,
+      "at": 1,
+      "what": "seat",
+      "back": true,
+      "w": 640,
+      "until": 2
+     },
+     {
+      "wojak": [
+       [
+        "disciplined_focused",
+        1
+       ]
+      ],
+      "x": 560,
+      "h": 720,
+      "at": 1,
+      "until": 2
+     },
+     {
+      "d": "clock",
+      "x": 1500,
+      "y": 1010,
+      "k": 0.95,
+      "at": 1,
+      "time": [
+       11,
+       0
+      ],
+      "until": 2
+     },
+     {
+      "say": "no. I've earned this",
+      "x": 1180,
+      "y": 340,
+      "at": 1.72,
+      "size": 84,
+      "w": 520,
+      "until": 2
+     },
+     {
+      "wojak": [
+       [
+        "cast:clive",
+        2
+       ],
+       [
+        "cast:clive:pleased",
+        2.5
+       ]
+      ],
+      "x": 620,
+      "h": 820,
+      "at": 2
+     },
+     {
+      "say": "you have",
+      "x": 1330,
+      "y": 480,
+      "at": 2.5,
+      "size": 150,
+      "w": 800
+     }
+    ]
+   }
   },
   {
    "type": "curve",
@@ -472,7 +1355,166 @@
      "dx": 0
     }
    ],
-   "mood": "dream"
+   "mood": "dream",
+   "classic": {
+    "bar": [
+     [
+      "he earned: a man restoring a gate",
+      0
+     ],
+     [
+      "1 AM. a second gate",
+      1
+     ],
+     [
+      "Kevin lives on the third floor",
+      2
+     ]
+    ],
+    "labels": [
+     {
+      "t": "gate one",
+      "at": 0.75,
+      "x": 0.25,
+      "y": 0.8,
+      "up": true,
+      "dx": 0
+     },
+     {
+      "t": "gate two",
+      "at": 1.4,
+      "x": 0.72,
+      "y": 0.25,
+      "up": true,
+      "dx": 230
+     }
+    ],
+    "points": [
+     [
+      0,
+      0.45
+     ],
+     [
+      0.25,
+      0.8
+     ],
+     [
+      0.5,
+      0.7
+     ],
+     [
+      0.72,
+      0.25
+     ],
+     [
+      1,
+      0.07
+     ]
+    ],
+    "draw": [
+     {
+      "d": "page",
+      "x": 0,
+      "y": 0,
+      "k": 1,
+      "at": 0,
+      "until": 1
+     },
+     {
+      "d": "show",
+      "x": 960,
+      "y": 1050,
+      "k": 1.22,
+      "at": 0,
+      "in": [
+       {
+        "wojak": "cast:stranger:happy",
+        "x": -250,
+        "h": 430
+       },
+       {
+        "d": "gate",
+        "x": 140,
+        "k": 0.78
+       },
+       {
+        "d": "gate",
+        "x": 140,
+        "k": 0.78,
+        "new": 1,
+        "shine": 1,
+        "at": 0.6
+       }
+      ],
+      "until": 1
+     },
+     {
+      "d": "gate",
+      "x": 1560,
+      "y": 560,
+      "k": 0.5,
+      "at": 1.4,
+      "new": 1,
+      "until": 2
+     },
+     {
+      "d": "page",
+      "x": 0,
+      "y": 0,
+      "k": 1,
+      "at": 2
+     },
+     {
+      "d": "block",
+      "x": 960,
+      "y": 1075,
+      "k": 0.86,
+      "at": 2
+     },
+     {
+      "d": "arrow",
+      "x": 0,
+      "y": 0,
+      "k": 1,
+      "at": 2.2,
+      "a": [
+       1560,
+       330
+      ],
+      "b": [
+       1190,
+       480
+      ],
+      "bend": -40
+     },
+     {
+      "t": "Kevin",
+      "x": 1690,
+      "y": 310,
+      "w": 300,
+      "h": 200,
+      "size": 90,
+      "at": 2.2
+     },
+     {
+      "d": "gate",
+      "x": 480,
+      "y": 1075,
+      "k": 0.6,
+      "at": 2.4
+     },
+     {
+      "d": "cross",
+      "x": 480,
+      "y": 930,
+      "k": 1,
+      "at": 2.6,
+      "w": 420,
+      "h": 360,
+      "pen": 26
+     }
+    ]
+   }
   },
   {
    "type": "study",
@@ -506,7 +1548,109 @@
      "sleepy_bed_blanket",
      1.5
     ]
-   ]
+   ],
+   "classic": {
+    "type": "say",
+    "lines": [],
+    "wojak": null,
+    "cite": null,
+    "source": null,
+    "bar": [
+     [
+      "Clive has a file on this",
+      0
+     ],
+     [
+      "it didn't ask about gates",
+      1
+     ]
+    ],
+    "draw": [
+     {
+      "d": "bed",
+      "x": 440,
+      "y": 1070,
+      "k": 0.74,
+      "at": 0
+     },
+     {
+      "wojak": [
+       [
+        "phone_2am_stare",
+        0
+       ],
+       [
+        "tired_dark_circles",
+        0.75
+       ]
+      ],
+      "x": 440,
+      "h": 480,
+      "at": 0,
+      "y": 950
+     },
+     {
+      "d": "bed",
+      "x": 440,
+      "y": 1070,
+      "k": 0.74,
+      "at": 0
+     },
+     {
+      "d": "paper",
+      "x": 1330,
+      "y": 930,
+      "k": 1,
+      "at": 0,
+      "w": 1060,
+      "h": 690,
+      "rot": 1,
+      "gap": 150,
+      "size": 64,
+      "lines": [
+       {
+        "t": "177 people, one online survey",
+        "at": 0.2
+       },
+       {
+        "t": "more putting it off, less sleep",
+        "at": 0.8
+       },
+       {
+        "t": "a link, not proof of a cause",
+        "at": 1.3
+       }
+      ]
+     },
+     {
+      "d": "gate",
+      "x": 1330,
+      "y": 905,
+      "k": 0.42,
+      "at": 1.6
+     },
+     {
+      "d": "cross",
+      "x": 1330,
+      "y": 820,
+      "k": 1,
+      "at": 1.75,
+      "w": 280,
+      "h": 230,
+      "pen": 20
+     },
+     {
+      "t": "Kroese et al. (2014), Frontiers in Psychology",
+      "x": 1400,
+      "y": 1020,
+      "w": 860,
+      "h": 100,
+      "size": 40,
+      "at": 0,
+      "color": "#6a6a6a"
+     }
+    ]
+   }
   },
   {
    "type": "duo",
@@ -562,7 +1706,128 @@
      "at": 3.5
     }
    ],
-   "mood": "funny"
+   "mood": "funny",
+   "classic": {
+    "type": "say",
+    "lines": [],
+    "wojak": null,
+    "cite": null,
+    "source": null,
+    "bar": [
+     [
+      "Saturday, 10 AM",
+      0
+     ],
+     [
+      "one sock",
+      1
+     ],
+     [
+      "\"ooh. doing what?\"",
+      2
+     ],
+     [
+      "\"gates\"",
+      3.45
+     ]
+    ],
+    "draw": [
+     {
+      "wojak": "cast:dan",
+      "x": 470,
+      "h": 800,
+      "at": 0,
+      "until": 1
+     },
+     {
+      "d": "knock",
+      "x": 1400,
+      "y": 1070,
+      "k": 1.1,
+      "at": 0,
+      "until": 1
+     },
+     {
+      "t": "knock knock",
+      "x": 960,
+      "y": 330,
+      "w": 520,
+      "h": 200,
+      "size": 100,
+      "at": 0.12,
+      "color": "#e8000d",
+      "until": 0.5
+     },
+     {
+      "say": "breakfast?",
+      "x": 990,
+      "y": 380,
+      "at": 0.55,
+      "size": 92,
+      "until": 1
+     },
+     {
+      "wojak": "sleepy_bed_blanket",
+      "x": 430,
+      "h": 760,
+      "at": 1,
+      "until": 2
+     },
+     {
+      "d": "sock",
+      "x": 1330,
+      "y": 1060,
+      "k": 1.35,
+      "at": 1.12,
+      "until": 2
+     },
+     {
+      "say": "I can't, I was up late",
+      "x": 960,
+      "y": 370,
+      "at": 1.45,
+      "size": 70,
+      "w": 460,
+      "until": 2
+     },
+     {
+      "wojak": "cast:dan",
+      "x": 960,
+      "h": 1050,
+      "at": 2,
+      "until": 3
+     },
+     {
+      "wojak": "tired_dark_circles",
+      "x": 620,
+      "h": 820,
+      "at": 3,
+      "until": 3.45
+     },
+     {
+      "d": "gate",
+      "x": 1360,
+      "y": 1050,
+      "k": 1.35,
+      "at": 3.45,
+      "new": 1,
+      "shine": 1
+     },
+     {
+      "wojak": "awkward_blushing",
+      "x": 430,
+      "h": 780,
+      "at": 3.45
+     },
+     {
+      "say": "gates",
+      "x": 900,
+      "y": 360,
+      "at": 3.5,
+      "size": 120
+     }
+    ]
+   }
   },
   {
    "type": "chapter",
@@ -572,7 +1837,33 @@
    "n": 2,
    "title": "Never Name a Day",
    "wojak": "cast:clive:pleased",
-   "mood": "lofi"
+   "mood": "lofi",
+   "classic": {
+    "draw": [
+     {
+      "d": "sign",
+      "x": 1400,
+      "y": 370,
+      "k": 0.95,
+      "at": 0,
+      "t": "APRIL",
+      "w": 700,
+      "size": 100
+     },
+     {
+      "d": "dish",
+      "x": 1400,
+      "y": 1010,
+      "k": 1.12,
+      "at": 0,
+      "on": [
+       "web",
+       "plant"
+      ]
+     }
+    ],
+    "bar": "2/4 Never Name a Day"
+   }
   },
   {
    "type": "duo",
@@ -615,7 +1906,116 @@
      "t": "*soon*. definitely",
      "at": 2.6
     }
-   ]
+   ],
+   "classic": {
+    "type": "say",
+    "lines": [],
+    "wojak": null,
+    "cite": null,
+    "source": null,
+    "bar": [
+     [
+      "Kevin still has Dan's dish",
+      0
+     ],
+     [
+      "\"we must do dinner!\"",
+      1
+     ],
+     [
+      "\"soon\"",
+      2
+     ],
+     [
+      "they both mean it",
+      3
+     ]
+    ],
+    "draw": [
+     {
+      "d": "dish",
+      "x": 960,
+      "y": 960,
+      "k": 1.75,
+      "at": 0,
+      "on": [
+       "web",
+       "plant"
+      ],
+      "until": 1
+     },
+     {
+      "d": "steps",
+      "x": 960,
+      "y": 1070,
+      "k": 1.15,
+      "at": 1
+     },
+     {
+      "wojak": [
+       [
+        "cast:dan",
+        1
+       ]
+      ],
+      "x": 330,
+      "h": 720,
+      "at": 1
+     },
+     {
+      "wojak": [
+       [
+        "awkward_blushing",
+        1
+       ],
+       [
+        "happy_smiling",
+        1.3
+       ]
+      ],
+      "x": 1600,
+      "h": 720,
+      "at": 1,
+      "flip": 1
+     },
+     {
+      "say": "we must do dinner!",
+      "x": 1210,
+      "y": 370,
+      "at": 1.35,
+      "side": "right",
+      "size": 72,
+      "w": 440,
+      "until": 2
+     },
+     {
+      "say": "definitely. soon",
+      "x": 760,
+      "y": 340,
+      "at": 2.05,
+      "size": 80,
+      "w": 440,
+      "until": 3
+     },
+     {
+      "say": "soon. definitely",
+      "x": 1170,
+      "y": 600,
+      "at": 2.55,
+      "side": "right",
+      "size": 80,
+      "w": 440,
+      "until": 3
+     },
+     {
+      "wojak": "cast:clive:pleased",
+      "x": 960,
+      "h": 600,
+      "at": 3.25,
+      "y": 1082
+     }
+    ]
+   }
   },
   {
    "type": "vs",
@@ -653,7 +2053,128 @@
      }
     ]
    },
-   "mood": "tense"
+   "mood": "tense",
+   "classic": {
+    "type": "say",
+    "lines": [],
+    "wojak": null,
+    "cite": null,
+    "source": null,
+    "bar": [
+     [
+      "\"no\": you know where you are",
+      0
+     ],
+     [
+      "\"maybe\": ask again",
+      1
+     ],
+     [
+      "\"soon\" sounds exactly like yes",
+      2
+     ],
+     [
+      "nobody's going anywhere",
+      2.65
+     ]
+    ],
+    "draw": [
+     {
+      "wojak": [
+       [
+        "cast:clive",
+        0
+       ],
+       [
+        "cast:clive:pleased",
+        2
+       ]
+      ],
+      "x": 300,
+      "h": 640,
+      "at": 0,
+      "until": 2.65
+     },
+     {
+      "d": "post",
+      "x": 850,
+      "y": 1060,
+      "k": 1.15,
+      "at": 0.1,
+      "t": "NO",
+      "size": 130,
+      "until": 2.65
+     },
+     {
+      "d": "post",
+      "x": 1270,
+      "y": 1060,
+      "k": 1.15,
+      "at": 1.05,
+      "t": "MAYBE",
+      "size": 84,
+      "until": 2.65
+     },
+     {
+      "d": "post",
+      "x": 1690,
+      "y": 1060,
+      "k": 1.15,
+      "at": 2.02,
+      "t": "SOON",
+      "size": 100,
+      "color": "#ffe36a",
+      "until": 2.65
+     },
+     {
+      "d": "page",
+      "x": 0,
+      "y": 0,
+      "k": 1,
+      "at": 2.65
+     },
+     {
+      "wojak": "happy_smiling",
+      "x": 560,
+      "h": 560,
+      "at": 2.65,
+      "y": 890
+     },
+     {
+      "wojak": "cast:dan",
+      "x": 1130,
+      "h": 560,
+      "at": 2.65,
+      "y": 890,
+      "flip": 1
+     },
+     {
+      "d": "bench",
+      "x": 840,
+      "y": 880,
+      "k": 0.98,
+      "at": 2.65,
+      "t": "SOON"
+     },
+     {
+      "d": "web",
+      "x": 255,
+      "y": 880,
+      "k": 0.6,
+      "at": 2.75
+     },
+     {
+      "d": "dish",
+      "x": 845,
+      "y": 876,
+      "k": 0.42,
+      "at": 2.65,
+      "on": [
+       "web"
+      ]
+     }
+    ]
+   }
   },
   {
    "type": "chat",
@@ -710,7 +2231,65 @@
      "at": 2.75
     }
    ],
-   "mood": "funny"
+   "mood": "funny",
+   "classic": {
+    "bar": [
+     [
+      "Priya: \"it's been AGES\"",
+      0
+     ],
+     [
+      "\"yes! soon!\"",
+      1
+     ],
+     [
+      "14 April",
+      2
+     ],
+     [
+      "9 June",
+      2.45
+     ]
+    ],
+    "msgs": [
+     {
+      "who": "them",
+      "t": "it's been AGES! pie soon?",
+      "at": 0.5
+     },
+     {
+      "who": "me",
+      "t": "YES! soon!",
+      "at": 1.1
+     },
+     {
+      "who": "me",
+      "d": "pies",
+      "n": 3,
+      "k": 0.62,
+      "at": 1.55
+     },
+     {
+      "who": "sys",
+      "t": "14 April",
+      "at": 2,
+      "dim": true
+     },
+     {
+      "who": "sys",
+      "t": "9 June",
+      "at": 2.5,
+      "dim": true
+     },
+     {
+      "who": "them",
+      "d": "pies",
+      "n": 1,
+      "k": 1.0,
+      "at": 2.75
+     }
+    ]
+   }
   },
   {
    "type": "props",
@@ -752,7 +2331,92 @@
      "at": 1.8
     }
    ],
-   "mood": "funny"
+   "mood": "funny",
+   "classic": {
+    "type": "stage",
+    "lines": [],
+    "put": [],
+    "bar": [
+     [
+      "the dish has moved in",
+      0
+     ],
+     [
+      "July. he walks into the chair",
+      1
+     ],
+     [
+      "he says sorry to both",
+      1.5
+     ]
+    ],
+    "draw": [
+     {
+      "d": "standinglamp",
+      "x": 1770,
+      "y": 1060,
+      "k": 0.95,
+      "at": 0.35
+     },
+     {
+      "d": "seat",
+      "x": 1360,
+      "y": 1060,
+      "k": 1.35,
+      "at": 0,
+      "eyes": [
+       0,
+       0.9
+      ],
+      "hit": 1.35,
+      "blink": 0.7
+     },
+     {
+      "d": "dish",
+      "x": 1360,
+      "y": 792,
+      "k": 0.74,
+      "at": 0,
+      "on": [
+       "web"
+      ]
+     },
+     {
+      "wojak": [
+       [
+        "neutral_npc",
+        1
+       ],
+       [
+        "awkward_blushing",
+        1.45
+       ]
+      ],
+      "x": 430,
+      "h": 780,
+      "at": 1
+     },
+     {
+      "say": "sorry",
+      "x": 820,
+      "y": 330,
+      "at": 1.5,
+      "size": 110
+     },
+     {
+      "say": "and sorry",
+      "x": 860,
+      "y": 530,
+      "at": 1.82,
+      "size": 70
+     }
+    ],
+    "set": "kitchen",
+    "opt": {
+     "win": 1500,
+     "day": 1
+    }
+   }
   },
   {
    "type": "chapter",
@@ -762,7 +2426,33 @@
    "n": 3,
    "title": "Assume They're Busy",
    "wojak": "cast:clive",
-   "mood": "lofi"
+   "mood": "lofi",
+   "classic": {
+    "draw": [
+     {
+      "d": "sign",
+      "x": 1400,
+      "y": 370,
+      "k": 0.95,
+      "at": 0,
+      "t": "AUGUST",
+      "w": 700,
+      "size": 100
+     },
+     {
+      "d": "dish",
+      "x": 1400,
+      "y": 1010,
+      "k": 1.12,
+      "at": 0,
+      "on": [
+       "web",
+       "shades"
+      ]
+     }
+    ],
+    "bar": "3/4 Assume They're Busy"
+   }
   },
   {
    "type": "props",
@@ -816,7 +2506,165 @@
      "at": 2.7
     }
    ],
-   "mood": "hopeful"
+   "mood": "hopeful",
+   "classic": {
+    "type": "say",
+    "lines": [],
+    "wojak": null,
+    "cite": null,
+    "source": null,
+    "bar": [
+     [
+      "there's a dog outside the bank",
+      0
+     ],
+     [
+      "it has Owen's hair",
+      0.5
+     ],
+     [
+      "1 secret biscuit tin. it had rules",
+      1
+     ],
+     [
+      "then it just stopped",
+      2
+     ]
+    ],
+    "draw": [
+     {
+      "d": "bank",
+      "x": 1420,
+      "y": 960,
+      "k": 1.45,
+      "at": 0,
+      "until": 0.55
+     },
+     {
+      "wojak": "cast:dog:happy",
+      "x": 560,
+      "h": 840,
+      "at": 0,
+      "until": 1
+     },
+     {
+      "wojak": "cast:owen:happy",
+      "x": 1360,
+      "h": 840,
+      "at": 0.55,
+      "flip": 1,
+      "until": 1
+     },
+     {
+      "t": "=",
+      "x": 960,
+      "y": 560,
+      "w": 200,
+      "h": 260,
+      "size": 220,
+      "at": 0.7,
+      "until": 1
+     },
+     {
+      "wojak": "cast:owen:happy",
+      "x": 370,
+      "h": 760,
+      "at": 1,
+      "until": 2
+     },
+     {
+      "wojak": "happy_smiling",
+      "x": 1560,
+      "h": 740,
+      "at": 1,
+      "flip": 1,
+      "until": 2
+     },
+     {
+      "d": "desk",
+      "x": 960,
+      "y": 980,
+      "k": 1,
+      "at": 1,
+      "until": 2
+     },
+     {
+      "d": "bust",
+      "x": 960,
+      "y": 962,
+      "k": 1,
+      "at": 1.35,
+      "w": "cast:tin",
+      "h": 560,
+      "cut": 0.172,
+      "until": 2
+     },
+     {
+      "d": "note",
+      "x": 960,
+      "y": 370,
+      "k": 1.4,
+      "at": 1.75,
+      "t": "RULES",
+      "until": 2
+     },
+     {
+      "wojak": "cast:owen:quiet",
+      "x": 370,
+      "h": 760,
+      "at": 2,
+      "until": 2.68
+     },
+     {
+      "wojak": "cast:owen:quiet",
+      "x": 370,
+      "h": 760,
+      "at": 2.68,
+      "ghost": 1
+     },
+     {
+      "wojak": [
+       [
+        "happy_smiling",
+        2
+       ],
+       [
+        "lonely_window",
+        2.68
+       ]
+      ],
+      "x": 1560,
+      "h": 740,
+      "at": 2,
+      "flip": 1
+     },
+     {
+      "d": "desk",
+      "x": 960,
+      "y": 980,
+      "k": 1,
+      "at": 2
+     },
+     {
+      "d": "bust",
+      "x": 960,
+      "y": 962,
+      "k": 1,
+      "at": 2,
+      "w": "cast:tin",
+      "h": 560,
+      "cut": 0.172
+     },
+     {
+      "d": "web",
+      "x": 1120,
+      "y": 958,
+      "k": 0.5,
+      "at": 2.75,
+      "rot": 180
+     }
+    ]
+   }
   },
   {
    "type": "stop",
@@ -874,7 +2722,101 @@
     }
    ],
    "steps": [],
-   "mood": "sad"
+   "mood": "sad",
+   "classic": {
+    "type": "say",
+    "lines": [],
+    "wojak": null,
+    "cite": null,
+    "source": null,
+    "bar": [
+     [
+      "\"saw this and thought of you\"",
+      0
+     ],
+     [
+      "his thumb stops",
+      1
+     ],
+     [
+      "\"very considerate\"",
+      2.4
+     ]
+    ],
+    "draw": [
+     {
+      "wojak": "camera_memory",
+      "x": 430,
+      "h": 760,
+      "at": 0,
+      "until": 1
+     },
+     {
+      "d": "photo",
+      "x": 1330,
+      "y": 1060,
+      "k": 1.03,
+      "at": 0.05,
+      "t": "saw this and thought of you",
+      "size": 44,
+      "in": [
+       {
+        "wojak": "cast:dog:happy",
+        "x": 0,
+        "h": 540
+       }
+      ],
+      "until": 1
+     },
+     {
+      "wojak": "mirror_doubt",
+      "x": 400,
+      "h": 720,
+      "at": 1,
+      "until": 2
+     },
+     {
+      "d": "button",
+      "x": 1200,
+      "y": 1040,
+      "k": 1.35,
+      "at": 1,
+      "until": 2
+     },
+     {
+      "say": "he'll be busy",
+      "x": 900,
+      "y": 370,
+      "at": 1.4,
+      "size": 80,
+      "w": 640,
+      "until": 2
+     },
+     {
+      "wojak": [
+       [
+        "cast:clive",
+        2
+       ],
+       [
+        "cast:clive:pleased",
+        2.35
+       ]
+      ],
+      "x": 620,
+      "h": 820,
+      "at": 2
+     },
+     {
+      "say": "very considerate",
+      "x": 1340,
+      "y": 470,
+      "at": 2.4,
+      "size": 110,
+      "w": 700
+     }
+    ]
+   }
   },
   {
    "type": "stat",
@@ -904,7 +2846,158 @@
      "cast:clive",
      2.4
     ]
-   ]
+   ],
+   "classic": {
+    "type": "say",
+    "lines": [],
+    "wojak": null,
+    "cite": null,
+    "source": null,
+    "bar": [
+     [
+      "453 people, 453 old friends",
+      0
+     ],
+     [
+      "they wrote the message",
+      1
+     ],
+     [
+      "about 28 in 100 said they sent it",
+      1.6
+     ],
+     [
+      "there's another experiment",
+      2
+     ],
+     [
+      "Clive's put his mug on it",
+      2.35
+     ]
+    ],
+    "draw": [
+     {
+      "wojak": "smart_glasses_notes",
+      "x": 400,
+      "h": 740,
+      "at": 0,
+      "until": 1
+     },
+     {
+      "d": "letter",
+      "x": 1310,
+      "y": 1050,
+      "k": 1.1,
+      "at": 0.12,
+      "t": "TO: an old friend",
+      "until": 1
+     },
+     {
+      "t": "x 453",
+      "x": 1310,
+      "y": 350,
+      "w": 700,
+      "h": 200,
+      "size": 130,
+      "at": 0.4,
+      "until": 1
+     },
+     {
+      "d": "heart",
+      "x": 1720,
+      "y": 430,
+      "k": 1,
+      "at": 0.72,
+      "until": 1
+     },
+     {
+      "d": "button",
+      "x": 1400,
+      "y": 760,
+      "k": 1.0,
+      "at": 1.3,
+      "until": 1.62
+     },
+     {
+      "d": "hundred",
+      "x": 520,
+      "y": 1075,
+      "k": 0.86,
+      "at": 1,
+      "n": 28,
+      "what": "envelope",
+      "from": 1.62,
+      "to": 1.95,
+      "until": 2
+     },
+     {
+      "t": "28%",
+      "x": 1420,
+      "y": 460,
+      "w": 900,
+      "h": 340,
+      "size": 300,
+      "at": 1.65,
+      "until": 2
+     },
+     {
+      "t": "sent the message *they'd just written*",
+      "x": 1420,
+      "y": 730,
+      "w": 860,
+      "h": 200,
+      "size": 68,
+      "at": 1.72,
+      "until": 2
+     },
+     {
+      "t": "Aknin & Sandstrom (2024), Communications Psychology. Study 3, 453 people, self-reported",
+      "x": 1420,
+      "y": 960,
+      "w": 900,
+      "h": 160,
+      "size": 40,
+      "at": 1,
+      "color": "#6a6a6a",
+      "until": 2
+     },
+     {
+      "d": "paper",
+      "x": 1180,
+      "y": 1000,
+      "k": 1,
+      "at": 2,
+      "w": 880,
+      "h": 760,
+      "rot": 2,
+      "t": "STUDY 7",
+      "size": 150
+     },
+     {
+      "wojak": [
+       [
+        "cast:clive",
+        2
+       ],
+       [
+        "cast:clive:pleased",
+        2.5
+       ]
+      ],
+      "x": 360,
+      "h": 740,
+      "at": 2
+     },
+     {
+      "d": "mug",
+      "x": 1180,
+      "y": 860,
+      "k": 2.7,
+      "at": 2.35,
+      "color": "#e23b32"
+     }
+    ]
+   }
   },
   {
    "type": "chapter",
@@ -914,7 +3007,33 @@
    "n": 4,
    "title": "Wait Until There's News",
    "wojak": "cast:clive:pleased",
-   "mood": "lofi"
+   "mood": "lofi",
+   "classic": {
+    "draw": [
+     {
+      "d": "sign",
+      "x": 1400,
+      "y": 370,
+      "k": 0.95,
+      "at": 0,
+      "t": "OCTOBER",
+      "w": 700,
+      "size": 100
+     },
+     {
+      "d": "dish",
+      "x": 1400,
+      "y": 1010,
+      "k": 1.12,
+      "at": 0,
+      "on": [
+       "web",
+       "leaves"
+      ]
+     }
+    ],
+    "bar": "4/4 Wait Until There's News"
+   }
   },
   {
    "type": "duo",
@@ -979,7 +3098,133 @@
      "t": "I'll ring when there's news",
      "at": 3.4
     }
-   ]
+   ],
+   "classic": {
+    "type": "say",
+    "lines": [],
+    "wojak": null,
+    "cite": null,
+    "source": null,
+    "bar": [
+     [
+      "Sunday. \"so, what's new?\"",
+      0
+     ],
+     [
+      "something new. something new...",
+      1
+     ],
+     [
+      "\"not much, really\"",
+      2
+     ],
+     [
+      "he'll ring when there's news",
+      3
+     ]
+    ],
+    "draw": [
+     {
+      "wojak": "cast:mum:happy",
+      "x": 400,
+      "h": 740,
+      "at": 0,
+      "until": 1
+     },
+     {
+      "wojak": "listening_attentive",
+      "x": 1520,
+      "h": 740,
+      "at": 0,
+      "flip": 1,
+      "until": 1
+     },
+     {
+      "say": "so, what's new?",
+      "x": 930,
+      "y": 420,
+      "at": 0.5,
+      "size": 96,
+      "w": 480,
+      "until": 1
+     },
+     {
+      "wojak": "paranoid_looking_back",
+      "x": 430,
+      "h": 760,
+      "at": 1,
+      "until": 2
+     },
+     {
+      "d": "sponge",
+      "x": 1330,
+      "y": 960,
+      "k": 1.7,
+      "at": 1.6,
+      "until": 2
+     },
+     {
+      "t": "?",
+      "x": 1330,
+      "y": 560,
+      "w": 300,
+      "h": 320,
+      "size": 260,
+      "at": 1.1,
+      "color": "#e8000d",
+      "until": 1.6
+     },
+     {
+      "wojak": "cast:mum:smile",
+      "x": 330,
+      "h": 520,
+      "at": 2,
+      "until": 3
+     },
+     {
+      "wojak": "fake_laugh_awkward",
+      "x": 1420,
+      "h": 860,
+      "at": 2,
+      "flip": 1,
+      "until": 3
+     },
+     {
+      "say": "not much, really",
+      "x": 830,
+      "y": 400,
+      "at": 2.1,
+      "side": "right",
+      "size": 84,
+      "w": 460,
+      "until": 3
+     },
+     {
+      "wojak": "thinking_chin",
+      "x": 400,
+      "h": 740,
+      "at": 3
+     },
+     {
+      "d": "hum",
+      "x": 1330,
+      "y": 1080,
+      "k": 1.05,
+      "at": 3,
+      "t": "",
+      "on": 0
+     },
+     {
+      "d": "note",
+      "x": 1330,
+      "y": 740,
+      "k": 1.95,
+      "at": 3.4,
+      "t": "ring Mum WHEN THERE'S NEWS",
+      "size": 30
+     }
+    ]
+   }
   },
   {
    "type": "list",
@@ -1008,7 +3253,94 @@
      "at": 0.5
     }
    ],
-   "mood": "dream"
+   "mood": "dream",
+   "classic": {
+    "type": "say",
+    "lines": [],
+    "wojak": null,
+    "cite": null,
+    "source": null,
+    "bar": [
+     [
+      "news, for example:",
+      0
+     ],
+     [
+      "no study. he's just fond of them",
+      1
+     ]
+    ],
+    "draw": [
+     {
+      "d": "photo",
+      "x": 500,
+      "y": 1070,
+      "k": 1.02,
+      "at": 0,
+      "t": "better job",
+      "in": [
+       {
+        "wojak": "stonks_smug_suit",
+        "x": 0,
+        "h": 520
+       }
+      ],
+      "until": 1
+     },
+     {
+      "d": "waterfall",
+      "x": 1420,
+      "y": 1070,
+      "k": 1.02,
+      "at": 0.5,
+      "t": "a waterfall",
+      "until": 1
+     },
+     {
+      "wojak": "cast:clive:pleased",
+      "x": 480,
+      "h": 800,
+      "at": 1
+     },
+     {
+      "d": "tag",
+      "x": 1360,
+      "y": 420,
+      "k": 1.3,
+      "at": 1.35,
+      "t": "\"soon\"",
+      "w": 480,
+      "h": 170,
+      "size": 92
+     },
+     {
+      "d": "tag",
+      "x": 1360,
+      "y": 740,
+      "k": 1.3,
+      "at": 1.35,
+      "t": "\"when there's news\"",
+      "w": 640,
+      "h": 170,
+      "size": 60,
+      "tilt": 4
+     },
+     {
+      "d": "heart",
+      "x": 1780,
+      "y": 520,
+      "k": 0.8,
+      "at": 1.7
+     },
+     {
+      "d": "heart",
+      "x": 1850,
+      "y": 850,
+      "k": 0.6,
+      "at": 1.8
+     }
+    ]
+   }
   },
   {
    "type": "say",
@@ -1067,7 +3399,139 @@
      "style": "big"
     }
    ],
-   "mood": "hopeful"
+   "mood": "hopeful",
+   "classic": {
+    "type": "say",
+    "lines": [],
+    "wojak": null,
+    "cite": null,
+    "source": null,
+    "bar": [
+     [
+      "November. a message from Mum",
+      0
+     ],
+     [
+      "the heron's back",
+      0.22
+     ],
+     [
+      "they're blaming the cat",
+      0.5
+     ],
+     [
+      "she's having soup",
+      0.78
+     ],
+     [
+      "he plays it 3 times",
+      1
+     ],
+     [
+      "there's no news in it at all",
+      2
+     ]
+    ],
+    "draw": [
+     {
+      "wojak": "cast:mum:smile",
+      "x": 430,
+      "h": 740,
+      "at": 0,
+      "until": 0.22
+     },
+     {
+      "d": "machine",
+      "x": 1340,
+      "y": 1040,
+      "k": 1.35,
+      "at": 0,
+      "until": 0.22
+     },
+     {
+      "say": "only me",
+      "x": 1330,
+      "y": 480,
+      "at": 0.1,
+      "side": "right",
+      "size": 120,
+      "until": 0.22
+     },
+     {
+      "d": "heron",
+      "x": 1000,
+      "y": 1085,
+      "k": 0.95,
+      "at": 0.22,
+      "fish": 1,
+      "until": 0.5
+     },
+     {
+      "d": "cat",
+      "x": 960,
+      "y": 1050,
+      "k": 1.6,
+      "at": 0.5,
+      "until": 0.78
+     },
+     {
+      "wojak": "cast:mum:happy",
+      "x": 430,
+      "h": 740,
+      "at": 0.78,
+      "until": 1
+     },
+     {
+      "d": "thing",
+      "x": 1300,
+      "y": 960,
+      "k": 2.6,
+      "at": 0.78,
+      "what": "soup",
+      "until": 1
+     },
+     {
+      "wojak": "relieved_sigh",
+      "x": 430,
+      "h": 760,
+      "at": 1
+     },
+     {
+      "d": "machine",
+      "x": 1340,
+      "y": 1040,
+      "k": 1.35,
+      "at": 1,
+      "t": "1",
+      "until": 1.33
+     },
+     {
+      "d": "machine",
+      "x": 1340,
+      "y": 1040,
+      "k": 1.35,
+      "at": 1.33,
+      "t": "2",
+      "until": 1.66
+     },
+     {
+      "d": "machine",
+      "x": 1340,
+      "y": 1040,
+      "k": 1.35,
+      "at": 1.66,
+      "t": "3",
+      "until": 2
+     },
+     {
+      "d": "heron",
+      "x": 1430,
+      "y": 1070,
+      "k": 0.96,
+      "at": 2.05
+     }
+    ]
+   }
   },
   {
    "type": "crowd",
@@ -1102,7 +3566,131 @@
     "cast:mum",
     "cast:sister"
    ],
-   "mood": "sad"
+   "mood": "sad",
+   "classic": {
+    "bar": [
+     [
+      "December. going beautifully",
+      0
+     ],
+     [
+      "\"Kevin's fine. must see him soon\"",
+      1
+     ],
+     [
+      "so Clive knows it's working",
+      2
+     ]
+    ],
+    "text": "nobody's *worried* about Kevin",
+    "draw": [
+     {
+      "d": "page",
+      "x": 0,
+      "y": 0,
+      "k": 1,
+      "at": 0,
+      "until": 2
+     },
+     {
+      "wojak": [
+       [
+        "zen_peaceful",
+        0
+       ],
+       [
+        "minimalist_frugal_happy",
+        0.5
+       ]
+      ],
+      "x": 960,
+      "h": 740,
+      "at": 0,
+      "until": 1
+     },
+     {
+      "d": "receipt",
+      "x": 300,
+      "y": 1040,
+      "k": 1.2,
+      "at": 0.3,
+      "rows": [
+       [
+        "gas",
+        "ok"
+       ],
+       [
+        "rent",
+        "ok"
+       ]
+      ],
+      "until": 1
+     },
+     {
+      "d": "plant",
+      "x": 1440,
+      "y": 1060,
+      "k": 1.1,
+      "at": 0.5,
+      "until": 1
+     },
+     {
+      "d": "spinner",
+      "x": 1730,
+      "y": 1060,
+      "k": 0.72,
+      "at": 0.72,
+      "until": 1
+     },
+     {
+      "wojak": "cast:dan",
+      "x": 250,
+      "h": 560,
+      "at": 1.0,
+      "until": 2
+     },
+     {
+      "wojak": "cast:priya:happy",
+      "x": 720,
+      "h": 560,
+      "at": 1.08,
+      "until": 2
+     },
+     {
+      "wojak": "cast:mum:smile",
+      "x": 1200,
+      "h": 560,
+      "at": 1.16,
+      "until": 2
+     },
+     {
+      "wojak": "cast:sister:smile",
+      "x": 1670,
+      "h": 560,
+      "at": 1.24,
+      "until": 2
+     },
+     {
+      "say": "Kevin's fine",
+      "x": 470,
+      "y": 400,
+      "at": 1.35,
+      "size": 70,
+      "w": 520,
+      "until": 2
+     },
+     {
+      "say": "must see him soon",
+      "x": 1450,
+      "y": 400,
+      "at": 1.6,
+      "side": "right",
+      "size": 70,
+      "w": 700,
+      "until": 2
+     }
+    ]
+   }
   },
   {
    "type": "bars",
@@ -1137,7 +3725,45 @@
     }
    ],
    "source": "Filed by Clive. One lasagne dish outstanding.",
-   "mood": "dark"
+   "mood": "dark",
+   "classic": {
+    "bar": "annual report: Kevin",
+    "wojak": "cast:clive:pleased",
+    "items": [
+     {
+      "label": "fires",
+      "value": 0,
+      "text": "none",
+      "at": 0.4
+     },
+     {
+      "label": "complaints",
+      "value": 0,
+      "text": "none",
+      "at": 0.75
+     },
+     {
+      "label": "people in the kitchen since January",
+      "value": 0,
+      "text": "none",
+      "at": 1.5,
+      "hl": true
+     }
+    ],
+    "draw": [
+     {
+      "d": "dish",
+      "x": 1300,
+      "y": 590,
+      "k": 0.7,
+      "at": 0.1,
+      "on": [
+       "santa",
+       "web"
+      ]
+     }
+    ]
+   }
   },
   {
    "type": "chapter",
@@ -1147,7 +3773,43 @@
    "n": 5,
    "title": "The Onion",
    "wojak": "cast:onion",
-   "mood": "lofi"
+   "mood": "lofi",
+   "classic": {
+    "bar": "January. The Onion",
+    "wojak": [
+     [
+      "listening_attentive",
+      0
+     ],
+     [
+      "thinking_chin",
+      0.55
+     ]
+    ],
+    "pos": [
+     430,
+     740
+    ],
+    "draw": [
+     {
+      "d": "steps",
+      "x": 1330,
+      "y": 1060,
+      "k": 1.5,
+      "at": 0
+     },
+     {
+      "d": "bust",
+      "x": 1326,
+      "y": 682,
+      "k": 1,
+      "at": 0.35,
+      "w": "cast:onion",
+      "h": 380,
+      "cut": 0.224
+     }
+    ]
+   }
   },
   {
    "type": "chat",
@@ -1218,7 +3880,115 @@
      "at": 3.3
     }
    ],
-   "mood": "tense"
+   "mood": "tense",
+   "classic": {
+    "bar": [
+     [
+      "a photo from Dan",
+      0
+     ],
+     [
+      "\"haha yeah\"",
+      1
+     ],
+     [
+      "then he looks at the dish",
+      2
+     ],
+     [
+      "\"are you in on Thursday?\"",
+      3
+     ]
+    ],
+    "wojak": [
+     [
+      "phone_2am_stare",
+      0
+     ],
+     [
+      "fake_laugh_awkward",
+      1
+     ],
+     [
+      "cast:clive:pleased",
+      1.35
+     ],
+     [
+      "disciplined_focused",
+      2.7
+     ]
+    ],
+    "msgs": [
+     {
+      "who": "them",
+      "d": "bust",
+      "w": "cast:onion",
+      "h": 480,
+      "cut": 0.224,
+      "at": 0.2
+     },
+     {
+      "who": "them",
+      "t": "is this one of yours?",
+      "at": 0.6
+     },
+     {
+      "who": "me",
+      "t": "it's mine. are you in on Thursday?",
+      "at": 3.3
+     }
+    ],
+    "draft": {
+     "t": "haha yeah",
+     "at": 1.02,
+     "dur": 0.8,
+     "until": 2.8
+    },
+    "draw": [
+     {
+      "d": "page",
+      "x": 0,
+      "y": 0,
+      "k": 1,
+      "at": 2,
+      "until": 2.7
+     },
+     {
+      "d": "seat",
+      "x": 960,
+      "y": 1070,
+      "k": 1.45,
+      "at": 2,
+      "eyes": [
+       0,
+       0.9
+      ],
+      "until": 2.7
+     },
+     {
+      "d": "dish",
+      "x": 960,
+      "y": 782,
+      "k": 0.8,
+      "at": 2,
+      "on": [
+       "web",
+       "plant"
+      ],
+      "until": 2.7
+     },
+     {
+      "t": "a year",
+      "x": 1560,
+      "y": 520,
+      "w": 500,
+      "h": 200,
+      "size": 130,
+      "at": 2.35,
+      "until": 2.7
+     }
+    ]
+   }
   },
   {
    "type": "meter",
@@ -1261,7 +4031,108 @@
      "t": "*Thursday*: turns up"
     }
    ],
-   "mood": "funny"
+   "mood": "funny",
+   "classic": {
+    "type": "say",
+    "lines": [],
+    "wojak": null,
+    "cite": null,
+    "source": null,
+    "bar": [
+     [
+      "Clive is panicking",
+      0
+     ],
+     [
+      "\"soon\" is no problem",
+      1
+     ],
+     [
+      "Thursday just turns up",
+      1.45
+     ]
+    ],
+    "draw": [
+     {
+      "wojak": [
+       [
+        "cast:clive",
+        0
+       ],
+       [
+        "cast:clive:panic",
+        0.12
+       ]
+      ],
+      "x": 960,
+      "h": 860,
+      "at": 0,
+      "until": 1
+     },
+     {
+      "d": "circle",
+      "x": 965,
+      "y": 300,
+      "k": 1,
+      "at": 0.5,
+      "w": 300,
+      "h": 170,
+      "until": 1
+     },
+     {
+      "wojak": [
+       [
+        "cast:clive:pleased",
+        1
+       ],
+       [
+        "cast:clive:panic",
+        1.5
+       ]
+      ],
+      "x": 430,
+      "h": 760,
+      "at": 1
+     },
+     {
+      "d": "post",
+      "x": 1360,
+      "y": 1060,
+      "k": 1.5,
+      "at": 1.05,
+      "t": "SOON",
+      "size": 100,
+      "color": "#ffe36a",
+      "until": 1.45
+     },
+     {
+      "d": "weekend",
+      "x": 1640,
+      "y": 1060,
+      "k": 0.98,
+      "at": 1.5,
+      "day": "THURSDAY",
+      "until": 1.66
+     },
+     {
+      "d": "weekend",
+      "x": 1440,
+      "y": 1060,
+      "k": 1.03,
+      "at": 1.66,
+      "day": "THURSDAY",
+      "until": 1.82
+     },
+     {
+      "d": "weekend",
+      "x": 1220,
+      "y": 1060,
+      "k": 1.1,
+      "at": 1.82,
+      "day": "THURSDAY"
+     }
+    ]
+   }
   },
   {
    "type": "stop",
@@ -1325,7 +4196,157 @@
     }
    ],
    "steps": [],
-   "mood": "funny"
+   "mood": "funny",
+   "classic": {
+    "type": "say",
+    "lines": [],
+    "wojak": null,
+    "cite": null,
+    "source": null,
+    "bar": [
+     [
+      "Clive's last try",
+      0
+     ],
+     [
+      "\"he might be busy\"",
+      1
+     ],
+     [
+      "\"you've got no news\"",
+      2
+     ]
+    ],
+    "draw": [
+     {
+      "wojak": "cast:clive:panic",
+      "x": 330,
+      "h": 700,
+      "at": 0
+     },
+     {
+      "wojak": [
+       [
+        "listening_attentive",
+        0
+       ],
+       [
+        "thinking_chin",
+        1
+       ],
+       [
+        "happy_smiling",
+        2.5
+       ]
+      ],
+      "x": 1580,
+      "h": 700,
+      "at": 0,
+      "flip": 1
+     },
+     {
+      "d": "bed",
+      "x": 960,
+      "y": 1070,
+      "k": 0.5,
+      "at": 0,
+      "until": 1
+     },
+     {
+      "wojak": "sleepy_bed_blanket",
+      "x": 960,
+      "h": 300,
+      "at": 0,
+      "y": 960,
+      "until": 1
+     },
+     {
+      "d": "bed",
+      "x": 960,
+      "y": 1070,
+      "k": 0.5,
+      "at": 0,
+      "until": 1
+     },
+     {
+      "d": "clock",
+      "x": 960,
+      "y": 1060,
+      "k": 0.72,
+      "at": 1,
+      "time": [
+       7,
+       0
+      ],
+      "until": 2
+     },
+     {
+      "d": "bust",
+      "x": 960,
+      "y": 1060,
+      "k": 1,
+      "at": 2.6,
+      "w": "cast:onion",
+      "h": 560,
+      "cut": 0.224
+     },
+     {
+      "say": "you'll be tired",
+      "x": 830,
+      "y": 330,
+      "at": 0.15,
+      "size": 66,
+      "w": 460,
+      "until": 1
+     },
+     {
+      "say": "probably",
+      "x": 1090,
+      "y": 560,
+      "at": 0.68,
+      "side": "right",
+      "size": 66,
+      "w": 460,
+      "until": 1
+     },
+     {
+      "say": "he might be busy",
+      "x": 830,
+      "y": 330,
+      "at": 1.08,
+      "size": 66,
+      "w": 420,
+      "until": 2
+     },
+     {
+      "say": "he said seven",
+      "x": 1090,
+      "y": 560,
+      "at": 1.52,
+      "side": "right",
+      "size": 66,
+      "w": 460,
+      "until": 2
+     },
+     {
+      "say": "you've got no news",
+      "x": 830,
+      "y": 330,
+      "at": 2.05,
+      "size": 66,
+      "w": 420
+     },
+     {
+      "say": "I've got an onion",
+      "x": 1140,
+      "y": 530,
+      "at": 2.62,
+      "side": "right",
+      "size": 66,
+      "w": 420
+     }
+    ]
+   }
   },
   {
    "type": "props",
@@ -1371,7 +4392,77 @@
     }
    ],
    "mood": "tense",
-   "hold": 0.4
+   "hold": 0.4,
+   "classic": {
+    "type": "say",
+    "lines": [],
+    "wojak": null,
+    "cite": null,
+    "source": null,
+    "bar": [
+     [
+      "so who ordered this?",
+      0
+     ],
+     [
+      "it's Kevin's handwriting",
+      1.2
+     ]
+    ],
+    "draw": [
+     {
+      "wojak": [
+       [
+        "cast:clive",
+        0
+       ],
+       [
+        "cast:clive:panic",
+        1.25
+       ]
+      ],
+      "x": 430,
+      "h": 780,
+      "at": 0
+     },
+     {
+      "d": "pact",
+      "x": 1500,
+      "y": 1060,
+      "k": 1.04,
+      "at": 0.05,
+      "hide": 1.25
+     },
+     {
+      "say": "an old boss?",
+      "x": 930,
+      "y": 360,
+      "at": 0.7,
+      "size": 70,
+      "w": 320,
+      "until": 0.88
+     },
+     {
+      "say": "an ex?",
+      "x": 930,
+      "y": 360,
+      "at": 0.88,
+      "size": 84,
+      "w": 400,
+      "until": 1.2
+     }
+    ],
+    "fx": [
+     {
+      "type": "punch",
+      "x": 1700,
+      "y": 980,
+      "k": 1.9,
+      "at": 1.25,
+      "until": 1.8
+     }
+    ]
+   }
   },
   {
    "type": "quote",
@@ -1400,7 +4491,101 @@
     }
    ],
    "mood": "sad",
-   "hold": 0.7
+   "hold": 0.7,
+   "classic": {
+    "type": "stage",
+    "lines": [],
+    "put": [],
+    "bar": [
+     [
+      "last January, 3:10 AM",
+      0
+     ],
+     [
+      "\"what would you like?\"",
+      1
+     ]
+    ],
+    "draw": [
+     {
+      "wojak": "drained_withered",
+      "x": 560,
+      "h": 640,
+      "at": 0,
+      "y": 900,
+      "until": 1
+     },
+     {
+      "d": "desk",
+      "x": 960,
+      "y": 900,
+      "k": 1,
+      "at": 0,
+      "until": 1
+     },
+     {
+      "d": "toast",
+      "x": 1130,
+      "y": 884,
+      "k": 0.95,
+      "at": 0.45,
+      "fire": 0,
+      "until": 1
+     },
+     {
+      "d": "clock",
+      "x": 1620,
+      "y": 640,
+      "k": 0.62,
+      "at": 0.1,
+      "time": [
+       3,
+       10
+      ],
+      "until": 1
+     },
+     {
+      "d": "page",
+      "x": 0,
+      "y": 0,
+      "k": 1,
+      "at": 1
+     },
+     {
+      "d": "paper",
+      "x": 960,
+      "y": 1060,
+      "k": 1,
+      "at": 1,
+      "w": 1500,
+      "h": 820,
+      "rot": -1
+     },
+     {
+      "t": "What would you like?",
+      "x": 960,
+      "y": 370,
+      "w": 1300,
+      "h": 200,
+      "size": 84,
+      "at": 1
+     },
+     {
+      "t": "I don't want to be any trouble",
+      "x": 960,
+      "y": 700,
+      "w": 1200,
+      "h": 440,
+      "size": 150,
+      "at": 1.45,
+      "color": "#1f3fa8"
+     }
+    ],
+    "set": "kitchen",
+    "opt": {
+     "cup": 0
+    }
+   }
   },
   {
    "type": "list",
@@ -1445,7 +4630,119 @@
      "at": 1.5
     }
    ],
-   "mood": "dream"
+   "mood": "dream",
+   "classic": {
+    "type": "say",
+    "lines": [],
+    "wojak": null,
+    "cite": null,
+    "source": null,
+    "bar": [
+     [
+      "Clive checks his notes",
+      0
+     ],
+     [
+      "they're all Kevin's",
+      2
+     ],
+     [
+      "Clive only said one thing",
+      2.5
+     ]
+    ],
+    "draw": [
+     {
+      "wojak": "disciplined_focused",
+      "x": 190,
+      "h": 400,
+      "at": 0.4,
+      "y": 640,
+      "until": 2.5
+     },
+     {
+      "say": "I've earned this",
+      "x": 630,
+      "y": 410,
+      "at": 0.4,
+      "size": 58,
+      "w": 430,
+      "until": 2.5
+     },
+     {
+      "wojak": "happy_smiling",
+      "x": 1130,
+      "h": 400,
+      "at": 0.75,
+      "y": 640,
+      "until": 2.5
+     },
+     {
+      "say": "we must do dinner",
+      "x": 1570,
+      "y": 410,
+      "at": 0.75,
+      "size": 58,
+      "w": 430,
+      "until": 2.5
+     },
+     {
+      "wojak": "mirror_doubt",
+      "x": 190,
+      "h": 400,
+      "at": 1.05,
+      "y": 1082,
+      "until": 2.5
+     },
+     {
+      "say": "he'll be busy",
+      "x": 630,
+      "y": 852,
+      "at": 1.05,
+      "size": 58,
+      "w": 430,
+      "until": 2.5
+     },
+     {
+      "wojak": "thinking_chin",
+      "x": 1130,
+      "h": 400,
+      "at": 1.5,
+      "y": 1082,
+      "until": 2.5
+     },
+     {
+      "say": "I'll ring when there's news",
+      "x": 1570,
+      "y": 852,
+      "at": 1.5,
+      "size": 58,
+      "w": 430,
+      "until": 2.5
+     },
+     {
+      "wojak": "cast:clive",
+      "x": 960,
+      "h": 560,
+      "at": 0,
+      "until": 0.4
+     },
+     {
+      "wojak": "cast:clive:panic",
+      "x": 560,
+      "h": 800,
+      "at": 2.5
+     },
+     {
+      "say": "very considerate",
+      "x": 1330,
+      "y": 480,
+      "at": 2.6,
+      "size": 110,
+      "w": 700
+     }
+    ]
+   }
   },
   {
    "type": "chapter",
@@ -1455,7 +4752,37 @@
    "n": 6,
    "title": "Thursday",
    "wojak": "cast:dan",
-   "mood": "hopeful"
+   "mood": "hopeful",
+   "classic": {
+    "bar": "Thursday",
+    "pos": [
+     420,
+     760
+    ],
+    "draw": [
+     {
+      "d": "seat",
+      "x": 1130,
+      "y": 1060,
+      "k": 1.35,
+      "at": 0.1
+     },
+     {
+      "d": "seat",
+      "x": 1610,
+      "y": 1060,
+      "k": 1.35,
+      "at": 0.25
+     },
+     {
+      "d": "cloth",
+      "x": 1610,
+      "y": 500,
+      "k": 1.1,
+      "at": 0.6
+     }
+    ]
+   }
   },
   {
    "type": "duo",
@@ -1511,7 +4838,140 @@
      "at": 2.6
     }
    ],
-   "mood": "funny"
+   "mood": "funny",
+   "classic": {
+    "type": "say",
+    "lines": [],
+    "wojak": null,
+    "cite": null,
+    "source": null,
+    "bar": [
+     [
+      "finished the weather by ten past",
+      0
+     ],
+     [
+      "\"I washed the dish\"",
+      1
+     ],
+     [
+      "\"twice\"",
+      1.75
+     ],
+     [
+      "they can both hear the fridge",
+      2
+     ]
+    ],
+    "draw": [
+     {
+      "wojak": "cast:dan",
+      "x": 330,
+      "h": 700,
+      "at": 0,
+      "y": 950
+     },
+     {
+      "wojak": [
+       [
+        "fake_laugh_awkward",
+        0
+       ],
+       [
+        "awkward_blushing",
+        1
+       ]
+      ],
+      "x": 1590,
+      "h": 700,
+      "at": 0,
+      "y": 950,
+      "flip": 1
+     },
+     {
+      "d": "hum",
+      "x": 960,
+      "y": 1000,
+      "k": 0.92,
+      "at": 2,
+      "t": "soon!"
+     },
+     {
+      "d": "desk",
+      "x": 960,
+      "y": 930,
+      "k": 1,
+      "at": 0
+     },
+     {
+      "d": "clock",
+      "x": 960,
+      "y": 900,
+      "k": 0.72,
+      "at": 0,
+      "time": [
+       7,
+       10
+      ],
+      "until": 1
+     },
+     {
+      "say": "cold, isn't it",
+      "x": 800,
+      "y": 340,
+      "at": 0.35,
+      "size": 66,
+      "w": 560,
+      "until": 0.6
+     },
+     {
+      "d": "dish",
+      "x": 960,
+      "y": 914,
+      "k": 0.85,
+      "at": 1,
+      "on": [],
+      "until": 2
+     },
+     {
+      "say": "I washed the dish",
+      "x": 1090,
+      "y": 350,
+      "at": 1.05,
+      "side": "right",
+      "size": 64,
+      "w": 440,
+      "until": 2
+     },
+     {
+      "say": "thank you",
+      "x": 770,
+      "y": 560,
+      "at": 1.45,
+      "size": 64,
+      "w": 440,
+      "until": 2
+     },
+     {
+      "say": "twice",
+      "x": 1210,
+      "y": 580,
+      "at": 1.8,
+      "side": "right",
+      "size": 80,
+      "until": 2
+     },
+     {
+      "t": "mmmmmmmm",
+      "x": 960,
+      "y": 1015,
+      "w": 1200,
+      "h": 200,
+      "size": 120,
+      "at": 2.3
+     }
+    ]
+   }
   },
   {
    "type": "stop",
@@ -1575,7 +5035,204 @@
    ],
    "steps": [],
    "mood": "hopeful",
-   "hold": 0.6
+   "hold": 0.6,
+   "classic": {
+    "type": "say",
+    "lines": [],
+    "wojak": null,
+    "cite": null,
+    "source": null,
+    "bar": [
+     [
+      "the best night in this building?",
+      0
+     ],
+     [
+      "6 of us, 1 fork",
+      1
+     ],
+     [
+      "\"I thought I was a nuisance\"",
+      2
+     ],
+     [
+      "\"you were\"",
+      3
+     ]
+    ],
+    "draw": [
+     {
+      "wojak": "cast:dan",
+      "x": 430,
+      "h": 760,
+      "at": 0,
+      "until": 1
+     },
+     {
+      "d": "hum",
+      "x": 1360,
+      "y": 1070,
+      "k": 0.95,
+      "at": 0,
+      "t": "soon!",
+      "until": 0.7
+     },
+     {
+      "d": "toast",
+      "x": 1360,
+      "y": 1050,
+      "k": 1.35,
+      "at": 0.7,
+      "fire": 99,
+      "until": 1
+     },
+     {
+      "d": "page",
+      "x": 0,
+      "y": 0,
+      "k": 1,
+      "at": 1,
+      "until": 2
+     },
+     {
+      "wojak": "cast:mrsbell:happy",
+      "x": 170,
+      "h": 470,
+      "at": 1,
+      "y": 880,
+      "until": 2
+     },
+     {
+      "wojak": "cast:pyjamas:happy",
+      "x": 480,
+      "h": 480,
+      "at": 1,
+      "y": 880,
+      "until": 2
+     },
+     {
+      "wojak": "cast:onions:happy",
+      "x": 770,
+      "h": 500,
+      "at": 1,
+      "y": 880,
+      "until": 2
+     },
+     {
+      "wojak": "cast:lampman:happy",
+      "x": 1130,
+      "h": 490,
+      "at": 1,
+      "y": 880,
+      "until": 2
+     },
+     {
+      "wojak": "cast:stranger:happy",
+      "x": 1430,
+      "h": 500,
+      "at": 1,
+      "y": 880,
+      "until": 2
+     },
+     {
+      "wojak": "cast:dan",
+      "x": 1740,
+      "h": 560,
+      "at": 1,
+      "y": 880,
+      "flip": 1,
+      "until": 2
+     },
+     {
+      "d": "desk",
+      "x": 960,
+      "y": 900,
+      "k": 1,
+      "at": 1,
+      "until": 2
+     },
+     {
+      "d": "dish",
+      "x": 960,
+      "y": 1030,
+      "k": 1.0,
+      "at": 1,
+      "on": [],
+      "food": 0.6,
+      "until": 2
+     },
+     {
+      "d": "fork",
+      "x": 1130,
+      "y": 900,
+      "k": 0.85,
+      "at": 1.3,
+      "rot": 20,
+      "until": 2
+     },
+     {
+      "wojak": [
+       [
+        "mirror_doubt",
+        2
+       ]
+      ],
+      "x": 480,
+      "h": 800,
+      "at": 2,
+      "until": 3
+     },
+     {
+      "say": "I thought I was being a nuisance",
+      "x": 1330,
+      "y": 480,
+      "at": 2.1,
+      "size": 84,
+      "w": 720,
+      "until": 3
+     },
+     {
+      "wojak": "cast:dan",
+      "x": 1420,
+      "h": 780,
+      "at": 3,
+      "flip": 1
+     },
+     {
+      "wojak": [
+       [
+        "awkward_blushing",
+        3
+       ],
+       [
+        "relieved_sigh",
+        3.5
+       ]
+      ],
+      "x": 430,
+      "h": 720,
+      "at": 3
+     },
+     {
+      "say": "you were.",
+      "x": 960,
+      "y": 340,
+      "at": 3.08,
+      "side": "right",
+      "size": 90,
+      "until": 3.5
+     },
+     {
+      "say": "it was brilliant",
+      "x": 940,
+      "y": 360,
+      "at": 3.5,
+      "side": "right",
+      "size": 96,
+      "w": 480
+     }
+    ]
+   }
   },
   {
    "type": "bars",
@@ -1605,7 +5262,115 @@
     "at": 0.72
    },
    "source": "Aknin & Sandstrom (2024), Communications Psychology. Study 7, 194 people, self-reported",
-   "mood": "lofi"
+   "mood": "lofi",
+   "classic": {
+    "bar": [
+     [
+      "that page under Clive's mug",
+      0
+     ],
+     [
+      "half messaged friends. half scrolled",
+      0.25
+     ],
+     [
+      "who messaged the old friend?",
+      1
+     ]
+    ],
+    "items": [
+     {
+      "label": "after scrolling",
+      "value": 31,
+      "text": "31%",
+      "at": 1.6,
+      "color": "#b9b9b9"
+     },
+     {
+      "label": "after messaging current friends first",
+      "value": 53,
+      "text": "53%",
+      "at": 2.2,
+      "hl": true
+     }
+    ],
+    "draw": [
+     {
+      "d": "page",
+      "x": 0,
+      "y": 0,
+      "k": 1,
+      "at": 0,
+      "until": 1
+     },
+     {
+      "d": "paper",
+      "x": 960,
+      "y": 1000,
+      "k": 1,
+      "at": 0,
+      "w": 880,
+      "h": 740,
+      "rot": 2,
+      "t": "STUDY 7",
+      "size": 150,
+      "until": 0.25
+     },
+     {
+      "d": "mug",
+      "x": 1420,
+      "y": 900,
+      "k": 2.4,
+      "at": 0,
+      "color": "#e23b32",
+      "until": 0.25
+     },
+     {
+      "wojak": "happy_smiling",
+      "x": 400,
+      "h": 680,
+      "at": 0.25,
+      "until": 1
+     },
+     {
+      "say": "hi!",
+      "x": 820,
+      "y": 420,
+      "at": 0.4,
+      "size": 110,
+      "until": 1
+     },
+     {
+      "wojak": "phone_2am_stare",
+      "x": 1450,
+      "h": 680,
+      "at": 0.5,
+      "flip": 1,
+      "until": 1
+     },
+     {
+      "t": "zzz",
+      "x": 1070,
+      "y": 620,
+      "w": 300,
+      "h": 200,
+      "size": 120,
+      "at": 0.6,
+      "color": "#6a6a6a",
+      "until": 1
+     },
+     {
+      "t": "3 minutes each",
+      "x": 960,
+      "y": 280,
+      "w": 900,
+      "h": 200,
+      "size": 72,
+      "at": 0.72,
+      "until": 1
+     }
+    ]
+   }
   },
   {
    "type": "chat",
@@ -1676,7 +5441,84 @@
     }
    ],
    "mood": "hopeful",
-   "hold": 0.6
+   "hold": 0.6,
+   "classic": {
+    "bar": [
+     [
+      "11 PM. he finds the dog",
+      0
+     ],
+     [
+      "5 months late. send",
+      1
+     ],
+     [
+      "8 seconds later",
+      2
+     ],
+     [
+      "\"I've had this since March\"",
+      3
+     ]
+    ],
+    "msgs": [
+     {
+      "who": "me",
+      "d": "bust",
+      "w": "cast:dog:happy",
+      "h": 430,
+      "at": 0.7
+     },
+     {
+      "who": "me",
+      "t": "saw this and thought of you",
+      "at": 1.05
+     },
+     {
+      "who": "them",
+      "d": "bust",
+      "w": "cast:tin",
+      "h": 430,
+      "at": 2.4
+     },
+     {
+      "who": "them",
+      "t": "had this since March",
+      "at": 3.15
+     },
+     {
+      "who": "them",
+      "t": "thought you'd be busy",
+      "at": 3.6
+     }
+    ],
+    "wojak": [
+     [
+      "phone_2am_stare",
+      0
+     ],
+     [
+      "disciplined_focused",
+      1
+     ],
+     [
+      "cast:owen:shocked",
+      2
+     ],
+     [
+      "cast:owen:smile",
+      2.4
+     ],
+     [
+      "cast:owen:awkward",
+      3
+     ],
+     [
+      "relieved_sigh",
+      3.7
+     ]
+    ]
+   }
   },
   {
    "type": "duo",
@@ -1735,7 +5577,93 @@
     }
    ],
    "mood": "hopeful",
-   "hold": 0.5
+   "hold": 0.5,
+   "classic": {
+    "type": "say",
+    "lines": [],
+    "wojak": null,
+    "cite": null,
+    "source": null,
+    "bar": [
+     [
+      "Sunday. \"so, what's new?\"",
+      0
+     ],
+     [
+      "\"nothing\"",
+      1
+     ],
+     [
+      "\"go on, then\"",
+      2
+     ]
+    ],
+    "draw": [
+     {
+      "wojak": [
+       [
+        "cast:mum:happy",
+        0
+       ],
+       [
+        "cast:mum:smile",
+        2
+       ]
+      ],
+      "x": 400,
+      "h": 740,
+      "at": 0
+     },
+     {
+      "wojak": [
+       [
+        "listening_attentive",
+        0
+       ],
+       [
+        "happy_smiling",
+        1
+       ]
+      ],
+      "x": 1520,
+      "h": 740,
+      "at": 0,
+      "flip": 1
+     },
+     {
+      "say": "so, what's new?",
+      "x": 860,
+      "y": 350,
+      "at": 0.55,
+      "size": 74,
+      "w": 440,
+      "until": 1
+     },
+     {
+      "d": "sponge",
+      "x": 960,
+      "y": 1040,
+      "k": 0.72,
+      "at": 1
+     },
+     {
+      "say": "nothing",
+      "x": 1050,
+      "y": 420,
+      "at": 1.25,
+      "side": "right",
+      "size": 110
+     },
+     {
+      "say": "go on, then",
+      "x": 985,
+      "y": 640,
+      "at": 2.2,
+      "size": 84,
+      "w": 600
+     }
+    ]
+   }
   },
   {
    "type": "meter",
@@ -1796,7 +5724,154 @@
      "t": "\"...*Friday*?\""
     }
    ],
-   "mood": "funny"
+   "mood": "funny",
+   "classic": {
+    "type": "say",
+    "lines": [],
+    "wojak": null,
+    "cite": null,
+    "source": null,
+    "bar": [
+     [
+      "Monday: a third gate",
+      0
+     ],
+     [
+      "Tuesday: nothing came back",
+      1
+     ],
+     [
+      "Wednesday: \"a drink soon\"",
+      2
+     ],
+     [
+      "then he opened it again",
+      3
+     ]
+    ],
+    "draw": [
+     {
+      "wojak": "sleepy_bed_blanket",
+      "x": 360,
+      "h": 660,
+      "at": 0,
+      "until": 1
+     },
+     {
+      "d": "show",
+      "x": 1340,
+      "y": 1050,
+      "k": 1.1,
+      "at": 0.1,
+      "in": [
+       {
+        "wojak": "cast:stranger:happy",
+        "x": -250,
+        "h": 430
+       },
+       {
+        "d": "gate",
+        "x": 140,
+        "k": 0.78,
+        "new": 1,
+        "shine": 1
+       }
+      ],
+      "until": 1
+     },
+     {
+      "t": "gate 3",
+      "x": 1340,
+      "y": 270,
+      "w": 500,
+      "h": 200,
+      "size": 84,
+      "at": 0.6,
+      "until": 1
+     },
+     {
+      "wojak": [
+       [
+        "neutral_npc",
+        1
+       ],
+       [
+        "relieved_sigh",
+        1.7
+       ]
+      ],
+      "x": 430,
+      "h": 760,
+      "at": 1,
+      "until": 2
+     },
+     {
+      "d": "nothing",
+      "x": 1330,
+      "y": 440,
+      "k": 1.1,
+      "at": 1.25,
+      "side": "right",
+      "until": 2
+     },
+     {
+      "d": "mug",
+      "x": 1300,
+      "y": 1050,
+      "k": 1.6,
+      "at": 1.7,
+      "until": 2
+     },
+     {
+      "wojak": "cast:onions:smile",
+      "x": 420,
+      "h": 740,
+      "at": 2
+     },
+     {
+      "wojak": "fake_laugh_awkward",
+      "x": 1500,
+      "h": 740,
+      "at": 2,
+      "flip": 1,
+      "until": 2.7
+     },
+     {
+      "say": "we must have a drink soon!",
+      "x": 1010,
+      "y": 380,
+      "at": 2.25,
+      "side": "right",
+      "size": 66,
+      "w": 460,
+      "until": 2.7
+     },
+     {
+      "d": "knock",
+      "x": 1480,
+      "y": 1080,
+      "k": 1.05,
+      "at": 2.7,
+      "until": 3.2
+     },
+     {
+      "wojak": "happy_smiling",
+      "x": 1480,
+      "h": 740,
+      "at": 3.2,
+      "flip": 1
+     },
+     {
+      "say": "...Friday?",
+      "x": 980,
+      "y": 400,
+      "at": 3.45,
+      "side": "right",
+      "size": 110,
+      "w": 700
+     }
+    ]
+   }
   },
   {
    "type": "stop",
@@ -1839,7 +5914,106 @@
    ],
    "steps": [],
    "mood": "funny",
-   "hold": 0.4
+   "hold": 0.4,
+   "classic": {
+    "type": "say",
+    "lines": [],
+    "wojak": null,
+    "cite": null,
+    "source": null,
+    "bar": [
+     [
+      "Kevin did take the dish back",
+      0
+     ],
+     [
+      "Dan sent him home with it",
+      1
+     ],
+     [
+      "there's lasagne in it",
+      1.45
+     ]
+    ],
+    "draw": [
+     {
+      "wojak": [
+       [
+        "happy_smiling",
+        0
+       ],
+       [
+        "mind_blown_realization",
+        1.5
+       ]
+      ],
+      "x": 340,
+      "h": 680,
+      "at": 0
+     },
+     {
+      "wojak": "cast:dan",
+      "x": 1590,
+      "h": 680,
+      "at": 0,
+      "flip": 1
+     },
+     {
+      "d": "dish",
+      "x": 960,
+      "y": 1040,
+      "k": 0.95,
+      "at": 0.1,
+      "on": [],
+      "until": 1.5
+     },
+     {
+      "d": "arrow",
+      "x": 0,
+      "y": 0,
+      "k": 1,
+      "at": 0.4,
+      "a": [
+       700,
+       620
+      ],
+      "b": [
+       1220,
+       620
+      ],
+      "bend": -60,
+      "until": 1
+     },
+     {
+      "d": "arrow",
+      "x": 0,
+      "y": 0,
+      "k": 1,
+      "at": 1,
+      "a": [
+       1220,
+       620
+      ],
+      "b": [
+       700,
+       620
+      ],
+      "bend": 60,
+      "until": 1.5
+     },
+     {
+      "d": "dish",
+      "x": 960,
+      "y": 1040,
+      "k": 1.2,
+      "at": 1.5,
+      "on": [
+       "hot"
+      ],
+      "food": 1
+     }
+    ]
+   }
   },
   {
    "type": "cta",
@@ -1864,7 +6038,39 @@
     ]
    ],
    "at": 2.1,
-   "hold": 2.2
+   "hold": 2.2,
+   "classic": {
+    "bar": "one message, with a day in it",
+    "draw": [
+     {
+      "d": "weekend",
+      "x": 1700,
+      "y": 1060,
+      "k": 0.5,
+      "at": 0.3,
+      "day": "FRIDAY",
+      "until": 1
+     },
+     {
+      "wojak": "cast:onions:happy",
+      "x": 1700,
+      "h": 330,
+      "at": 1,
+      "until": 2
+     },
+     {
+      "d": "dish",
+      "x": 1660,
+      "y": 1040,
+      "k": 0.5,
+      "at": 2,
+      "on": [
+       "web",
+       "shades"
+      ]
+     }
+    ]
+   }
   }
  ]
 }

@@ -71,24 +71,6 @@ Written, researched and animated for this channel, with original music. Characte
 #newyearsresolution #psychology #habits
 ```
 
-## Wed 30 Dec, 16:00: 003-resolution-cheat-codes (short)
-
-**Title:** Kevin told everyone he's running a marathon. Kevin has not run. #newyearsresolution
-
-**Description:**
-
-```
-Kevin told the group chat about the marathon. That was the easy part. Eight more fixes in the full video.
-
-Kevin is made up. The idea comes from Gollwitzer and colleagues (2009) on what happens when other people notice your plans; the full video lists its sources.
-
-Written and animated for this channel, with original music. Characters adapted from the Wojak meme. Narration uses a synthetic voice.
-
-#newyearsresolution #psychology #habits
-```
-
-**Related video:** link the full video of this episode.
-
 ## Sat 02 Jan, 16:00: 008-life-cheat-codes-3 (video)
 
 **Title:** life cheat codes nobody tells you (part 3)
@@ -313,7 +295,7 @@ Written and animated for this channel, with original music. Characters adapted f
 
 **Title:** 7 "High IQ" Habits. Only One Holds Up.
 
-**Thumbnail:** `episodes/006-high-iq-habits/out/thumbnail_b.png` (to compare later: `thumbnail.png`)
+**Thumbnail:** `episodes/006-high-iq-habits/out/thumbnail.png` (to compare later: `thumbnail_b.png`)
 
 **Other titles to test:** Do Smart People Really Stay Up Late? / Before You Put "High IQ" in Your Bio
 

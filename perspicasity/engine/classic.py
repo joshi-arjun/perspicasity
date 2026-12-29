@@ -259,7 +259,7 @@ def stat(c, s, p, T):
 
 def bars(c, s, p, T):
     """The chart somebody makes in Paint to win an argument."""
-    has = s.get("wojak"); x0, x1 = (800, 1800) if has else (330, 1590); kevin(c, s, p, 380, 700); n = len(s["items"]); mx = max(i["value"] for i in s["items"]); note = s.get("note"); base = 800 if has else 830; top = 370 if not note else 420; sl = (x1 - x0) / n; bw = min(250, sl * .5)
+    has = s.get("wojak"); x0, x1 = (800, 1800) if has else (330, 1590); kevin(c, s, p, 380, 700); n = len(s["items"]); mx = max(i["value"] for i in s["items"]) or 1; note = s.get("note"); base = 800 if has else 830; top = 370 if not note else 420; sl = (x1 - x0) / n; bw = min(250, sl * .5)
     line(c, (x0, 240), (x0 + 3, base), (x1, base + 2), w=8, seed=4)
     for k, i in enumerate(s["items"]):
         cx = x0 + sl * (k + .5); put(c, i["label"], cx - sl / 2 + 12, base + 14, sl - 24, 124, 46, lead=1.1)
