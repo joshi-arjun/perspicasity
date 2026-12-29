@@ -163,6 +163,16 @@ def sister(p, mood):
     ear(p)
 
 
+def mrsbell(p, mood):
+    """From upstairs. A white bob, cut last week, and the good earrings."""
+    hair, shade = "#e4e4e4", "#8a8a8a"
+    p.shape([(560, 40), (660, 60), (724, 140), (744, 260), (740, 380), (722, 452), (722, 452), (660, 440), (400, 500), (330, 400), (340, 160), (430, 60)], hair); body(p, "open", "#5a5a5a"); p.shape(LADY, SKIN); features(p, mood, brow=5.5, my=418)
+    p.line([(538, 388), (528, 404), (530, 420)], 4); p.line([(446, 300), (432, 308)], 3.5); p.line([(700, 296), (690, 306)], 3.5)
+    p.shape([(640, 60), (640, 60), (560, 96), (490, 150), (446, 220), (436, 300), (430, 380), (440, 470), (440, 470), (392, 506), (330, 500), (292, 470), (292, 470), (286, 360), (290, 240), (330, 130), (410, 56), (520, 22), (620, 30), (700, 90), (736, 190), (742, 270), (742, 270), (708, 180), (640, 60)], hair)
+    for q in ([(560, 60), (450, 110), (390, 220), (376, 340), (384, 480)], [(520, 44), (400, 90), (340, 200), (326, 330), (330, 470)], [(600, 60), (500, 110), (430, 200), (410, 320), (416, 460)], [(660, 74), (700, 130), (722, 200)]): p.line(q, 4.5, shade)
+    p.dot(438, 498, 17, 17); p.dot(438, 498, 11, 11, "#c8c8c8")
+
+
 # ---------- 005: the lost property office ----------
 def mum(p, mood, young=False):
     """Kevin's nose and jaw again. At thirty-one the same waves are dark and down to her shoulders; the beads never change."""
@@ -425,7 +435,7 @@ def rosie(p, mood):
 
 ADULT = tuple(MOODS)
 MOODS.update(smug=(.72, 34, .34, 3, -12, "smirk"), pleased=(.72, 34, .42, -3, -10, "smile"), panic=(.72, 34, .30, 1, -13, "flat"))   # Clive only. Look again: that is panic
-PEOPLE = {"rosie": (rosie, ("neutral", "happy", "sorry", "puzzled")), "priya": (priya, ADULT), "sister": (sister, ADULT), "mum": (mum, ADULT), "mum_young": (lambda p, m: mum(p, m, True), ADULT), "commuter": (commuter, ADULT),
+PEOPLE = {"rosie": (rosie, ("neutral", "happy", "sorry", "puzzled")), "priya": (priya, ADULT), "sister": (sister, ADULT), "mum": (mum, ADULT), "mum_young": (lambda p, m: mum(p, m, True), ADULT), "commuter": (commuter, ADULT), "mrsbell": (mrsbell, ADULT),
           "stranger": (stranger, ADULT), "pyjamas": (pyjamas, ADULT), "friend": (friend, ADULT), "lampman": (lampman, ADULT), "onions": (onions, ADULT),
           "clive": (clive, ("smug", "pleased", "panic")), "owen": (owen, ADULT), "dog": (dog, ("neutral", "happy")), "onion": (onion, ("neutral",)), "tin": (tin, ("neutral",)), "goat": (goat, ("neutral", "bell"))}
 NAMES = sorted([f"cast:{n}:{m}" for n, (_, ms) in PEOPLE.items() for m in ms] + [f"cast:{n}" for n in PEOPLE] + list(ALIAS))

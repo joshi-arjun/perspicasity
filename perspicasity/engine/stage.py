@@ -1,15 +1,17 @@
 """A staged scene for 16:9: one full-frame picture instead of a portrait and a card. {"type": "stage", ...}
 
 A scene is one shot, or "shots": [{"at": beat, ...}, ...], cut hard. A shot has
-set    where we are, from SETS: plain, kitchen, landing, stairwell, cutaway, upstairs, flat, floor, boards, doorway. "opt" adjusts it
+set    where we are, from SETS: plain, kitchen, landing, stairwell, cutaway, upstairs, flat, floor, boards, doorway, bus, office, cafe, post, party. "opt" adjusts it
 light  [x, y, radius, strength] of the soft light on the back wall             zoom  [from, to, x, y] a slow push over the shot
 put    what stands in it, back to front. {"wojak", x, y, h} is a person (x centre, y where the bust ends, h height);
        {"draw", x, y, k} is a thing from THINGS, standing on y. Both take: at, until, a, flip, rot, clip [x, y, w, h],
-       moves [{at, x, y, rot, a, dur, ease}], jolts [{at, dx}] (a knock, then still)
+       moves [{at, x, y, rot, a, dur, ease}], jolts [{at, dx}] (a knock, then still), turns [{at}] (looks the other way), laugh [from, to]
 shade  [{at, x, y, r, a}] the room goes dark except for one place
 lines  [{t, at, until, x, y, w, size, align}] only the newest is on screen, so there is never more than one short line
 
 cues   [{at, sfx}] a sound with no picture of its own
+code   on the scene, not the shot: the same silver plate as everywhere else, over the picture. "plate": [x, y, w] moves it, and "from" on the
+       first code keeps it away until then. Nothing else may stand in its box: heads start at y 260 under a plate
 
 Any "at" counts from 0 at the first beat of the scene, like everywhere else. Add "sfx" next to an "at" to hear it; without one it is silent.
 Sets are line drawings and are cached; people and things are lit. Busts end in the dark or behind furniture, never in mid air.
@@ -58,7 +60,7 @@ def leaf(c, x, y, w, h, num=None, theme="obsidian", knob=1):
 
 def landing(c, o, theme):
     """Two front doors and the end of a banister."""
-    for q in o.get("doors", [[1290, "5"]]): leaf(c, q[0], 130, 330, 830, q[1], theme)
+    for q in o.get("doors", [[1290, "5"]]): leaf(c, q[0], 130, 330, 830, q[1], theme, *q[2:])
     for x in range(-20, 400, 92): c.drawLine(x, 520 + x * .30, x, H, stroke("#8a8a8a", PEN, .38))
     c.drawLine(-40, 500, 380, 626, stroke("#0a0a0a", 34)); c.drawLine(-40, 500, 380, 626, stroke("#6e6e6e", 24)); frame(c, 366, 560, 50, 460, 10, "#1a1a1a", a=.7)
 
@@ -142,7 +144,42 @@ def doorway(c, o, theme):
     ink(c, (1440, 300), (1780, 300), a=.6)
 
 
-SETS = dict(plain=plain, kitchen=kitchen, landing=landing, stairwell=stairwell, cutaway=cutaway, upstairs=upstairs, flat=flat, floor=floor, boards=boards, doorway=doorway)
+def bus(c, o, theme):
+    """The inside of the number 9. Its windows are a thing, "windows", because the street goes past."""
+    c.drawRect(rect(0, 640, W, H), paint("#0a0a0a")); ink(c, (0, 640), (W, 640), g="#b0b0b0", a=.6); ink(c, (0, 668), (W, 668), a=.3)
+    ink(c, (0, 214), (W, 214), g="#b0b0b0", a=.7, pen=9)
+    for x in o.get("straps", []): ink(c, (x, 214), (x, 268), a=.7, pen=6); c.drawPath(poly((x, 266), (x + 30, 318), (x - 30, 318)), stroke("#a8a8a8", 8, .8))
+
+
+def office(c, o, theme):
+    """A partition, a blind, and nothing else worth looking at."""
+    x, y, w, h = o.get("win", 1330), 150, 430, 330; c.drawRect(rect(x, y, w, h), paint("#101010")); frame(c, x, y, w, h); [c.drawLine(x + 14, y + 24 + k * 27, x + w - 14, y + 24 + k * 27, stroke("#8a8a8a", 9, .30)) for k in range(11)]
+    ink(c, (0, 600), (W, 600), g="#b0b0b0", a=.55); [ink(c, (q, 600), (q, H), a=.3) for q in range(140, W, 420)]
+
+
+def cafe(c, o, theme):
+    y = 610; c.drawRect(rect(0, y, W, H - y), paint("#0a0a0a")); ink(c, (0, y), (W, y), g="#b0b0b0", a=.6); ink(c, (0, y + 26), (W, y + 26), a=.3); [ink(c, (q, y + 26), (q, H), a=.22) for q in range(80, W, 160)]
+    for x in o.get("lamps", [250, 1670]):
+        c.drawLine(x, 0, x, 150, stroke("#6a6a6a", 4)); q = skia.Path(); q.addArc(rect(x - 74, 146, 148, 130), 180, 180); q.close(); metal(c, q, 140, 260, .25); c.drawOval(rect(x - 26, 204, 52, 20), paint("#ffffff", .85))
+
+
+def post(c, o, theme):
+    """The counter at the far end, one window open, and the tape everybody stands behind."""
+    x, y, w, h = 1370, 250, 440, 400; c.drawRect(rect(x, y, w, h), paint("#1b1b1b")); frame(c, x, y, w, h, 10, g="#b0b0b0", a=.7); frame(c, x - 22, y - 22, w + 44, h + 44, 14, a=.34)
+    ink(c, (x, y + h - 92), (x + w, y + h - 92), a=.6); c.drawRect(rect(1290, y + h + 22, W, H), paint("#0c0c0c")); ink(c, (1290, y + h + 22), (W, y + h + 22), g="#c4c4c4", a=.9)
+    ink(c, (0, 700), (1290, 700), a=.35); ink(c, (1290, y + h + 22), (1290, H), a=.6)
+
+
+def party(c, o, theme):
+    """Number six. Bunting, and a floor for the chairs to stand on."""
+    y = 780; ink(c, (0, y), (W, y), a=.5); ink(c, (0, y - 24), (W, y - 24), a=.22, pen=3); top = o.get("top", 40)
+    for x0, x1 in ((-40, 640), (640, 1280), (1280, 1960)):
+        f = lambda u: (x0 + (x1 - x0) * u, top + 4 * 90 * u * (1 - u))   # noqa: B023
+        c.drawPath(cast.curve([f(k / 8) for k in range(9)]), stroke("#8a8a8a", 4, .7))
+        for k in range(7): (ax, ay), (bx, by) = f((k + .62) / 8), f((k + 1.38) / 8); c.drawPath(poly((ax, ay), (bx, by), ((ax + bx) / 2, max(ay, by) + 66)), paint(("#4a4a4a", "#262626")[k % 2])); c.drawPath(poly((ax, ay), (bx, by), ((ax + bx) / 2, max(ay, by) + 66)), stroke("#8a8a8a", 3, .5))
+
+
+SETS = dict(plain=plain, kitchen=kitchen, landing=landing, stairwell=stairwell, cutaway=cutaway, upstairs=upstairs, flat=flat, floor=floor, boards=boards, doorway=doorway, bus=bus, office=office, cafe=cafe, post=post, party=party)
 
 
 @lru_cache(24)
@@ -360,6 +397,288 @@ def door(c, i, t, at, theme):
     p = poly((0, -h), (s * v, -h - d), (s * v, d * .8), (0, 0)); c.drawPath(p, skia.Paint(AntiAlias=True, Shader=down(-h, 0, mix("#1c1c1c", "#4a4a4a", o), "#121212"))); c.drawPath(p, stroke("#b0b0b0", PEN, .85)); c.drawCircle(s * v * .86, -h * .47, 10, paint("#c8c8c8"))
 
 
+# ---------- 008: one Monday ----------
+def bowed(c, pts, w, g, rim="#a8a8a8"):
+    """A sleeve: a thick soft line with a lit edge."""
+    p = cast.curve(pts); c.drawPath(p, stroke(rim, w + 10, .55)); c.drawPath(p, stroke("#0a0a0a", w + 5)); c.drawPath(p, stroke(g, w - 6))
+
+
+def grip(c):
+    """A fist from the side, pinching whatever is at (0, 0)."""
+    metal(c, cast.curve([(-168, -34), (-110, -66), (-52, -62), (-6, -46), (6, -10), (0, 22), (-8, 48), (-40, 72), (-104, 72), (-160, 52)], True), -80, 150)
+    for q in ([(0, 16), (-44, 18), (-70, 8)], [(-10, 44), (-50, 46), (-76, 36)]): c.drawPath(cast.curve(q), stroke("#0a0a0a", 5))
+    metal(c, cast.curve([(-120, -38), (-66, -46), (-6, -36), (24, -16), (14, 2), (-26, 2), (-80, 0)], True), -60, 110)
+
+
+@thing
+def turnkey(c, i, t, at, theme):
+    """An arm, a hand and a key in a lock at (0, 0). "turn": when it goes round; "off": when the hand leaves."""
+    p = out_cubic(prog(t, at(i.get("turn", 0)), .45)); g = i.get("sleeve", "#333333"); out = -420 * out_cubic(prog(t, at(i["off"]), .6)) if "off" in i else 0
+    surface(c, "silver", -30, -56, 60, 112, 28, theme, 1, .4); c.drawCircle(0, -12, 11, paint("#0a0a0a")); c.drawPath(poly((-7, -8), (7, -8), (11, 26), (-11, 26)), paint("#0a0a0a"))
+    c.translate(out, -out * .3); c.translate(0, 5 * math.sin(math.pi * p)); bowed(c, [(-660, 420), (-600, 330), (-430, 262), (-280, 110), (-150, 6)], 128, g); sw = 9 * math.sin(t * 5) * math.exp(-max(0, t - at(i.get("turn", 0))) * .9) + 2 * math.sin(t * 2.1)
+    c.save(); c.rotate(sw, -14, 46); c.drawCircle(-14, 70, 25, stroke("#e8e8e8", 6))
+    for r in (-26, 14): c.save(); c.translate(-14, 92); c.rotate(r); c.drawCircle(0, 22, 17, stroke("#e8e8e8", 8)); c.drawLine(0, 40, 0, 104, stroke("#e8e8e8", 9)); [c.drawLine(0, q, 15, q, stroke("#e8e8e8", 8)) for q in (100, 82)]; c.restore()
+    c.restore(); c.save(); c.rotate(-16 + 22 * p); grip(c); c.restore()
+
+
+@thing
+def bigkey(c, i, t, at, theme):
+    """The key itself, the thing nobody remembers. Lies along x."""
+    p = skia.Path(); p.addCircle(-150, 0, 78); q = skia.Path(); q.addCircle(-162, 0, 38); p = skia.Op(p, q, skia.PathOp.kDifference_PathOp); s = skia.Path(); s.addRect(rect(-80, -17, 320, 34)); [s.addRect(rect(x, 10, 34, h)) for x, h in ((130, 50), (184, 66))]; metal(c, cast.union(p, s), -90, 120)
+
+
+@thing
+def leafdoor(c, i, t, at, theme): w, h = i.get("w", 330), i.get("h", 830); leaf(c, -w / 2, -h, w, h - 40, i.get("num"), theme, i.get("knob", 1))
+
+
+@thing
+def pelican(c, i, t, at, theme):
+    """The one from the thumbnail: neck and bill, standing on y."""
+    from .grid import pelican as f
+    c.rotate(1.2 * math.sin(t * 1.3)); c.translate(-190, -424); f(c, theme, None)
+
+
+@thing
+def clock(c, i, t, at, theme):
+    """On the wall. "time": [hour, minute]"""
+    h, m = i["time"]; surface(c, "raised", -112, -112, 224, 224, 112, theme); surface(c, "silver", -96, -96, 192, 192, 96, theme, 1, .4)
+    for k in range(12): a = k * math.pi / 6; c.drawLine(80 * math.sin(a), -80 * math.cos(a), 70 * math.sin(a), -70 * math.cos(a), stroke("#0a0a0a", 7 if k % 3 == 0 else 4))
+    for a, r, w in (((h + m / 60) * math.pi / 6, 44, 11), (m * math.pi / 30, 66, 7)): c.drawLine(0, 0, r * math.sin(a), -r * math.cos(a), stroke("#0a0a0a", w))
+
+
+@thing
+def screen(c, i, t, at, theme): surface(c, "raised", -34, -70, 68, 74, 8, theme, 1, .5); surface(c, "raised", -190, -300, 380, 240, 18, theme); surface(c, "raised", -90, -12, 180, 16, 8, theme, 1, .4); c.drawCircle(0, -180, 15, stroke("#8a8a8a", 4, .6))
+
+
+@thing
+def windows(c, i, t, at, theme):
+    """The street from the bus, through windows [[x, w], ...] between y 250 and 600. "speed" in pixels a second; "night"."""
+    pos = t * i.get("speed", 300); by = 600; c.save(); p = skia.Path(); [p.addRoundRect(rect(x, 250, w, 350), 26, 26) for x, w in i["at_x"]]; c.save(); c.clipPath(p, skia.ClipOp.kIntersect, True); c.drawRect(rect(0, 240, W, 370), skia.Paint(Dither=True, Shader=down(250, 600, "#0c0c0c", "#1e1e1e" if not i.get("night") else "#0c0c0c")))
+    q = pos * .35
+    for k in range(int(q // 230) - 1, int(q // 230) + 10):
+        x = k * 230 - q; h = 120 + 80 * abs(math.sin(k * 2.3)); c.drawPath(poly((x, by), (x, by - h), (x + 100, by - h - 54), (x + 200, by - h), (x + 200, by)), paint("#262626")); [c.drawRoundRect(rect(x + 42 + j * 76, by - h + 26, 40, 50), 5, 5, paint("#707070" if (k * 3 + j) % 4 == 0 else "#363636")) for j in range(2)]
+    for k in range(int(pos // 760) - 1, int(pos // 760) + 4): x = k * 760 - pos; c.drawLine(x, by, x, 330, stroke("#4a4a4a", 11)); c.drawLine(x, 330, x + 60, 318, stroke("#4a4a4a", 10)); c.drawLine(x + 44, 328, x + 92, 322, stroke("#d8d8d8", 10))
+    c.restore(); c.drawPath(p, stroke("#a0a0a0", 6, .75)); c.restore()
+
+
+@thing
+def bench(c, i, t, at, theme):
+    """The back of a bus seat, "w" wide, with whoever is in the one behind looking over it."""
+    w = i.get("w", 420); c.drawRoundRect(rect(-w / 2 + 30, -34, w - 60, 90), 34, 34, stroke("#c8c8c8", 13)); surface(c, "raised", -w / 2, 0, w, 460, 44, theme); c.drawLine(-w / 2 + 46, 52, w / 2 - 46, 52, stroke("#8a8a8a", 4, .35))
+
+
+@thing
+def pole(c, i, t, at, theme): surface(c, "silver", -10, -1000, 20, 1400, 10, theme, 1, .4)
+
+
+@thing
+def bowls(c, i, t, at, theme):
+    """Empty soup bowls, one more each time. "n": [beats]"""
+    for k, a in enumerate(i["n"]):
+        p = prog(t, at(a), .25)
+        if p > 0: c.save(); c.translate(6 * (k % 2), -k * 34 - 60 * (1 - out_cubic(p))); c.saveLayerAlpha(rect(-120, -110, 240, 130), int(255 * p)); S.dish(c, theme); c.drawPath(cast.curve([(-98, -80), (-60, -76), (60, -76), (98, -80)]), stroke("#0a0a0a", 5)); c.restore(); c.restore()
+
+
+@thing
+def bigpie(c, i, t, at, theme):
+    """The pie, side on, in its dish."""
+    c.save(); c.scale(.34, .34); c.translate(-540, -1200); V.steam(c, 400, 740, t); c.restore()
+    metal(c, poly((-161, -106), (161, -106), (117, 0), (-117, 0)), -128, 90, .55); [c.drawLine(-113 + k * 45, -80, -97 + k * 39, -16, stroke("#0a0a0a", 5, .4)) for k in range(6)]
+    p = skia.Path(); p.moveTo(-171, -118); p.cubicTo(-135, -218, 135, -218, 171, -118); p.close(); metal(c, p, -210, -40)
+    for x, r in ((-55, 14), (0, 0), (55, -14)): c.save(); c.translate(x, -156); c.rotate(r); c.drawLine(0, -13, 0, 13, stroke("#0a0a0a", 9)); c.restore()
+    for k in range(9): q = skia.Path(); q.addOval(rect(-197 + k * 43, -136, 52, 42)); metal(c, q, -146, -68, .10)
+
+
+def fork(c, k=0.0):
+    """Points up, tines at (0, 0)."""
+    r = lambda x, y, w, h, q: (lambda p: (p.addRoundRect(rect(x, y, w, h), q, q), p)[1])(skia.Path())
+    metal(c, cast.union(r(-14, 150, 28, 520, 14), r(-54, 110, 108, 78, 34), *[r(-54 + n * 40, 0, 28, 150, 13) for n in range(3)]), -20, 760, k)
+
+
+@lru_cache(2)
+def _pie_top():
+    """The same pie from above."""
+    s = skia.Surface(1000, 1000); c = s.getCanvas(); c.translate(500, 500); q = skia.Path(); q.addCircle(0, 0, 440); metal(c, q, -440, 700, .52); c.drawCircle(0, 0, 396, stroke("#0a0a0a", 5, .5)); q = skia.Path(); q.addCircle(0, 0, 330); metal(c, q, -400, 520, .04)
+    c.save(); c.clipPath(q, skia.ClipOp.kIntersect, True); c.rotate(38)
+    for a in (0, 90):
+        c.save(); c.rotate(a)
+        for k in range(-3, 4): c.drawRect(rect(-400, k * 104 - 27, 800, 54), skia.Paint(AntiAlias=True, Shader=down(k * 104 - 27, k * 104 + 27, "#ffffff", "#bdbdbd"))); [c.drawLine(-400, k * 104 + d, 400, k * 104 + d, stroke("#0a0a0a", 5, .75)) for d in (-27, 27)]
+        c.restore()
+    c.restore()
+    for k in range(26): a = k * math.pi / 13; q = skia.Path(); q.addCircle(338 * math.cos(a), 338 * math.sin(a), 45); metal(c, q, 338 * math.sin(a) - 45, 338 * math.sin(a) + 90, .06)
+    return s.makeImageSnapshot()
+
+
+@thing
+def pietop(c, i, t, at, theme):
+    """Two forks go in, one from each side: "forks": [beat, beat]"""
+    c.drawCircle(14, 26, 446, paint("#000000", .55)); c.drawImageRect(_pie_top(), rect(-500, -500, 1000, 1000), D.SAMPLING)
+    for n, a in enumerate(i.get("forks", [])):
+        p = out_cubic(prog(t, at(a), .4)); sd = 1 if n else -1
+        if p > 0: c.save(); c.translate(sd * (70 + 1000 * (1 - p)), 40 - 60 * n); c.rotate(-sd * 72); fork(c); c.restore()
+
+
+@thing
+def mop(c, i, t, at, theme):
+    """Carried head up, over the shoulder. The handle's foot is at (0, 0), and it is new, so it still has its tag."""
+    c.rotate(i.get("lean", 8) + 1.0 * math.sin(t * 1.6)); q = skia.Path(); q.addRoundRect(rect(-13, -760, 26, 900), 12, 12); metal(c, q, -760, 200, .3); q = skia.Path(); q.addRoundRect(rect(-20, -812, 40, 70), 14, 14); metal(c, q, -820, -700, .5)
+    for k in (0, 6, 1, 5, 2, 4, 3):
+        d = k - 3; q = cast.curve([(d * 4, -800), (d * 34, -806 + abs(d) * 14), (d * 50, -730 + abs(d) * 8), (d * 46 + 6 * math.sin(t * 1.6 - .6), -610 - 12 * (k % 2))]); c.drawPath(q, stroke("#0a0a0a", 46)); c.drawPath(q, stroke(("#f4f4f4", "#bdbdbd")[k % 2], 34)); c.drawPath(q, stroke("#0a0a0a", 3, .35))
+
+
+@lru_cache(2)
+def _piano(theme):
+    s = skia.Surface(1000, 760); c = s.getCanvas(); c.translate(500, 730); surface(c, "raised", -400, -640, 800, 610, 14, theme); surface(c, "silver", -420, -662, 840, 32, 10, theme, 1, .4); [frame(c, q, -596, 340, 190, 8, a=.5) for q in (-362, 22)]; surface(c, "raised", -432, -352, 864, 96, 12, theme)
+    c.drawRect(rect(-392, -330, 784, 62), paint("#f0f0f0"))
+    for k in range(1, 28): c.drawLine(-392 + k * 28, -330, -392 + k * 28, -268, stroke("#0a0a0a", 3))
+    for k in range(27):
+        if k % 7 not in (2, 6): c.drawRect(rect(-392 + 28 * (k + 1) - 9, -330, 18, 38), paint("#0a0a0a"))
+    c.drawRect(rect(-392, -330, 784, 62), stroke("#0a0a0a", 5)); frame(c, -330, -226, 660, 160, 8, a=.4); c.drawLine(-60, -84, -20, -84, stroke("#c8c8c8", 9)); c.drawLine(20, -84, 60, -84, stroke("#c8c8c8", 9))
+    for q in (-404, 372): surface(c, "raised", q, -262, 34, 236, 8, theme, 1, .5)
+    for q in (-350, 350): c.drawCircle(q, -14, 15, paint("#c8c8c8")); c.drawCircle(q, -14, 6, paint("#0a0a0a"))
+    return s.makeImageSnapshot()
+
+
+@thing
+def piano(c, i, t, at, theme):
+    """An upright. It is moving house on Saturday."""
+    c.drawImageRect(_piano(theme), rect(-500, -730, 1000, 760), D.SAMPLING)
+    if i.get("strap"): c.drawPath(cast.curve([(-170, -664), (-176, -300), (-170, -30)]), stroke("#d8d8d8", 20)); c.drawPath(cast.curve([(170, -664), (176, -300), (170, -30)]), stroke("#d8d8d8", 20))
+
+
+@thing
+def rope(c, i, t, at, theme):
+    """Queue posts and the tape between them, "w" apart, "n" of them."""
+    w = i.get("w", 520); n = i.get("n", 4)
+    for k in range(n - 1): c.drawPath(cast.curve([(k * w, -10), (k * w + w * .5, 34), ((k + 1) * w, -10)]), stroke("#0a0a0a", 34)); c.drawPath(cast.curve([(k * w, -10), (k * w + w * .5, 34), ((k + 1) * w, -10)]), stroke("#6e6e6e", 24))
+    for k in range(n): surface(c, "silver", k * w - 15, -40, 30, 500, 14, theme, 1, .4); surface(c, "silver", k * w - 24, -62, 48, 40, 18, theme, 1, .3)
+
+
+@thing
+def parcel(c, i, t, at, theme):
+    """A box, "w" by "h", with "label" lines on it. "tape": still shut."""
+    th = THEMES[theme]; w, h = i.get("w", 900), i.get("h", 520); surface(c, "raised", -w // 2, -h, w, h, 16, theme); c.drawLine(-w / 2 + 8, -h + 2, w / 2 - 8, -h + 2, stroke("#c4c4c4", PEN, .8))
+    if i.get("tape"): c.drawRect(rect(-46, -h + 4, 92, h - 8), paint("#ffffff", .09)); c.drawLine(-46, -h + 4, -46, -4, stroke("#8a8a8a", 3, .3)); c.drawLine(46, -h + 4, 46, -4, stroke("#8a8a8a", 3, .3))
+    lw, lh = w * .72, h * .56; c.save(); c.translate(0, -h * .47); c.rotate(-2.5); surface(c, "plate", -lw / 2, -lh / 2, lw, lh, 18, theme, 1, .6)
+    for k, q in enumerate(i["label"]): draw_text(c, q, -lw / 2 + 50, -lh / 2 + 26 + k * (lh - 52) / 2, lw - 100, (lh - 52) / 2, th["head"], 120, th["deep"])
+    if i.get("mark"):   # the last character is wrong: ring it
+        p = out_cubic(prog(t, at(i["mark"]), .5)); z = D.fit(i["label"][-1], th["head"], lw - 100, (lh - 52) / 2, 120)[0]; u, v = (D.layout(q, th["head"], z, 9999)[0][1] for q in (i["label"][-1], i["label"][-1][:-2])); v += z * .26; x = -lw / 2 + 50 + (u + v) / 2; y = (lh - 52) / 4 + 2
+        if p > 0: q = skia.Path(); q.addArc(rect(x - z * .58, y - z * .6, z * 1.16, z * 1.2), -120, 355 * p); c.drawPath(q, stroke(th["accent"], 11))
+    c.restore()
+
+
+@thing
+def hats(c, i, t, at, theme):
+    """Twelve of them, up out of the box one after another."""
+    a0 = at(i.get("at", 0)); hx = ((-262, -58, -20), (-168, -92, -11), (-60, -112, -4), (52, -112, 5), (160, -92, 12), (256, -58, 21), (-300, 14, -30), (-190, -6, -16), (-66, -20, -6), (60, -20, 7), (186, -6, 17), (296, 14, 30))
+    for k, (x, y, r) in enumerate(hx):
+        p = prog(t, a0 + k * .06, .4)
+        if p > 0: c.save(); c.translate(x * (.6 + .4 * out_cubic(p)), y + 230 * (1 - D.out_back(p))); c.rotate(r + 9 + 2 * math.sin(t * 2 + k) * (p >= 1)); D.wear(c, "hat", (0, 0)); c.restore()
+
+
+@thing
+def sofa(c, i, t, at, theme):
+    """All of it, from the front. "front": the cushion and the arms, for whoever is sinking into it."""
+    w = i.get("w", 1200)
+    if not i.get("front"): surface(c, "raised", -w / 2 + 40, -470, w - 80, 560, 80, theme); c.drawLine(0, -440, 0, 0, stroke("#8a8a8a", 4, .3)); return
+    surface(c, "raised", -w / 2 + 90, -120, w - 180, 420, 40, theme); c.drawLine(0, -100, 0, 60, stroke("#8a8a8a", 4, .3)); c.drawLine(-w / 2 + 150, 70, w / 2 - 150, 70, stroke("#8a8a8a", 4, .3))
+    for q in (-w / 2 - 30, w / 2 - 150): surface(c, "raised", q, -260, 180, 560, 80, theme)
+
+
+@thing
+def rain(c, i, t, at, theme):
+    """A window with the weather on it. Its left top corner stands on the point."""
+    w, h = i.get("w", 420), i.get("h", 330); c.drawRect(rect(0, 0, w, h), skia.Paint(Dither=True, Shader=down(0, h, "#1c1c1c", "#0a0a0a"))); c.save(); c.clipRect(rect(0, 0, w, h)); p = skia.Path()
+    for k in range(46): u = (t * (1.1 + .5 * (k % 3)) + k * .377) % 1.2; x = (k * 97) % (w + 60); y = u * (h + 90) - 70; p.moveTo(x - 14 * u, y); p.lineTo(x - 14 * u - 9, y + 44)
+    c.drawPath(p, stroke("#c8c8c8", 4, .55)); c.restore(); frame(c, 0, 0, w, h, g="#a8a8a8", a=.75); frame(c, -16, -16, w + 32, h + 32, 8, a=.34); ink(c, (w / 2, 0), (w / 2, h), a=.7); ink(c, (-40, h + 34), (w + 40, h + 34))
+
+
+@thing
+def coats(c, i, t, at, theme):
+    """A rail with a coat on it until "gone"."""
+    ink(c, (-170, 0), (170, 0), a=.7); [c.drawLine(q, 0, q, 34, stroke("#c0c0c0", 9, .8)) for q in (-110, 0, 110)]
+    if "gone" in i and t >= at(i["gone"]): return
+    sw = 3 * math.sin(t * 2.4) * math.exp(-max(0, t - at(i.get("at", 0))) * .8); c.rotate(sw); p = cast.curve([(-6, 26), (-6, 26), (-74, 58), (-120, 120), (-130, 400), (-130, 400), (-92, 410), (-88, 440), (-88, 440), (88, 440), (88, 440), (92, 410), (130, 400), (130, 400), (120, 120), (74, 58), (6, 26), (6, 26)], True)
+    metal(c, p, -120, 520, .62); c.drawLine(0, 90, 0, 436, stroke("#0a0a0a", 6)); [c.drawPath(cast.curve(q), stroke("#0a0a0a", 6)) for q in ([(-84, 150), (-90, 260), (-88, 400)], [(84, 150), (90, 260), (88, 400)])]
+    for sd in (-1, 1): metal(c, poly((0, 34), (sd * 60, 62), (sd * 46, 130), (0, 100)), 20, 180, .12)
+
+
+@thing
+def bay(c, i, t, at, theme):
+    """Somebody's front door, "w" by "h": the light behind it, "who" lives there, and the leaf, which opens at "open"."""
+    w, h = i.get("w", 420), i.get("h", 840); a0 = at(i["open"]); q = prog(t, a0, i.get("dur", .5)); q = q * q * (3 - 2 * q)
+    if q > 0:
+        c.save(); c.clipRect(rect(-w / 2, -h, w, h + 10)); c.drawRect(rect(-w / 2, -h, w, h + 10), skia.Paint(Dither=True, Shader=skia.GradientShader.MakeRadial((0, -h * .62), h * .7, [rgb("#8c8c8c"), rgb("#4a4a4a"), rgb("#161616")], [0, .5, 1])))
+        n, _ = S.pick(i["who"], at, t); D.figure(c, n, theme, -w, -i.get("tall", h * .8) + i.get("low", 0), 2 * w, i.get("tall", h * .8), t, a0 - .1, flip=not i.get("noflip"), fill=1.0); c.restore()
+    frame(c, -w / 2 - 22, -h - 22, w + 44, h + 80, 6, a=.5)
+    if q <= 0: leaf(c, -w / 2, -h, w, h - 40, i.get("num"), theme, -1); return
+    v = max(.05, math.cos(q * math.pi / 2 * .97)) * w; d = 46 * q; p = poly((w / 2, -h), (w / 2 - v, -h - d), (w / 2 - v, d), (w / 2, 0)); c.drawPath(p, skia.Paint(AntiAlias=True, Shader=down(-h, 0, mix("#1c1c1c", "#4a4a4a", q), "#121212"))); c.drawPath(p, stroke("#b0b0b0", PEN, .85))
+    if i.get("num") and q < .5: c.save(); c.translate(w / 2 - v / 2, 0); c.scale(v / w, 1); draw_text(c, i["num"], -w / 2, -h * .94, w, h * .15, THEMES[theme]["head"], 72, "#d0d0d0", align="center", alpha=1 - 2 * q); c.restore()
+
+
+@thing
+def corridor(c, i, t, at, theme):
+    """Every door in the building, one after the other: doors [{num, who, at}], "gap" apart. It stops at each one in time to knock."""
+    g = i.get("gap", 760); o = 0
+    for k, q in enumerate(i["doors"][1:], 1): e = prog(t, at(q["at"]) - q.get("go", .7), q.get("go", .7) - .12); o += e * e * (3 - 2 * e)
+    ink(c, (-2000, -300), (3000, -300), a=.25, pen=3)
+    for k, q in enumerate(i["doors"]):
+        x = (k - o) * g
+        if -1500 < x < 900: c.save(); c.translate(x, 0); bay(c, {**i, **q, "open": q["at"], "dur": .35}, t, at, theme); c.restore()
+
+
+@thing
+def lasagne(c, i, t, at, theme):
+    """Held out in front, seen a little from above, with a thumb on each end."""
+    c.save(); c.scale(.6, .6); c.translate(-540, -960); V.steam(c, 400, 740, t); c.restore()
+    for sd in (-1, 1): c.drawRoundRect(rect(sd * 262 - 44, -62, 88, 40), 18, 18, stroke("#0a0a0a", 22)); c.drawRoundRect(rect(sd * 262 - 44, -62, 88, 40), 18, 18, stroke("#a8a8a8", 13))
+    metal(c, poly((-268, -64), (268, -64), (226, 34), (-226, 34)), -90, 90, .30); metal(c, poly((-222, -160), (222, -160), (274, -62), (-274, -62)), -160, 40, .55); q = poly((-206, -148), (206, -148), (246, -74), (-246, -74)); metal(c, q, -170, 20, .02)
+    c.save(); c.clipPath(q, skia.ClipOp.kIntersect, True)
+    for k in range(11): x = -190 + (k * 83) % 390; y = -140 + (k * 37) % 62; c.drawOval(rect(x - 26, y - 6, 52, 13), paint(("#7a7a7a", "#a0a0a0")[k % 2], .8))
+    for x in (-72, 72): c.drawLine(x * .92, -150, x * 1.12, -72, stroke("#0a0a0a", 6))
+    c.drawLine(-240, -114, 240, -114, stroke("#0a0a0a", 6)); c.restore(); c.drawPath(cast.curve([(-240, -20), (-120, -14), (0, -20), (120, -14), (240, -20)]), stroke("#0a0a0a", 4, .3))
+    for sd in (-1, 1): q = skia.Path(); q.addRoundRect(rect(-28, -36, 56, 78), 27, 27); c.save(); c.translate(sd * 272, -44); c.rotate(sd * 20); metal(c, q, -40, 100); c.restore()
+
+
+@thing
+def reach(c, i, t, at, theme):
+    """A hand on something at (0, 0), and the sleeve it came out of: "from" [[x, y], ...]"""
+    bowed(c, i["from"] + [[-150, 6]], 104, i.get("sleeve", "#333333")); grip(c)
+
+
+@thing
+def menu(c, i, t, at, theme):
+    """A card on the table with two things on it."""
+    c.rotate(-2); surface(c, "plate", -190, -430, 380, 430, 18, theme, 1, .7)
+    for k, q in enumerate(i["t"]): draw_text(c, q, -150, -390 + k * 175, 300, 165, THEMES[theme]["head"], 104, THEMES[theme]["deep"], align="center")
+    c.drawLine(-110, -216, 110, -216, stroke("#0a0a0a", 4, .4))
+
+
+def glass(c, x, y, k, kind):
+    """A tumbler or a wine glass, used."""
+    c.save(); c.translate(x, y); c.scale(k, k)
+    if kind: p = skia.Path(); p.moveTo(-40, -190); p.cubicTo(-52, -110, -30, -84, 0, -82); p.cubicTo(30, -84, 52, -110, 40, -190); p.close(); c.drawLine(0, -82, 0, -8, stroke("#d0d0d0", 8)); c.drawOval(rect(-38, -14, 76, 16), paint("#c0c0c0"))
+    else: p = poly((-44, -128), (44, -128), (36, 0), (-36, 0))
+    c.drawPath(p, paint("#1c1c1c", .9)); c.drawPath(p, stroke("#d8d8d8", 6, .95)); c.save(); c.clipPath(p, skia.ClipOp.kIntersect, True); c.drawRect(rect(-60, -30 if not kind else -112, 120, 60), paint("#8a8a8a", .7)); c.restore(); c.drawLine(-26, (-110 if not kind else -172), -23, (-52 if not kind else -126), stroke("#ffffff", 6, .6)); c.restore()
+
+
+@lru_cache(2)
+def _washing(theme):
+    """Twelve people were here."""
+    s = skia.Surface(1960, 620); c = s.getCanvas(); c.translate(20, 600); r = lambda k: (math.sin(k * 12.9898) * 43758.5453) % 1
+    def plates(x, y, n, w):
+        for k in range(n): surface(c, "silver", x - w / 2 + 10 * math.sin(k * 1.9), y - 24 * (k + 1), w, 24, 12, theme, 1, .3)
+    for k in range(13): glass(c, 60 + k * 150 + 20 * r(k), -150, 1.0, k % 3 != 1)
+    c.drawRect(rect(-20, -152, 1960, 8), paint("#4a4a4a"))
+    plates(250, 0, 9, 270); plates(960, 0, 6, 300); plates(1560, 0, 5, 260); glass(c, 210, -216, .95, 0); glass(c, 306, -216, .95, 1); glass(c, 930, -144, 1, 1); glass(c, 1010, -144, 1, 0);
+    for k, x in enumerate((40, 460, 560, 650, 750, 1180, 1270, 1370, 1750, 1850)): glass(c, x, 0, 1.15, k % 2)
+    c.save(); c.translate(1200, -150); S.dish(c, theme); c.translate(4, -34); S.dish(c, theme); c.restore(); return s.makeImageSnapshot()
+
+
+@thing
+def washing(c, i, t, at, theme): c.drawImage(_washing(theme), -980, -600)
+
+
 # ---------- the scene ----------
 def place(i, t, at):
     """Where something is now: its start, plus every move that has begun, plus any knock."""
@@ -371,6 +690,7 @@ def place(i, t, at):
     for j in i.get("jolts", []):
         q = t - at(j["at"])
         if 0 <= q < .9: v["x"] += j.get("dx", 30) * math.exp(-q * 5.5) * math.cos(q * 24); v["rot"] += j.get("dx", 30) * .11 * math.exp(-q * 5.5) * math.cos(q * 24 - .5)
+    if "laugh" in i: a, b = (at(q) for q in i["laugh"]); k = prog(t, a, .3) * (1 - prog(t, b - .8, .8)); v["y"] -= 15 * k * abs(math.sin(t * 9 + v["x"])); v["rot"] += 1.6 * k * math.sin(t * 4.5 + v["x"])
     return v
 
 
@@ -383,7 +703,7 @@ def put(c, i, t, at, theme):
     if "clip" in i: c.clipRect(rect(*i["clip"]))
     c.translate(v["x"], v["y"])
     if v["rot"]: c.rotate(v["rot"])
-    if "wojak" in i: n, _ = S.pick(i["wojak"], at, t); h = i["h"]; D.figure(c, n, theme, -h * .75, -h, h * 1.5, h, t, -1, flip=bool(i.get("flip")), fill=1.0)
+    if "wojak" in i: n, _ = S.pick(i["wojak"], at, t); h = i["h"]; D.figure(c, n, theme, -h * .75, -h, h * 1.5, h, t, -1, flip=bool(i.get("flip")) ^ (sum(t >= at(q["at"]) for q in i.get("turns", [])) % 2 == 1), fill=1.0)
     else: k = i.get("k", 1); c.scale(-k if i.get("flip") else k, k); THINGS[i["draw"]](c, i, t, at, theme)
     c.restore()
     if v["a"] < 1: c.restore()
@@ -401,3 +721,9 @@ def scene(c, s, t, at, theme, W_, H_, T):
     for l in [l for l in q.get("lines", []) if t >= at(l.get("at", 0)) - 1e-6][-1:]:
         out = 1 - prog(t, at(l["until"]), .3) if "until" in l else 1; r = 1 if l.get("at", 0) <= 0 else prog(t, at(l["at"]), l.get("dur", .45))
         if out > 0: draw_text(c, l["t"], l.get("x", 1040), l.get("y", 130), l.get("w", 800), l.get("h", 260), th["head"], l.get("size", 108), "silver", th["accent"], l.get("align", "left"), "top", r, out, lead=1.12)
+    if s.get("code"):
+        a0 = S.code_of(s)[0].get("from", 0); p = prog(t, at(a0), .3) if a0 > 0 else 1
+        if p > 0:
+            if p < 1: c.saveLayerAlpha(None, int(255 * p))
+            S.plate(c, s, t, at, theme, *s.get("plate", (830, 48, 1030)), T)
+            if p < 1: c.restore()

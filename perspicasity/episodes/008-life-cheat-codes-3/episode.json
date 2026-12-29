@@ -204,44 +204,168 @@
  "hypothesis": "The series title brings the clicks, and narration plus one running story (the goat, the name, the hats) brings watch time and subscribers. Compare with part 2 at the same age: average view duration in minutes, and views per subscriber. Wrong if average view duration at 14 days is under 3 minutes with at least 300 views, or if views per subscriber is no better than part 2. The 3 minutes is our guess. Second signal: one-word comments.",
  "scenes": [
   {
-   "type": "say",
+   "type": "stage",
    "say": [
     "Kevin locks his front door, and he says, pelican.",
     "Out loud, to the door. Because by eleven o'clock, his brain's going to ask if he locked it. And nobody remembers a key.",
     "But you do remember saying pelican. New word every morning, so the days don't blur."
-   ],
-   "wojak": [
-    [
-     "disciplined_focused",
-     0
-    ],
-    [
-     "paranoid_looking_back",
-     1.35
-    ],
-    [
-     "minimalist_frugal_happy+shades",
-     2
-    ]
-   ],
-   "lines": [
-    {
-     "t": "lock the door. say something *ridiculous*",
-     "at": 0.4,
-     "style": "big"
-    },
-    {
-     "t": "new word every morning",
-     "at": 2.45,
-     "style": "body"
-    }
    ],
    "mood": "funny",
    "code": {
     "n": 1,
     "t": "The Lock Word",
     "at": 0.1
-   }
+   },
+   "plate": [
+    60,
+    48,
+    1030
+   ],
+   "shots": [
+    {
+     "set": "landing",
+     "opt": {
+      "doors": [
+       [
+        1330,
+        "5",
+        -1
+       ]
+      ]
+     },
+     "light": [
+      760,
+      430,
+      1100,
+      62
+     ],
+     "put": [
+      {
+       "draw": "turnkey",
+       "x": 1368,
+       "y": 590,
+       "turn": 0.2
+      },
+      {
+       "wojak": [
+        [
+         "disciplined_focused",
+         0
+        ]
+       ],
+       "x": 430,
+       "y": 985,
+       "h": 690
+      }
+     ],
+     "cues": [
+      {
+       "at": 0.2,
+       "sfx": "thud"
+      }
+     ],
+     "lines": [
+      {
+       "t": "\"*pelican*\"",
+       "at": 0.72,
+       "x": 765,
+       "y": 330,
+       "w": 560,
+       "size": 120,
+       "dur": 0.2
+      }
+     ]
+    },
+    {
+     "at": 1.2,
+     "set": "plain",
+     "light": [
+      1350,
+      420,
+      900,
+      50
+     ],
+     "put": [
+      {
+       "draw": "leafdoor",
+       "x": 1400,
+       "y": 960,
+       "num": "5",
+       "w": 330,
+       "h": 680,
+       "a": 0.55,
+       "knob": -1
+      },
+      {
+       "wojak": [
+        [
+         "paranoid_looking_back",
+         0
+        ],
+        [
+         "zen_peaceful",
+         2.06
+        ],
+        [
+         "minimalist_frugal_happy+shades",
+         2.5
+        ]
+       ],
+       "x": 470,
+       "y": 985,
+       "h": 690
+      },
+      {
+       "draw": "bigkey",
+       "x": 1400,
+       "y": 610,
+       "k": 1.25,
+       "rot": -14,
+       "moves": [
+        {
+         "at": 1.72,
+         "dur": 2.0,
+         "a": 0,
+         "ease": "line"
+        }
+       ]
+      },
+      {
+       "draw": "pelican",
+       "x": 1400,
+       "y": 1000,
+       "k": 1.42,
+       "at": 2,
+       "moves": []
+      }
+     ],
+     "cues": [
+      {
+       "at": 2.0,
+       "sfx": "pop"
+      }
+     ],
+     "lines": [
+      {
+       "t": "did I lock it?",
+       "at": 1.42,
+       "x": 745,
+       "y": 330,
+       "w": 420,
+       "size": 84,
+       "until": 1.97
+      },
+      {
+       "t": "new word every morning",
+       "at": 2.45,
+       "x": 745,
+       "y": 300,
+       "w": 430,
+       "size": 72
+      }
+     ]
+    }
+   ]
   },
   {
    "type": "stop",
@@ -344,49 +468,190 @@
    }
   },
   {
-   "type": "stop",
+   "type": "stage",
    "say": [
     "He looks up from his phone, and there's something going on with a goat.",
     "I can't tell you now, we've got a meeting. Remind me about the goat."
    ],
-   "title": "the number 9 bus",
-   "left": {
-    "wojak": [
-     [
-      "listening_attentive",
-      0
-     ],
-     [
-      "mind_blown_realization",
-      0.6
-     ]
-    ],
-    "name": "Kevin"
+   "mood": "tense",
+   "set": "bus",
+   "opt": {
+    "straps": [
+     200,
+     760,
+     1160,
+     1720
+    ]
    },
-   "right": {
-    "wojak": [
-     [
-      "cast:pyjamas:shocked",
-      0.6
-     ]
-    ],
-    "name": "somebody",
-    "at": 0.6
-   },
-   "lines": [
+   "light": [
+    900,
+    420,
+    1200,
+    52
+   ],
+   "put": [
     {
-     "who": "left",
-     "t": "is that a...",
-     "at": 0.75
+     "draw": "windows",
+     "x": 0,
+     "y": 0,
+     "at_x": [
+      [
+       -60,
+       560
+      ],
+      [
+       560,
+       760
+      ],
+      [
+       1380,
+       620
+      ]
+     ],
+     "speed": 340
     },
     {
-     "who": "right",
-     "t": "*don't look at it*",
-     "at": 1.3
+     "draw": "pole",
+     "x": 1500,
+     "y": 640,
+     "clip": [
+      0,
+      214,
+      1920,
+      900
+     ]
+    },
+    {
+     "wojak": [
+      [
+       "cast:onions",
+       0
+      ]
+     ],
+     "x": 985,
+     "y": 770,
+     "h": 420,
+     "turns": [
+      {
+       "at": 0.52
+      }
+     ]
+    },
+    {
+     "draw": "bench",
+     "x": 985,
+     "y": 700,
+     "w": 330,
+     "k": 0.9
+    },
+    {
+     "wojak": [
+      [
+       "cast:stranger",
+       0
+      ],
+      [
+       "cast:stranger:shocked",
+       0.5
+      ]
+     ],
+     "x": 1690,
+     "y": 985,
+     "h": 600,
+     "turns": [
+      {
+       "at": 0.46
+      }
+     ]
+    },
+    {
+     "draw": "bench",
+     "x": 1690,
+     "y": 860,
+     "w": 520
+    },
+    {
+     "wojak": [
+      [
+       "cast:pyjamas:quiet",
+       0
+      ],
+      [
+       "cast:pyjamas:shocked",
+       0.42
+      ]
+     ],
+     "x": 1270,
+     "y": 985,
+     "h": 640,
+     "turns": [
+      {
+       "at": 0.42
+      }
+     ]
+    },
+    {
+     "draw": "bench",
+     "x": 1270,
+     "y": 880,
+     "w": 520
+    },
+    {
+     "wojak": [
+      [
+       "phone_2am_stare",
+       0
+      ],
+      [
+       "listening_attentive",
+       0.3
+      ]
+     ],
+     "x": 560,
+     "y": 985,
+     "h": 740,
+     "until": 0.62
+    },
+    {
+     "wojak": [
+      [
+       "mind_blown_realization",
+       0
+      ]
+     ],
+     "x": 560,
+     "y": 985,
+     "h": 760,
+     "at": 0.62,
+     "flip": 1
+    },
+    {
+     "draw": "bench",
+     "x": 560,
+     "y": 900,
+     "w": 640
     }
    ],
-   "steps": [],
-   "mood": "tense"
+   "lines": [
+    {
+     "t": "is that a...",
+     "at": 0.75,
+     "x": 60,
+     "y": 60,
+     "w": 800,
+     "size": 96,
+     "until": 1.22
+    },
+    {
+     "t": "don't look at it",
+     "at": 1.3,
+     "x": 1010,
+     "y": 60,
+     "w": 850,
+     "size": 96,
+     "align": "right"
+    }
+   ]
   },
   {
    "type": "chapter",
@@ -568,7 +833,7 @@
    }
   },
   {
-   "type": "say",
+   "type": "stage",
    "say": [
     "Eleven o'clock. Right on time, Kevin's brain says, did we lock the door?",
     {
@@ -577,30 +842,130 @@
     },
     "And Kevin gets on with his day."
    ],
-   "side": "right",
-   "wojak": [
-    [
-     "anxious_sweating",
-     0
-    ],
-    [
-     "zen_peaceful",
-     1
-    ]
+   "mood": "chill",
+   "set": "office",
+   "opt": {
+    "win": 500
+   },
+   "light": [
+    700,
+    420,
+    1100,
+    56
+   ],
+   "put": [
+    {
+     "draw": "clock",
+     "x": 190,
+     "y": 300,
+     "k": 1.15,
+     "time": [
+      11,
+      0
+     ]
+    },
+    {
+     "draw": "leafdoor",
+     "x": 1390,
+     "y": 960,
+     "num": "5",
+     "w": 300,
+     "h": 600,
+     "a": 0,
+     "moves": [
+      {
+       "at": 0.5,
+       "dur": 0.6,
+       "a": 0.9
+      },
+      {
+       "at": 0.98,
+       "dur": 0.12,
+       "a": 0
+      }
+     ]
+    },
+    {
+     "wojak": [
+      [
+       "listening_attentive",
+       0
+      ],
+      [
+       "paranoid_looking_back",
+       0.42
+      ],
+      [
+       "zen_peaceful",
+       1.05
+      ],
+      [
+       "disciplined_focused",
+       2.15
+      ]
+     ],
+     "x": 650,
+     "y": 940,
+     "h": 640
+    },
+    {
+     "draw": "pelican",
+     "x": 1450,
+     "y": 850,
+     "k": 1.22,
+     "at": 1,
+     "flip": 1
+    },
+    {
+     "draw": "counter",
+     "x": -40,
+     "y": 800,
+     "w": 2000
+    },
+    {
+     "draw": "mug",
+     "x": 1060,
+     "y": 802,
+     "k": 1.0,
+     "until": 0.98
+    },
+    {
+     "draw": "screen",
+     "x": 250,
+     "y": 802,
+     "k": 1.0
+    }
+   ],
+   "cues": [
+    {
+     "at": 0.0,
+     "sfx": "ding"
+    },
+    {
+     "at": 1,
+     "sfx": "pop"
+    }
    ],
    "lines": [
     {
      "t": "did we lock the door?",
      "at": 0.5,
-     "style": "body"
+     "x": 980,
+     "y": 90,
+     "w": 880,
+     "size": 84,
+     "until": 0.97
     },
     {
-     "t": "*pelican*",
+     "t": "\"*pelican*\"",
      "at": 1,
-     "style": "big"
+     "x": 1000,
+     "y": 60,
+     "w": 780,
+     "size": 120,
+     "align": "center"
     }
-   ],
-   "mood": "chill"
+   ]
   },
   {
    "type": "chat",
@@ -727,7 +1092,7 @@
    "mood": "lofi"
   },
   {
-   "type": "stop",
+   "type": "stage",
    "say": [
     "Kevin always says, no, you go first. Then he has whatever she's having. He's eaten a lot of soup.",
     "So here's the code. Order first. Go first, and you get what you want. Go second, and you get what's polite.",
@@ -737,104 +1102,405 @@
      "pause": 0.5
     }
    ],
-   "left": {
-    "wojak": [
-     [
-      "fake_laugh_awkward",
-      0
-     ],
-     [
-      "disciplined_focused",
-      1
-     ],
-     [
-      "winner_crown_smirk",
-      2
-     ],
-     [
-      "red_flag_shocked",
-      3.5
-     ]
-    ],
-    "name": "Kevin"
-   },
-   "right": {
-    "wojak": [
-     [
-      "cast:priya",
-      0
-     ],
-     [
-      "cast:priya:quiet",
-      3.5
-     ]
-    ],
-    "name": "Priya"
-   },
-   "lines": [
-    {
-     "who": "left",
-     "t": "no, *you* go first",
-     "at": 0.1
-    },
-    {
-     "who": "right",
-     "t": "soup, I think",
-     "at": 0.5
-    },
-    {
-     "who": "left",
-     "t": "going first",
-     "at": 1.2
-    },
-    {
-     "who": "left",
-     "t": "the *pie*, please",
-     "at": 2.2
-    },
-    {
-     "who": "right",
-     "t": "...oh",
-     "at": 3.6
-    }
-   ],
-   "steps": [],
    "mood": "funny",
    "code": {
     "n": 7,
     "t": "Order First",
-    "at": 1.12
-   }
+    "at": 1.12,
+    "from": 0.97
+   },
+   "plate": [
+    445,
+    40,
+    1030
+   ],
+   "shots": [
+    {
+     "set": "cafe",
+     "light": [
+      960,
+      420,
+      1100,
+      58
+     ],
+     "put": [
+      {
+       "wojak": [
+        [
+         "fake_laugh_awkward",
+         0
+        ],
+        [
+         "mirror_doubt",
+         0.72
+        ]
+       ],
+       "x": 430,
+       "y": 890,
+       "h": 610
+      },
+      {
+       "wojak": "cast:priya",
+       "x": 1490,
+       "y": 890,
+       "h": 610,
+       "flip": 1
+      },
+      {
+       "draw": "table",
+       "x": 960,
+       "y": 800,
+       "w": 1500,
+       "h": 300,
+       "cloth": 1
+      },
+      {
+       "draw": "soup",
+       "x": 1270,
+       "y": 802,
+       "k": 1.05,
+       "at": 0.45
+      },
+      {
+       "draw": "soup",
+       "x": 650,
+       "y": 802,
+       "k": 1.05,
+       "at": 0.6
+      },
+      {
+       "draw": "bowls",
+       "x": 960,
+       "y": 802,
+       "k": 0.9,
+       "n": [
+        0.74,
+        0.79,
+        0.84,
+        0.89,
+        0.94
+       ]
+      }
+     ],
+     "cues": [
+      {
+       "at": 0.45,
+       "sfx": "pop"
+      },
+      {
+       "at": 0.6,
+       "sfx": "pop"
+      },
+      {
+       "at": 0.74,
+       "sfx": "pop"
+      },
+      {
+       "at": 0.79,
+       "sfx": "pop"
+      },
+      {
+       "at": 0.84,
+       "sfx": "pop"
+      },
+      {
+       "at": 0.89,
+       "sfx": "pop"
+      },
+      {
+       "at": 0.94,
+       "sfx": "pop"
+      }
+     ],
+     "lines": [
+      {
+       "t": "\"no, *you* go first\"",
+       "at": 0.1,
+       "x": 560,
+       "y": 80,
+       "w": 800,
+       "size": 96,
+       "align": "center"
+      }
+     ]
+    },
+    {
+     "at": 1,
+     "set": "plain",
+     "light": [
+      620,
+      470,
+      1000,
+      56
+     ],
+     "put": [
+      {
+       "wojak": [
+        [
+         "disciplined_focused",
+         0
+        ],
+        [
+         "winner_crown_smirk",
+         2.45
+        ]
+       ],
+       "x": 600,
+       "y": 985,
+       "h": 730
+      },
+      {
+       "draw": "counter",
+       "x": -40,
+       "y": 840,
+       "w": 2000
+      },
+      {
+       "draw": "menu",
+       "x": 1330,
+       "y": 846,
+       "t": [
+        "soup",
+        "pie"
+       ],
+       "until": 1.5
+      },
+      {
+       "draw": "bigpie",
+       "x": 1330,
+       "y": 846,
+       "k": 1.5,
+       "at": 1.5,
+       "until": 1.76
+      },
+      {
+       "draw": "soup",
+       "x": 1330,
+       "y": 846,
+       "k": 2.0,
+       "at": 1.76,
+       "until": 2.0
+      },
+      {
+       "draw": "menu",
+       "x": 1330,
+       "y": 846,
+       "t": [
+        "soup",
+        "pie"
+       ],
+       "at": 2,
+       "until": 2.2
+      },
+      {
+       "draw": "bigpie",
+       "x": 1330,
+       "y": 846,
+       "k": 1.7,
+       "at": 2.2
+      }
+     ],
+     "cues": [
+      {
+       "at": 2.2,
+       "sfx": "thud"
+      }
+     ],
+     "lines": [
+      {
+       "t": "go first",
+       "at": 1.5,
+       "x": 1010,
+       "y": 300,
+       "w": 640,
+       "size": 92,
+       "until": 1.75,
+       "align": "center"
+      },
+      {
+       "t": "go second",
+       "at": 1.77,
+       "x": 1010,
+       "y": 300,
+       "w": 640,
+       "size": 92,
+       "until": 1.99,
+       "align": "center"
+      }
+     ]
+    },
+    {
+     "at": 3,
+     "set": "cafe",
+     "light": [
+      960,
+      560,
+      900,
+      58
+     ],
+     "zoom": [
+      1,
+      1.06,
+      960,
+      700
+     ],
+     "put": [
+      {
+       "wojak": [
+        [
+         "winner_crown_smirk",
+         0
+        ],
+        [
+         "red_flag_shocked",
+         3.42
+        ]
+       ],
+       "x": 430,
+       "y": 890,
+       "h": 610
+      },
+      {
+       "wojak": [
+        [
+         "cast:priya",
+         0
+        ],
+        [
+         "cast:priya:quiet",
+         3.3
+        ]
+       ],
+       "x": 1490,
+       "y": 890,
+       "h": 610,
+       "flip": 1
+      },
+      {
+       "draw": "table",
+       "x": 960,
+       "y": 800,
+       "w": 1500,
+       "h": 300,
+       "cloth": 1
+      },
+      {
+       "draw": "bigpie",
+       "x": 960,
+       "y": 802,
+       "k": 1.25
+      }
+     ],
+     "lines": [
+      {
+       "t": "\"the last one\"",
+       "at": 3.45,
+       "x": 660,
+       "y": 290,
+       "w": 600,
+       "size": 84,
+       "align": "center"
+      }
+     ]
+    }
+   ]
   },
   {
-   "type": "say",
+   "type": "stage",
    "say": [
     "Priya's been thinking about that pie since Thursday.",
     "So there's a second half to this one. If it's the last one, ask for two forks."
    ],
-   "wojak": [
-    [
-     "cast:priya:quiet",
-     0
-    ],
-    [
-     "cast:priya:happy",
-     1.6
-    ]
-   ],
-   "lines": [
+   "mood": "chill",
+   "shots": [
     {
-     "t": "since Thursday",
-     "at": 0.55,
-     "style": "body"
+     "set": "plain",
+     "light": [
+      620,
+      430,
+      1000,
+      56
+     ],
+     "put": [
+      {
+       "wojak": [
+        [
+         "cast:priya:quiet",
+         0
+        ]
+       ],
+       "x": 640,
+       "y": 985,
+       "h": 780,
+       "flip": 0
+      },
+      {
+       "draw": "counter",
+       "x": -40,
+       "y": 850,
+       "w": 2000
+      },
+      {
+       "draw": "bigpie",
+       "x": 1420,
+       "y": 856,
+       "k": 1.75
+      }
+     ],
+     "lines": [
+      {
+       "t": "since Thursday",
+       "at": 0.5,
+       "x": 1040,
+       "y": 110,
+       "w": 820,
+       "size": 100
+      }
+     ]
     },
     {
-     "t": "last one? *two forks*",
-     "at": 1.4,
-     "style": "big"
+     "at": 1,
+     "set": "plain",
+     "light": [
+      960,
+      480,
+      1000,
+      46
+     ],
+     "put": [
+      {
+       "draw": "pietop",
+       "x": 960,
+       "y": 500,
+       "k": 0.98,
+       "forks": [
+        1.3,
+        1.62
+       ]
+      }
+     ],
+     "cues": [
+      {
+       "at": 1.33,
+       "sfx": "ding"
+      },
+      {
+       "at": 1.65,
+       "sfx": "ding"
+      }
+     ],
+     "lines": [
+      {
+       "t": "*two* forks",
+       "at": 1.62,
+       "x": 80,
+       "y": 80,
+       "w": 520,
+       "size": 104
+      }
+     ]
     }
-   ],
-   "mood": "chill"
+   ]
   },
   {
    "type": "chat",
@@ -979,39 +1645,11 @@
    "mood": "chill"
   },
   {
-   "type": "say",
+   "type": "stage",
    "say": [
     "That one's called Fine, And A Mop. But now he's got the other problem. How do you get out of a conversation?",
     "Pick something they told you, and wish them luck with it. Good luck with the piano.",
     "It says, I was listening. It also says goodbye."
-   ],
-   "side": "right",
-   "wojak": [
-    [
-     "listening_attentive",
-     0
-    ],
-    [
-     "happy_smiling",
-     1
-    ]
-   ],
-   "lines": [
-    {
-     "t": "say fine. add *one small true thing*",
-     "at": 0.2,
-     "style": "big"
-    },
-    {
-     "t": "wish them luck with *something they told you*",
-     "at": 1.15,
-     "style": "big"
-    },
-    {
-     "t": "\"I was listening\" and \"*goodbye*\"",
-     "at": 2.2,
-     "style": "big"
-    }
    ],
    "mood": "chill",
    "code": [
@@ -1027,10 +1665,232 @@
      "from": 0.55
     }
    ],
-   "swap": true
+   "plate": [
+    60,
+    48,
+    1100
+   ],
+   "shots": [
+    {
+     "set": "post",
+     "light": [
+      760,
+      440,
+      1100,
+      56
+     ],
+     "put": [
+      {
+       "wojak": "cast:clive",
+       "x": 1590,
+       "y": 650,
+       "h": 370,
+       "flip": 1,
+       "clip": [
+        1372,
+        250,
+        436,
+        398
+       ]
+      },
+      {
+       "draw": "mop",
+       "x": 330,
+       "y": 985,
+       "k": 0.86,
+       "lean": -9
+      },
+      {
+       "wojak": [
+        [
+         "minimalist_frugal_happy",
+         0
+        ],
+        [
+         "awkward_blushing",
+         0.55
+        ]
+       ],
+       "x": 600,
+       "y": 985,
+       "h": 650
+      },
+      {
+       "wojak": [
+        [
+         "cast:commuter:happy",
+         0
+        ]
+       ],
+       "x": 1150,
+       "y": 985,
+       "h": 650,
+       "flip": 1
+      },
+      {
+       "draw": "rope",
+       "x": 60,
+       "y": 890,
+       "n": 4,
+       "w": 470
+      }
+     ],
+     "lines": []
+    },
+    {
+     "at": 1,
+     "set": "landing",
+     "opt": {
+      "doors": []
+     },
+     "light": [
+      1000,
+      460,
+      1000,
+      54
+     ],
+     "put": [
+      {
+       "wojak": "thinking_chin",
+       "x": 470,
+       "y": 985,
+       "h": 650
+      },
+      {
+       "wojak": [
+        [
+         "cast:commuter:happy",
+         0
+        ],
+        [
+         "cast:commuter:awkward",
+         1.2
+        ]
+       ],
+       "x": 1400,
+       "y": 600,
+       "h": 430
+      },
+      {
+       "draw": "piano",
+       "x": 1400,
+       "y": 960,
+       "k": 0.9,
+       "strap": 1,
+       "rot": 0,
+       "jolts": [
+        {
+         "at": 1.2,
+         "dx": -26,
+         "sfx": "thud"
+        },
+        {
+         "at": 1.42,
+         "dx": 22,
+         "sfx": "thud"
+        }
+       ]
+      }
+     ],
+     "lines": []
+    },
+    {
+     "at": 1.62,
+     "set": "post",
+     "light": [
+      760,
+      440,
+      1100,
+      56
+     ],
+     "put": [
+      {
+       "wojak": "cast:clive",
+       "x": 1590,
+       "y": 650,
+       "h": 370,
+       "flip": 1,
+       "clip": [
+        1372,
+        250,
+        436,
+        398
+       ]
+      },
+      {
+       "draw": "mop",
+       "x": 330,
+       "y": 985,
+       "k": 0.86,
+       "lean": -9
+      },
+      {
+       "wojak": [
+        [
+         "happy_smiling",
+         0
+        ],
+        [
+         "relieved_sigh",
+         2.45
+        ]
+       ],
+       "x": 600,
+       "y": 985,
+       "h": 650
+      },
+      {
+       "wojak": [
+        [
+         "cast:commuter:happy",
+         0
+        ],
+        [
+         "cast:commuter:smile",
+         2.2
+        ]
+       ],
+       "x": 1150,
+       "y": 985,
+       "h": 650,
+       "flip": 1,
+       "turns": [
+        {
+         "at": 2.25
+        }
+       ],
+       "moves": [
+        {
+         "at": 2.3,
+         "x": 1560,
+         "dur": 1.6,
+         "ease": "walk"
+        }
+       ]
+      },
+      {
+       "draw": "rope",
+       "x": 60,
+       "y": 890,
+       "n": 4,
+       "w": 470
+      }
+     ],
+     "lines": [
+      {
+       "t": "= *goodbye*",
+       "at": 2.5,
+       "x": 850,
+       "y": 290,
+       "w": 500,
+       "size": 88
+      }
+     ]
+    }
+   ]
   },
   {
-   "type": "meter",
+   "type": "stage",
    "say": [
     "He gets his parcel. The label says, Kevin, number six. He's at number five. They always get that wrong.",
     "So he opens it on the bus. It's twelve party hats.",
@@ -1039,43 +1899,199 @@
      "pause": 0.5
     }
    ],
-   "label": "how sure Kevin is it's his",
-   "wojak": [
-    [
-     "minimalist_frugal_happy",
-     0
-    ],
-    [
-     "thinking_chin",
-     1.6
-    ],
-    [
-     "listening_attentive",
-     2
-    ]
-   ],
-   "steps": [
+   "mood": "funny",
+   "shots": [
     {
-     "v": 1,
-     "t": "\"Kevin, number 6\""
+     "set": "plain",
+     "light": [
+      960,
+      460,
+      1000,
+      56
+     ],
+     "put": [
+      {
+       "wojak": [
+        [
+         "minimalist_frugal_happy",
+         0
+        ],
+        [
+         "thinking_chin",
+         0.62
+        ]
+       ],
+       "x": 960,
+       "y": 720,
+       "h": 640
+      },
+      {
+       "draw": "parcel",
+       "x": 960,
+       "y": 985,
+       "w": 1180,
+       "h": 470,
+       "label": [
+        "Kevin",
+        "number 6"
+       ],
+       "mark": 0.5,
+       "tape": 1
+      }
+     ],
+     "lines": [
+      {
+       "t": "he's at 5",
+       "at": 0.68,
+       "x": 1330,
+       "y": 150,
+       "w": 540,
+       "size": 92
+      }
+     ]
     },
     {
-     "v": 0.9,
-     "at": 0.65,
-     "t": "right name, wrong number"
-    },
-    {
-     "v": 0.4,
-     "at": 1.5,
-     "t": "12 party hats"
-    },
-    {
-     "v": 0.3,
-     "at": 2.2,
-     "t": "\"did I?\""
+     "at": 1,
+     "set": "bus",
+     "opt": {
+      "straps": [
+       330,
+       1600
+      ]
+     },
+     "light": [
+      960,
+      420,
+      1100,
+      50
+     ],
+     "put": [
+      {
+       "draw": "windows",
+       "x": 0,
+       "y": 0,
+       "at_x": [
+        [
+         -300,
+         520
+        ],
+        [
+         290,
+         1340
+        ],
+        [
+         1700,
+         520
+        ]
+       ],
+       "speed": 260,
+       "night": 1
+      },
+      {
+       "wojak": [
+        [
+         "cast:lampman",
+         0
+        ]
+       ],
+       "x": 0,
+       "y": 0,
+       "h": 1,
+       "a": 0
+      },
+      {
+       "wojak": [
+        [
+         "cast:stranger:quiet",
+         0
+        ],
+        [
+         "cast:stranger:shocked",
+         1.62
+        ]
+       ],
+       "x": 1560,
+       "y": 985,
+       "h": 560,
+       "flip": 1
+      },
+      {
+       "draw": "bench",
+       "x": 1560,
+       "y": 900,
+       "w": 560
+      },
+      {
+       "wojak": [
+        [
+         "listening_attentive",
+         0
+        ],
+        [
+         "thinking_chin",
+         2
+        ]
+       ],
+       "x": 800,
+       "y": 860,
+       "h": 680
+      },
+      {
+       "draw": "hats",
+       "x": 800,
+       "y": 790,
+       "k": 0.82,
+       "at": 1.45
+      },
+      {
+       "draw": "parcel",
+       "x": 800,
+       "y": 1000,
+       "w": 760,
+       "h": 300,
+       "label": [
+        "Kevin",
+        "number 6"
+       ]
+      }
+     ],
+     "cues": [
+      {
+       "at": 1.45,
+       "sfx": "pop"
+      },
+      {
+       "at": 1.55,
+       "sfx": "pop"
+      },
+      {
+       "at": 1.65,
+       "sfx": "pop"
+      }
+     ],
+     "lines": [
+      {
+       "t": "12 party hats",
+       "at": 1.5,
+       "x": 1120,
+       "y": 60,
+       "w": 740,
+       "size": 96,
+       "align": "right",
+       "until": 1.97
+      },
+      {
+       "t": "not his",
+       "at": 2.15,
+       "x": 1120,
+       "y": 60,
+       "w": 740,
+       "size": 96,
+       "align": "right"
+      }
+     ]
     }
-   ],
-   "mood": "funny"
+   ]
   },
   {
    "type": "chapter",
@@ -1235,54 +2251,217 @@
    "mood": "lofi"
   },
   {
-   "type": "list",
+   "type": "stage",
    "say": [
     "He's tired. It's raining. He'd have to go up a whole flight of stairs.",
     "But never ask a sofa if you're going out. The sofa always says no.",
     "Stand up, put your coat on, and then decide. If it's still no, fine. That's you talking, and not the sofa."
    ],
-   "wojak": [
-    [
-     "sleepy_bed_blanket",
-     0
-    ],
-    [
-     "stubborn_arms_crossed",
-     1
-    ],
-    [
-     "walking_outdoors_sun",
-     2
-    ]
-   ],
-   "items": [
-    {
-     "t": "tired",
-     "at": 0.05,
-     "mark": "x"
-    },
-    {
-     "t": "raining (it's indoors)",
-     "at": 0.3,
-     "mark": "x"
-    },
-    {
-     "t": "stairs",
-     "at": 0.7,
-     "mark": "x"
-    },
-    {
-     "t": "coat on. now decide",
-     "at": 2.1,
-     "mark": "check"
-    }
-   ],
    "mood": "funny",
    "code": {
     "n": 12,
     "t": "Decide With Your Coat On",
-    "at": 2.1
-   }
+    "at": 2.1,
+    "from": 2
+   },
+   "plate": [
+    830,
+    48,
+    1030
+   ],
+   "shots": [
+    {
+     "set": "flat",
+     "opt": {
+      "bare": 1
+     },
+     "light": [
+      960,
+      520,
+      1100,
+      54
+     ],
+     "put": [
+      {
+       "draw": "rain",
+       "x": 1370,
+       "y": 180,
+       "w": 400,
+       "h": 310
+      },
+      {
+       "draw": "sofa",
+       "x": 800,
+       "y": 850,
+       "w": 1300
+      },
+      {
+       "wojak": [
+        [
+         "sleepy_bed_blanket",
+         0
+        ],
+        [
+         "stubborn_arms_crossed",
+         9
+        ]
+       ],
+       "x": 800,
+       "y": 900,
+       "h": 640,
+       "moves": [
+        {
+         "at": 0.3,
+         "dur": 0.6,
+         "y": 960
+        },
+        {
+         "at": 0.62,
+         "dur": 0.6,
+         "y": 1020
+        },
+        {
+         "at": 1.6,
+         "dur": 1.0,
+         "y": 1100
+        }
+       ]
+      },
+      {
+       "draw": "sofa",
+       "x": 800,
+       "y": 850,
+       "w": 1300,
+       "front": 1
+      }
+     ],
+     "lines": [
+      {
+       "t": "tired",
+       "at": 0.04,
+       "x": 110,
+       "y": 80,
+       "w": 900,
+       "size": 104,
+       "until": 0.28
+      },
+      {
+       "t": "raining",
+       "at": 0.3,
+       "x": 110,
+       "y": 80,
+       "w": 900,
+       "size": 104,
+       "until": 0.55
+      },
+      {
+       "t": "stairs",
+       "at": 0.6,
+       "x": 110,
+       "y": 80,
+       "w": 900,
+       "size": 104,
+       "until": 0.97
+      },
+      {
+       "t": "going out?",
+       "at": 1.1,
+       "x": 110,
+       "y": 80,
+       "w": 900,
+       "size": 104,
+       "until": 1.6
+      },
+      {
+       "t": "the sofa: \"*no*\"",
+       "at": 1.72,
+       "x": 110,
+       "y": 80,
+       "w": 1000,
+       "size": 104
+      }
+     ]
+    },
+    {
+     "at": 2,
+     "set": "flat",
+     "opt": {
+      "bare": 1
+     },
+     "light": [
+      560,
+      430,
+      1000,
+      56
+     ],
+     "put": [
+      {
+       "draw": "sofa",
+       "x": 1480,
+       "y": 850,
+       "w": 640,
+       "k": 0.8
+      },
+      {
+       "draw": "sofa",
+       "x": 1480,
+       "y": 850,
+       "w": 640,
+       "k": 0.8,
+       "front": 1
+      },
+      {
+       "draw": "coats",
+       "x": 960,
+       "y": 330,
+       "gone": 2.18
+      },
+      {
+       "wojak": [
+        [
+         "disciplined_focused",
+         0
+        ],
+        [
+         "walking_outdoors_sun",
+         2.2
+        ]
+       ],
+       "x": 480,
+       "y": 985,
+       "h": 760,
+       "moves": [
+        {
+         "at": 2,
+         "dur": 0.01,
+         "y": 1100
+        },
+        {
+         "at": 2.02,
+         "dur": 0.5,
+         "y": 985
+        }
+       ]
+      }
+     ],
+     "cues": [
+      {
+       "at": 2.2,
+       "sfx": "swish"
+      }
+     ],
+     "lines": [
+      {
+       "t": "*now* decide",
+       "at": 2.42,
+       "x": 1190,
+       "y": 330,
+       "w": 680,
+       "size": 104
+      }
+     ]
+    }
+   ]
   },
   {
    "type": "props",
@@ -1476,51 +2655,208 @@
    "hold": 0.5
   },
   {
-   "type": "duo",
+   "type": "stage",
    "say": [
     "But Kevin's only going as far as the landing. He knocks. Dan. It's Kevin's birthday. Are you coming?",
     "Dan says, it's your birthday?",
     "He knocks upstairs. Mrs Bell, do you like crisps? He does every door in the building, and he puts a name on every one."
    ],
-   "left": {
-    "wojak": [
-     [
-      "cast:dan",
-      0
-     ]
-    ],
-    "name": "Dan"
-   },
-   "right": {
-    "wojak": "walking_outdoors_sun",
-    "name": "Kevin"
-   },
-   "lines": [
-    {
-     "who": "right",
-     "t": "*Dan*. it's Kevin's birthday",
-     "at": 0.55
-    },
-    {
-     "who": "left",
-     "t": "it's your birthday?",
-     "at": 1.2
-    },
-    {
-     "who": "right",
-     "t": "Mrs Bell, do you like crisps?",
-     "at": 2.2
-    }
-   ],
    "mood": "hopeful",
    "code": {
     "n": 5,
     "t": "Put A Name On It",
-    "at": 2.75
-   }
+    "at": 2.75,
+    "from": 2.45
+   },
+   "plate": [
+    60,
+    48,
+    1000
+   ],
+   "shots": [
+    {
+     "set": "landing",
+     "opt": {
+      "doors": []
+     },
+     "light": [
+      760,
+      430,
+      1100,
+      56
+     ],
+     "put": [
+      {
+       "draw": "bay",
+       "x": 1400,
+       "y": 960,
+       "w": 430,
+       "h": 790,
+       "num": "4",
+       "who": [
+        [
+         "cast:dan",
+         0
+        ]
+       ],
+       "open": 0.6,
+       "tall": 640,
+       "low": 30
+      },
+      {
+       "wojak": [
+        [
+         "walking_outdoors_sun",
+         0
+        ]
+       ],
+       "x": -300,
+       "y": 985,
+       "h": 690,
+       "moves": [
+        {
+         "at": 0,
+         "x": 640,
+         "dur": 1.6,
+         "ease": "walk"
+        }
+       ],
+       "jolts": [
+        {
+         "at": 0.46,
+         "dx": 16,
+         "sfx": "thud"
+        },
+        {
+         "at": 0.5,
+         "dx": 16,
+         "sfx": "thud"
+        }
+       ]
+      }
+     ],
+     "lines": [
+      {
+       "t": "*Dan*. it's Kevin's birthday",
+       "at": 0.6,
+       "x": 90,
+       "y": 80,
+       "w": 900,
+       "size": 96,
+       "until": 1.0
+      },
+      {
+       "t": "it's *your* birthday?",
+       "at": 1.12,
+       "x": 90,
+       "y": 80,
+       "w": 1100,
+       "size": 96
+      }
+     ]
+    },
+    {
+     "at": 2,
+     "set": "plain",
+     "light": [
+      900,
+      430,
+      1100,
+      56
+     ],
+     "put": [
+      {
+       "draw": "corridor",
+       "x": 1230,
+       "y": 960,
+       "w": 400,
+       "h": 690,
+       "tall": 590,
+       "low": 30,
+       "gap": 1100,
+       "doors": [
+        {
+         "num": "7",
+         "who": [
+          [
+           "cast:mrsbell",
+           0
+          ],
+          [
+           "cast:mrsbell:happy",
+           2.3
+          ]
+         ],
+         "at": 2.1
+        },
+        {
+         "num": "8",
+         "who": "cast:pyjamas:happy",
+         "at": 2.5,
+         "go": 0.9
+        },
+        {
+         "num": "9",
+         "who": "cast:stranger:happy",
+         "at": 2.68
+        },
+        {
+         "num": "10",
+         "who": "cast:owen:happy",
+         "at": 2.86
+        }
+       ]
+      },
+      {
+       "wojak": [
+        [
+         "walking_outdoors_sun",
+         0
+        ]
+       ],
+       "x": 470,
+       "y": 985,
+       "h": 620,
+       "jolts": [
+        {
+         "at": 2.05,
+         "dx": 14,
+         "sfx": "thud"
+        },
+        {
+         "at": 2.46,
+         "dx": 14,
+         "sfx": "thud"
+        },
+        {
+         "at": 2.64,
+         "dx": 14,
+         "sfx": "thud"
+        },
+        {
+         "at": 2.82,
+         "dx": 14,
+         "sfx": "thud"
+        }
+       ]
+      }
+     ],
+     "lines": [
+      {
+       "t": "*Mrs Bell*. do you like crisps?",
+       "at": 2.12,
+       "x": 90,
+       "y": 80,
+       "w": 1200,
+       "size": 96,
+       "until": 2.4
+      }
+     ]
+    }
+   ]
   },
   {
-   "type": "props",
+   "type": "stage",
    "say": [
     "By half past, there's nobody left without a hat. And they all say the same thing. I thought somebody else was coming.",
     "Then the other Kevin says, funny thing, this morning. I was on the bus.",
@@ -1529,62 +2865,251 @@
      "pause": 0.8
     }
    ],
-   "title": "number six, *8:30 PM*",
-   "items": [
+   "mood": "hopeful",
+   "hold": 0.4,
+   "shots": [
     {
-     "wojak": [
-      [
-       "cast:stranger:happy+hat",
-       0
-      ],
-      [
-       "cast:stranger:smile+hat",
-       1
-      ]
+     "set": "party",
+     "light": [
+      960,
+      430,
+      1100,
+      60
+     ],
+     "put": [
+      {
+       "draw": "chair",
+       "x": 60,
+       "y": 800,
+       "k": 0.7,
+       "a": 0.6
+      },
+      {
+       "draw": "chair",
+       "x": 1870,
+       "y": 800,
+       "k": 0.7,
+       "a": 0.6
+      },
+      {
+       "wojak": "cast:pyjamas:happy+hat",
+       "x": 560,
+       "y": 930,
+       "h": 500
+      },
+      {
+       "wojak": "cast:owen:happy+hat",
+       "x": 1400,
+       "y": 930,
+       "h": 500,
+       "flip": 1
+      },
+      {
+       "wojak": "cast:stranger:happy+hat",
+       "x": 250,
+       "y": 985,
+       "h": 560
+      },
+      {
+       "wojak": "cast:mrsbell:happy+hat",
+       "x": 1690,
+       "y": 985,
+       "h": 560,
+       "flip": 1
+      },
+      {
+       "wojak": "happy_smiling+hat",
+       "x": 800,
+       "y": 1000,
+       "h": 620
+      },
+      {
+       "wojak": "cast:onions:happy+hat",
+       "x": 1150,
+       "y": 1000,
+       "h": 620,
+       "flip": 1
+      }
+     ],
+     "lines": []
+    },
+    {
+     "at": 1,
+     "set": "party",
+     "opt": {
+      "top": -70
+     },
+     "light": [
+      900,
+      420,
+      1000,
+      56
+     ],
+     "put": [
+      {
+       "wojak": "cast:pyjamas+hat",
+       "x": 260,
+       "y": 985,
+       "h": 520
+      },
+      {
+       "wojak": "cast:mrsbell+hat",
+       "x": 1680,
+       "y": 985,
+       "h": 520,
+       "flip": 1
+      },
+      {
+       "wojak": "listening_attentive+hat",
+       "x": 1420,
+       "y": 1010,
+       "h": 600,
+       "flip": 1
+      },
+      {
+       "wojak": [
+        [
+         "cast:onions+hat",
+         0
+        ],
+        [
+         "cast:onions:smile+hat",
+         1.5
+        ]
+       ],
+       "x": 820,
+       "y": 985,
+       "h": 760
+      }
+     ],
+     "lines": [
+      {
+       "t": "\"I was on the bus\"",
+       "at": 1.55,
+       "x": 1050,
+       "y": 130,
+       "w": 820,
+       "size": 88
+      }
      ]
     },
     {
-     "wojak": [
-      [
-       "cast:onions:happy+hat",
-       0
-      ],
-      [
-       "cast:onions+hat",
-       1
-      ],
-      [
-       "cast:onions:quiet+hat",
-       2.6
-      ]
+     "at": 2,
+     "set": "party",
+     "opt": {
+      "top": -70
+     },
+     "light": [
+      900,
+      420,
+      1000,
+      56
      ],
-     "t": "Kevin (6)"
-    },
-    {
-     "prop": "dish",
-     "at": 2.15
+     "put": [
+      {
+       "wojak": "cast:pyjamas:happy+hat",
+       "x": 190,
+       "y": 985,
+       "h": 500,
+       "laugh": [
+        2.25,
+        2.62
+       ]
+      },
+      {
+       "wojak": "cast:stranger:happy+hat",
+       "x": 530,
+       "y": 960,
+       "h": 480,
+       "laugh": [
+        2.25,
+        2.62
+       ]
+      },
+      {
+       "wojak": "cast:mrsbell:happy+hat",
+       "x": 1000,
+       "y": 960,
+       "h": 480,
+       "laugh": [
+        2.25,
+        2.62
+       ]
+      },
+      {
+       "wojak": [
+        [
+         "cast:onions+hat",
+         0
+        ],
+        [
+         "cast:onions:quiet+hat",
+         2.5
+        ]
+       ],
+       "x": 720,
+       "y": 1000,
+       "h": 640
+      },
+      {
+       "wojak": "cast:dan",
+       "x": 2300,
+       "y": 985,
+       "h": 680,
+       "flip": 1,
+       "moves": [
+        {
+         "at": 2.02,
+         "x": 1500,
+         "dur": 1.4,
+         "ease": "walk"
+        }
+       ]
+      },
+      {
+       "draw": "lasagne",
+       "x": 2260,
+       "y": 890,
+       "k": 1.05,
+       "moves": [
+        {
+         "at": 2.02,
+         "x": 1460,
+         "dur": 1.4,
+         "ease": "walk"
+        }
+       ]
+      }
+     ],
+     "cues": [
+      {
+       "at": 2.1,
+       "sfx": "thud"
+      }
+     ],
+     "shade": [
+      {
+       "at": 2.55,
+       "x": 720,
+       "y": 640,
+       "r": 760,
+       "a": 0.86,
+       "dur": 1.4
+      }
+     ],
+     "lines": [
+      {
+       "t": "\"doesn't matter\"",
+       "at": 2.72,
+       "x": 330,
+       "y": 130,
+       "w": 780,
+       "size": 96,
+       "align": "center"
+      }
+     ]
     }
-   ],
-   "steps": [
-    {
-     "t": "12 hats, 12 people",
-     "at": 0.2
-    },
-    {
-     "t": "\"I thought somebody else was coming\"",
-     "at": 0.65
-    },
-    {
-     "t": "\"funny thing, this morning...\"",
-     "at": 1.2
-    },
-    {
-     "t": "\"doesn't matter\"",
-     "at": 2.7
-    }
-   ],
-   "mood": "hopeful",
-   "hold": 0.4
+   ]
   },
   {
    "type": "quote",
@@ -1782,7 +3307,7 @@
    "hold": 0.4
   },
   {
-   "type": "duo",
+   "type": "stage",
    "say": [
     "The whole room goes. Mrs Bell has to hold on to a chair.",
     "At twenty to eleven, Kevin finds his coat. The other Kevin says, you said nine.",
@@ -1796,65 +3321,277 @@
      "pause": 0.8
     }
    ],
-   "left": {
-    "wojak": [
-     [
-      "cast:onions:happy+hat",
-      0
-     ],
-     [
-      "cast:onions:smile+hat",
-      1
-     ]
-    ],
-    "name": "the other Kevin"
-   },
-   "right": {
-    "wojak": [
-     [
-      "happy_smiling+hat",
-      0
-     ],
-     [
-      "walking_outdoors_sun",
-      1
-     ],
-     [
-      "minimalist_frugal_happy",
-      4
-     ]
-    ],
-    "name": "Kevin"
-   },
-   "lines": [
-    {
-     "who": "left",
-     "t": "(laughing)",
-     "at": 0.2
-    },
-    {
-     "who": "left",
-     "t": "you said *nine*",
-     "at": 1.7
-    },
-    {
-     "who": "right",
-     "t": "I know",
-     "at": 2.4
-    },
-    {
-     "who": "right",
-     "t": "good luck with the washing-up",
-     "at": 3.65
-    },
-    {
-     "who": "right",
-     "t": "(coat off)",
-     "at": 4.3
-    }
-   ],
    "mood": "hopeful",
-   "hold": 0.4
+   "hold": 0.4,
+   "shots": [
+    {
+     "set": "party",
+     "light": [
+      960,
+      430,
+      1100,
+      60
+     ],
+     "put": [
+      {
+       "wojak": "cast:stranger:happy+hat",
+       "x": 1080,
+       "y": 930,
+       "h": 520,
+       "laugh": [
+        0,
+        1
+       ]
+      },
+      {
+       "wojak": "cast:pyjamas:happy+hat",
+       "x": 890,
+       "y": 930,
+       "h": 500,
+       "laugh": [
+        0.02,
+        1
+       ]
+      },
+      {
+       "wojak": "cast:mrsbell:happy+hat",
+       "x": 270,
+       "y": 985,
+       "h": 640,
+       "laugh": [
+        0.1,
+        1
+       ],
+       "moves": [
+        {
+         "at": 0.42,
+         "x": 245,
+         "dur": 0.5,
+         "rot": -4
+        }
+       ]
+      },
+      {
+       "draw": "chair",
+       "x": 700,
+       "y": 1130,
+       "k": 1.4,
+       "moves": [
+        {
+         "at": 0.45,
+         "dur": 0.4,
+         "rot": 4
+        }
+       ]
+      },
+      {
+       "draw": "reach",
+       "x": 600,
+       "y": 642,
+       "k": 0.72,
+       "sleeve": "#5a5a5a",
+       "at": 0.45,
+       "from": [
+        [
+         -360,
+         470
+        ],
+        [
+         -330,
+         390
+        ],
+        [
+         -240,
+         200
+        ]
+       ]
+      },
+      {
+       "wojak": "cast:onions:happy+hat",
+       "x": 1690,
+       "y": 985,
+       "h": 640,
+       "flip": 1,
+       "laugh": [
+        0,
+        1
+       ]
+      },
+      {
+       "wojak": "happy_smiling+hat",
+       "x": 1330,
+       "y": 1000,
+       "h": 640,
+       "laugh": [
+        0.05,
+        1
+       ]
+      }
+     ],
+     "lines": []
+    },
+    {
+     "at": 1,
+     "set": "flat",
+     "opt": {
+      "bare": 1
+     },
+     "light": [
+      960,
+      420,
+      1000,
+      52
+     ],
+     "put": [
+      {
+       "draw": "clock",
+       "x": 960,
+       "y": 520,
+       "k": 1.25,
+       "time": [
+        10,
+        40
+       ]
+      },
+      {
+       "wojak": [
+        [
+         "listening_attentive",
+         0
+        ],
+        [
+         "walking_outdoors_sun",
+         1.45
+        ]
+       ],
+       "x": 480,
+       "y": 985,
+       "h": 720
+      },
+      {
+       "wojak": [
+        [
+         "cast:onions:smile+hat",
+         0
+        ]
+       ],
+       "x": 1450,
+       "y": 985,
+       "h": 760,
+       "flip": 1
+      }
+     ],
+     "cues": [
+      {
+       "at": 1.45,
+       "sfx": "swish"
+      }
+     ],
+     "lines": [
+      {
+       "t": "\"you said *nine*\"",
+       "at": 1.68,
+       "x": 560,
+       "y": 90,
+       "w": 800,
+       "size": 104,
+       "align": "center",
+       "until": 2.0
+      },
+      {
+       "t": "\"I know\"",
+       "at": 2.35,
+       "x": 560,
+       "y": 90,
+       "w": 800,
+       "size": 104,
+       "align": "center"
+      }
+     ]
+    },
+    {
+     "at": 3,
+     "set": "kitchen",
+     "opt": {
+      "win": 1400,
+      "top": 560
+     },
+     "light": [
+      700,
+      380,
+      1100,
+      56
+     ],
+     "put": [
+      {
+       "draw": "coats",
+       "x": 1130,
+       "y": 120,
+       "at": 4.25
+      },
+      {
+       "wojak": [
+        [
+         "walking_outdoors_sun",
+         0
+        ],
+        [
+         "minimalist_frugal_happy",
+         4.22
+        ]
+       ],
+       "x": 560,
+       "y": 860,
+       "h": 640
+      },
+      {
+       "wojak": [
+        [
+         "cast:onions:awkward+hat",
+         0
+        ],
+        [
+         "cast:onions:smile+hat",
+         4.5
+        ]
+       ],
+       "x": 1500,
+       "y": 860,
+       "h": 630,
+       "flip": 1
+      },
+      {
+       "draw": "counter",
+       "x": -40,
+       "y": 905,
+       "w": 2000
+      },
+      {
+       "draw": "washing",
+       "x": 960,
+       "y": 910,
+       "k": 0.93
+      }
+     ],
+     "cues": [
+      {
+       "at": 4.22,
+       "sfx": "swish"
+      }
+     ],
+     "lines": [
+      {
+       "t": "good luck with the washing-up",
+       "at": 3.55,
+       "x": 60,
+       "y": 60,
+       "w": 1300,
+       "size": 84,
+       "until": 4.0
+      }
+     ]
+    }
+   ]
   },
   {
    "type": "chapter",
@@ -1867,7 +3604,7 @@
    "mood": "lofi"
   },
   {
-   "type": "quote",
+   "type": "stage",
    "say": [
     "Kevin locks his front door, and he says, trombone.",
     {
@@ -1883,30 +3620,233 @@
      "pause": 1.2
     }
    ],
-   "lines": [
-    {
-     "t": "\"trombone\"",
-     "at": 0.7,
-     "size": 96
-    },
-    {
-     "t": "\"walrus\"",
-     "at": 1.7,
-     "size": 96
-    },
-    {
-     "t": "(click)",
-     "at": 2.6,
-     "size": 72
-    },
-    {
-     "t": "\"*goat*\"",
-     "at": 3,
-     "size": 150
-    }
-   ],
    "mood": "hopeful",
-   "hold": 0.5
+   "hold": 0.5,
+   "shots": [
+    {
+     "set": "landing",
+     "opt": {
+      "doors": [
+       [
+        1330,
+        "5",
+        -1
+       ]
+      ]
+     },
+     "light": [
+      760,
+      430,
+      1100,
+      62
+     ],
+     "put": [
+      {
+       "draw": "turnkey",
+       "x": 1368,
+       "y": 590,
+       "turn": 0.2
+      },
+      {
+       "wojak": "minimalist_frugal_happy",
+       "x": 430,
+       "y": 985,
+       "h": 690
+      }
+     ],
+     "cues": [
+      {
+       "at": 0.2,
+       "sfx": "thud"
+      }
+     ],
+     "lines": [
+      {
+       "t": "\"trombone\"",
+       "at": 0.68,
+       "x": 745,
+       "y": 330,
+       "w": 570,
+       "size": 104,
+       "dur": 0.2
+      }
+     ]
+    },
+    {
+     "at": 1,
+     "set": "flat",
+     "opt": {
+      "bare": 1
+     },
+     "light": [
+      1160,
+      430,
+      1100,
+      58
+     ],
+     "put": [
+      {
+       "draw": "leafdoor",
+       "x": 420,
+       "y": 960,
+       "num": "4",
+       "w": 330,
+       "h": 830
+      },
+      {
+       "draw": "turnkey",
+       "x": 550,
+       "y": 590,
+       "flip": 1,
+       "turn": 1.18,
+       "sleeve": "#262626"
+      },
+      {
+       "wojak": "cast:dan",
+       "x": 1480,
+       "y": 985,
+       "h": 700,
+       "flip": 1
+      }
+     ],
+     "cues": [
+      {
+       "at": 1.18,
+       "sfx": "thud"
+      }
+     ],
+     "lines": [
+      {
+       "t": "\"walrus\"",
+       "at": 1.68,
+       "x": 680,
+       "y": 330,
+       "w": 560,
+       "size": 104,
+       "align": "center",
+       "dur": 0.2
+      }
+     ]
+    },
+    {
+     "at": 2,
+     "set": "flat",
+     "opt": {
+      "bare": 1
+     },
+     "light": [
+      960,
+      430,
+      1000,
+      50
+     ],
+     "put": [
+      {
+       "draw": "leafdoor",
+       "x": 120,
+       "y": 960,
+       "num": "5",
+       "w": 330,
+       "h": 830
+      },
+      {
+       "draw": "leafdoor",
+       "x": 1800,
+       "y": 960,
+       "num": "4",
+       "w": 330,
+       "h": 830
+      },
+      {
+       "wojak": [
+        [
+         "minimalist_frugal_happy",
+         0
+        ],
+        [
+         "paranoid_looking_back",
+         2.6
+        ]
+       ],
+       "x": 590,
+       "y": 985,
+       "h": 620
+      },
+      {
+       "wojak": "cast:dan",
+       "x": 1340,
+       "y": 985,
+       "h": 640,
+       "flip": 1
+      }
+     ],
+     "cues": [
+      {
+       "at": 2.62,
+       "sfx": "thud"
+      }
+     ],
+     "lines": [
+      {
+       "t": "click",
+       "at": 2.6,
+       "x": 660,
+       "y": 90,
+       "w": 600,
+       "size": 84,
+       "align": "center",
+       "dur": 0.15
+      }
+     ]
+    },
+    {
+     "at": 3,
+     "set": "flat",
+     "opt": {
+      "bare": 1
+     },
+     "light": [
+      900,
+      430,
+      1100,
+      66
+     ],
+     "put": [
+      {
+       "draw": "leafdoor",
+       "x": 1480,
+       "y": 960,
+       "num": "6",
+       "w": 360,
+       "h": 850,
+       "knob": -1
+      },
+      {
+       "draw": "turnkey",
+       "x": 1345,
+       "y": 590,
+       "turn": 0
+      },
+      {
+       "wojak": "cast:onions:smile",
+       "x": 440,
+       "y": 985,
+       "h": 740
+      }
+     ],
+     "lines": [
+      {
+       "t": "\"*goat*\"",
+       "at": 3.03,
+       "x": 740,
+       "y": 300,
+       "w": 560,
+       "size": 150,
+       "dur": 0.15
+      }
+     ]
+    }
+   ]
   },
   {
    "type": "cta",
