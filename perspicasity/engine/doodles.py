@@ -4,6 +4,7 @@ fn(c, i, p) draws standing on (0, 0), roughly 300 wide at k 1. i: the item from 
 Marks (circle, arrow, cross, strike, scribble) are the red mouse-drawn ones, centred on (0, 0) or running from "a" to "b".
 """
 import math
+from functools import lru_cache
 
 import skia
 
@@ -1238,3 +1239,284 @@ def rule(c, i, p):
 def patchy(c, i, p):
     """Red words on a white patch, over whatever is there: "t", "w", "size"."""
     c.rotate(i.get("tilt", -4)); w = i.get("w", 420); z, rs = D.fit(i["t"], FONT, w - 40, 400, i.get("size", 84), lead=1.12); h = len(rs) * z * 1.12 + 40; shape(c, box(-w / 2, -h / 2, w, h), "#ffffff", 10); text(c, i["t"], 0, 0, w - 40, h - 20, z, RED, 1.12)
+
+
+# ---------- 009: the wedding ----------
+PINK, NAPKIN = "#ffc4d8", "#fff2a6"
+
+
+@bit
+def wcake(c, i, p):
+    """The wedding cake: 460 wide, 700 to the top of the groom, standing on (0, 0). It is never dented, whatever happens to it, and nothing about it
+    is ever pointed out. "mid": turn it about its middle. "cut": only the second one, at the end: somebody has had a slice, and it was lemon."""
+    if i.get("mid"): c.translate(0, 300)
+    w = 15; shape(c, box(-250, -26, 500, 26), "#d8d8d8", 12)
+    for k, (h, y, z, col, ice) in enumerate(((460, -26, 210, PINK, "#ffffff"), (320, -236, 170, "#ffffff", PINK), (190, -406, 140, PINK, "#ffffff"))):
+        b = box(-h / 2, y - z, h, z); c.drawPath(b, fill(col)); n = (6, 4, 3)[k]; s = h / n; q = skia.Path(); q.moveTo(-h / 2, y - z); q.lineTo(h / 2, y - z); q.lineTo(h / 2, y - z + 34)
+        for j in range(n): x = h / 2 - j * s; d = (54, 30, 44)[(j + k) % 3]; q.cubicTo(x, y - z + 34 + d, x - s, y - z + 34 + d, x - s, y - z + 34)
+        q.close(); shape(c, q, ice, 9, k + 3); shape(c, b, None, w, k + 2)
+    if i.get("cut"): shape(c, poly((40, -236), (230, -236), (230, -26), (40, -26)), "#ffe36a", 12); c.drawRect(rect(46, -146, 178, 22), fill("#ffffff")); c.drawPath(poly((40, -146), (230, -146), close=False), pen(7, wob=0)); c.drawPath(poly((40, -124), (230, -124), close=False), pen(7, wob=0))
+    # him, and her
+    shape(c, poly((-64, -546), (-60, -618), (-22, -618), (-18, -546)), "#222222", 7); shape(c, oval(-41, -642, 21, 23), "#ffffff", 8); c.drawRect(rect(-62, -674, 42, 14), fill(INK)); c.drawRect(rect(-54, -696, 26, 26), fill(INK))
+    shape(c, poly((4, -546), (30, -622), (52, -622), (80, -546)), "#ffffff", 8); shape(c, oval(41, -642, 21, 23), "#ffffff", 8); shape(c, cast.curve([(30, -666), (30, -666), (74, -660), (92, -570), (92, -570), (62, -600)], True), "#dcecf8", 7)
+
+
+@bit
+def daywindow(c, i, p):
+    """A window by day, "w" by "h", standing on its sill. "train": hills, and no sill. "curtains": it is somebody's home."""
+    w, h = i.get("w", 420), i.get("h", 460); b = box(-w / 2, -h, w, h); c.drawPath(b, fill("#a9dcf7")); c.save(); c.clipPath(b)
+    shape(c, oval(w * .27, -h * .8, w * .09, w * .09), "#ffe23d", 7); shape(c, cast.curve([(-w * .4, -h * .68), (-w * .34, -h * .77), (-w * .24, -h * .78), (-w * .16, -h * .85), (-w * .06, -h * .76), (-w * .04, -h * .68)], True), "#ffffff", 7)
+    shape(c, cast.curve([(-w * .7, -h * .12), (-w * .3, -h * .34), (w * .1, -h * .2), (w * .4, -h * .3), (w * .8, -h * .1), (w * .8, h * .1), (-w * .7, h * .1)], True), "#7cc466", 8); c.restore()
+    if not i.get("train"):
+        for col, z in ((INK, 26), ("#ffffff", 11)): c.drawLine(0, -h, 0, 0, pen(z, col, 0)); c.drawLine(-w / 2, -h * .5, w / 2, -h * .5, pen(z, col, 0))
+    for col, z in ((INK, 36), ("#ffffff", 18)): c.drawPath(b, pen(z, col, .5))
+    if i.get("curtains"): c.drawLine(-w * .66, -h - 40, w * .66, -h - 40, pen(16)); [shape(c, cast.curve([(s * w * .62, -h - 36), (s * w * .62, -h - 36), (s * w * .36, -h - 36), (s * w * .36, -h - 36), (s * w * .4, -h * .5), (s * w * .5, -h * .02), (s * w * .5, -h * .02), (s * w * .64, -h * .02), (s * w * .64, -h * .02)], True), "#e23b32", 11) for s in (-1, 1)]
+    if not i.get("train"): shape(c, box(-w * .62, 6, w * 1.24, 34), "#ffffff", 12)
+
+
+def _wad(c, w, h, t, size):
+    """A napkin folded up small."""
+    shape(c, box(-w / 2, -h, w, h), NAPKIN, 9); [c.drawLine(-w / 2 + 6, -h * q, w / 2 - 6, -h * q, pen(4, wob=0)) for q in (.14,)]; t and text(c, t, 0, -h * .56, w - 14, h, size)
+
+
+@bit
+def napkin(c, i, p):
+    """One of the four hundred, 520 square, standing on (0, 0). "t"."""
+    c.rotate(i.get("rot2", 0)); shape(c, box(-260, -520, 520, 520), NAPKIN, 13); c.drawPath(box(-228, -488, 456, 456), pen(5, "#e0b400", 0)); text(c, i.get("t", "Nina & Graham"), 0, -262, 430, 400, i.get("size", 100))
+
+
+@bit
+def wtable(c, i, p):
+    """The cake table: a cloth, two legs you can see, the left one short. Its top is 400 up and 800 wide. "napkin": the beat it goes under. "wobble": from, to.
+    "legs": 0 hides everything below the cloth, for the scenes in between."""
+    short = 46; ok = "napkin" in i and p(i["napkin"]); wob = "wobble" in i and p(i["wobble"][0]) and not p(i["wobble"][1]); a = 0 if ok or not wob else (0, -3.4)[int(p.now * 4) % 2]
+    c.save(); c.translate(280, 0); c.rotate(a); c.translate(-280, 0)
+    if i.get("legs", 1): shape(c, box(-306, -300, 46, 300 - short), "#b87d45", 11); shape(c, box(258, -300, 46, 300), "#b87d45", 11)
+    q = skia.Path(); q.moveTo(-400, -400); q.lineTo(400, -400); q.lineTo(420, -180)
+    for k in range(6): x = 420 - k * 140; q.quadTo(x - 70, -130 if k % 2 else -150, x - 140, -180)
+    q.close(); shape(c, q, "#ffffff", 13); [c.drawLine(x, -350, x + s * 8, -190, pen(5, "#9a9a9a", 0)) for x, s in ((-250, -1), (-90, -1), (110, 1), (270, 1))]
+    c.restore()
+    if ok: c.save(); c.translate(-284, 0); _wad(c, 214, short + 8, "Graham", 42); c.restore()
+
+
+@bit
+def legshot(c, i, p):
+    """Close up, under the cloth, 1920 wide with its floor at 0: the short leg, the napkin, and "hand": the beat somebody finds it."""
+    shape(c, box(-90, -760, 150, 680), "#b87d45", 17); q = skia.Path(); q.moveTo(-980, -900); q.lineTo(980, -900); q.lineTo(980, -560)
+    for k in range(7): x = 980 - k * 280; q.quadTo(x - 140, -470, x - 280, -560)
+    q.close(); shape(c, q, "#ffffff", 16); c.save(); c.translate(-15, 0); _wad(c, 480, 92, "Graham", 76); c.restore(); line(c, (-980, 4), (980, 0), w=12)
+    if "hand" in i and p(i["hand"]):
+        shape(c, cast.curve([(980, -250), (980, -250), (560, -200), (440, -170), (440, -170), (450, -40), (450, -40), (600, -44), (980, -70), (980, -70)], True), "#7b2d4f", 15); shape(c, box(400, -178, 56, 146), "#ffffff", 12)
+        shape(c, cast.curve([(404, -160), (330, -176), (250, -150), (196, -112), (176, -76), (204, -62), (250, -84), (232, -40), (258, -22), (330, -28), (404, -44)], True), "#ffffff", 14); [line(c, (a, -96 + b), (a + 60, -110 + b), w=8) for a, b in ((246, 12), (250, 38))]
+
+
+@bit
+def floor(c, i, p): line(c, (-990, 0), (990, 4), w=i.get("pen", 11))
+
+
+# Eighty people, none of whom are Kevin. Drawn once, then kept.
+HAIR = ("#5a3a22", "#2b2b2b", "#e0a040", "#a8481f", "#cfcfcf", "#8a5a34", "#f0cf63")
+CLOTH = ("#4f86c6", "#d9594c", "#3f9560", "#f2b134", "#8e4fa8", "#6a7a88", "#2f8f96", "#e98fb0")
+
+
+@lru_cache(24)
+def _crowd(n, rows, w, mouth, lx, ly, seed):
+    per = math.ceil(n / rows); s = w / per; k = s / 150; h = int(rows * 150 * k + 260 * k); f = skia.Surface(int(w + 2 * s), h); c = f.getCanvas(); c.clear(0)
+    for r in range(rows):
+        for j in range(per):
+            m = r * per + j + seed; x = s * 1.0 + j * s + (r % 2) * s * .5 + (m * 37 % 11 - 5) * 2 * k; y = 210 * k + r * 150 * k + (m * 53 % 13 - 6) * 2 * k; hair = HAIR[m * 5 % 7]; c.save(); c.translate(x, y); c.scale(k, k)
+            o = lambda q, col, z=8: shape(c, q, col, z, m % 9 + 1)   # noqa: B023
+            if m % 4 == 1: o(cast.curve([(-66, 60), (-74, -40), (-40, -104), (40, -104), (74, -40), (66, 60)], True), hair)
+            o(cast.curve([(-96, 260), (-96, 260), (-88, 110), (-30, 74), (30, 74), (88, 110), (96, 260), (96, 260)], True), CLOTH[m * 3 % 8]); o(cast.curve([(-54, -40), (-30, -84), (30, -84), (54, -40), (50, 30), (18, 78), (-18, 78), (-50, 30)], True), "#ffffff")
+            if m % 4 == 0: o(cast.curve([(-58, -20), (-62, -80), (0, -114), (62, -80), (58, -20), (58, -20), (30, -62), (-30, -62)], True), hair)
+            elif m % 4 == 1: o(cast.curve([(-60, 0), (-60, -76), (0, -106), (60, -76), (60, 0), (60, 0), (24, -66), (-30, -60)], True), hair)
+            elif m % 4 == 2: o(cast.curve([(-56, -20), (-70, -60), (-46, -76), (-50, -110), (-10, -96), (14, -120), (32, -92), (64, -96), (56, -20), (56, -20), (20, -60)], True), hair)
+            elif m % 12 == 3: o(oval(0, -72, 96, 18), "#f08ab4"); o(cast.curve([(-48, -78), (-40, -124), (40, -124), (48, -78), (48, -78)], True), "#f08ab4")
+            for e in (-22, 22):
+                if mouth == "face": c.drawPath(cast.curve([(e - 13, -16), (e, -24), (e + 13, -16)]), pen(7, wob=0)); continue
+                z = 15 if mouth == "oh" else 12; o(oval(e, -18, z, z), "#ffffff", 5); c.drawCircle(e + lx * (z - 6), -18 + ly * (z - 6), 6.5, fill(INK))
+            if mouth == "oh": c.drawOval(rect(-17, 18, 34, 44), fill("#1c1c1c"))
+            elif mouth == "face": q = cast.curve([(-32, 18), (-32, 18), (0, 26), (32, 18), (32, 18), (24, 46), (-24, 46)], True); o(q, "#ffffff", 7); c.drawLine(-28, 33, 28, 33, pen(4, wob=0)); [c.drawLine(q, 22, q, 46, pen(4, wob=0)) for q in (-12, 2, 16)]
+            else: c.drawLine(-16, 38, 16, 38, pen(7, wob=0))
+            c.restore()
+    return f.makeImageSnapshot(), s
+
+
+@bit
+def guests(c, i, p):
+    """ "n" guests in "rows", "w" wide, the front row's shoulders on (0, 0). "mouth": "flat", "oh", or "face" (the one people do for photos). "look": [x, y]."""
+    im, s = _crowd(i.get("n", 80), i.get("rows", 4), i.get("w", 1840), i.get("mouth", "flat"), *i.get("look", (0, 0)), i.get("seed", 0)); c.drawImage(im, -i.get("w", 1840) / 2 - s * .75, -im.height(), skia.SamplingOptions(skia.FilterMode.kLinear))
+
+
+@bit
+def bounce(c, i, p):
+    """The cake, from the floor at (0, 0) up to "up" and down again in "dur" seconds, as if moved by hand ten times a second. "lean": how far over at the top. "dx": how far it travels."""
+    u = min(1, int(p.t(i["at"]) * 12) / 12 / i.get("dur", .8)); z = 4 * u * (1 - u); top = i.get("up", 320)
+    c.drawOval(rect(i.get("dx", 0) * u - 230 * (1 - z * .4), -14, 460 * (1 - z * .4), 34), fill("#c4c4c4")); c.translate(i.get("dx", 0) * u, -top * z); k = i.get("ck", 1); c.scale(k, k); c.translate(0, -300); c.rotate(i.get("lean", 0) * z); BITS["wcake"](c, {"mid": 1}, p)
+
+
+@bit
+def thud(c, i, p):
+    """Lines coming off the floor either side of whatever landed there."""
+    w = i.get("w", 300)
+    for s in (-1, 1): [c.drawLine(s * w, y, s * (w + x), y - z, pen(15, wob=1)) for x, y, z in ((130, -10, 20), (110, -60, 74), (66, -110, 118))]
+
+
+@bit
+def hallphoto(c, i, p):
+    """The one in the hall, 1180 by 840, in a frame: everybody, the cake a yard off the floor, and Uncle Alan. Kevin is behind the camera."""
+    from . import classic as C
+    c.rotate(i.get("tilt", 0)); shape(c, box(-590, -840, 1180, 840), "#8a5a34", 15); shape(c, box(-545, -795, 1090, 750), "#ffffff", 9); b = box(-510, -760, 1020, 680); c.drawPath(b, fill("#fff3cf")); c.save(); c.clipPath(b)
+    c.save(); c.translate(0, -285); BITS["guests"](c, {"n": 45, "rows": 3, "w": 1030, "mouth": "oh", "look": [0, 1], "seed": 4}, p); c.restore()
+    c.drawRect(rect(-520, -290, 1040, 230), fill("#cfe8b8")); c.drawLine(-520, -290, 520, -290, pen(9)); c.save(); c.translate(-330, -96); c.rotate(-24); c.scale(.42, .42); BITS["wtable"](c, {}, p); c.restore()
+    c.drawOval(rect(-120, -150, 230, 26), fill("#9dbd84"))
+    if p(i.get("cake", 0)): c.save(); c.translate(-90, -400); c.rotate(17); c.scale(.56, .56); BITS["wcake"](c, {"mid": 1}, p); c.restore()
+    if p(i.get("alan", 0)): C.wojak(c, "cast:alan:crying", 372, -78, 390, True); c.save(); c.translate(205, -90); c.rotate(-12); shape(c, cast.curve([(-86, 0), (-94, -120), (-30, -150), (60, -136), (92, -40), (70, 6)], True), NAPKIN, 9); text(c, "Graham", 0, -72, 170, 60, 38); c.restore()
+    c.restore(); c.drawPath(b, pen(9))
+
+
+@bit
+def posed(c, i, p):
+    """The one that isn't: everybody doing the face."""
+    c.rotate(i.get("tilt", 0)); shape(c, box(-500, -720, 1000, 720), "#ffffff", 13); b = box(-455, -675, 910, 630); c.drawPath(b, fill("#fff3cf")); c.save(); c.clipPath(b)
+    c.save(); c.translate(0, -40); BITS["guests"](c, {"n": 28, "rows": 4, "w": 920, "mouth": "face", "seed": 4}, p); c.restore(); c.save(); c.translate(0, -40); c.scale(.62, .62); BITS["wcake"](c, {}, p); c.restore(); c.restore(); c.drawPath(b, pen(9))
+
+
+@bit
+def phone(c, i, p):
+    """Upright, 470 by 860. "top": small, above; "t": big; "napkin": the wrong thing on the lock screen; "off": nothing on it."""
+    q = skia.Path(); q.addRoundRect(rect(-235, -860, 470, 860), 54, 54); shape(c, q, "#222222", 13); b = skia.Path(); b.addRoundRect(rect(-207, -826, 414, 792), 30, 30); c.drawPath(b, fill("#3a3a3a" if i.get("off") else i.get("color", "#ffffff"))); c.save(); c.clipPath(b)
+    if i.get("napkin"): c.save(); c.translate(0, -120); c.rotate(-5); c.scale(.74, .74); BITS["napkin"](c, {"size": 108}, p); c.restore()
+    i.get("top") and text(c, i["top"], 0, -730, 380, 130, i.get("topsize", 104)); i.get("t") and text(c, i["t"], 0, i.get("ty", -390), 380, 560, i.get("size", 74), i.get("ink", INK), 1.12)
+    c.restore(); c.drawPath(b, pen(7, wob=0))
+    if i.get("ring"): [c.drawPath(cast.curve([(s * (290 + k * 50), -700 - k * 30), (s * (318 + k * 50), -610), (s * (290 + k * 50), -520 + k * 30)]), pen(13, RED, 1)) for s in (-1, 1) for k in (0, 1)]
+
+
+@bit
+def tractor(c, i, p):
+    """Going left, 700 long, in no hurry. "in": who is driving."""
+    from . import classic as C
+    shape(c, box(-40, -520, 24, 170), "#444444", 9); shape(c, poly((60, -560), (330, -560), (350, -250), (40, -250)), "#e6f4fb", 13)
+    if i.get("in"): c.save(); c.clipPath(poly((60, -560), (330, -560), (350, -250), (40, -250))); C.wojak(c, i["in"], 205, -236, 270, True); c.restore()
+    c.drawPath(poly((60, -560), (330, -560), (350, -250), (40, -250)), pen(13)); shape(c, box(30, -590, 330, 40), "#d23b2e", 12); shape(c, poly((-330, -330), (60, -350), (60, -120), (-330, -120)), "#d23b2e", 14); shape(c, box(40, -260, 310, 150), "#d23b2e", 13); [c.drawLine(-290 + k * 34, -280, -290 + k * 34, -190, pen(9, wob=0)) for k in range(4)]
+    c.drawLine(-190, -330, -190, -480, pen(20, wob=0)); [shape(c, oval(-180 + k * 46, -520 - k * 34, 24 + k * 9, 20 + k * 7), "#cfcfcf", 7) for k in range(3)]
+    for x, r, h in ((225, 165, 74), (-240, 92, 40)): shape(c, oval(x, -r, r, r), "#2b2b2b", 12); [c.drawLine(x + (r - 26) * math.cos(a), -r + (r - 26) * math.sin(a), x + r * math.cos(a + .12), -r + r * math.sin(a + .12), pen(9, "#777777", 0)) for a in [k * .524 for k in range(12)]]; shape(c, oval(x, -r, h, h), "#f2c21b", 10)
+
+
+@bit
+def van(c, i, p):
+    """Some sort of van. Nobody looks at it twice."""
+    shape(c, poly((-400, -60), (-404, -210), (-330, -250), (-250, -400), (400, -400), (400, -60)), "#c9c9c4", 13); shape(c, poly((-300, -250), (-226, -372), (-110, -372), (-110, -250)), "#e6f4fb", 10); c.drawLine(-86, -390, -86, -70, pen(8, wob=0)); c.drawLine(-60, -220, -16, -220, pen(10, wob=0))
+    for x in (-250, 260): c.drawCircle(x, -60, 74, fill(INK)); c.drawCircle(x, -60, 32, fill("#cfcfcf"))
+
+
+@bit
+def tent(c, i, p):
+    """A marquee, 1000 wide, 640 high."""
+    shape(c, box(-440, -330, 880, 330), "#ffffff", 13); shape(c, poly((-130, 0), (-100, -300), (100, -300), (130, 0)), "#5a4636", 11); [shape(c, poly((s * 440, -330), (s * 440, 0), (s * 360, 0), (s * 400, -330)), "#f4f4f4", 9) for s in (-1, 1)]
+    q = skia.Path(); q.moveTo(-520, -320); q.quadTo(-300, -380, -250, -590); q.quadTo(0, -420, 250, -590); q.quadTo(300, -380, 520, -320); q.close(); shape(c, q, "#ffffff", 14); [shape(c, poly((x, -590), (x, -680), (x + 74, -650), (x, -624)), PINK, 9) for x in (-250, 250)]
+    for k in range(8): x = -520 + k * 130; shape(c, cast.curve([(x, -322), (x, -322), (x + 20, -272), (x + 65, -254), (x + 110, -272), (x + 130, -322), (x + 130, -322)], True), PINK if k % 2 else "#ffffff", 9)
+
+
+@bit
+def rain(c, i, p):
+    """ "w" by "h", centred. "slant": 1 is sideways."""
+    w, h, s = i.get("w", 1800), i.get("h", 800), i.get("slant", .3); f = int(p.now * 8)
+    for k in range(i.get("n", 60)): x = (k * 397 + f * 61 * s) % w - w / 2; y = (k * 211 + f * 73) % h - h / 2; c.drawLine(x, y, x - 46 * s, y + 46 * (1.15 - s), pen(8, "#4aa3e8", 0))
+
+
+@bit
+def bins(c, i, p):
+    for x, col in ((-140, "#5c6b5c"), (140, "#5b7fae")): shape(c, poly((x - 110, -360), (x + 110, -360), (x + 88, -30), (x - 88, -30)), col, 13); shape(c, poly((x - 124, -400), (x + 110, -416), (x + 126, -360), (x - 124, -352)), col, 13); [c.drawLine(x + q, -310, x + q * .85, -80, pen(8, wob=0)) for q in (-50, 0, 50)]; c.drawCircle(x + 70, -28, 28, fill(INK))
+
+
+@bit
+def crate(c, i, p): [shape(c, box(-220, y, 440, 74), "#d9a066", 12, k + 2) for k, y in enumerate((-260, -172, -84))]; [shape(c, box(x, -270, 48, 270), "#c98f55", 11) for x in (-216, 168)]
+
+
+@bit
+def swan(c, i, p):
+    """Facing right, 640 high. It was at the wedding, and it had views."""
+    w = 14; shape(c, cast.curve([(-330, -150), (-330, -150), (-250, -260), (-90, -290), (90, -230), (210, -210), (240, -110), (150, -20), (-60, 0), (-230, -40)], True), "#ffffff", w)
+    shape(c, cast.curve([(110, -120), (80, -230), (190, -330), (240, -430), (190, -500), (120, -480), (108, -540), (180, -610), (270, -590), (322, -500), (300, -370), (240, -250), (236, -130)], True), "#ffffff", w); c.drawPath(cast.curve([(126, -226), (110, -140), (150, -90), (220, -100)]), pen(26, "#ffffff", 0))
+    shape(c, cast.curve([(-300, -160), (-300, -160), (-230, -330), (-60, -350), (60, -200), (60, -200), (-40, -110), (-190, -100)], True), "#ffffff", 12); [c.drawPath(cast.curve([(-240 + k * 40, -150 + k * 10), (-160 + k * 50, -170), (-90 + k * 50, -230)]), pen(8, wob=0)) for k in range(3)]
+    shape(c, poly((214, -606), (330, -566), (404, -500), (300, -506), (240, -520)), "#f08a24", 11); c.drawPath(poly((206, -610), (262, -590), (250, -530), (214, -540)), fill(INK)); c.drawCircle(210, -556, 14, fill("#ffffff")); c.drawCircle(214, -554, 9, fill(INK)); c.drawPath(poly((160, -590), (232, -566), close=False), pen(13, wob=0))
+
+
+@bit
+def coat(c, i, p):
+    """On a hook."""
+    c.drawPath(cast.curve([(0, -640), (30, -680), (0, -710), (-26, -690)]), pen(12, wob=0)); col = "#7d6a4c"
+    for s in (-1, 1): shape(c, cast.curve([(s * 110, -590), (s * 110, -590), (s * 230, -520), (s * 280, -200), (s * 280, -200), (s * 190, -180), (s * 190, -180), (s * 130, -420)], True), col, 12)
+    shape(c, poly((-70, -640), (70, -640), (160, -580), (190, 0), (-190, 0), (-160, -580)), col, 13); c.drawLine(0, -470, 4, -6, pen(9, wob=0)); shape(c, poly((-70, -640), (0, -470), (-90, -500), (-120, -600)), "#93805f", 10); shape(c, poly((70, -640), (0, -470), (90, -500), (120, -600)), "#93805f", 10)
+    for y in (-400, -300, -200): c.drawCircle(34, y, 12, fill(INK))
+    for s in (-1, 1): shape(c, box(s * 100 - 50, -230, 100, 28), "#93805f", 9)
+
+
+@bit
+def bag(c, i, p): c.drawPath(cast.curve([(-60, -400), (-50, -490), (50, -490), (60, -400)]), pen(22, wob=0)); shape(c, cast.curve([(-190, 0), (-200, -260), (-140, -400), (140, -400), (200, -260), (190, 0)], True), "#3a6fb5", 14); shape(c, box(-130, -190, 260, 160), "#5b8fd0", 11); c.drawLine(-130, -140, 130, -140, pen(8, wob=0)); c.drawPath(cast.curve([(-150, -300), (0, -330), (150, -300)]), pen(9, wob=0))
+
+
+@bit
+def sandwich(c, i, p):
+    """Tuna. "toastie": the good one, with the cheese."""
+    t = i.get("toastie"); cr = "#c98a3c" if t else "#f4dfb4"; mid = "#ffc928" if t else "#d9b3a0"
+    shape(c, box(-240, -70, 480, 64), cr, 12); shape(c, cast.curve([(-250, -70), (-250, -70), (-200, -34 if t else -60), (-120, -70), (-30, -20 if t else -56), (70, -70), (150, -34 if t else -58), (250, -70), (250, -70), (240, -110), (-240, -110)], True), mid, 11)
+    if not t: shape(c, cast.curve([(-262, -110), (-200, -86), (-120, -112), (-40, -88), (50, -112), (140, -88), (262, -110), (240, -134), (-240, -134)], True), "#7cc466", 10)
+    y = 0 if t else -24; shape(c, cast.curve([(-240, -112 + y), (-240, -112 + y), (-226, -190 + y), (0, -214 + y), (226, -190 + y), (240, -112 + y), (240, -112 + y)], True), cr, 13)
+    if t: [c.drawLine(x, -190, x + 40, -126, pen(11, "#7a4a18", 0)) for x in (-160, -70, 20, 110)]
+
+
+@bit
+def hedge(c, i, p):
+    w = i.get("w", 900); n = int(w / 90); top = [(-w / 2 + k * w / n, -250 - 34 * (k % 2) - 16 * (k % 3)) for k in range(n + 1)]; shape(c, cast.curve([(-w / 2, 20), (-w / 2, 20), *top, (w / 2, 20), (w / 2, 20)], True), "#4f9a45", 13)
+    [c.drawPath(cast.curve([(x, y), (x + 18, y - 18), (x + 36, y)]), pen(8, "#2f6a2a", 0)) for x, y in ((-w / 2 + 60 + (k * 173) % (w - 140), -40 - (k * 67) % 170) for k in range(int(w / 50)))]
+
+
+@bit
+def directions(c, i, p):
+    """Left at the church, right at the other church, past the tree. 720 wide."""
+    for x in (-250, 30): shape(c, box(x - 20, -150, 130, 150), "#d8d8d8", 10); shape(c, box(x - 70, -200, 60, 200), "#d8d8d8", 10); shape(c, poly((x - 80, -200), (x - 40, -300), (x, -200)), "#8a5a34", 10); shape(c, box(x + 26, -70, 40, 70), "#5a3a22", 8); c.drawLine(x - 40, -346, x - 40, -300, pen(9, wob=0)); c.drawLine(x - 56, -330, x - 24, -330, pen(9, wob=0))
+    shape(c, box(274, -120, 34, 120), "#8a5a34", 10); shape(c, oval(290, -200, 80, 96), "#4f9a45", 12)
+
+
+@bit
+def road(c, i, p):
+    """Quite a long one: from the bottom of the page to a dot. Horizon at 0, 700 deep."""
+    shape(c, poly((-20, 0), (20, 0), (720, 720), (-520, 720)), "#cfcfcf", 11); [c.drawPath(poly((-w * .5 + 100 * u, 720 * u), (w * .5 + 100 * u, 720 * u), (w * .65 + 100 * v, 720 * v), (-w * .65 + 100 * v, 720 * v)), fill("#ffffff")) for u, v, w in ((.06, .1, 5), (.16, .23, 9), (.32, .43, 16), (.56, .73, 26))]
+    line(c, (-960, 0), (960, 2), w=11)
+
+
+@bit
+def forkarm(c, i, p):
+    """A black sleeve, a hand, and a fork, pointing right with its tines ending at (0, 0). The tines are in the cake, so draw this before the cake."""
+    for y in (-30, 0, 30): c.drawLine(-120, y, 34, y, pen(13, wob=0))
+    c.drawPath(cast.curve([(-120, -30), (-160, 0), (-120, 30)]), pen(13, wob=0)); line(c, (-150, 0), (-430, 30), w=19); shape(c, cast.curve([(-1000, 260), (-1000, 260), (-640, -10), (-520, -30), (-520, -30), (-490, 90), (-490, 90), (-700, 230), (-820, 420), (-820, 420)], True), "#1c1c1c", 13)
+    shape(c, cast.curve([(-516, -26), (-440, -40), (-352, -20), (-330, 16), (-346, 56), (-400, 84), (-494, 88)], True), "#ffffff", 13); [line(c, (-420 + k * 10, -8 + k * 26), (-346 + k * 2, 0 + k * 24), w=8) for k in range(3)]
+
+
+@bit
+def waiter(c, i, p):
+    """An arm held out to the left, a board on it, and what is on the board: the baker, with the other one."""
+    shape(c, cast.curve([(200, 60), (200, 60), (130, 120), (40, 40), (40, 40), (-20, 90), (-20, 90), (80, 250), (200, 270), (200, 270)], True), "#ffffff", 12); shape(c, cast.curve([(50, 50), (60, 10), (-10, -6), (-90, 0), (-90, 26), (-30, 40), (-26, 96)], True), "#ffffff", 11); c.translate(-20, -2); c.scale(i.get("ck", .6), i.get("ck", .6)); BITS["wcake"](c, i, p)
+
+
+@bit
+def eyelash(c, i, p): c.drawPath(cast.curve([(-60, 10), (0, 30), (60, 10)]), pen(12, wob=0)); [c.drawLine(x, 16 + (14 - abs(x) * .2), x * 1.35, 62 - abs(x) * .2, pen(9, wob=0)) for x in (-50, -26, 0, 26, 50)]
+
+
+@bit
+def tears(c, i, p):
+    for x, y in ((-62, 0), (30, 10)): c.drawPath(cast.curve([(x, y), (x - 8, y + 44), (x, y + 96)]), pen(20, wob=0)); c.drawPath(cast.curve([(x, y), (x - 8, y + 44), (x, y + 96)]), pen(11, "#4aa3e8", 0))
+
+
+@bit
+def trainseat(c, i, p):
+    """The other seat. 440 wide."""
+    q = skia.Path(); q.addRoundRect(rect(-220, -640, 440, 640), 60, 60); shape(c, q, "#4f86c6", 13); [c.drawLine(x, -560, x, -210, pen(7, "#2f5c8c", 0)) for x in (-110, 0, 110)]; q = skia.Path(); q.addRoundRect(rect(-140, -676, 280, 110), 40, 40); shape(c, q, "#e6e6e6", 12); q = skia.Path(); q.addRoundRect(rect(-260, -190, 520, 230), 40, 40); shape(c, q, "#4f86c6", 13)
+
+
+@bit
+def lane(c, i, p):
+    """A road, side on, 1960 wide: its far edge at 0, 190 deep."""
+    c.drawRect(rect(-980, 0, 1960, 190), fill("#cfcfcf")); [c.drawRect(rect(-930 + k * 280, 84, 150, 18), fill("#ffffff")) for k in range(7)]; line(c, (-980, 0), (980, 3), w=11)

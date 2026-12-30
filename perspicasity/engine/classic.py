@@ -43,6 +43,8 @@ INKS = {
     "clive": {"#444444": "#34507c", cast.TIE: "#e02020", "#6e6e6e": "#a9713a"}, "owen": {"#7c7c7c": "#5b9b6a", "#b2b2b2": "#e0a040", "#646464": "#8a5a10"},
     "dog": {"#b2b2b2": "#e0a040", "#646464": "#8a5a10", "#e6e6e6": "#f6e3bd", "#2a2a2a": "#d02020"}, "onion": {"#8a8a8a": ["#6aa84f"] * 3 + ["#d9b98c"], "#dcdcdc": "#f0b45c", "#7c7c7c": "#a5621a"},
     "tin": {"#8a8a8a": "#d9b98c", "#4a4a4a": "#c09a68", "#d2d2d2": "#d9a35a", "#5a5a5a": "#3a6ea5", "#6e6e6e": "#2f5c8c", "#8e8e8e": "#2f5c8c"}, "rosie": {"#c9c9c9": "#f0a63c", "#6a6a6a": "#a5641a", "#555555": "#e0405a"},
+    "nina": {"#c4c4c4": "#f3d36b", "#8f8f8f": "#a5862a", "#ececec": "#e3f0fa", "#b8b8b8": "#9dbdd6", "#f6f6f6": "#ffffff", "#9c9c9c": "#f08ab4", "#767676": "#7a5fb0"}, "nina_home": {"#c4c4c4": "#f3d36b", "#8f8f8f": "#a5862a", "#ececec": "#e3f0fa", "#b8b8b8": "#9dbdd6", "#f6f6f6": "#ffffff", "#9c9c9c": "#f08ab4", "#767676": "#7a5fb0"},
+    "alan": {"#4e4e4e": "#7b2d4f", "#d6d6d6": "#dcdcdc", "#8b8b8b": "#f2c21b", "#5d5d5d": "#2f9a45", "#c1c1c1": "#f2c21b", "#a1a1a1": "#4aa3e8", "#f2f2f2": "#ffb3b8"}, "baker": {"#5b5b5b": "#3b2a20", "#bdbdbd": "#6fb7e9", "#a1a1a1": "#4aa3e8"},
 }
 
 

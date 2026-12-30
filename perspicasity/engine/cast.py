@@ -433,11 +433,63 @@ def rosie(p, mood):
     for x in (318, 698): p.dot(x, 376, 17, 19); p.dot(x, 376, 11, 13, WHITE)
 
 
+# ---------- 009: the wedding ----------
+def nina(p, mood, veil=True):
+    """The bride. Fair hair pinned up in a hurry, pearls, and the veil. nina_home is six weeks later, without it. "mascara": out by the bins."""
+    hair, shade = "#c4c4c4", "#8f8f8f"; m = "quiet" if mood == "mascara" else mood
+    if veil:
+        p.shape([(430, 60), (430, 60), (330, 90), (240, 200), (196, 380), (170, 600), (120, 850), (120, 850), (400, 850), (400, 850), (440, 400), (470, 120)], "#ececec")
+        for q in ([(330, 130), (262, 330), (232, 560), (196, 830)], [(350, 220), (310, 430), (290, 620), (270, 830)]): p.line(q, 4, "#b8b8b8")
+    p.shape(curls([(300, 250), (290, 320), (310, 390), (350, 430)], [(420, 120), (420, 420), (340, 400), (310, 300), (330, 180)], 44), hair)
+    if veil:   # bare shoulders and the top of the dress
+        body(p, "none", WHITE); p.shape([(214, 716), (214, 716), (300, 700), (392, 706), (470, 744), (508, 772), (508, 772), (548, 742), (620, 704), (700, 696), (752, 706), (752, 706), (790, 850), (790, 850), (150, 850), (150, 850)], "#f6f6f6")
+        for x, y in ((250, 714), (296, 706), (342, 706), (388, 712), (432, 732), (472, 756), (548, 754), (588, 730), (632, 712), (678, 704), (722, 706)): p.line([(x - 20, y + 4), (x, y + 24), (x + 20, y + 4)], 4)
+    else: body(p, "crew", "#767676")
+    p.shape(LADY, SKIN); features(p, m, brow=7, my=418)
+    for k in range(8): u = k / 7; p.dot(404 + 188 * u, 588 + 50 * math.sin(math.pi * u) - 8 * u, 11, 11); p.dot(404 + 188 * u, 588 + 50 * math.sin(math.pi * u) - 8 * u, 7, 7, WHITE)
+    p.shape([(636, 66), (636, 66), (676, 100), (706, 170), (712, 260), (712, 260), (688, 200), (650, 150), (596, 112), (596, 112), (580, 160), (530, 204), (470, 226), (438, 262), (428, 330), (420, 400), (420, 400), (380, 390), (340, 330), (322, 250), (334, 160), (390, 90), (470, 48), (560, 36)], hair)
+    p.shape([(376, 100), (352, 58), (390, 18), (460, 11), (512, 34), (520, 74), (470, 96), (420, 108)], hair)   # the bun
+    for q in ([(384, 74), (400, 30), (462, 24), (496, 54)], [(414, 84), (430, 52), (468, 52)], [(596, 112), (560, 84), (480, 92), (400, 140)], [(570, 164), (510, 140), (430, 160), (372, 220)], [(430, 262), (400, 220), (360, 260)], [(420, 380), (394, 330), (360, 300)]): p.line(q, 4.5, shade)
+    p.line([(412, 392), (404, 440), (420, 480), (408, 520)], 8, hair); p.line([(412, 392), (404, 440), (420, 480), (408, 520)], 3)
+    if veil:
+        for x, y in ((342, 128), (386, 104), (430, 98)): [p.dot(x + 15 * math.cos(a), y + 15 * math.sin(a), 13, 13) for a in (0, 1.26, 2.5, 3.8, 5)]; [p.dot(x + 15 * math.cos(a), y + 15 * math.sin(a), 9, 9, "#9c9c9c") for a in (0, 1.26, 2.5, 3.8, 5)]; p.dot(x, y, 7, 7, WHITE)
+    if mood == "mascara":
+        for q in ([(484, 286), (478, 330), (488, 372), (482, 410)], [(512, 288), (514, 330), (508, 356)], [(660, 290), (664, 330), (656, 366)]): p.line(q, 7, "#1c1c1c")
+
+
+def alan(p, mood):
+    """Uncle Alan: silver hair, silver beard, a bow tie and a buttonhole. Thirty weddings. "crying": laughing too much."""
+    man(p, "happy" if mood == "crying" else mood, ("collar", "#4e4e4e"), brow=0.1); beard(p, "#d6d6d6", "#929292"); mouth(p, MOODS["happy" if mood == "crying" else mood][5], 602, 428, 88)
+    bi, bo = MOODS["happy" if mood == "crying" else mood][3:5]
+    for a, b, d in (((452, 222 + bo), (496, 196 + (bi + bo) / 2), (552, 206 + bi)), ((622, 206 + bi), (656, 194 + (bi + bo) / 2), (694, 216 + bo))): p.line([a, b, d], 25); p.line([a, b, d], 14, "#d6d6d6")
+    p.shape(SHORT[:3] + [(560, 116), (500, 122)] + SHORT[4:] + [(290, 150), (322, 84), (390, 40), (480, 20), (580, 22), (660, 60), (708, 120), (712, 190), (712, 190)], "#d6d6d6"); ear(p, -10)
+    for q in ([(660, 90), (580, 60), (470, 70), (380, 120), (340, 200)], [(640, 118), (560, 92), (470, 106), (400, 160), (366, 250)], [(330, 250), (340, 330), (352, 400)]): p.line(q, 4.5, "#929292")
+    for x in (462, 676): p.dot(x, 336, 30, 17, "#f2f2f2")
+    for q in ([(508, 660), (508, 660), (420, 614), (412, 716), (412, 716)], [(508, 660), (508, 660), (596, 612), (606, 712), (606, 712)]): p.shape(q, "#8b8b8b")
+    p.dot(508, 662, 21, 24); p.dot(508, 662, 15, 18, "#8b8b8b")
+    p.line([(706, 700), (700, 760)], 9, "#5d5d5d"); [p.dot(708 + 20 * math.cos(a), 690 + 20 * math.sin(a), 19, 19) for a in (0, 1.26, 2.5, 3.8, 5)]; [p.dot(708 + 20 * math.cos(a), 690 + 20 * math.sin(a), 14, 14, WHITE) for a in (0, 1.26, 2.5, 3.8, 5)]; p.dot(708, 690, 11, 11, "#c1c1c1")
+    if mood == "crying":
+        for q in ([(470, 284), (446, 330), (452, 392)], [(692, 284), (712, 330), (706, 384)]): p.line(q, 17); p.line(q, 9, "#a1a1a1")
+
+
+def baker(p, mood):
+    """He did tell him. "wet": he has been behind a tractor since."""
+    wet = mood == "wet"; man(p, "quiet" if wet else mood, ("crew", WHITE), brow=11); p.shape(SHORT + [(290, 170), (400, 120), (560, 100), (690, 150), (690, 190)], "#5b5b5b"); ear(p, -10)
+    p.shape([(606, 392), (566, 386), (520, 402), (486, 440), (486, 440), (548, 440), (604, 420), (604, 420), (656, 438), (706, 424), (706, 424), (676, 396), (640, 386)], "#5b5b5b")
+    if wet: p.shape([(300, 160), (300, 160), (250, 150), (196, 210), (180, 300), (214, 340), (256, 300), (290, 230), (330, 150), (440, 110), (560, 90), (680, 110), (680, 110), (640, 44), (540, 20), (420, 40), (340, 90)], WHITE)
+    else: p.shape(curls([(326, 92), (400, 62), (490, 74), (580, 60), (664, 84)], [(320, 170), (310, 90), (490, 60), (690, 80), (690, 150)], 46), WHITE)
+    p.shape([(292, 214), (292, 214), (288, 150), (288, 150), (400, 112), (560, 92), (704, 116), (704, 116), (708, 178), (708, 178), (560, 152), (420, 172)], WHITE)
+    p.shape([(330, 850), (330, 850), (350, 700), (350, 700), (505, 716), (656, 690), (656, 690), (690, 850), (690, 850)], "#bdbdbd"); p.line([(352, 704), (330, 590)], 9); p.line([(656, 694), (670, 588)], 9)
+    if wet:
+        for x, y in ((206, 380), (232, 460), (470, 540), (620, 548), (744, 330), (760, 440), (250, 690), (730, 640), (430, 770), (580, 790), (452, 316), (690, 330)): p.shape([(x, y - 26), (x, y - 26), (x + 15, y + 6), (x, y + 20), (x - 15, y + 6)], "#a1a1a1", 4)
+
+
 ADULT = tuple(MOODS)
 MOODS.update(smug=(.72, 34, .34, 3, -12, "smirk"), pleased=(.72, 34, .42, -3, -10, "smile"), panic=(.72, 34, .30, 1, -13, "flat"))   # Clive only. Look again: that is panic
 PEOPLE = {"rosie": (rosie, ("neutral", "happy", "sorry", "puzzled")), "priya": (priya, ADULT), "sister": (sister, ADULT), "mum": (mum, ADULT), "mum_young": (lambda p, m: mum(p, m, True), ADULT), "commuter": (commuter, ADULT), "mrsbell": (mrsbell, ADULT),
           "stranger": (stranger, ADULT), "pyjamas": (pyjamas, ADULT), "friend": (friend, ADULT), "lampman": (lampman, ADULT), "onions": (onions, ADULT),
-          "clive": (clive, ("smug", "pleased", "panic")), "owen": (owen, ADULT), "dog": (dog, ("neutral", "happy")), "onion": (onion, ("neutral",)), "tin": (tin, ("neutral",)), "goat": (goat, ("neutral", "bell"))}
+          "clive": (clive, ("smug", "pleased", "panic")), "owen": (owen, ADULT), "dog": (dog, ("neutral", "happy")), "onion": (onion, ("neutral",)), "tin": (tin, ("neutral",)), "goat": (goat, ("neutral", "bell")),
+          "nina": (nina, ADULT + ("mascara",)), "nina_home": (lambda p, m: nina(p, m, False), ADULT), "alan": (alan, ADULT + ("crying",)), "baker": (baker, ADULT + ("wet",))}
 NAMES = sorted([f"cast:{n}:{m}" for n, (_, ms) in PEOPLE.items() for m in ms] + [f"cast:{n}" for n in PEOPLE] + list(ALIAS))
 
 
