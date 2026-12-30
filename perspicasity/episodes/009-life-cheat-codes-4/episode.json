@@ -1304,26 +1304,34 @@
      },
      {
       "d": "trainseat",
-      "x": 1400,
+      "x": 1090,
       "y": 1060,
-      "k": 1.15,
+      "k": 0.86,
       "back": true,
       "at": 1
      },
      {
+      "d": "trainseat",
+      "x": 1590,
+      "y": 1060,
+      "k": 0.86,
+      "back": true,
+      "at": 1.98
+     },
+     {
       "d": "wcake",
-      "x": 1400,
+      "x": 1590,
       "y": 950,
-      "k": 0.92,
+      "k": 0.78,
       "at": 2
      },
      {
       "d": "circle",
-      "x": 1400,
-      "y": 640,
+      "x": 1590,
+      "y": 700,
       "k": 1,
-      "w": 680,
-      "h": 770,
+      "w": 540,
+      "h": 680,
       "pen": 16,
       "at": 2.4,
       "until": 3
@@ -1340,7 +1348,7 @@
     "fx": [
      {
       "type": "punch",
-      "x": 1400,
+      "x": 1560,
       "y": 700,
       "k": 1.1,
       "at": 2.4,
@@ -1612,10 +1620,10 @@
    "type": "say",
    "say": [
     "Then, next to a hedge, the signal goes. And there goes the map.",
-    "So before you leave the house, take the one thing you're going to need, and make it your lock screen. The map. The ticket. The door code for the flat you're staying in.",
+    "So before you leave the house, take the one thing you're going to need, and make it your lock screen. The map. The ticket. The address.",
     "No signal, no password, and no scrolling past your lunch. You just look at your phone.",
     {
-     "s": "And Kevin did that. This morning. So he looks at his phone.",
+     "s": "And Kevin did do that. On the train. So he looks at his phone.",
      "pause": 0.5
     },
     {
@@ -1704,7 +1712,7 @@
       "until": 3
      },
      {
-      "t": "the door code",
+      "t": "the address",
       "x": 1420,
       "y": 720,
       "size": 100,
@@ -2268,7 +2276,8 @@
       "y": 770,
       "k": 0.72,
       "at": 2.1,
-      "until": 3
+      "until": 3,
+      "rain": 1
      },
      {
       "d": "cross",
@@ -2443,7 +2452,7 @@
       "n": 60,
       "slant": 0.95,
       "at": 1.1,
-      "until": 2
+      "until": 9
      },
      {
       "d": "crate",
@@ -4068,7 +4077,7 @@
     }
    },
    {
-    "s": "And Priya says, I was ringing about *napkins*.",
+    "s": "And Priya says, it's about *napkins*.",
     "w": "cast:priya:quiet",
     "look": "face",
     "who": "Priya",

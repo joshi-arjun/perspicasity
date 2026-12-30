@@ -373,6 +373,18 @@ He never quite caught what the baker said.
 This is a story, and everyone in it is made up. The codes are suggestions, not science.
 
 What went wrong at the last wedding you went to?
+
+Chapters
+0:00 Intro
+0:40 Cake: 90 miles to go
+2:07 Cake: 40 miles to go
+3:07 Cake: 3 miles to go
+4:50 Cake: 0 miles to go
+8:36 Cake: home
+
+Written and animated for this channel, with original music. Characters adapted from the Wojak meme. Narration uses a synthetic voice.
+
+#lifecheatcodes #lifehacks #wojak
 ```
 
 **Once it is live:**

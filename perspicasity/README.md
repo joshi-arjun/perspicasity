@@ -30,4 +30,4 @@ Turns a script into a finished YouTube video, a vertical Short, a thumbnail, cap
 | `PLAYBOOK.md` | How the agent runs the channel |
 | `SETUP.md` | The one-time steps only the owner can do |
 
-**Licences.** Voice: Kokoro-82M (Apache-2.0). Music: generated here from our own MIDI, played with FluidR3 GM (MIT). Fonts: Google Fonts (OFL). Characters: AI-assisted edits of the Wojak meme face, made with `../generate_sprites.py` from `../base_wojak.png`; the meme's drawing is not ours, and the origin of that base file still needs confirming by the owner. Nothing in this folder uses the tracks in `../assets/music` or `../raw_songs`.
+**Licences.** Voice: Kokoro-82M (Apache-2.0). Music: generated here from our own MIDI, played with FluidR3 GM (MIT). Fonts: Google Fonts (OFL) and DejaVu Sans Bold (Bitstream Vera licence, free to use). Characters: AI-assisted edits of the Wojak meme face, made with `../generate_sprites.py` from `../base_wojak.png`; the meme's drawing is not ours, and the origin of that base file still needs confirming by the owner. Nothing in this folder uses the tracks in `../assets/music` or `../raw_songs`.

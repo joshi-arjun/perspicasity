@@ -1263,10 +1263,10 @@ def wcake(c, i, p):
 
 @bit
 def daywindow(c, i, p):
-    """A window by day, "w" by "h", standing on its sill. "train": hills, and no sill. "curtains": it is somebody's home."""
-    w, h = i.get("w", 420), i.get("h", 460); b = box(-w / 2, -h, w, h); c.drawPath(b, fill("#a9dcf7")); c.save(); c.clipPath(b)
-    shape(c, oval(w * .27, -h * .8, w * .09, w * .09), "#ffe23d", 7); shape(c, cast.curve([(-w * .4, -h * .68), (-w * .34, -h * .77), (-w * .24, -h * .78), (-w * .16, -h * .85), (-w * .06, -h * .76), (-w * .04, -h * .68)], True), "#ffffff", 7)
-    shape(c, cast.curve([(-w * .7, -h * .12), (-w * .3, -h * .34), (w * .1, -h * .2), (w * .4, -h * .3), (w * .8, -h * .1), (w * .8, h * .1), (-w * .7, h * .1)], True), "#7cc466", 8); c.restore()
+    """A window by day, "w" by "h", standing on its sill. "train": hills, and no sill. "curtains": it is somebody's home. "rain": no sun today."""
+    w, h = i.get("w", 420), i.get("h", 460); b = box(-w / 2, -h, w, h); c.drawPath(b, fill("#b9c3cc" if i.get("rain") else "#a9dcf7")); c.save(); c.clipPath(b)
+    if not i.get("rain"): shape(c, oval(w * .27, -h * .8, w * .09, w * .09), "#ffe23d", 7); shape(c, cast.curve([(-w * .4, -h * .68), (-w * .34, -h * .77), (-w * .24, -h * .78), (-w * .16, -h * .85), (-w * .06, -h * .76), (-w * .04, -h * .68)], True), "#ffffff", 7)
+    shape(c, cast.curve([(-w * .7, -h * .12), (-w * .3, -h * .34), (w * .1, -h * .2), (w * .4, -h * .3), (w * .8, -h * .1), (w * .8, h * .1), (-w * .7, h * .1)], True), "#7cc466", 8); i.get("rain") and (c.translate(0, -h / 2), rain(c, {"w": w, "h": h, "n": 16}, p)); c.restore()
     if not i.get("train"):
         for col, z in ((INK, 26), ("#ffffff", 11)): c.drawLine(0, -h, 0, 0, pen(z, col, 0)); c.drawLine(-w / 2, -h * .5, w / 2, -h * .5, pen(z, col, 0))
     for col, z in ((INK, 36), ("#ffffff", 18)): c.drawPath(b, pen(z, col, .5))
