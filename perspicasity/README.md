@@ -23,6 +23,7 @@ Turns a script into a finished YouTube video, a vertical Short, a thumbnail, cap
 | `tools/research.py` | Finds topics that beat their own channel's norm |
 | `tools/stats.py` | Our public numbers over time |
 | `tools/lint.py` | Script checks: reused cards, filler, unsourced numbers |
+| `tools/reading_script.py` | Prints a script to read aloud into a phone |
 | `tools/narrate.py` | Cuts the owner's phone recording into script lines; then build with `--voice me` |
 | `tools/new_cards.py` | Plain text script to card episode |
 | `tools/publish.py` | Uploads `data/queue.json` through GitHub Actions |

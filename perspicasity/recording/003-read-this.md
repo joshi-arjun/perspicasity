@@ -1,6 +1,11 @@
-# Resolutions video: your reading script
+# 9 Cheat Codes To Actually Keep Your Resolution
 
-One line, short pause, next line. Mess up? Pause, say the line again, keep going. I cut the bad takes.
+Your reading script. About 9 minutes of talking, plus retakes.
+
+- One line, short pause, next line. Stop for a drink whenever you like.
+- Mess up? Pause, say that line again, keep going. The best take gets kept.
+- Bored is good. Tell it like it happened to a friend of yours.
+- Several recordings are fine. Send them all.
 
 December thirty-first, eleven fifty-eight PM. Kevin's one tap away from telling eleven people he's running a marathon.
 
@@ -256,3 +261,28 @@ Somebody types, since when? And somebody else types, legend.
 Pick one of the nine. Don't tell me which. Do it once, then come back and leave the receipt in the comments.
 
 And if you want to see what Kevin ruins next, subscribe. Happy new year.
+
+## Last bit: the Short
+
+Kevin tells the group chat, I'm training for a marathon.
+
+Everybody loses their minds. So proud of you. Legend.
+
+And Kevin feels amazing. Kevin feels like a runner.
+
+Kevin has not run.
+
+Some researchers think being seen gives you an early taste of already being that person.
+
+It can feel like you got paid before the job.
+
+Other studies find that telling people helps. So here's what's safe either way.
+
+Don't share the intention. Share the receipt.
+
+Not, I'm going to run. Just, I ran.
+
+So Kevin types, I ran.
+
+To the fridge.
+
