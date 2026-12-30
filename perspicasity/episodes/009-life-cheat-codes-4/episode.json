@@ -61,7 +61,7 @@
   "size": 100,
   "tiles": [
    {
-    "t": "ticket in your shoe",
+    "t": "lost ticket",
     "wojak": "smug_shades"
    },
    {
@@ -81,7 +81,7 @@
    "size": 76,
    "tiles": [
     {
-     "t": "ticket in shoe",
+     "t": "lost ticket",
      "d": "shoe",
      "k": 0.85,
      "dy": -10
@@ -111,8 +111,8 @@
    "type": "say",
    "say": [
     "Kevin's just said yes to a question he didn't hear. And now he's got a wedding cake.",
-    "If you miss what somebody says, don't say, what? Say the bit you did hear. Something about a window? They'll do the rest.",
-    "Kevin only thinks of that on the pavement. He'd already said sorry twice, and you can't say it three times. So he'd said, yeah. Definitely."
+    "If you miss what somebody says, don't say, what? Say back the bit you did hear. Your sister's marrying who? And they'll fill in the rest.",
+    "Kevin didn't do that. He'd already said sorry twice, and you can't say it three times. So he'd said, yeah. Definitely."
    ],
    "lines": [],
    "mood": "funny",
@@ -160,7 +160,8 @@
       "rot": 0,
       "rot2": 0,
       "color": "#ffd6e4",
-      "at": 0
+      "at": 0,
+      "until": 1
      },
      {
       "d": "note",
@@ -171,7 +172,8 @@
       "rot": 0,
       "rot2": 0,
       "color": "#ffffff",
-      "at": 0
+      "at": 0,
+      "until": 1
      },
      {
       "d": "note",
@@ -182,7 +184,41 @@
       "rot": 0,
       "rot2": 0,
       "color": "#ffd6e4",
-      "at": 0
+      "at": 0,
+      "until": 1
+     },
+     {
+      "d": "note",
+      "t": " ",
+      "x": 930,
+      "y": 953,
+      "k": 1.87,
+      "rot": 0,
+      "rot2": 0,
+      "color": "#ffd6e4",
+      "at": 2
+     },
+     {
+      "d": "note",
+      "t": " ",
+      "x": 930,
+      "y": 726,
+      "k": 1.37,
+      "rot": 0,
+      "rot2": 0,
+      "color": "#ffffff",
+      "at": 2
+     },
+     {
+      "d": "note",
+      "t": " ",
+      "x": 930,
+      "y": 570,
+      "k": 0.86,
+      "rot": 0,
+      "rot2": 0,
+      "color": "#ffd6e4",
+      "at": 2
      },
      {
       "wojak": "chef_healthy_meal",
@@ -190,10 +226,27 @@
       "h": 700,
       "flip": true,
       "at": 0,
+      "until": 1
+     },
+     {
+      "wojak": [
+       [
+        "cast:owen",
+        0
+       ],
+       [
+        "cast:owen:happy",
+        1.75
+       ]
+      ],
+      "x": 1590,
+      "h": 700,
+      "flip": true,
+      "at": 1,
       "until": 2
      },
      {
-      "say": "mrrm mrrm window?",
+      "say": "mrrm mrrm mrrm?",
       "x": 1330,
       "y": 300,
       "side": "right",
@@ -212,40 +265,49 @@
       "until": 1
      },
      {
+      "say": "mrrm my sister's mrrm",
+      "x": 1130,
+      "y": 265,
+      "side": "right",
+      "size": 52,
+      "w": 900,
+      "at": 1,
+      "until": 2
+     },
+     {
       "say": "what?",
-      "x": 720,
-      "y": 330,
+      "x": 760,
+      "y": 500,
       "size": 96,
-      "at": 1.02,
-      "until": 1.4
+      "at": 1.1,
+      "until": 1.42
      },
      {
       "d": "cross",
-      "x": 720,
-      "y": 330,
+      "x": 760,
+      "y": 500,
       "k": 1.0,
       "w": 300,
       "h": 150,
-      "at": 1.2,
-      "until": 1.4
+      "at": 1.28,
+      "until": 1.42
      },
      {
-      "say": "something about a window?",
-      "x": 720,
-      "y": 330,
+      "say": "your sister's marrying WHO?",
+      "x": 890,
+      "y": 500,
       "size": 70,
-      "w": 480,
+      "w": 520,
       "at": 1.45,
       "until": 2
      },
      {
-      "say": "oh! yes, the...",
-      "x": 1330,
-      "y": 300,
+      "say": "GARY!",
+      "x": 1220,
+      "y": 760,
       "side": "right",
-      "size": 70,
-      "w": 440,
-      "at": 1.75,
+      "size": 90,
+      "at": 1.78,
       "until": 2
      },
      {
@@ -473,7 +535,7 @@
    "type": "chapter",
    "say": [
     "Nine o'clock, Saturday. Priya's cousin Nina's getting married at three, and it's two trains away.",
-    "It's a big cake, and it's strangely light. Kevin thinks that's the gym. He's been once."
+    "The baker never once said, be careful with it. Kevin took that as a compliment."
    ],
    "n": "cake",
    "title": "Cake: 90 miles to go",
@@ -483,8 +545,8 @@
      0
     ],
     [
-     "gym_bro_sweatband",
-     1.35
+     "winner_crown_smirk",
+     1.55
     ]
    ],
    "mood": "lofi",
@@ -542,8 +604,8 @@
       "x": 1600,
       "y": 1000,
       "k": 1.15,
-      "t": "GYM",
-      "sub": "1 visit",
+      "t": "CAREFUL",
+      "sub": "(nobody said)",
       "at": 1.6
      }
     ]
@@ -552,9 +614,10 @@
   {
    "type": "duo",
    "say": [
-    "The man says, tickets, please. And Kevin takes his shoe off.",
-    "If there's something you mustn't forget in the morning, put it in your shoe tonight. You're not leaving without your shoes.",
-    "It works every time. Just take it out again before you walk to the station."
+    "The man says, tickets, please. And Kevin's put his somewhere safe. So that's gone.",
+    "He tries his coat. He tries his bag. It's in his shoe. He must have had a reason.",
+    "So when you find a thing you've lost, don't put it back where it was. Put it in the first place you looked.",
+    "Because that's the first place you'll look next time. So now it lives in his coat. And it's quite warm."
    ],
    "left": {
     "wojak": [
@@ -563,12 +626,20 @@
       0
      ],
      [
-      "smug_shades",
-      1
+      "anxious_sweating",
+      0.6
      ],
      [
       "awkward_blushing",
+      1.6
+     ],
+     [
+      "thinking_chin",
       2
+     ],
+     [
+      "relieved_sigh",
+      3
      ]
     ],
     "name": "Kevin"
@@ -581,15 +652,15 @@
      ],
      [
       "cast:clive:panic",
-      0.6
+      1.6
      ],
      [
       "cast:clive",
-      1.2
+      2
      ],
      [
       "cast:clive:panic",
-      2.3
+      3.7
      ]
     ],
     "name": "tickets"
@@ -603,19 +674,19 @@
     {
      "who": "left",
      "t": "one second",
-     "at": 0.5
+     "at": 0.6
     },
     {
      "who": "right",
      "t": "it's *warm*",
-     "at": 2.45
+     "at": 3.75
     }
    ],
    "mood": "funny",
    "code": {
     "n": 2,
-    "t": "Put It In Your Shoe",
-    "at": 1.4
+    "t": "The First Place You Looked",
+    "at": 2.55
    },
    "classic": {
     "bar": [
@@ -624,8 +695,8 @@
       0
      ],
      [
-      "2/14 Put It In Your Shoe",
-      1.4
+      "2/14 The First Place You Looked",
+      2.55
      ]
     ],
     "talk": [
@@ -636,11 +707,50 @@
     ],
     "draw": [
      {
+      "t": "coat",
+      "x": 880,
+      "y": 620,
+      "size": 64,
+      "w": 300,
+      "at": 1.05,
+      "until": 2
+     },
+     {
+      "d": "cross",
+      "x": 880,
+      "y": 620,
+      "k": 1,
+      "w": 130,
+      "h": 90,
+      "at": 1.2,
+      "until": 2
+     },
+     {
+      "t": "bag",
+      "x": 1080,
+      "y": 620,
+      "size": 64,
+      "w": 300,
+      "at": 1.3,
+      "until": 2
+     },
+     {
+      "d": "cross",
+      "x": 1080,
+      "y": 620,
+      "k": 1,
+      "w": 130,
+      "h": 90,
+      "at": 1.45,
+      "until": 2
+     },
+     {
       "d": "shoe",
       "x": 960,
       "y": 1050,
       "k": 1.35,
-      "at": 0.6
+      "at": 1.55,
+      "until": 3
      },
      {
       "d": "tag",
@@ -649,8 +759,34 @@
       "k": 0.8,
       "t": "TICKET",
       "tilt": -14,
-      "at": 1.45,
-      "until": 2.35
+      "at": 1.65,
+      "until": 3
+     },
+     {
+      "d": "cross",
+      "x": 960,
+      "y": 930,
+      "k": 1,
+      "w": 420,
+      "h": 300,
+      "at": 2.35,
+      "until": 3
+     },
+     {
+      "d": "jumper",
+      "x": 960,
+      "y": 1050,
+      "k": 1.5,
+      "at": 3
+     },
+     {
+      "d": "tag",
+      "x": 960,
+      "y": 740,
+      "k": 0.8,
+      "t": "TICKET",
+      "tilt": -8,
+      "at": 3.4
      }
     ]
    }
@@ -1038,7 +1174,7 @@
    "type": "chapter",
    "say": [
     "Second train. There are two seats left. One's by the window, so Kevin has that, and the cake has the other one.",
-    "They go round a bend, and the cake squeaks. Kevin says sorry to it."
+    "They go round a bend, and something squeaks. Kevin looks at the man opposite. The man opposite looks at Kevin."
    ],
    "n": "cake",
    "title": "Cake: 40 miles to go",
@@ -1049,25 +1185,25 @@
     ],
     [
      "paranoid_looking_back",
-     1.25
+     1.4
     ],
     [
      "awkward_blushing",
-     1.7
+     1.75
     ]
    ],
    "mood": "lofi",
    "classic": {
     "pos": [
-     640,
-     720
+     560,
+     680
     ],
     "draw": [
      {
       "d": "note",
-      "x": 230,
+      "x": 200,
       "y": 560,
-      "k": 2.7,
+      "k": 2.4,
       "t": "+",
       "rot2": 0,
       "size": 150,
@@ -1078,50 +1214,58 @@
      {
       "d": "note",
       "t": " ",
-      "x": 1350,
-      "y": 911,
-      "k": 2.47,
+      "x": 1050,
+      "y": 948,
+      "k": 1.95,
       "rot": 0,
       "rot2": 0,
       "color": "#ffd6e4",
-      "at": 0
+      "at": 0.75
      },
      {
       "d": "note",
       "t": " ",
-      "x": 1350,
-      "y": 612,
-      "k": 1.8,
+      "x": 1050,
+      "y": 711,
+      "k": 1.42,
       "rot": 0,
       "rot2": 0,
       "color": "#ffffff",
-      "at": 0
+      "at": 0.75
      },
      {
       "d": "note",
       "t": " ",
-      "x": 1350,
-      "y": 406,
-      "k": 1.14,
+      "x": 1050,
+      "y": 548,
+      "k": 0.9,
       "rot": 0,
       "rot2": 0,
       "color": "#ffd6e4",
+      "at": 0.75
+     },
+     {
+      "wojak": [
+       [
+        "cast:lampman",
+        0
+       ],
+       [
+        "cast:lampman:shifty",
+        1.6
+       ]
+      ],
+      "x": 1600,
+      "h": 680,
+      "flip": true,
       "at": 0
      },
      {
       "t": "squeak",
-      "x": 1720,
-      "y": 360,
-      "size": 84,
-      "w": 360,
-      "at": 1.3
-     },
-     {
-      "say": "sorry",
-      "x": 970,
+      "x": 1050,
       "y": 330,
-      "size": 80,
-      "at": 1.75
+      "size": 100,
+      "at": 1.25
      }
     ]
    }
@@ -1235,7 +1379,7 @@
      "s": "And next to it is a wedding cake.",
      "pause": 0.5
     },
-    "So every time you stand up, turn round and look at where you were. It takes one second. Kevin's got his keys back about eleven times."
+    "So every time you stand up, turn round and look at where you were. It takes one second. Then you don't have to ring lost property and say, well, it's got three tiers."
    ],
    "lines": [],
    "mood": "tense",
@@ -1479,9 +1623,10 @@
   {
    "type": "chat",
    "say": [
-    "So he's walking. Priya says, how long will you be? Kevin thinks about an hour. And he nearly types, an hour.",
-    "But say an hour, and take an hour and a half, and you're late twice. Once for the wedding, and once for the message.",
-    "So look at your guess, and double it. Two hours. She'll be cross with you once. And then, if you're lucky, you turn up early."
+    "So he's walking. Priya says, what time will you get here? And he nearly types, two o'clock.",
+    "But that's only if nothing goes wrong. And at one minute past two, she'll be worried about the cake. And then about Kevin. In that order.",
+    "So don't send the time you're hoping for. Send the one you'd be embarrassed to miss. Kevin puts, three o'clock.",
+    "She won't love it. But she can stop looking at the door."
    ],
    "name": "Priya",
    "wojak": [
@@ -1491,99 +1636,196 @@
     ],
     [
      "anxious_sweating",
-     1
+     1.3
     ],
     [
-     "smug_shades",
+     "thinking_chin",
      2
+    ],
+    [
+     "relieved_sigh",
+     3
     ]
    ],
    "msgs": [
     {
      "who": "them",
-     "t": "how long will you be?",
-     "at": 0.25
+     "t": "what time will you get here?",
+     "at": 0.3
     },
     {
      "who": "me",
-     "t": "an hour",
-     "at": 1.05
-    },
-    {
-     "who": "me",
-     "t": "nearly there!",
-     "at": 1.4
-    },
-    {
-     "who": "sys",
-     "t": "(he was not nearly there)",
-     "at": 1.6
-    },
-    {
-     "who": "me",
-     "t": "two hours. sorry",
-     "at": 2.3
+     "t": "three o'clock",
+     "at": 2.75
     },
     {
      "who": "them",
      "t": "KEVIN",
-     "at": 2.6
+     "at": 3.1
+    },
+    {
+     "who": "them",
+     "t": "ok",
+     "at": 3.5
     }
    ],
    "mood": "lofi",
    "code": {
     "n": 7,
-    "t": "Only Be Late Once",
-    "at": 2.2
+    "t": "Don't Send The Hopeful Time",
+    "at": 2.1
    },
    "classic": {
+    "draft": {
+     "t": "two o'clock!",
+     "at": 0.75,
+     "until": 2.1
+    },
     "msgs": [
      {
       "who": "them",
-      "t": "how long will you be?",
-      "at": 0.25
+      "t": "what time will you get here?",
+      "at": 0.3
      },
      {
       "who": "sys",
-      "t": "how this usually goes:",
-      "at": 1,
-      "dim": true
-     },
-     {
-      "who": "me",
-      "t": "an hour",
-      "at": 1.08
-     },
-     {
-      "who": "me",
-      "t": "nearly there!",
-      "at": 1.4
+      "t": "worried about: 1. cake",
+      "at": 1.55
      },
      {
       "who": "sys",
-      "t": "(he was not nearly there)",
-      "at": 1.6
+      "t": "2. Kevin",
+      "at": 1.8
      },
      {
       "who": "me",
-      "t": "two hours. sorry",
-      "at": 2.3
+      "t": "three o'clock",
+      "at": 2.75
      },
      {
       "who": "them",
       "t": "KEVIN",
-      "at": 2.6
+      "at": 3.1
+     },
+     {
+      "who": "them",
+      "t": "ok",
+      "at": 3.5
      }
     ],
     "bar": [
      [
-      "a small lie about an hour",
+      "the hopeful time",
       0
      ],
      [
-      "7/14 Only Be Late Once",
-      2.2
+      "7/14 Don't Send The Hopeful Time",
+      2.1
      ]
+    ]
+   }
+  },
+  {
+   "type": "stage",
+   "say": [
+    "There isn't a code for the next bit. It's a man, and a cake, and quite a long road.",
+    {
+     "s": "A car slows down. The driver looks at the cake. The driver looks at Kevin.",
+     "pause": 0.6
+    },
+    {
+     "s": "The car speeds up.",
+     "pause": 1.0
+    }
+   ],
+   "set": "plain",
+   "put": [],
+   "lines": [],
+   "mood": "chill",
+   "classic": {
+    "type": "say",
+    "lines": [],
+    "wojak": [
+     [
+      "walking_outdoors_sun",
+      0
+     ],
+     [
+      "happy_smiling",
+      1.1
+     ],
+     [
+      "drained_withered",
+      2.4
+     ]
+    ],
+    "pos": [
+     330,
+     560
+    ],
+    "bar": "quite a long road",
+    "draw": [
+     {
+      "d": "note",
+      "t": " ",
+      "x": 720,
+      "y": 989,
+      "k": 1.35,
+      "rot": 0,
+      "rot2": 0,
+      "color": "#ffd6e4",
+      "at": 0
+     },
+     {
+      "d": "note",
+      "t": " ",
+      "x": 720,
+      "y": 826,
+      "k": 0.99,
+      "rot": 0,
+      "rot2": 0,
+      "color": "#ffffff",
+      "at": 0
+     },
+     {
+      "d": "note",
+      "t": " ",
+      "x": 720,
+      "y": 713,
+      "k": 0.62,
+      "rot": 0,
+      "rot2": 0,
+      "color": "#ffd6e4",
+      "at": 0
+     },
+     {
+      "d": "car",
+      "x": 1430,
+      "y": 1060,
+      "k": 1.0,
+      "flip": true,
+      "color": "#8fc27a",
+      "in": [
+       {
+        "wojak": "cast:mrsbell:quiet",
+        "win": 0,
+        "h": 230
+       }
+      ],
+      "at": 1.05,
+      "until": 2
+     },
+     {
+      "d": "car",
+      "x": 1680,
+      "y": 720,
+      "k": 0.36,
+      "flip": true,
+      "color": "#8fc27a",
+      "puff": 1,
+      "at": 2.05,
+      "until": 2.7
+     }
     ]
    }
   },
@@ -1591,13 +1833,14 @@
    "type": "say",
    "say": [
     "Then, next to a hedge, the signal goes. And there goes the map.",
-    "So screenshot it before you leave the house. The ticket. The address. The way there. A picture doesn't need any signal.",
+    "So before you leave the house, take the one thing you're going to need, and make it your lock screen. The map. The ticket. The door code for the flat you're staying in.",
+    "No signal, no password, and no scrolling past your lunch. You just look at your phone.",
     {
-     "s": "Kevin knows that one. He did take a screenshot.",
-     "pause": 0.4
+     "s": "And Kevin did that. This morning. So he looks at his phone.",
+     "pause": 0.5
     },
     {
-     "s": "It's of the napkins.",
+     "s": "It's the napkins.",
      "pause": 0.5
     }
    ],
@@ -1605,8 +1848,8 @@
    "mood": "funny",
    "code": {
     "n": 8,
-    "t": "Screenshot It First",
-    "at": 1.25
+    "t": "Make It Your Lock Screen",
+    "at": 1.45
    },
    "classic": {
     "wojak": [
@@ -1619,12 +1862,16 @@
       1
      ],
      [
-      "winner_crown_smirk",
+      "smug_shades",
       2
      ],
      [
-      "disgusted_cringe",
+      "winner_crown_smirk",
       3
+     ],
+     [
+      "disgusted_cringe",
+      4
      ]
     ],
     "pos": [
@@ -1637,8 +1884,8 @@
       0
      ],
      [
-      "8/14 Screenshot It First",
-      1.25
+      "8/14 Make It Your Lock Screen",
+      1.45
      ]
     ],
     "draw": [
@@ -1653,63 +1900,81 @@
       "until": 1
      },
      {
-      "t": "ticket",
+      "t": "the map",
       "x": 1400,
       "y": 360,
       "size": 100,
-      "at": 1.35,
-      "until": 2
+      "at": 1.6,
+      "until": 3
      },
      {
-      "t": "address",
+      "t": "the ticket",
       "x": 1400,
       "y": 540,
       "size": 100,
-      "at": 1.5,
-      "until": 2
+      "at": 1.7,
+      "until": 3
      },
      {
-      "t": "the way there",
+      "t": "the door code",
       "x": 1420,
       "y": 720,
       "size": 100,
       "w": 900,
-      "at": 1.62,
-      "until": 2
+      "at": 1.8,
+      "until": 3
      },
      {
       "d": "tick",
       "x": 930,
       "y": 360,
       "k": 1,
-      "at": 1.37,
-      "until": 2
+      "at": 1.62,
+      "until": 3
      },
      {
       "d": "tick",
       "x": 930,
       "y": 540,
       "k": 1,
-      "at": 1.52,
-      "until": 2
+      "at": 1.72,
+      "until": 3
      },
      {
       "d": "tick",
       "x": 930,
       "y": 720,
       "k": 1,
-      "at": 1.64,
-      "until": 2
+      "at": 1.82,
+      "until": 3
+     },
+     {
+      "t": "(your lunch)",
+      "x": 1400,
+      "y": 900,
+      "size": 60,
+      "at": 2.4,
+      "until": 3
+     },
+     {
+      "d": "cross",
+      "x": 1400,
+      "y": 900,
+      "k": 1,
+      "w": 420,
+      "h": 90,
+      "at": 2.6,
+      "until": 3
      },
      {
       "d": "tv",
       "x": 1370,
       "y": 1040,
       "k": 1.15,
-      "t": "1 screenshot",
-      "size": 100,
-      "at": 2,
-      "until": 3
+      "t": "1:32",
+      "size": 170,
+      "at": 3,
+      "until": 4
      },
      {
       "d": "paper",
@@ -1721,7 +1986,7 @@
       "size": 76,
       "t": "Nina & Graham",
       "rot": 5,
-      "at": 3
+      "at": 4
      }
     ]
    }
@@ -1806,7 +2071,7 @@
      "pause": 0.9
     },
     "They look at each other for quite a long time. They may have met.",
-    "So he turns round. And he walks in at twenty to three. He told Priya ten past. She says, you're early. What mug?"
+    "So he turns round. And he gets there at twenty to three. He'd told Priya three o'clock. She says, you're early. What mug?"
    ],
    "lines": [],
    "mood": "funny",
@@ -1990,10 +2255,10 @@
   {
    "type": "say",
    "say": [
-    "Kevin doesn't know anybody here. He could stand by the wall, and read his phone like it's a letter from the king.",
+    "Kevin doesn't know anybody here. He could stand by the wall, and check the weather on his phone. He can hear the weather.",
     "But if you walk into a room and you don't know a soul, ask for a job. What can I carry? Nobody looks lonely holding eight chairs.",
     "He gets the cake table. The good one's by the window, so that's out. This one's nowhere near a window. It does wobble.",
-    "So he folds up a napkin, and he puts it under the leg. Thank you, Graham."
+    "And there are four hundred napkins with the wrong name on. So he folds one up, and he puts it under the leg. Now there are three hundred and ninety-nine."
    ],
    "lines": [],
    "mood": "hopeful",
@@ -2059,12 +2324,12 @@
       "until": 1
      },
      {
-      "t": "he is very busy",
+      "t": "(rain)",
       "x": 1330,
       "y": 400,
       "size": 84,
       "w": 900,
-      "at": 0.6,
+      "at": 0.75,
       "until": 1
      },
      {
@@ -2178,7 +2443,7 @@
       "size": 110,
       "t": "Graham",
       "rot": 0,
-      "at": 3.3
+      "at": 3.5
      },
      {
       "d": "note",
@@ -2189,7 +2454,7 @@
       "rot": 0,
       "rot2": 0,
       "color": "#ffd6e4",
-      "at": 3.55
+      "at": 3.65
      },
      {
       "d": "note",
@@ -2200,7 +2465,7 @@
       "rot": 0,
       "rot2": 0,
       "color": "#ffffff",
-      "at": 3.55
+      "at": 3.65
      },
      {
       "d": "note",
@@ -2211,7 +2476,15 @@
       "rot": 0,
       "rot2": 0,
       "color": "#ffd6e4",
-      "at": 3.55
+      "at": 3.65
+     },
+     {
+      "t": "napkins: 399",
+      "x": 1230,
+      "y": 300,
+      "size": 70,
+      "w": 700,
+      "at": 3.75
      }
     ]
    }
@@ -2454,8 +2727,8 @@
    "say": [
     "Now, ask somebody about a nice wedding, and you'll get, yeah, it was nice. So ask them what went wrong.",
     "Alan puts his glass down. He says, the one with the swan, or the one with the other swan?",
-    "It works on holidays. It works on first dates. Nobody's got a story about the bit that went fine.",
-    "By the time they get to the second swan, Alan's crying with laughing. He needs something to wipe his eyes on. And there's a napkin, just down there. Under the table."
+    "Try it on anyone who's just been on holiday. Nobody's got a story about the bit that went fine.",
+    "By the time they get to the second swan, Alan's crying with laughing. So is the table next to them. So's a waiter."
    ],
    "left": {
     "wojak": [
@@ -2535,15 +2808,6 @@
      ],
      "name": "Alan"
     },
-    "fx": [
-     {
-      "type": "punch",
-      "x": 960,
-      "y": 1000,
-      "k": 1.7,
-      "at": 3.8
-     }
-    ],
     "draw": [
      {
       "t": "\"it was nice\"",
@@ -2554,84 +2818,43 @@
       "until": 0.75
      },
      {
-      "t": "holidays: also wrong",
+      "t": "how was Spain? nice",
       "x": 960,
       "y": 820,
-      "size": 48,
+      "size": 52,
       "w": 800,
-      "at": 2.1,
+      "at": 2.15,
       "until": 3
      },
      {
-      "t": "first dates: VERY wrong",
+      "t": "what went WRONG in Spain?",
       "x": 960,
-      "y": 930,
-      "size": 48,
-      "w": 800,
-      "at": 2.3,
-      "until": 3
-     },
-     {
-      "d": "table",
-      "x": 960,
-      "y": 1010,
-      "k": 0.95,
-      "t": " ",
-      "at": 3
-     },
-     {
-      "d": "note",
-      "t": " ",
-      "x": 960,
-      "y": 805,
-      "k": 1.3,
-      "rot": 0,
-      "rot2": 0,
-      "color": "#ffd6e4",
-      "at": 3
-     },
-     {
-      "d": "note",
-      "t": " ",
-      "x": 960,
-      "y": 648,
-      "k": 0.95,
-      "rot": 0,
-      "rot2": 0,
-      "color": "#ffffff",
-      "at": 3
-     },
-     {
-      "d": "note",
-      "t": " ",
-      "x": 960,
-      "y": 539,
-      "k": 0.6,
-      "rot": 0,
-      "rot2": 0,
-      "color": "#ffd6e4",
-      "at": 3
-     },
-     {
-      "d": "paper",
-      "x": 960,
-      "y": 1070,
-      "k": 0.32,
+      "y": 950,
+      "size": 50,
       "w": 520,
-      "h": 300,
-      "size": 110,
-      "t": "Graham",
-      "rot": 0,
-      "at": 3
+      "color": "#e8000d",
+      "at": 2.45,
+      "until": 3
      },
      {
-      "d": "circle",
+      "wojak": "neutral_npc",
+      "x": 800,
+      "h": 360,
+      "at": 3.4
+     },
+     {
+      "wojak": "cast:pyjamas:happy",
+      "x": 1120,
+      "h": 360,
+      "flip": true,
+      "at": 3.65
+     },
+     {
+      "t": "SWAN 2",
       "x": 960,
-      "y": 1025,
-      "k": 1,
-      "w": 260,
-      "h": 130,
-      "at": 3.7
+      "y": 470,
+      "size": 120,
+      "at": 3.1
      }
     ]
    }
@@ -2646,8 +2869,8 @@
      "pause": 0.35
     },
     {
-     "s": "And Alan pulls out the napkin.",
-     "pause": 0.7
+     "s": "And Alan, still crying, reaches down for something to wipe his eyes on.",
+     "pause": 0.8
     }
    ],
    "wojak": "camera_memory",
@@ -2814,29 +3037,38 @@
      },
      {
       "wojak": "cast:stranger:happy",
-      "x": 1500,
-      "h": 900,
+      "x": 1480,
+      "h": 800,
       "flip": true,
-      "at": 3
+      "at": 3,
+      "until": 3.55
+     },
+     {
+      "wojak": "cast:stranger:happy",
+      "x": 1480,
+      "h": 800,
+      "y": 1330,
+      "flip": true,
+      "at": 3.55
+     },
+     {
+      "t": "(still crying)",
+      "x": 950,
+      "y": 330,
+      "size": 70,
+      "at": 3.15
      },
      {
       "d": "paper",
-      "x": 900,
-      "y": 760,
+      "x": 950,
+      "y": 860,
       "k": 1.0,
       "w": 520,
       "h": 400,
       "size": 100,
       "t": "Graham",
       "rot": -9,
-      "at": 3.2
-     },
-     {
-      "t": "yoink",
-      "x": 900,
-      "y": 900,
-      "size": 80,
-      "at": 3.5
+      "at": 3.88
      }
     ]
    }
@@ -3123,7 +3355,7 @@
     "Nobody says a word. Wedding cakes don't do that.",
     "Then the baker walks in, and he's wet, and he's been behind a tractor all afternoon. And he's holding a wedding cake.",
     {
-     "s": "He looks at the floor. He says, that's polystyrene. That's the one from our window.",
+     "s": "He looks at the floor. He says, that one's polystyrene.",
      "pause": 0.6
     }
    ],
@@ -3152,13 +3384,8 @@
    "lines": [
     {
      "who": "right",
-     "t": "that's *polystyrene*",
-     "at": 2.3
-    },
-    {
-     "who": "right",
-     "t": "that's the one from our *window*",
-     "at": 2.6
+     "t": "that one's *polystyrene*",
+     "at": 2.45
     }
    ],
    "mood": "tense",
@@ -3171,10 +3398,6 @@
      [
       "some sort of van",
       1
-     ],
-     [
-      "the one from the window",
-      2.55
      ]
     ],
     "draw": [
@@ -3234,14 +3457,10 @@
   {
    "type": "say",
    "say": [
-    "I told him, he says. I said, the real one's going down in the van. This one's just from the window. Do you still want it?",
+    "I did tell him. I said, the real one's going in the van. This one's just out of the window. Do you still want it?",
     {
      "s": "And eighty people look at Kevin.",
      "pause": 0.7
-    },
-    {
-     "s": "Nina says, and what did he say?",
-     "pause": 0.8
     },
     {
      "s": "Yeah, says Kevin. Definitely.",
@@ -3261,12 +3480,8 @@
       1
      ],
      [
-      "what did he say?",
+      "what Kevin said",
       2
-     ],
-     [
-      "1/14 Say The Bit You Heard",
-      3
      ]
     ],
     "draw": [
@@ -3279,7 +3494,7 @@
       "until": 1
      },
      {
-      "say": "the REAL one's going in the van. this one's just from the WINDOW. do you still want it?",
+      "say": "the REAL one's going in the van. this one's just out of the WINDOW. do you still want it?",
       "x": 720,
       "y": 560,
       "side": "right",
@@ -3350,17 +3565,10 @@
       "until": 2
      },
      {
-      "wojak": "cast:commuter:thinking",
-      "x": 960,
-      "h": 860,
-      "at": 2,
-      "until": 3
-     },
-     {
       "wojak": "awkward_blushing",
       "x": 420,
       "h": 820,
-      "at": 3
+      "at": 2
      },
      {
       "say": "yeah. definitely.",
@@ -3368,7 +3576,7 @@
       "y": 560,
       "w": 700,
       "size": 130,
-      "at": 3.1
+      "at": 2.1
      }
     ],
     "fx": [
@@ -3957,58 +4165,54 @@
     "pause": 0.4
    },
    {
-    "s": "So if you ever send that one, *put the subject on the end*.",
+    "s": "So Kevin tells her. Next time, *put the subject on the end*.",
     "w": "thinking_chin",
-    "look": "type",
-    "classic": {
-     "look": "face"
-    }
+    "look": "face",
+    "who": "Kevin"
    },
    {
-    "s": "Can you ring me? *It's about napkins*. Nobody loses sleep over napkins.",
+    "s": "Can you ring me? *It's about napkins*. And then nobody confesses to anything.",
     "w": "relieved_sigh",
-    "look": "phone",
-    "name": "Priya",
+    "look": "type",
     "cap": "put the *subject* on the end",
-    "msgs": [
-     {
-      "who": "them",
-      "t": "can you ring me? it's about napkins",
-      "at": 0.1
-     }
-    ],
     "classic": {
+     "look": "face",
+     "pos": [
+      540,
+      900
+     ],
      "draw": [
       {
-       "wojak": "zen_peaceful",
-       "x": 540,
-       "h": 560,
-       "y": 1922,
-       "at": 0
+       "say": "can you ring me? it's about NAPKINS",
+       "x": 560,
+       "y": 700,
+       "w": 800,
+       "size": 84,
+       "at": 0.05
       }
      ]
     }
    },
    {
-    "s": "Kevin tells Priya. She says, that's *really good*, actually.",
-    "w": "cast:priya:smile",
+    "s": "Priya says, that's fair. And she goes to *look at the mug*.",
+    "w": "cast:priya:quiet",
     "look": "split",
     "left": {
-     "wojak": "minimalist_frugal_happy"
+     "wojak": "fake_laugh_awkward"
     },
     "right": {
-     "wojak": "cast:priya:smile"
+     "wojak": "cast:priya:quiet"
     },
     "classic": {
      "draw": [
       {
-       "say": "that's really good, actually",
-       "x": 500,
-       "y": 720,
+       "say": "that's fair",
+       "x": 620,
+       "y": 760,
        "side": "right",
        "w": 620,
-       "size": 80,
-       "at": 0.45
+       "size": 84,
+       "at": 0.2
       }
      ]
     }
@@ -4019,7 +4223,7 @@
     "look": "phone",
     "name": "Priya",
     "cap": "ten minutes later",
-    "pause": 0.4,
+    "pause": 0.5,
     "msgs": [
      {
       "who": "them",
@@ -4030,7 +4234,7 @@
     "classic": {
      "draw": [
       {
-       "wojak": "happy_smiling",
+       "wojak": "fake_laugh_awkward",
        "x": 540,
        "h": 560,
        "y": 1922,
@@ -4040,15 +4244,15 @@
     }
    },
    {
-    "s": "*It's about the mug*.",
+    "s": "*It's about my plant*.",
     "w": "red_flag_shocked",
     "look": "phone",
     "name": "Priya",
-    "cap": "*it's about the mug*",
+    "cap": "*it's about my plant*",
     "msgs": [
      {
       "who": "them",
-      "t": "it's about the mug",
+      "t": "it's about my plant",
       "at": 0.05
      }
     ],
@@ -4090,7 +4294,7 @@
    "how to talk to people at a wedding",
    "going to a party alone",
    "how to take better group photos",
-   "never forget anything",
+   "how to find lost things",
    "social skills",
    "animated story",
    "wojak",
@@ -4098,7 +4302,7 @@
    "kevin"
   ],
   "short_title": "\"can you ring me?\" #lifecheatcodes #wojak",
-  "short_description": "Four words from Priya, and Kevin's already confessing. One cheat code for the message that ruins everybody's afternoon, and what happens when you teach it to a friend.\n\nThis is a story, and everyone in it is made up.",
+  "short_description": "Four words from Priya, and Kevin's already confessing. One cheat code for the message that ruins everybody's afternoon, and why he should have kept it to himself.\n\nThis is a story, and everyone in it is made up.",
   "after": [
    "Pin a comment on part 4: `what went wrong at the last wedding you went to? I'll go first: polystyrene`",
    "Pin a comment on parts 1, 2 and 3: `part 4 is out. do not drop the cake:` and the link",
