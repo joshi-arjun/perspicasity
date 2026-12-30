@@ -354,3 +354,49 @@ Written and animated for this channel, with original music. Characters adapted f
 
 **Related video:** link the full video of this episode.
 
+## Fri 22 Jan, 16:00: 009-life-cheat-codes-4 (video)
+
+**Title:** life cheat codes nobody tells you (part 4)
+
+**Thumbnail:** `episodes/009-life-cheat-codes-4/out/thumbnail.png` (to compare later: `thumbnail_b.png`)
+
+**Other titles to test:** Never Say "What?" Say This Instead / 14 Life Cheat Codes, Tested on One Wedding Cake
+
+**Tags:** life cheat codes, life cheat codes nobody tells you, life cheat codes part 4, cheat codes for life, life hacks, social cheat codes, small talk tips, what to say when you didn't hear someone, how to talk to people at a wedding, going to a party alone, how to take better group photos, how to find lost things, social skills, animated story, wojak, wojak story, kevin
+
+**Description:**
+
+```
+Fourteen small life cheat codes you can use tomorrow, tested by Kevin while he carries a wedding cake to a village with one taxi. There's one for when you didn't hear the question, one for finding the good sandwich, and one for the photo where everybody's doing the face.
+He never quite caught what the baker said.
+
+This is a story, and everyone in it is made up. The codes are suggestions, not science.
+
+What went wrong at the last wedding you went to?
+```
+
+**Once it is live:**
+
+- Pin a comment on part 4: `what went wrong at the last wedding you went to? I'll go first: a swan`
+- Pin a comment on parts 1, 2 and 3: `part 4 is out. do not drop the cake:` and the link
+- Add part 4 to the `life cheat codes` playlist, and make it the end screen video on part 3
+- The last scene holds for about six seconds under one bar line, so the end screen can sit on the white space
+
+## Sat 23 Jan, 16:00: 009-life-cheat-codes-4 (short)
+
+**Title:** "can you ring me?" #lifecheatcodes #wojak
+
+**Description:**
+
+```
+Four words from Priya, and Kevin's already confessing. One cheat code for the message that ruins everybody's afternoon, and why he should have kept it to himself.
+
+This is a story, and everyone in it is made up.
+
+Written and animated for this channel, with original music. Characters adapted from the Wojak meme. Narration uses a synthetic voice.
+
+#lifecheatcodes #lifehacks #wojak
+```
+
+**Related video:** link the full video of this episode.
+

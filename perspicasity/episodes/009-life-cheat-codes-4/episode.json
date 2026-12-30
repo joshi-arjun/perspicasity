@@ -1787,7 +1787,7 @@
   {
    "type": "duo",
    "say": [
-    "There's a man at a gate. He says, left at the church, right at the other church, and it's just past the tree. And Kevin nods. He got left.",
+    "There's a man at a gate. He says, left at the church, right at the other church, and it's just past the tree. And Kevin nods. All he heard was, left.",
     "Don't make him say it all again. Ask him one more thing. How will I know if I've gone too far?",
     {
      "s": "The man thinks about it. He says, if you see a goat, you've gone too far.",
@@ -3344,7 +3344,7 @@
   {
    "type": "say",
    "say": [
-    "I did tell him. I said, the real one's going in the van. This one's just out of the window. Do you still want it?",
+    "I did tell him, says the baker. The real one's going in the van. This one's just out of the window. Do you still want it?",
     {
      "s": "And eighty people look at Kevin.",
      "pause": 0.7
@@ -3753,7 +3753,7 @@
   {
    "type": "duo",
    "say": [
-    "On Sunday, Dan's at the door with a plate and a fork. He says something, and Kevin gets about half of it.",
+    "On Sunday, Dan from across the hall's at the door with a plate and a fork. He says something, and Kevin gets about half of it.",
     "So he doesn't say yes. He says, can you have some of the what?",
     "The cake, says Dan. Can I have a slice?",
     {
@@ -4222,7 +4222,7 @@
   "short_title": "\"can you ring me?\" #lifecheatcodes #wojak",
   "short_description": "Four words from Priya, and Kevin's already confessing. One cheat code for the message that ruins everybody's afternoon, and why he should have kept it to himself.\n\nThis is a story, and everyone in it is made up.",
   "after": [
-   "Pin a comment on part 4: `what went wrong at the last wedding you went to? I'll go first: polystyrene`",
+   "Pin a comment on part 4: `what went wrong at the last wedding you went to? I'll go first: a swan`",
    "Pin a comment on parts 1, 2 and 3: `part 4 is out. do not drop the cake:` and the link",
    "Add part 4 to the `life cheat codes` playlist, and make it the end screen video on part 3",
    "The last scene holds for about six seconds under one bar line, so the end screen can sit on the white space"
