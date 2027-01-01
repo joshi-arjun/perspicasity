@@ -38,7 +38,7 @@ def lint(ep):
     else:
         sp = spoken(e); words = sum(len(s.split()) for s in sp)
         story = e.get("kind") == "story"   # stories make no factual claims, so they need no sources and may be shorter
-        if words < (600 if story else 1200): out.append(f"{words} spoken words; 8 minutes needs about 1,250")
+        if words < (250 if e.get("length") == "short" else 600 if story else 1200): out.append(f"{words} spoken words; 8 minutes needs about 1,250")   # "length": "short" is a 2 minute video on purpose
         if not story and not e.get("sources"): out.append("no sources")
         for s in e["scenes"]:
             if s["type"] in ("stat", "bars") and not s.get("source"): out.append(f"number with no on-screen source: {s.get('label') or s.get('title')}")

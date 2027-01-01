@@ -1520,3 +1520,12 @@ def trainseat(c, i, p):
 def lane(c, i, p):
     """A road, side on, 1960 wide: its far edge at 0, 190 deep."""
     c.drawRect(rect(-980, 0, 1960, 190), fill("#cfcfcf")); [c.drawRect(rect(-930 + k * 280, 84, 150, 18), fill("#ffffff")) for k in range(7)]; line(c, (-980, 0), (980, 3), w=11)
+
+
+@bit
+def xmastree(c, i, p):
+    """A Christmas tree, 420 by 700, lights and star on. Nobody has taken it down."""
+    shape(c, box(-34, -90, 68, 90), "#8a5a33", 11)
+    for k, (w, y, h) in enumerate(((210, -80, 260), (165, -260, 230), (115, -420, 200))): shape(c, poly((-w, y), (w, y), (0, y - h)), "#3a9a4c", 12, k + 2)
+    for k, (x, y) in enumerate(((-110, -120), (20, -140), (110, -110), (-60, -290), (60, -300), (0, -450))): shape(c, oval(x, y, 17, 17), ("#e23b32", "#ffe23d", "#4aa3e8")[k % 3], 7)
+    shape(c, poly(*[((46 if k % 2 == 0 else 19) * math.sin(k * math.pi / 5), -640 - (46 if k % 2 == 0 else 19) * math.cos(k * math.pi / 5)) for k in range(10)]), "#ffe23d", 9)

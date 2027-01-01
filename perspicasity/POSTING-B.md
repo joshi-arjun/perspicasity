@@ -71,7 +71,55 @@ Written, researched and animated for this channel, with original music. Characte
 #newyearsresolution #psychology #habits
 ```
 
-## Sun 03 Jan, 16:00: 008-life-cheat-codes-3 (video)
+## Sat 02 Jan, 16:00: 010-types-of-people-in-january (video)
+
+**Title:** types of people in January
+
+**Thumbnail:** `episodes/010-types-of-people-in-january/out/thumbnail.png` (to compare later: `thumbnail_b.png`)
+
+**Other titles to test:** Types of People in January (which one are you?) / Every Person You'll Meet This January
+
+**Tags:** types of people in january, types of people, types of people be like, january, january be like, new year, new years resolutions, dry january, gym in january, happy new year, back to work, relatable, relatable humor, wojak, wojak meme, animated comedy
+
+**Description:**
+
+```
+Eleven people you already know, and what they're doing this January. There's the one starting on Monday, the one who's still writing 2026, and the one who keeps checking the tin in case the biscuits have changed.
+
+Everyone in it is made up. Your friend who does exactly this is a coincidence.
+
+Which one are you, and which one do you live with?
+
+Written and animated for this channel, with original music. Characters adapted from the Wojak meme. Narration uses a synthetic voice.
+
+#typesofpeople #january #wojak
+```
+
+**Once it is live:**
+
+- Pin a comment: `I'm the tin one. which one are you?`
+- Publish by 3 January: this one is dated and stops working around the 15th
+- The last scene holds for five seconds, for the end screen
+
+## Sun 03 Jan, 16:00: 010-types-of-people-in-january (short)
+
+**Title:** three people you'll meet in January #wojak #january
+
+**Description:**
+
+```
+One's still writing 2026, one's checking the biscuit tin again, and one's still saying happy new year. They've met.
+
+Everyone in it is made up.
+
+Written and animated for this channel, with original music. Characters adapted from the Wojak meme. Narration uses a synthetic voice.
+
+#typesofpeople #january #wojak
+```
+
+**Related video:** link the full video of this episode.
+
+## Mon 04 Jan, 16:00: 008-life-cheat-codes-3 (video)
 
 **Title:** life cheat codes nobody tells you (part 3)
 
@@ -113,7 +161,7 @@ Written and animated for this channel, with original music. Characters adapted f
 - In Studio, open part 1 and part 2, then Editor > End screen, and add part 3 as a specific video
 - Put parts 1, 2 and 3 in one playlist called `life cheat codes`
 
-## Mon 04 Jan, 16:00: 008-life-cheat-codes-3 (short)
+## Tue 05 Jan, 16:00: 008-life-cheat-codes-3 (short)
 
 **Title:** How to lose an argument all at once #lifecheatcodes #wojak
 

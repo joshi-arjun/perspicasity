@@ -1,0 +1,1338 @@
+{
+ "slug": "010-types-of-people-in-january",
+ "format": "deep",
+ "kind": "story",
+ "theme": "classic",
+ "voice": "am_michael",
+ "speed": 1.0,
+ "mood": "lofi",
+ "intro_label": "January",
+ "thumb": {
+  "title": "\"I'll start Monday\"",
+  "wojak": "walking_outdoors_sun",
+  "classic": {
+   "title": "\"I'll start Monday\"",
+   "wojak": "walking_outdoors_sun",
+   "pos": [
+    235,
+    470
+   ],
+   "bar_h": 170,
+   "bar_size": 120,
+   "draw": [
+    {
+     "wojak": "mind_blown_realization",
+     "x": 1040,
+     "h": 470,
+     "y": 722
+    },
+    {
+     "wojak": "angry_crying_rage",
+     "x": 640,
+     "h": 470,
+     "y": 722
+    }
+   ]
+  }
+ },
+ "thumb_b": {
+  "title": "people in January",
+  "size": 70,
+  "tiles": [
+   {
+    "t": "Monday",
+    "wojak": "walking_outdoors_sun"
+   },
+   {
+    "t": "still 2026",
+    "wojak": "cast:sister:shocked"
+   },
+   {
+    "t": "all raisin",
+    "wojak": "cast:tin"
+   },
+   {
+    "t": "February.",
+    "wojak": "disciplined_focused"
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "type": "say",
+   "say": [
+    "It's the first of January. He's got the shoes, the bag, and the app.",
+    {
+     "s": "But it's a Friday. And nobody starts anything on a Friday. So, Monday.",
+     "pause": 0.3
+    }
+   ],
+   "lines": [],
+   "mood": "funny",
+   "classic": {
+    "wojak": [
+     [
+      "walking_outdoors_sun",
+      0
+     ],
+     [
+      "thinking_chin",
+      1
+     ],
+     [
+      "walking_outdoors_sun",
+      1.72
+     ]
+    ],
+    "pos": [
+     380,
+     780
+    ],
+    "bar": "The One Starting On Monday",
+    "draw": [
+     {
+      "d": "shoe",
+      "x": 1000,
+      "y": 1040,
+      "k": 1.1,
+      "at": 0.42,
+      "until": 1
+     },
+     {
+      "d": "bag",
+      "x": 1330,
+      "y": 1040,
+      "k": 0.95,
+      "at": 0.6,
+      "until": 1
+     },
+     {
+      "d": "phone",
+      "x": 1670,
+      "y": 1040,
+      "k": 0.72,
+      "t": "GO!",
+      "size": 150,
+      "at": 0.78,
+      "until": 1
+     },
+     {
+      "d": "weekend",
+      "x": 1290,
+      "y": 1020,
+      "k": 1.05,
+      "day": "FRIDAY",
+      "at": 1,
+      "until": 1.72
+     },
+     {
+      "say": "Monday.",
+      "x": 1120,
+      "y": 560,
+      "size": 150,
+      "w": 700,
+      "at": 1.72
+     }
+    ]
+   }
+  },
+  {
+   "type": "chat",
+   "say": [
+    "In December, she typed, let's pick this up in the new year. Best email she ever sent.",
+    {
+     "s": "It's Monday the fourth. It's nine o'clock. And everybody's picking it up.",
+     "pause": 0.3
+    }
+   ],
+   "name": "work",
+   "mood": "funny",
+   "wojak": [
+    [
+     "cast:priya:happy",
+     0
+    ],
+    [
+     "cast:priya:shocked",
+     1.45
+    ]
+   ],
+   "msgs": [
+    {
+     "who": "sys",
+     "t": "11 December",
+     "dim": 1,
+     "at": 0
+    },
+    {
+     "who": "me",
+     "t": "let's pick this up in the new year!",
+     "at": 0.25
+    },
+    {
+     "who": "sys",
+     "t": "4 January, 9:00",
+     "at": 1
+    },
+    {
+     "who": "them",
+     "t": "happy new year! so, picking this up",
+     "at": 1.4
+    },
+    {
+     "who": "them",
+     "t": "it's the new year :)",
+     "at": 1.55
+    },
+    {
+     "who": "them",
+     "t": "picking this up!",
+     "at": 1.7
+    },
+    {
+     "who": "them",
+     "t": "you said the new year",
+     "at": 1.85
+    }
+   ],
+   "classic": {
+    "bar": "The One Who Said \"In The New Year\""
+   }
+  },
+  {
+   "type": "say",
+   "say": [
+    "He's used the same bench every morning for six years. This morning, there's a queue for it.",
+    {
+     "s": "He isn't angry. He just looks at them all, and says, February.",
+     "pause": 0.4
+    }
+   ],
+   "lines": [],
+   "mood": "funny",
+   "classic": {
+    "wojak": "disciplined_focused",
+    "pos": [
+     330,
+     760
+    ],
+    "bar": "The Gym Regular",
+    "draw": [
+     {
+      "wojak": "gym_bro_sweatband",
+      "x": 880,
+      "h": 380,
+      "y": 860,
+      "at": 0.55
+     },
+     {
+      "wojak": "cast:friend:happy",
+      "x": 1130,
+      "h": 380,
+      "y": 860,
+      "at": 0.6200000000000001
+     },
+     {
+      "wojak": "cast:pyjamas:smile",
+      "x": 1370,
+      "h": 380,
+      "y": 860,
+      "at": 0.6900000000000001
+     },
+     {
+      "wojak": "happy_smiling",
+      "x": 1610,
+      "h": 380,
+      "y": 860,
+      "at": 0.76
+     },
+     {
+      "wojak": "cast:stranger:happy",
+      "x": 1840,
+      "h": 380,
+      "y": 860,
+      "at": 0.8300000000000001
+     },
+     {
+      "d": "bench",
+      "x": 1300,
+      "y": 850,
+      "k": 1,
+      "sign": 0
+     },
+     {
+      "say": "February.",
+      "x": 890,
+      "y": 385,
+      "size": 88,
+      "w": 560,
+      "at": 1.72
+     }
+    ]
+   }
+  },
+  {
+   "type": "duo",
+   "say": [
+    "It's the twelfth, it's eight o'clock, and nobody's asked him. But then somebody says, can you pass the water?",
+    "And he says, funny you should say that.",
+    {
+     "s": "He isn't even counting. It's nineteen days and four hours.",
+     "pause": 0.3
+    }
+   ],
+   "mood": "funny",
+   "left": {
+    "wojak": [
+     [
+      "cast:lampman:quiet",
+      0
+     ],
+     [
+      "cast:lampman:happy",
+      0.9
+     ]
+    ]
+   },
+   "right": {
+    "wojak": [
+     [
+      "cast:mrsbell:smile",
+      0
+     ],
+     [
+      "cast:mrsbell:awkward",
+      1.3
+     ]
+    ]
+   },
+   "lines": [
+    {
+     "who": "right",
+     "t": "can you pass the water?",
+     "at": 0.72
+    },
+    {
+     "who": "left",
+     "t": "funny you should say that",
+     "at": 1.2
+    },
+    {
+     "who": "left",
+     "t": "19 days, 4 hours",
+     "at": 2.45
+    }
+   ],
+   "classic": {
+    "bar": "The One Doing Dry January"
+   }
+  },
+  {
+   "type": "say",
+   "say": [
+    "She's filling in a form, and she's put twenty twenty-six. So she turns the six into a seven.",
+    {
+     "s": "Now it says twenty twenty-eight. And she leaves it, because it'll be right eventually.",
+     "pause": 0.3
+    }
+   ],
+   "lines": [],
+   "mood": "funny",
+   "classic": {
+    "wojak": [
+     [
+      "cast:sister:smile",
+      0
+     ],
+     [
+      "cast:sister:shocked",
+      0.45
+     ],
+     [
+      "cast:sister:thinking",
+      0.62
+     ],
+     [
+      "cast:sister:shifty",
+      1
+     ],
+     [
+      "cast:sister:smile",
+      1.6
+     ]
+    ],
+    "pos": [
+     380,
+     780
+    ],
+    "bar": "The One Still Writing 2026",
+    "draw": [
+     {
+      "d": "paper",
+      "x": 1320,
+      "y": 1010,
+      "k": 1.5,
+      "w": 640,
+      "h": 500
+     },
+     {
+      "t": "DATE",
+      "x": 1120,
+      "y": 370,
+      "size": 70
+     },
+     {
+      "t": "202",
+      "x": 1210,
+      "y": 640,
+      "size": 260,
+      "w": 800,
+      "h": 400,
+      "at": 0.3
+     },
+     {
+      "t": "6",
+      "x": 1560,
+      "y": 640,
+      "size": 260,
+      "w": 300,
+      "h": 400,
+      "at": 0.3,
+      "until": 1
+     },
+     {
+      "t": "7",
+      "x": 1566,
+      "y": 648,
+      "size": 260,
+      "w": 300,
+      "h": 400,
+      "color": "#1766d8",
+      "at": 0.72,
+      "until": 1
+     },
+     {
+      "t": "8",
+      "x": 1560,
+      "y": 640,
+      "size": 260,
+      "w": 300,
+      "h": 400,
+      "at": 1
+     },
+     {
+      "t": "(give it a year)",
+      "x": 1320,
+      "y": 880,
+      "size": 74,
+      "w": 900,
+      "at": 1.6
+     }
+    ]
+   }
+  },
+  {
+   "type": "say",
+   "say": [
+    "On Sunday she told everyone she's taking a break from here. If you need me, you've got my number.",
+    {
+     "s": "On Monday she's back, just to see who was upset. There's one like. It's her mum. Her mum's got her number.",
+     "pause": 0.3
+    }
+   ],
+   "lines": [],
+   "mood": "funny",
+   "classic": {
+    "wojak": [
+     [
+      "cast:commuter:quiet",
+      0
+     ],
+     [
+      "cast:commuter:shifty",
+      1
+     ],
+     [
+      "cast:commuter:awkward",
+      1.5
+     ]
+    ],
+    "pos": [
+     400,
+     780
+    ],
+    "bar": "The One Taking A Break From Here",
+    "draw": [
+     {
+      "d": "phone",
+      "x": 1190,
+      "y": 1060,
+      "k": 0.97,
+      "top": "Sunday",
+      "topsize": 72,
+      "t": "taking a break from here. you've got my number x",
+      "size": 58,
+      "until": 1
+     },
+     {
+      "d": "phone",
+      "x": 1190,
+      "y": 1060,
+      "k": 0.97,
+      "top": "Monday",
+      "topsize": 72,
+      "t": "1 like",
+      "size": 110,
+      "at": 1
+     },
+     {
+      "wojak": "cast:mum:happy",
+      "x": 1650,
+      "h": 480,
+      "y": 900,
+      "flip": true,
+      "at": 1.58
+     },
+     {
+      "t": "Mum",
+      "x": 1650,
+      "y": 960,
+      "size": 70,
+      "at": 1.58
+     }
+    ]
+   }
+  },
+  {
+   "type": "duo",
+   "say": [
+    "It's the nineteenth. You're both waiting for the kettle. And he says, happy new year! Is it too late to say that?",
+    {
+     "s": "It was too late on the ninth. But you say, no, not at all. You too.",
+     "pause": 0.3
+    }
+   ],
+   "mood": "funny",
+   "left": {
+    "wojak": [
+     [
+      "neutral_npc",
+      0
+     ],
+     [
+      "fake_laugh_awkward",
+      0.6
+     ]
+    ],
+    "name": "you"
+   },
+   "right": {
+    "wojak": [
+     [
+      "cast:owen:happy",
+      0
+     ]
+    ]
+   },
+   "lines": [
+    {
+     "who": "right",
+     "t": "happy new year!",
+     "at": 0.5
+    },
+    {
+     "who": "right",
+     "t": "is it too late to say that?",
+     "at": 0.75
+    },
+    {
+     "who": "left",
+     "t": "no! not at all!",
+     "at": 1.52
+    },
+    {
+     "who": "left",
+     "t": "you too",
+     "at": 1.85
+    }
+   ],
+   "classic": {
+    "bar": "The One Still Saying Happy New Year"
+   }
+  },
+  {
+   "type": "say",
+   "say": [
+    "He got up at five. He's run, he's read, he's had a cold shower, and now he's telling you about it.",
+    "It's ten past two, and he's asleep in a meeting. Sitting up. Somebody says, happy new year.",
+    {
+     "s": "And he says, what, already?",
+     "pause": 0.3
+    }
+   ],
+   "lines": [],
+   "mood": "funny",
+   "classic": {
+    "wojak": [
+     [
+      "gym_bro_sweatband",
+      0
+     ],
+     [
+      "zen_peaceful",
+      1
+     ],
+     [
+      "mind_blown_realization",
+      2
+     ]
+    ],
+    "pos": [
+     360,
+     780
+    ],
+    "bar": "The One Who Gets Up At Five",
+    "draw": [
+     {
+      "d": "clock",
+      "x": 1300,
+      "y": 960,
+      "k": 1.15,
+      "time": [
+       5,
+       0
+      ],
+      "until": 1
+     },
+     {
+      "d": "clock",
+      "x": 1010,
+      "y": 520,
+      "k": 0.55,
+      "time": [
+       14,
+       10
+      ],
+      "at": 1
+     },
+     {
+      "t": "z z z",
+      "x": 700,
+      "y": 300,
+      "size": 90,
+      "at": 1.3,
+      "until": 2
+     },
+     {
+      "wojak": "cast:owen:happy",
+      "x": 1680,
+      "h": 640,
+      "flip": true,
+      "at": 1.72
+     },
+     {
+      "say": "happy new year!",
+      "x": 1190,
+      "y": 690,
+      "size": 64,
+      "w": 400,
+      "side": "right",
+      "at": 1.76,
+      "until": 2
+     },
+     {
+      "say": "what, ALREADY?",
+      "x": 1150,
+      "y": 680,
+      "size": 80,
+      "w": 460,
+      "at": 2.3
+     }
+    ]
+   }
+  },
+  {
+   "type": "say",
+   "say": [
+    "There's nothing left in the Christmas tin but the raisin ones. So he puts the lid back on.",
+    {
+     "s": "Ten minutes later, he looks again. In case they've changed.",
+     "pause": 0.4
+    }
+   ],
+   "lines": [],
+   "mood": "funny",
+   "classic": {
+    "wojak": [
+     [
+      "cast:onions:happy",
+      0
+     ],
+     [
+      "cast:onions:quiet",
+      0.3
+     ],
+     [
+      "cast:onions:smile",
+      1
+     ],
+     [
+      "cast:onions:quiet",
+      1.75
+     ]
+    ],
+    "pos": [
+     400,
+     780
+    ],
+    "bar": "The One Who Checks The Tin",
+    "draw": [
+     {
+      "wojak": "cast:tin",
+      "x": 1340,
+      "h": 720,
+      "at": 0,
+      "until": 0.72
+     },
+     {
+      "t": "raisin",
+      "x": 1560,
+      "y": 400,
+      "size": 90,
+      "at": 0.4,
+      "until": 0.72
+     },
+     {
+      "t": "clunk",
+      "x": 1340,
+      "y": 640,
+      "size": 130,
+      "at": 0.72,
+      "until": 1
+     },
+     {
+      "wojak": "cast:tin",
+      "x": 1340,
+      "h": 720,
+      "at": 1.3
+     },
+     {
+      "t": "still raisin",
+      "x": 1500,
+      "y": 330,
+      "size": 90,
+      "w": 800,
+      "at": 1.8
+     }
+    ]
+   }
+  },
+  {
+   "type": "say",
+   "say": [
+    "It's the twenty-fourth, and his tree's still up. He hangs his keys on it now.",
+    {
+     "s": "He did ask a friend when he should take it down. And the friend said, Monday.",
+     "pause": 0.4
+    }
+   ],
+   "lines": [],
+   "mood": "funny",
+   "classic": {
+    "wojak": [
+     [
+      "cast:stranger:smile",
+      0
+     ],
+     [
+      "cast:stranger:thinking",
+      1
+     ],
+     [
+      "cast:stranger:happy",
+      1.8
+     ]
+    ],
+    "pos": [
+     330,
+     720
+    ],
+    "bar": "The One Whose Tree's Still Up",
+    "draw": [
+     {
+      "d": "xmastree",
+      "x": 880,
+      "y": 1066,
+      "k": 1.18
+     },
+     {
+      "d": "tag",
+      "x": 1010,
+      "y": 760,
+      "k": 0.55,
+      "t": "KEYS",
+      "tilt": 10,
+      "at": 0.68
+     },
+     {
+      "wojak": "walking_outdoors_sun",
+      "x": 1700,
+      "h": 620,
+      "flip": true,
+      "at": 1.4
+     },
+     {
+      "say": "Monday.",
+      "x": 1270,
+      "y": 480,
+      "size": 78,
+      "w": 340,
+      "side": "right",
+      "at": 1.78
+     }
+    ]
+   }
+  },
+  {
+   "type": "duo",
+   "say": [
+    "It's ten to five, and it's pitch black out there. And she says, it's getting lighter, isn't it?",
+    {
+     "s": "It's two minutes lighter. She's been round every desk.",
+     "pause": 0.3
+    }
+   ],
+   "mood": "funny",
+   "left": {
+    "wojak": [
+     [
+      "cast:mum:happy",
+      0
+     ]
+    ]
+   },
+   "right": {
+    "wojak": [
+     [
+      "tired_dark_circles",
+      0
+     ],
+     [
+      "relieved_sigh",
+      1.5
+     ]
+    ]
+   },
+   "lines": [],
+   "classic": {
+    "bar": "The One Who Says It's Getting Lighter",
+    "draw": [
+     {
+      "d": "window",
+      "x": 1190,
+      "y": 1040,
+      "k": 0.9
+     },
+     {
+      "say": "it's getting lighter, isn't it?",
+      "x": 780,
+      "y": 600,
+      "size": 56,
+      "w": 310,
+      "at": 0.66,
+      "until": 1
+     },
+     {
+      "t": "+ 2 minutes",
+      "x": 1100,
+      "y": 480,
+      "size": 96,
+      "w": 800,
+      "at": 1
+     }
+    ]
+   }
+  },
+  {
+   "type": "say",
+   "say": [
+    "It's the first of February. And it's a Monday. He's waited a month for this.",
+    "There's no queue. The regular moves up, and pats the bench."
+   ],
+   "lines": [],
+   "mood": "funny",
+   "classic": {
+    "wojak": [
+     [
+      "walking_outdoors_sun",
+      0
+     ]
+    ],
+    "pos": [
+     330,
+     720
+    ],
+    "bar": "The One Who Started On Monday",
+    "draw": [
+     {
+      "d": "calendar",
+      "x": 1290,
+      "y": 1010,
+      "k": 1.5,
+      "t": "FEBRUARY",
+      "n": 0,
+      "until": 1
+     },
+     {
+      "d": "circle",
+      "x": 994,
+      "y": 524,
+      "k": 1,
+      "w": 130,
+      "h": 140,
+      "at": 0.35,
+      "until": 1
+     },
+     {
+      "wojak": "disciplined_focused",
+      "x": 1560,
+      "h": 600,
+      "y": 860,
+      "flip": true,
+      "at": 1
+     },
+     {
+      "d": "bench",
+      "x": 1300,
+      "y": 850,
+      "k": 1,
+      "sign": 0,
+      "at": 1
+     },
+     {
+      "t": "pat pat",
+      "x": 1060,
+      "y": 760,
+      "size": 80,
+      "at": 1.7
+     }
+    ]
+   }
+  },
+  {
+   "type": "say",
+   "say": [
+    "Somebody by the door says, happy new year. And for once, that's about right.",
+    "The regular says, same time tomorrow?",
+    {
+     "s": "And he says, what, on a Tuesday?",
+     "pause": 0.5
+    }
+   ],
+   "lines": [],
+   "mood": "funny",
+   "hold": 5.0,
+   "classic": {
+    "wojak": [
+     [
+      "walking_outdoors_sun",
+      0
+     ]
+    ],
+    "pos": [
+     330,
+     720
+    ],
+    "bar": "The One Who Started On Monday",
+    "draw": [
+     {
+      "wojak": "cast:owen:happy",
+      "x": 1560,
+      "h": 640,
+      "flip": true,
+      "at": 0,
+      "until": 1
+     },
+     {
+      "say": "happy new year!",
+      "x": 1090,
+      "y": 590,
+      "size": 76,
+      "w": 420,
+      "side": "right",
+      "at": 0.3,
+      "until": 1
+     },
+     {
+      "wojak": "disciplined_focused",
+      "x": 1560,
+      "h": 600,
+      "y": 860,
+      "flip": true,
+      "at": 1
+     },
+     {
+      "d": "bench",
+      "x": 1300,
+      "y": 850,
+      "k": 1,
+      "sign": 0,
+      "at": 1
+     },
+     {
+      "say": "same time tomorrow?",
+      "x": 1110,
+      "y": 350,
+      "size": 66,
+      "w": 440,
+      "side": "right",
+      "at": 1.3
+     },
+     {
+      "say": "what, on a TUESDAY?",
+      "x": 900,
+      "y": 640,
+      "size": 76,
+      "w": 480,
+      "at": 2.25
+     }
+    ]
+   }
+  }
+ ],
+ "short": {
+  "title": "types of people in *January*",
+  "wojak": "cast:sister:shocked",
+  "lines": [
+   {
+    "s": "She's filling in a form, and she's put *twenty twenty-six*.",
+    "w": "cast:sister:shocked",
+    "look": "face",
+    "classic": {
+     "pos": [
+      540,
+      700
+     ],
+     "draw": [
+      {
+       "d": "paper",
+       "x": 540,
+       "y": 1230,
+       "k": 1.6,
+       "w": 560,
+       "h": 390
+      },
+      {
+       "t": "DATE",
+       "x": 250,
+       "y": 700,
+       "size": 60,
+       "w": 300
+      },
+      {
+       "t": "202",
+       "x": 430,
+       "y": 960,
+       "size": 250,
+       "w": 700,
+       "h": 360
+      },
+      {
+       "t": "6",
+       "x": 770,
+       "y": 960,
+       "size": 250,
+       "w": 300,
+       "h": 360
+      }
+     ]
+    }
+   },
+   {
+    "s": "So she turns the six into a seven. Now it says *twenty twenty-eight*.",
+    "w": "cast:sister:thinking",
+    "look": "face",
+    "classic": {
+     "pos": [
+      540,
+      700
+     ],
+     "draw": [
+      {
+       "d": "paper",
+       "x": 540,
+       "y": 1230,
+       "k": 1.6,
+       "w": 560,
+       "h": 390
+      },
+      {
+       "t": "DATE",
+       "x": 250,
+       "y": 700,
+       "size": 60,
+       "w": 300
+      },
+      {
+       "t": "202",
+       "x": 430,
+       "y": 960,
+       "size": 250,
+       "w": 700,
+       "h": 360
+      },
+      {
+       "t": "6",
+       "x": 770,
+       "y": 960,
+       "size": 250,
+       "w": 300,
+       "h": 360,
+       "until": 0.55
+      },
+      {
+       "t": "7",
+       "x": 776,
+       "y": 968,
+       "size": 250,
+       "w": 300,
+       "h": 360,
+       "color": "#1766d8",
+       "at": 0.3,
+       "until": 0.55
+      },
+      {
+       "t": "8",
+       "x": 770,
+       "y": 960,
+       "size": 250,
+       "w": 300,
+       "h": 360,
+       "at": 0.55
+      }
+     ]
+    }
+   },
+   {
+    "s": "She leaves it. *It'll be right eventually*.",
+    "w": "cast:sister:smile",
+    "look": "face",
+    "pause": 0.3,
+    "classic": {
+     "pos": [
+      540,
+      700
+     ],
+     "draw": [
+      {
+       "d": "paper",
+       "x": 540,
+       "y": 1230,
+       "k": 1.6,
+       "w": 560,
+       "h": 390
+      },
+      {
+       "t": "DATE",
+       "x": 250,
+       "y": 700,
+       "size": 60,
+       "w": 300
+      },
+      {
+       "t": "202",
+       "x": 430,
+       "y": 960,
+       "size": 250,
+       "w": 700,
+       "h": 360
+      },
+      {
+       "t": "8",
+       "x": 770,
+       "y": 960,
+       "size": 250,
+       "w": 300,
+       "h": 360
+      }
+     ]
+    }
+   },
+   {
+    "s": "This one's looking in the Christmas tin. It's *all the raisin ones*.",
+    "w": "cast:onions:quiet",
+    "look": "face",
+    "classic": {
+     "pos": [
+      300,
+      620
+     ],
+     "draw": [
+      {
+       "wojak": "cast:tin",
+       "x": 700,
+       "h": 760,
+       "y": 1330
+      },
+      {
+       "t": "raisin",
+       "x": 560,
+       "y": 560,
+       "size": 110,
+       "w": 900,
+       "at": 0.6
+      }
+     ]
+    }
+   },
+   {
+    "s": "Ten minutes later, he looks again. *In case they've changed*.",
+    "w": "cast:onions:smile",
+    "look": "face",
+    "pause": 0.3,
+    "classic": {
+     "pos": [
+      300,
+      620
+     ],
+     "draw": [
+      {
+       "wojak": "cast:tin",
+       "x": 700,
+       "h": 760,
+       "y": 1330,
+       "at": 0.35
+      },
+      {
+       "t": "still raisin",
+       "x": 560,
+       "y": 560,
+       "size": 110,
+       "w": 900,
+       "at": 0.8
+      }
+     ]
+    }
+   },
+   {
+    "s": "It's the nineteenth, and this one says, *happy new year!*",
+    "w": "cast:owen:happy",
+    "look": "face",
+    "classic": {
+     "pos": [
+      330,
+      900
+     ],
+     "draw": [
+      {
+       "say": "happy new year!",
+       "x": 870,
+       "y": 1400,
+       "size": 68,
+       "w": 290,
+       "at": 0.55
+      }
+     ]
+    }
+   },
+   {
+    "s": "It was too late for that on the ninth. But she says, *thanks*.",
+    "w": "cast:sister:smile",
+    "look": "face",
+    "classic": {
+     "pos": [
+      330,
+      900
+     ],
+     "draw": [
+      {
+       "say": "thanks!",
+       "x": 820,
+       "y": 1360,
+       "size": 84,
+       "w": 400,
+       "at": 0.75
+      }
+     ]
+    }
+   },
+   {
+    "s": "*Which one?*",
+    "w": "cast:sister:thinking",
+    "look": "face",
+    "pause": 0.5,
+    "classic": {
+     "pos": [
+      280,
+      900
+     ],
+     "draw": [
+      {
+       "wojak": "cast:owen:happy",
+       "x": 850,
+       "h": 520,
+       "y": 1922,
+       "flip": true
+      },
+      {
+       "t": "2026  2027  2028",
+       "x": 540,
+       "y": 620,
+       "size": 100,
+       "w": 980
+      },
+      {
+       "say": "which one?",
+       "x": 770,
+       "y": 1210,
+       "size": 80,
+       "w": 300,
+       "at": 0.05
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "meta": {
+  "titles": [
+   "types of people in January",
+   "Types of People in January (which one are you?)",
+   "Every Person You'll Meet This January"
+  ],
+  "description": "Eleven people you already know, and what they're doing this January. There's the one starting on Monday, the one who's still writing 2026, and the one who keeps checking the tin in case the biscuits have changed.\n\nEveryone in it is made up. Your friend who does exactly this is a coincidence.\n\nWhich one are you, and which one do you live with?",
+  "hashtags": [
+   "#typesofpeople",
+   "#january",
+   "#wojak"
+  ],
+  "tags": [
+   "types of people in january",
+   "types of people",
+   "types of people be like",
+   "january",
+   "january be like",
+   "new year",
+   "new years resolutions",
+   "dry january",
+   "gym in january",
+   "happy new year",
+   "back to work",
+   "relatable",
+   "relatable humor",
+   "wojak",
+   "wojak meme",
+   "animated comedy"
+  ],
+  "short_title": "three people you'll meet in January #wojak #january",
+  "short_description": "One's still writing 2026, one's checking the biscuit tin again, and one's still saying happy new year. They've met.\n\nEveryone in it is made up.",
+  "after": [
+   "Pin a comment: `I'm the tin one. which one are you?`",
+   "Publish by 3 January: this one is dated and stops working around the 15th",
+   "The last scene holds for five seconds, for the end screen"
+  ],
+  "thumbnail": "thumbnail.png"
+ },
+ "hypothesis": "A 2 minute recognition video keeps a larger share of viewers to the end, and gets more views in its first 7 days, than 003 does. Wrong if either is no better at the same age with at least 300 views. Second signal: comments naming a type.",
+ "length": "short"
+}
