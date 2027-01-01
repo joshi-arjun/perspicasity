@@ -20,7 +20,7 @@ Written and animated for this channel, with original music. Characters adapted f
 
 **Related video:** link the full video of this episode.
 
-## Tue 29 Dec, 16:00: 003-resolution-cheat-codes (video)
+## Fri 01 Jan, 16:00: 003-resolution-cheat-codes (video)
 
 **Title:** 9 Cheat Codes To Actually Keep Your Resolution
 
@@ -71,7 +71,7 @@ Written, researched and animated for this channel, with original music. Characte
 #newyearsresolution #psychology #habits
 ```
 
-## Sat 02 Jan, 16:00: 008-life-cheat-codes-3 (video)
+## Sun 03 Jan, 16:00: 008-life-cheat-codes-3 (video)
 
 **Title:** life cheat codes nobody tells you (part 3)
 
@@ -113,7 +113,7 @@ Written and animated for this channel, with original music. Characters adapted f
 - In Studio, open part 1 and part 2, then Editor > End screen, and add part 3 as a specific video
 - Put parts 1, 2 and 3 in one playlist called `life cheat codes`
 
-## Sun 03 Jan, 16:00: 008-life-cheat-codes-3 (short)
+## Mon 04 Jan, 16:00: 008-life-cheat-codes-3 (short)
 
 **Title:** How to lose an argument all at once #lifecheatcodes #wojak
 

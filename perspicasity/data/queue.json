@@ -17,14 +17,6 @@
   },
   {
     "episode": "003-resolution-cheat-codes",
-    "kind": "video",
-    "publish_at": "2026-12-29T16:00:00Z",
-    "title": 0,
-    "status": "manual",
-    "youtube_id": null
-  },
-  {
-    "episode": "003-resolution-cheat-codes",
     "kind": "short",
     "publish_at": "2026-12-30T16:00:00Z",
     "title": 0,
@@ -32,9 +24,17 @@
     "youtube_id": "A9oHrXYr64s"
   },
   {
+    "episode": "003-resolution-cheat-codes",
+    "kind": "video",
+    "publish_at": "2027-01-01T16:00:00Z",
+    "title": 0,
+    "status": "manual",
+    "youtube_id": null
+  },
+  {
     "episode": "008-life-cheat-codes-3",
     "kind": "video",
-    "publish_at": "2027-01-02T16:00:00Z",
+    "publish_at": "2027-01-03T16:00:00Z",
     "title": 0,
     "status": "manual",
     "youtube_id": null
@@ -42,7 +42,7 @@
   {
     "episode": "008-life-cheat-codes-3",
     "kind": "short",
-    "publish_at": "2027-01-03T16:00:00Z",
+    "publish_at": "2027-01-04T16:00:00Z",
     "title": 0,
     "status": "manual",
     "youtube_id": null
